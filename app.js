@@ -14,6 +14,7 @@ const UNITS = [{ key: "12", name: "Units 1 & 2" }, { key: "34", name: "Units 3 &
 const UNIT_KEYS = SUBJECTS.flatMap((s) => UNITS.map((u) => s.key + u.key));
 const content = {}; // uk -> parsed content file
 const QS = {};      // qid -> {uk, topic, q}
+let vcaa = null;     // content/vcaa.json: official study design dot points and exam links (built by tools/vcaa.py)
 let glossary = [];  // [{t: term, d: definition, s: subject key, src?: VCAA document the wording is quoted from}]
 
 /* ---------- small helpers ---------- */
@@ -193,7 +194,8 @@ async function loadContent() {
       content[uk] = data;
       for (const a of data.aos) for (const t of a.topics) t.qs.forEach((q, i) => { QS[`${uk}.${t.id}.${i}`] = { uk, topic: t, q }; });
     } catch (e) { console.error("Content file failed:", uk, e); }
-  }).concat(fetch("content/glossary.json", { cache: "no-cache" }).then((r) => r.json()).then((g) => { glossary = g; }).catch((e) => console.error("Glossary failed:", e))));
+  }).concat(fetch("content/glossary.json", { cache: "no-cache" }).then((r) => r.json()).then((g) => { glossary = g; }).catch((e) => console.error("Glossary failed:", e)),
+    fetch("content/vcaa.json", { cache: "no-cache" }).then((r) => r.json()).then((v) => { vcaa = v; }).catch((e) => console.error("VCAA resources failed:", e))));
 }
 const lessons = (uk) => content[uk].aos.flatMap((a) => a.topics); // topics in teaching order
 const isLearned = (uk, tid) => (state.learned?.[`${uk}.${tid}`] || 0) > 0;
@@ -342,12 +344,38 @@ function viewUnit(uk) {
         nextUp ? el("a", { class: "btn primary", href: `#t-${uk}-${nextUp.id}` }, `${nLearned ? "Continue" : "Start"}: ${nextUp.title}`) : null,
         el("button", { class: "btn" + (nextUp ? "" : " primary"), onclick: () => runQuiz(shuffle([...all]).slice(0, 20), `${s.name} ${unitName(uk)}: mixed 20`, `#u-${uk}`) }, "Quiz 20 from this unit"),
         el("button", { class: "btn", onclick: () => placement(uk) }, "Where should I start?"))),
+    vcaaPanel(s.key, uk.slice(-2)),
     ...c.aos.map((a) => el("section", { class: "aos " + s.cls }, el("h3", {}, a.name),
       el("div", { class: "topics" }, a.topics.map((t) => {
         const ids = topicQids(uk, t), n = ids.filter((q) => state.cards[q]).length, m = ids.filter((q) => state.cards[q]?.b >= 3).length, d = ids.filter((q) => state.cards[q] && state.cards[q].due <= today()).length;
         return el("a", { class: "topic", href: `#t-${uk}-${t.id}` }, el("span", { class: "muted small" }, `Lesson ${ls.indexOf(t) + 1}${isLearned(uk, t.id) ? " · Learned ✓" : ""}`), el("h3", {}, t.title),
           el("div", { class: "meta" }, el("span", {}, `${n}/${ids.length} tried · ${m} mastered${d ? ` · ${d} due` : ""}`), pbar(n, m, ids.length)));
       })))));
+}
+// Official VCAA material: study design key knowledge (quoted) and links to exams and reports on the VCAA site.
+const ext = (l) => el("a", { href: l.u, target: "_blank", rel: "noopener" }, l.t);
+function vcaaPanel(key, unit) {
+  const v = vcaa?.subjects[key]; if (!v) return null;
+  const aos = unit ? v.units[unit] || [] : [];
+  return el("section", { class: "panel vcaa" },
+    el("h2", {}, unit ? "Official VCAA material" : SUBJECTS.find((s) => s.key === key).name),
+    el("p", {}, ext({ t: v.sd.t, u: v.sd.u }), v.sd.period ? ` (accredited ${v.sd.period.replace(/\.$/, "")})` : "", " · ", ext({ t: "support materials", u: v.sd.page })),
+    aos.length ? el("details", {}, el("summary", {}, `What the study design says you need to know (${aos.length} areas of study)`),
+      el("p", { class: "muted small" }, "Key knowledge quoted from the study design. Check each dot point against the lessons below."),
+      aos.map((a) => el("div", { class: "kk" }, el("h3", {}, a.t), a.o ? el("p", { class: "muted" }, a.o) : null,
+        a.kk.flatMap(([g, pts]) => [g ? el("h4", {}, g) : null, el("ul", {}, pts.map((p) => el("li", { class: p.startsWith("– ") ? "sub" : null }, p.replace(/^– /, ""))))]))))
+      : unit ? el("p", { class: "muted small" }, "This unit’s content list uses formulas that only display properly in the study design itself, so open the study design above to see it.") : null,
+    !unit || unit === "34" ? el("details", { open: !unit }, el("summary", {}, `Past exams, assessment guides and examiners’ reports (${v.exams.length} years)`),
+      el("p", { class: "muted small" }, "Links open on the VCAA website. Do a past exam under exam conditions, then mark it with the assessment guide or report: the reports explain what examiners rewarded and common mistakes. Exams from a previous study design may include content that is no longer examined."),
+      el("ul", {}, v.specs.map((l) => el("li", {}, ext(l)))),
+      v.exams.map((y) => el("div", { class: "exam-year" }, el("h4", {}, `${y.y}${y.cur ? "" : " · previous study design"}`), el("ul", {}, y.items.map((l) => el("li", {}, ext(l))))))) : null);
+}
+function viewResources() {
+  show(el("h1", {}, "VCAA resources"),
+    el("p", { class: "muted" }, "Official study designs, exam specifications, data books, formula sheets, past exams and examiners’ reports, linked from the VCAA website",
+      vcaa ? ` (links checked ${vcaa.fetched}).` : ".", " Also see the ", ext({ t: "VCAA glossary of command terms", u: vcaa?.commandTerms || "https://www.vcaa.vic.edu.au/assessment/vce/glossary-command-terms" }),
+      ": what “explain”, “analyse”, “evaluate” and the rest ask you to do. They are in the ", el("a", { href: "#glossary" }, "Glossary"), " too."),
+    vcaa ? SUBJECTS.map((s) => el("div", { class: s.cls }, vcaaPanel(s.key))) : el("p", {}, "Resources could not be loaded. Try refreshing."));
 }
 // One question from each lesson, in teaching order; the first lesson missed is where to start.
 const upTo = (n) => (n === 1 ? "lesson 1" : `lessons 1–${n}`);
@@ -389,12 +417,12 @@ function viewTopic(uk, tid) {
 }
 function viewGlossary() {
   const q = el("input", { type: "search", id: "gl-q", placeholder: "Search terms", "aria-label": "Search terms" });
-  const subj = el("select", { id: "gl-s", "aria-label": "Subject" }, el("option", { value: "" }, "All subjects"), SUBJECTS.map((s) => el("option", { value: s.key }, s.name)));
+  const subj = el("select", { id: "gl-s", "aria-label": "Subject" }, el("option", { value: "" }, "All subjects"), SUBJECTS.map((s) => el("option", { value: s.key }, s.name)), el("option", { value: "cmd" }, "Command terms (all subjects)"));
   const list = el("dl", { class: "glossary" });
   const draw = () => {
     const needle = q.value.trim().toLowerCase();
     const hits = glossary.filter((g) => (!subj.value || g.s === subj.value) && (g.t + " " + g.d).toLowerCase().includes(needle)).sort((a, b) => a.t.localeCompare(b.t));
-    list.replaceChildren(...(hits.length ? hits.flatMap((g) => { const s = SUBJECTS.find((x) => x.key === g.s); return [
+    list.replaceChildren(...(hits.length ? hits.flatMap((g) => { const s = SUBJECTS.find((x) => x.key === g.s) || { name: "Command term", cls: "" }; return [
       el("dt", { class: s.cls }, g.t, " ", el("span", { class: "qtag" }, s.name)),
       el("dd", {}, g.d, el("span", { class: "muted small" }, g.src ? ` VCAA wording: ${g.src}.` : " Study-note wording."))]; }) : [el("p", { class: "muted" }, "No terms match.")]));
   };
@@ -519,6 +547,7 @@ function route() {
   else if (h === "mix") viewMix();
   else if (h === "errors" || h === "errors-all") viewErrors();
   else if (h === "glossary") viewGlossary();
+  else if (h === "resources") viewResources();
   else if (h === "explore") show(el("h1", {}, "Graph explorer"), el("p", { class: "muted" }, "Pick a function, then move the sliders to see what each number in y = a·f(n(x − h)) + k does to its graph."), el("section", { class: "learn c-meth" }, figure({ t: "explore" })));
   else if (h === "progress") viewProgress();
   else if (h === "tutor") viewTutor();

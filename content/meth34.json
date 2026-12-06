@@ -294,6 +294,16 @@
        ]
       },
       {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Describe transformations in study design language, e.g. 'a dilation by a factor of 2 from the x-axis' and 'a translation of 3 units in the negative direction of the y-axis'. The order of transformations matters. (2023, 2024)",
+        "The inverse is the reflection in the line y = x. Its domain is the original function's range, and vice versa. Many students gave the domain and range of f instead of f⁻¹. (2023)",
+        "A function that is many-to-one on its domain has no inverse function. (2024)",
+        "Check translation directions: x → x − h moves the graph right. Many students went the wrong way. (2024)"
+       ]
+      },
+      {
        "h": "Try it: the graph explorer",
        "p": [
         "Watch the asymptotes: x = h and y = k move with the translations. The full explorer is also in the menu under Graph explorer."
@@ -651,6 +661,16 @@
        "p": [
         "Cancelling a factor that could be zero. Accepting solutions outside the domain of a log. Missing solutions when the domain is not \\([0, 2\\pi]\\). Giving decimals when an exact answer is asked for."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Treat equations like e²ˣ − 5eˣ + 6 = 0 as quadratics in eˣ. Then check every solution: reject eˣ ≤ 0, but do not discard valid ones. (2023, 2025)",
+        "Know the log laws well enough to combine them correctly. Many students used the right laws in the wrong order. (2024)",
+        "Give all solutions in the restricted domain, with no extras and no general solution unless asked. (2025)",
+        "Give exact answers unless told otherwise, and use interval notation correctly: lower value first, square brackets for included endpoints. (2024, 2025)"
+       ]
       }
      ],
      "map": [
@@ -858,6 +878,14 @@
        "h": "Common mistakes",
        "p": [
         "Updating a variable in the trace table before the line that changes it. Running a loop one time too many or too few. In bisection, keeping the wrong half. In Newton’s method, using f instead of f′ in the denominator, or forgetting that the method needs a non-zero derivative."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "If a question says use the trapezium rule, use trapeziums. Integrating instead scored nothing. (2023, 2024)",
+        "Newton's method answers must be to the decimal places asked. Round only the final answer. (2023)"
        ]
       }
      ],
@@ -1338,6 +1366,18 @@
        "p": [
         "Forgetting to multiply by the derivative of the inside function. Getting the order wrong in the numerator of the quotient rule. Not justifying the nature of a stationary point. Ignoring endpoints in a restricted domain."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Use brackets when applying the product and quotient rules, and tidy the negative signs. Missing brackets made answers ambiguous. (2024, 2025)",
+        "In the chain rule, do not drop the derivative of the inner function. (2024, 2025)",
+        "Use the function names in the question: if f is defined, write f′(x), not y′ or dy/dx. (2024)",
+        "'Hence verify' means use the earlier result, not new calculus. (2024)",
+        "A point of inflection is not a stationary point unless the gradient is also zero. Read which one is asked for. (2023, 2025)",
+        "For 'strictly increasing' intervals, endpoints are included: use square brackets. (2023)"
+       ]
       }
      ],
      "map": [
@@ -1693,6 +1733,16 @@
        "p": [
         "Integrating straight across an \\(x\\)-intercept when an area is required. Leaving out \\(dx\\) or the constant \\(c\\). Dividing by the wrong coefficient. Giving a negative area."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Average value = (1/(b − a)) ∫ f(x) dx. Average rate of change = (f(b) − f(a))/(b − a). Students mixed these up every year. (2023, 2025)",
+        "For area between curves, integrate (upper − lower), split at intersection points and check the terminals. Sign errors were common. (2023, 2024)",
+        "If asked for a single definite integral, give one, not two. (2024)",
+        "Remember + c, then use the given condition to find c. Standard antiderivatives are on the formula sheet. (2023, 2025)"
+       ]
       }
      ],
      "map": [
@@ -2034,9 +2084,27 @@
        ]
       },
       {
+       "h": "Bernoulli trials",
+       "p": [
+        "A Bernoulli trial has exactly two outcomes, success (probability p) or failure (probability 1 − p). The Bernoulli distribution has mean p and variance p(1 − p).",
+        "The binomial distribution counts the successes in n independent, identical Bernoulli trials. Check the conditions before using it: a fixed number of trials, two outcomes, constant p, and independence. Selecting without replacement from a small group breaks independence, so the binomial model is then only approximate."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Reading “at least 2” as \\(\\Pr(X > 2)\\). Forgetting to square the constant in \\(\\operatorname{Var}(aX + b)\\). Using the binomial model when trials are not independent. Rounding \\(n\\) down."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Read whether the question wants the variance or the standard deviation; sd = √variance. Both mix-ups lost marks. (2024, 2025)",
+        "A probability can never exceed 1: check your answer. (2024)",
+        "Binomial questions need binomial methods, not the normal distribution. (2024)",
+        "If n must be found by trial and error, give an integer and show the values you tried. (2025)",
+        "Set up conditional probability as Pr(A | B) = Pr(A ∩ B) ÷ Pr(B), and write it down as your first line of working. (2023)"
        ]
       }
      ],
@@ -2386,6 +2454,15 @@
        "h": "Common mistakes",
        "p": [
         "Writing the variance where the standard deviation is needed, or the reverse, in \\(N(\\mu, \\sigma^2)\\). Forgetting the pdf is zero outside its interval. Treating the height of the pdf as a probability. Giving the wrong tail."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Total probability is 1: ∫ f(x) dx over the domain = 1. Be careful when taking constants outside the integral. (2023, 2025)",
+        "Keep variables consistent inside an integral (do not mix x and t). (2023)",
+        "Set your calculator to enough decimal places and round only at the end. Rounding errors were common in normal-distribution questions. (2023)"
        ]
       }
      ],
@@ -2765,6 +2842,14 @@
        "p": [
         "Using \\(p\\) in place of \\(\\hat{p}\\) in a confidence interval. Saying a wider interval is more precise. Treating \\(\\hat{P}\\) as continuous for a small sample. Rounding a sample size down."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "A sample proportion p̂ lies between 0 and 1, and a confidence interval is symmetric about p̂. (2023)",
+        "For an approximate 95% interval, use z ≈ 1.96. Some students used the wrong z-value or reported 95% as the answer. (2023)"
+       ]
       }
      ],
      "map": [
@@ -2904,6 +2989,17 @@
        "h": "Common mistakes",
        "p": [
         "Spending too long on one hard part. Giving decimals when exact values are required. Not reading the final sentence of a question, which often specifies the form of the answer. Leaving multiple-choice questions blank."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Write in dark pen or 2B pencil (papers are scanned), make your final answer obvious, and never leave two conflicting answers. (2023–2025)",
+        "'Show that' needs every step, ending at the given result. For questions worth more than 1 mark, show working: an answer alone may score nothing. (2023–2025)",
+        "Transcription errors from the CAS were common. Copy carefully and check brackets and fraction bars. (2023, 2024)",
+        "Coordinates need round brackets, with both brackets written. Interval notation needs the right brackets in the right order. (2024)",
+        "Sketch with care: label endpoints and intercepts, draw asymptotes dark enough to scan, use the grid, and show symmetry for trig graphs. (2023–2025)"
        ]
       }
      ],

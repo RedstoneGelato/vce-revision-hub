@@ -2325,6 +2325,17 @@
        ]
       },
       {
+       "h": "Naming organic compounds with IUPAC rules",
+       "p": [
+        "The study design expects systematic (IUPAC) names for non-cyclic organic compounds. Work in this order:",
+        "1. Find the longest carbon chain that contains the functional group. Its length gives the stem: meth (1), eth (2), prop (3), but (4), pent (5), hex (6), hept (7), oct (8).",
+        "2. Number the chain from the end that gives the functional group (or the first substituent) the lowest number.",
+        "3. Add the ending for the family: -ane (alkane), -ene (alkene, with the position of the C=C), -ol (alcohol), -oic acid (carboxylic acid, always carbon 1). Halogens are prefixes: fluoro, chloro, bromo, iodo.",
+        "4. Name branches as prefixes (methyl, ethyl) with their positions, in alphabetical order, using di- and tri- for repeats.",
+        "Examples: \\(\\mathrm{CH_3CH(CH_3)CH_2CH_3}\\) is 2-methylbutane. \\(\\mathrm{CH_3CH=CHCH_3}\\) is but-2-ene. \\(\\mathrm{CH_3CH_2CH_2OH}\\) is propan-1-ol. \\(\\mathrm{CH_3CHClCH_3}\\) is 2-chloropropane. \\(\\mathrm{CH_3COOH}\\) is ethanoic acid."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Not choosing the longest chain. Numbering from the wrong end. Drawing carbon with five bonds or leaving it with three. Calling the chain length by counting branches."
@@ -2554,6 +2565,15 @@
        "h": "Recycling codes and what they mean",
        "p": [
         "The number in the triangle identifies the polymer so it can be sorted: 1 PET, 2 HDPE, 3 PVC, 4 LDPE, 5 polypropene, 6 polystyrene. PET and HDPE are the most widely recycled. Mixed or contaminated plastics are hard to recycle mechanically, which is one reason chemical recycling and better product design matter in a circular economy."
+       ]
+      },
+      {
+       "h": "Bioplastics, recycling and breaking polymers down",
+       "p": [
+        "Fossil-fuel plastics include HDPE, LDPE, PP, PS and PVC. Bioplastics are made from plants: Bio-PE and Bio-PP are made from plant-derived ethene and propene, so they are chemically identical to PE and PP (renewable feedstock, but not biodegradable). PLA is made from plant starch and is compostable in industrial composting.",
+        "Plastics can be recycled mechanically (sorted, shredded, melted and remoulded; quality falls each time), chemically (broken back into monomers or fuels) or organically (compostable plastics broken down by microorganisms).",
+        "Condensation polymers such as polyesters (PET, PLA) and polyamides form with the loss of small molecules, usually water. Hydrolysis is the reverse: water, with an acid, base or enzyme catalyst, breaks the ester or amide links to give back the monomers. New monomers can then be made into new polymer, which moves plastics from a linear towards a circular economy.",
+        "Addition polymers such as PE have only C–C bonds in the chain, so they do not hydrolyse. That is one reason they persist in the environment."
        ]
       },
       {
@@ -3114,6 +3134,14 @@
        ]
       },
       {
+       "h": "Water on Earth",
+       "p": [
+        "Water is the only substance found naturally in all three states at Earth's surface: ice caps and glaciers, liquid oceans and rivers, and water vapour in the air.",
+        "About 97% of Earth's water is salt water in the oceans. Of the roughly 3% that is fresh, most is locked in ice or deep groundwater, so well under 1% of all water is readily available as drinking water. That is why water treatment, desalination and recycling matter.",
+        "Its unusual (anomalous) properties all come from hydrogen bonding: a much higher boiling point than similar-sized molecules such as H₂S, a high specific heat capacity and latent heat, and ice that is less dense than liquid water because hydrogen bonds hold the molecules in an open lattice."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Mixing joules and kilojoules. Using a temperature in place of a temperature change. Saying hydrogen bonds are the O–H bonds inside the molecule; they are the attractions between molecules."
@@ -3365,6 +3393,14 @@
        "h": "Writing ionic equations for acid reactions",
        "p": [
         "Zinc and hydrochloric acid: Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g). Calcium carbonate and nitric acid: CaCO₃(s) + 2H⁺(aq) → Ca²⁺(aq) + H₂O(l) + CO₂(g). Copper(II) oxide and sulfuric acid: CuO(s) + 2H⁺(aq) → Cu²⁺(aq) + H₂O(l). In each case the anion of the acid is a spectator ion."
+       ]
+      },
+      {
+       "h": "Acids and bases in society",
+       "p": [
+        "Antacids neutralise excess hydrochloric acid in the stomach. Common antacids are magnesium hydroxide, aluminium hydroxide, calcium carbonate and sodium hydrogencarbonate. For example: \\[\\mathrm{Mg(OH)_2(s) + 2HCl(aq) \\rightarrow MgCl_2(aq) + 2H_2O(l)}\\], and \\[\\mathrm{CaCO_3(s) + 2HCl(aq) \\rightarrow CaCl_2(aq) + H_2O(l) + CO_2(g)}\\].",
+        "All rain is naturally slightly acidic (pH about 5.6) because carbon dioxide dissolves to form carbonic acid: \\[\\mathrm{CO_2(g) + H_2O(l) \\rightleftharpoons H_2CO_3(aq)}\\]. Acid rain has a lower pH, caused by sulfur dioxide and nitrogen oxides from burning fuels, which form sulfuric and nitric acids. It damages limestone buildings, metals, soils and lakes.",
+        "Ocean acidification: as more CO₂ dissolves, carbonic acid releases \\(\\mathrm{H_3O^+}\\), which reacts with carbonate ions: \\[\\mathrm{H_3O^+(aq) + CO_3^{2-}(aq) \\rightarrow HCO_3^-(aq) + H_2O(l)}\\]. With less carbonate available, marine invertebrates such as corals and shellfish struggle to build calcium carbonate shells and skeletons."
        ]
       },
       {
@@ -4992,6 +5028,19 @@
        "p": [
         "In the discussion, describe the trend, explain it with chemical ideas, compare with the hypothesis, identify the main sources of error and say how each affected the result (too high or too low), and suggest specific improvements. “Human error” earns no credit; say exactly what could go wrong and how to fix it.",
         "The conclusion answers the aim in one or two sentences, quoting the key result. It should not claim more than the data supports: results for one acid at three temperatures do not prove a rule for all reactions."
+       ]
+      },
+      {
+       "h": "Skills for the research and practical investigations",
+       "p": [
+        "Evidence is information gathered by observation or experiment that can be checked. Opinion is a personal view; anecdote is a single story or experience. Scientific ideas can be tested and changed by evidence; non-scientific ideas cannot.",
+        "Judge a source by its authority (who wrote it and their expertise), how recent it is, whether it is peer-reviewed, and possible bias (who funded it, who benefits).",
+        "In a research question, consider the social, economic, legal and political factors as well as the chemistry: who is affected, what it costs, what laws apply and what governments decide.",
+        "Acknowledge every source with a consistent referencing style, such as author–date (APA): in-text (Smith, 2024) and a full reference list.",
+        "Keep a logbook: dated, ongoing records of plans, raw data, observations, changes and sources. It authenticates that the data and work are your own.",
+        "Methodologies include classification and identification, controlled experiment, fieldwork, modelling, product or process development, and simulation. Choose one that fits the question.",
+        "Follow health, safety and ethical guidelines: do a risk assessment, read the safety data sheets, wear PPE, dispose of chemicals correctly, and report data honestly, including results you did not expect.",
+        "Communicate clearly: accurate chemistry, clear explanations, concise and coherent writing, correct terms and units, and a style suited to the audience and purpose."
        ]
       },
       {

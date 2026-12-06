@@ -86,6 +86,18 @@ Each subject and unit has its own file in `content/`, for example `chem12.json` 
 - In lessons, the first mention of each of the subject's terms becomes a dotted link that opens its definition (terms inside maths are skipped).
 - `src` is optional. Add it only when `d` is copied word for word from a VCAA document, and name the document. Entries without `src` are shown as "Study-note wording".
 
+## Official VCAA material
+
+`content/vcaa.json` holds links to each subject's study design, exam specifications, data book or formula sheets, and past exams, assessment guides and examiners' reports, plus the study design's key knowledge for Chemistry, English Language and Accounting. These appear on each unit page and on the "VCAA resources" page. Exams and study designs are linked, never copied, as the VCAA copyright terms allow.
+
+To refresh it when VCAA posts new exams or reports, run:
+
+```
+python3 -I tools/vcaa.py
+```
+
+It re-reads the VCAA pages, checks every link, rewrites `content/vcaa.json`, and puts VCAA's own wording (with its source) into `content/glossary.json`, including the cross-subject glossary of command terms (`"s": "cmd"`). Review the diff before committing.
+
 ## Report a problem
 
 Every lesson and every answered question has a "Report a problem" link. It opens a new GitHub issue on this repo, pre-filled with the page and the question, so reporters need a free GitHub account. To send reports somewhere else, change `reportUrl` in `config.js` (the link adds GitHub's `?title=…&body=…` parameters, so a Google Form or `mailto:` link needs a small change in `app.js`).

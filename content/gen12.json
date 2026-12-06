@@ -1666,6 +1666,14 @@
        ]
       },
       {
+       "h": "A first look at transition matrices",
+       "p": [
+        "A transition matrix T shows the proportions that move between states from one step to the next, assuming the next state depends only on the current state. Each column sums to 1.",
+        "Example: 80% of customers who shop at store A this week shop there again next week (20% switch to B), and 70% of B's customers stay (30% switch to A). Then \\(T = \\begin{bmatrix} 0.8 & 0.3 \\\\ 0.2 & 0.7 \\end{bmatrix}\\). With \\(S_0 = \\begin{bmatrix} 100 \\\\ 100 \\end{bmatrix}\\), we get \\(S_1 = TS_0 = \\begin{bmatrix} 110 \\\\ 90 \\end{bmatrix}\\) and \\(S_2 = TS_1 = \\begin{bmatrix} 115 \\\\ 85 \\end{bmatrix}\\).",
+        "Keep multiplying and the state settles down: in the long run A has 120 customers and B has 80. A regular transition matrix reaches this steady state whatever the starting state."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Multiplying in the wrong order: \\(A^{-1}B\\) is not \\(BA^{-1}\\). Multiplying matrices element by element. Attempting a product whose orders do not match. Forgetting to divide by the determinant."
@@ -2059,6 +2067,13 @@
        ]
       },
       {
+       "h": "Isomorphic graphs and greedy algorithms",
+       "p": [
+        "Two graphs are isomorphic if they have the same number of vertices and edges, and the same connections, even though they are drawn differently. Check the number of vertices, the number of edges and the degree of each vertex.",
+        "A greedy algorithm makes the best-looking choice at each step. Prim's algorithm for a minimum spanning tree is greedy: start anywhere and keep adding the cheapest edge that joins a new vertex. It always finds a minimum spanning tree."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Forgetting the outside face. Counting a loop as degree 1. Mixing up Eulerian and Hamiltonian. Giving a shortest path when a minimum spanning tree is asked for, or the reverse."
@@ -2379,6 +2394,15 @@
        "p": [
         "Break a shape into parts you know. A water tank is a cylinder of radius 1 m and height 3 m with a hemispherical top. Volume \\(= \\pi(1)^2(3) + \\tfrac{1}{2} \\times \\tfrac{4}{3}\\pi(1)^3 = 3\\pi + \\tfrac{2}{3}\\pi \\approx 11.52\\ \\mathrm{m^3}\\), which is about 11 520 litres.",
         "For surface area, add only the faces that are exposed; the circle where the hemisphere joins the cylinder is inside the tank and is not counted."
+       ]
+      },
+      {
+       "h": "More measurement: perimeter, angles and scales",
+       "p": [
+        "Perimeter is the distance around a shape. For a circle, circumference = \\(2\\pi r\\). An arc subtending θ° has length \\(\\frac{\\theta}{360} \\times 2\\pi r\\), and a sector has area \\(\\frac{\\theta}{360} \\times \\pi r^2\\).",
+        "An angle of elevation is measured up from the horizontal to an object above; an angle of depression is measured down from the horizontal to an object below. They are equal (alternate angles), so draw the horizontal line first, then use trigonometric ratios.",
+        "Orders of magnitude: each step is a factor of 10. A logarithmic (base 10) scale plots \\(\\log_{10}\\) of the value, so 10, 100 and 1000 are equally spaced. It is used for data that range over many orders of magnitude, such as earthquake strength, sound (decibels) and pH.",
+        "To graph \\(Ax + By = C\\), find the intercepts: set x = 0 to get \\(y = C/B\\), and set y = 0 to get \\(x = C/A\\). Then join them, or rearrange to \\(y = \\frac{C - Ax}{B}\\)."
        ]
       },
       {

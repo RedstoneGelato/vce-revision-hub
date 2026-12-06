@@ -1,38 +1,45 @@
 [
  {
   "t": "Accuracy",
-  "d": "How close a measurement is to the true value of the quantity being measured.",
-  "s": "chem"
+  "d": "A measurement value is considered to be accurate if it is judged to be close to the true value of the quantity being measured. Accuracy is a qualitative term; a measurement value or measurement result may be described, for example, as being ‘less accurate’ or ‘more accurate’ when compared with a true value.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Precision",
-  "d": "How closely a set of repeated measurements agree with each other.",
-  "s": "chem"
+  "d": "A measure of the repeatability or reproducibility of scientific measurements and refers to how close two or more measurements are to each other. A set of precise measurements will have values very close to the mean value of the measurements. Precision gives no indication of how close the measurements are to the true value and is therefore a separate consideration to accuracy.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Repeatability",
-  "d": "The closeness of agreement of results when the same person repeats the measurement with the same method and equipment under the same conditions.",
-  "s": "chem"
+  "d": "The closeness of the agreement between the results of successive measurements of the same quantity being measured, carried out under the same conditions of measurement. These conditions include the same observer, the same measurement procedure, the same measuring instrument used under the same conditions, the same location, and replicate measurements on the same or similar objects over a short period of time. Experiments that use subjective human judgement(s) or that involve small sample sizes may yield results that may not be repeatable. Repeatability can be used to evaluate the quality of data in terms of the precision of measurement results. Ideally, measurements should be repeated where possible to produce a measurement result.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Reproducibility",
-  "d": "The closeness of agreement of results when the measurement is carried out by different people, or with different equipment or in a different laboratory.",
-  "s": "chem"
+  "d": "The closeness of the agreement between the results of measurements of the same quantity being measured, carried out under changed conditions of measurement. These changed conditions, involving replicate measurements on the same or similar objects, include a different observer, different method of measurement, different measuring instrument, different location, different conditions of use and different time. The purposes of reproducing experiments include checking of claimed precision and uncovering of any systematic errors that may affect accuracy from one or other experiments/groups. Experiments that use subjective human judgement(s) or that involve small sample sizes or insufficient measurements may also yield results that may not be reproducible. Reproducibility links closely to the accuracy of an experiment. Reproducibility can also be used to evaluate the quality of data in terms of the precision of measurement results.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Validity",
-  "d": "Whether an experiment and its measurements actually test what they are intended to test.",
-  "s": "chem"
+  "d": "A valid experiment investigates what it sets out and/or claims to investigate. Both experimental design and the implementation should be considered when evaluating validity. An experiment and its associated data may not be valid, for example, if the investigation is flawed and controlled variables have been allowed to change. Data may not be valid, for example, if there is observer bias.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Systematic error",
-  "d": "An error that causes readings to differ from the true value by a consistent amount each time, affecting accuracy.",
-  "s": "chem"
+  "d": "Cause readings to differ from the true value in a systematic manner so that when a particular value is measured repeatedly, the error is the same. Systematic errors result from limitations in the instrument itself or incorrect calibration, or inappropriate methods (including parallax).",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Random error",
-  "d": "An unpredictable variation in measurements that affects precision and is reduced by repeating and averaging.",
-  "s": "chem"
+  "d": "Affect the precision of a measurement and may be present in all measurements. Random errors are unpredictable variations in the measurement process and result in a spread of readings.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Isotopes",
@@ -201,8 +208,9 @@
  },
  {
   "t": "Atom economy",
-  "d": "The percentage of the total mass of reactants that ends up in the desired product.",
-  "s": "chem"
+  "d": "Processes/pathways should be designed to maximise incorporation of all reactant materials used in the process into the final product.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Green chemistry",
@@ -211,8 +219,9 @@
  },
  {
   "t": "Circular economy",
-  "d": "A system in which materials are kept in use for as long as possible through reuse, repair and recycling, in contrast to a take–make–dispose linear economy.",
-  "s": "chem"
+  "d": "A continuous cycle that focuses on the optimal use and re-use of resources from the extraction of raw materials through to production of new materials, followed by consumption and re-purposing of unused and waste materials. A simple representation is shown below.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
  },
  {
   "t": "Denaturation",
@@ -226,18 +235,21 @@
  },
  {
   "t": "Register",
-  "d": "The level of formality of a text, on a scale from informal to formal, chosen to suit the context.",
-  "s": "eng"
+  "d": "This involves language variation that is defined by use (as opposed to dialects, sociolects, etc. that refer to language variation defined by user); registers involve features across a range of subsystems.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Tenor",
-  "d": "The relationship between the participants in a text, including social distance and relative status.",
-  "s": "eng"
+  "d": "This refers to the relationships between participants in a language activity and relates especially to social distance. It also involves the level of formality participants adopt (formal, colloquial, etc.). Tenor will be affected by how well people know each other and their purpose for participation.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Field",
-  "d": "The subject matter or topic of a text.",
-  "s": "eng"
+  "d": "This refers to the content or subject matter. For example, our language choices vary depending on the nature of the activity performed or the topic discussed by the text (such as the linguistic features of science versus football).",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Mode",
@@ -246,13 +258,15 @@
  },
  {
   "t": "Situational context",
-  "d": "The immediate circumstances of a text: field, language mode, setting, text type and the relationship between participants.",
-  "s": "eng"
+  "d": "This refers to the extralinguistic circumstances that influence language use, including field, tenor, language mode, setting and text type.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Cultural context",
-  "d": "The values, attitudes and beliefs held by the participants and the wider community that influence a text.",
-  "s": "eng"
+  "d": "This refers to the extralinguistic circumstances that will influence language use, including the values, attitudes and beliefs of the speaker, writer and/or interlocutor(s) or audience.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Phatic function",
@@ -356,23 +370,27 @@
  },
  {
   "t": "Jargon",
-  "d": "The specialised vocabulary of a profession or interest group.",
-  "s": "eng"
+  "d": "The specialised language of a trade, profession or group, which is often difficult for individuals outside the group to understand.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Slang",
-  "d": "Informal, often short-lived vocabulary associated with a particular group.",
-  "s": "eng"
+  "d": "That part of very informal language use that can be characterised by metaphorical, playful, vulgar and/or socially taboo vocabulary.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Idiolect",
-  "d": "The language variety unique to an individual.",
-  "s": "eng"
+  "d": "The unique language or speech pattern of an individual at a specific period of their life.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Sociolect",
-  "d": "A language variety associated with a social group, such as an age group or occupation.",
-  "s": "eng"
+  "d": "A language variety used by a particular social group.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Ethnolect",
@@ -381,8 +399,9 @@
  },
  {
   "t": "Standard Australian English",
-  "d": "The variety of Australian English that is codified and used in education, government, the law and the media.",
-  "s": "eng"
+  "d": "The variety of spoken and written English language in Australia that represents a common language standard agreed to by the general population and codified in dictionaries, style guides and grammar manuals. Standard Australian English represents a prestige variety in the Australian context.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Code-switching",
@@ -391,23 +410,27 @@
  },
  {
   "t": "Pidgin",
-  "d": "A simplified contact language that develops between groups with no common language. It has no native speakers.",
-  "s": "eng"
+  "d": "A contact language that is no one’s first language. It evolves as a vehicle of communication between speakers of different linguistic backgrounds (for example, between European and non-European populations). Typically it has a reduced linguistic structure, at least initially, but may gain complexity in both grammar and vocabulary if it remains in use across generations. A pidgin can evolve into a creole.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Creole",
-  "d": "A language that developed from a pidgin and is acquired by children as a first language.",
-  "s": "eng"
+  "d": "A language developed through contact between two or more languages (for example, between European and non-European languages in colonies and former colonies). Creoles evolve from a pidgin to become a first (native) language of a speech community.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Prescriptivism",
-  "d": "The view that some language forms are correct and should be enforced.",
-  "s": "eng"
+  "d": "This focuses on correctness and describing language behaviour that aims to preserve imagined standards or ideals about how the language ‘should’ really be.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Descriptivism",
-  "d": "The approach of describing how language is used without judging it.",
-  "s": "eng"
+  "d": "This focuses on language behaviour that can actually be observed, emphasising an objective account of the patterns and use of a language.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
  },
  {
   "t": "Overgeneralisation",
@@ -426,88 +449,105 @@
  },
  {
   "t": "Accounting entity assumption",
-  "d": "The records of the assets, liabilities and business activities of the entity are kept completely separate from those of the owner and of other entities.",
-  "s": "acc"
+  "d": "Under the accounting entity assumption, the records of assets, liabilities and business activities of an entity are kept completely separate from those of the owner of the entity, as well as from those of other entities. A separate set of accounting records is maintained for each entity, with each financial statement prepared providing information on the relevant individual entity only.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Going concern assumption",
-  "d": "Financial reports are prepared on the assumption that the business will continue to operate in the future.",
-  "s": "acc"
+  "d": "Under the going concern assumption, financial reports are prepared on the assumption that an existing entity will continue to operate into the future. It is assumed that the entity will not be wound up in the near future but will continue its activities.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Period assumption",
-  "d": "The life of the business is divided into periods of time so that reports can be prepared and performance measured for each period.",
-  "s": "acc"
+  "d": "According to the period assumption, reports are prepared for a particular period of time, such as a month or a year, in order to obtain comparability of results. Profit determination involves a process of recognising the revenue for a period and deducting the expenses incurred for the same period. A distinction can be made between assets, that will provide benefit to future reporting periods, and expenses which are totally consumed within one reporting period.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Accrual basis assumption",
-  "d": "Revenues are recognised when earned and expenses when incurred, so that profit is calculated as revenue earned in a period less expenses incurred in that period.",
-  "s": "acc"
+  "d": "Under the accrual basis assumption, revenue is recognised in the period in which the expected inflow of economic benefits can be measured in a faithful and verifiable manner; that is, revenue is recognised when it is earned. Expenses are recognised when the consumption of goods and services can be measured; that is, expenses are recognised when they are incurred. The accrual basis profit for an accounting period is determined by subtracting expenses incurred for a period from revenue earned in the same period.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Relevance",
-  "d": "Financial information is relevant if it is capable of making a difference to the decisions made by users.",
-  "s": "acc"
+  "d": "Relevant information is that which directly assists the user in making decisions. Relevant financial information is related to making an economic decision and directly assists the user in forming predictions about outcomes of past, present or future events. It may also confirm or change previous evaluations through provision of suitable feedback.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Faithful representation",
-  "d": "Financial information should be complete, neutral (free from bias) and free from material error.",
-  "s": "acc"
+  "d": "The information reported must be a faithful representation of the real-world economic event it represents. This means that user is assured that the information presented is complete, free from material error, and neutral (without bias).",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Verifiability",
-  "d": "Different knowledgeable and independent observers could reach agreement that the information is faithfully represented, for example by checking source documents.",
-  "s": "acc"
+  "d": "Verifiability refers to the ability to ensure that different knowledgeable and independent observers can reach a consensus that a particular depiction of an event is faithfully represented. Verifiability is maintained by retaining the source documents used to record the transaction, and is checked through auditing. The purpose of verifiability is to hold the accounting professional accountable for their work.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Comparability",
-  "d": "Users can identify similarities and differences between reports of different periods or different businesses, which requires consistent accounting methods.",
-  "s": "acc"
+  "d": "Comparability is the qualitative characteristic that enables the user to identify and understand similarities and differences between items. Information about an entity is more useful if it can be compared with similar information about other entities, and with similar information about the same entity for another date or period.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Timeliness",
-  "d": "Financial information is available to decision-makers in time to be capable of influencing their decisions.",
-  "s": "acc"
+  "d": "Timeliness means that information is available to decision-makers in time to be capable of influence on decisions. Information being available sooner, rather than later, can enhance its capacity to influence decisions, while a lack of timeliness can rob information of its potential usefulness. Generally, the older the information, the less useful it is.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Understandability",
-  "d": "Financial information is classified, characterised and presented clearly and concisely.",
-  "s": "acc"
+  "d": "Understandability requires financial information to be comprehensible to users with reasonable knowledge of business and economic activities. To be understandable, information should be presented clearly and concisely.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Asset",
-  "d": "A present economic resource controlled by the entity as a result of past events.",
-  "s": "acc"
+  "d": "An asset is a present economic resource controlled by an entity as a result of past events. An economic resource is a right that has the potential to produce future economic benefits.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Liability",
-  "d": "A present obligation of the entity to transfer an economic resource as a result of past events.",
-  "s": "acc"
+  "d": "A liability is a present obligation of the entity to transfer an economic resource as a result of past events.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Owner’s equity",
-  "d": "The residual interest in the assets of the entity after deducting all its liabilities.",
-  "s": "acc"
+  "d": "Owner’s equity is the residual interest in the assets of the entity after deducting all its liabilities.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Revenue",
-  "d": "An increase in assets or a decrease in liabilities that results in an increase in owner’s equity, other than a contribution from the owner.",
-  "s": "acc"
+  "d": "Revenues are increases in assets or decreases in liabilities that result in increases in owner’s equity, other than those relating to contributions from the owner. Revenue arises in the course of the ordinary activities of a business and includes items such as sales, fees, interest, dividends, royalties and rent.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Expense",
-  "d": "A decrease in assets or an increase in liabilities that results in a decrease in owner’s equity, other than a distribution to the owner (drawings).",
-  "s": "acc"
+  "d": "Expenses are decreases in assets or increases in liabilities, other than those relating to distributions to the owner, that result in a decrease in owner’s equity. Expenses encompass losses as well as those expenses that arise in the course of the ordinary activities of a business. Expenses that arise in the course of the ordinary activities of an entity include cost of sales, wages and depreciation.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Current asset",
-  "d": "An asset expected to be sold, consumed or converted to cash within 12 months.",
-  "s": "acc"
+  "d": "Current assets are cash and other types of assets held primarily for the purpose of sale or trading, or are reasonably expected to be converted to cash, sold or consumed by a business within 12 months after the end of the reporting period.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Non-current asset",
-  "d": "An asset expected to be used by the business for more than 12 months.",
-  "s": "acc"
+  "d": "Non-current assets are expected to be used by the business entity for a number of years and are not held for resale.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Source document",
@@ -546,8 +586,9 @@
  },
  {
   "t": "Inventory loss",
-  "d": "An expense recognised when the physical count of inventory is less than the balance shown on the inventory card.",
-  "s": "acc"
+  "d": "Inventory losses are to be determined by assuming the inventory lost on the date of the count is calculated by using the oldest cost price of available inventory on hand recorded on the inventory card.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
  },
  {
   "t": "Balance day adjustment",
@@ -888,5 +929,635 @@
   "t": "Float (slack)",
   "d": "The time an activity can be delayed without delaying the project: latest start time minus earliest start time.",
   "s": "gen"
+ },
+ {
+  "t": "True value",
+  "d": "The value that would be found if the quantity could be measured perfectly.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Measurement result",
+  "d": "Refers to a final result, usually the average of several measurement values. In the (unusual) case where only one value has been measured, then measurement result also applies to that single measurement value.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Resolution",
+  "d": "The smallest change in the quantity being measured that causes a perceptible change in the value indicated on the measuring instrument. This has implications for determining the number of decimal places to which a quantity may be quoted. For example, if the measurement scale on a 50 mL burette is at 0.1 mL intervals, the resolution of the burette is said to be 0.1 mL. In a titration, the user must estimate the volume between the two marked intervals on the burette so that the value reported will be to two decimal places. For example, measurement readings of 10.50 mL or 10.55 mL are possible, but a measurement reading of 10.53 mL cannot be claimed. The meniscus of the liquid will either be on the burette line marking, in which case the reading would be 10.50, or it will lie between 10.50 and 10.60, in which case it is measured as 10.55 mL.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Repeated measurements",
+  "d": "Are made to reduce the effect of random errors (and reduce the likelihood of mistakes).",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Mistakes",
+  "d": "Sometimes called personal errors. Mistakes should not be included in reporting and analysis as part of the ethical consideration of data handling. Rather, the experiment should be repeated correctly.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Uncertainty",
+  "d": "The uncertainty of the result of a measurement reflects the lack of exact knowledge of the value of the quantity being measured. VCE Chemistry requires only a qualitative treatment of uncertainty.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Significant figures",
+  "d": "Should be considered in all calculations. The following guidelines apply to VCE Chemistry: all digits in numbers expressed in standard form are significant: for example, 4.320 x 10-6 has four significant figures; all non-zero numbers are significant: for example, 42.3 has three significant figures; zeros between two non-zero numbers are significant: for example, 4.302 has four significant figures; leading zeros are not significant: for example, 0.0043 has two significant figures; trailing zeros to the right of a decimal point are significant: for example, 42.00 has four significant figures; for numbers less than one, 0.4 has one significant figure and 0.04 also has one significant figure, whereas 0.40 has two significant figures and 0.400 has three significant figures; whole numbers written without a decimal point will have the same number of significant figures as the number of digits, with the assumption that the decimal point occurs at the end of the number: for example, 400 has three significant figures. Therefore, a stated volume of ‘400 mL’ will be considered as having three significant figures.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Outliers",
+  "d": "Data points or observations that differ significantly from other data points or observations are sometimes called outliers. Outliers in data must be further analysed and accounted for, rather than being automatically dismissed, as an ethical approach to dealing with data. Repeating readings may be useful in further examining an outlier: for example, to determine whether the outlier is a personal mistake.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Data evaluation",
+  "d": "When evaluating personally sourced or provided data, students should be able to identify contradictory, provisional and incomplete data including possible sources of personal bias.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Catalysis",
+  "d": "Catalysts should be selected to generate the same desired product(s) with less waste and using less energy and reagents in reaction processes/pathways.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Design for degradation",
+  "d": "Chemical products should be designed so that at the end of their use they break down into harmless degradation products and do not persist in the environment.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Design for energy efficiency",
+  "d": "Processes/pathways should be designed for maximum energy efficiency and with minimal negative environmental and economic impacts.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Designing safer chemicals",
+  "d": "Chemical products should be designed to achieve their intended function while minimising toxicity.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Prevention of wastes",
+  "d": "It is better to prevent waste than to treat or clean up waste after it has been produced.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Use of renewable feedstocks",
+  "d": "Raw materials or feedstocks should be made from renewable (mainly plant-based) materials, rather than from fossil fuels, whenever practicable.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Linear economy",
+  "d": "Operates on a ‘take-make-dispose’ model, making use of resources to produce products that will be discarded after use. A simple representation is shown below.",
+  "s": "chem",
+  "src": "VCE Chemistry Study Design, “Terms used in this study”"
+ },
+ {
+  "t": "Aboriginal Australian Englishes (AAE)",
+  "d": "A continuum ranging from language use very close to Standard Australian English to something closer to a creole. Features of AAEs can include elements of non-standard Englishes, features from first contact and colonial language, and features of any of the First Nations languages in Australia.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Accent: Broad, General and Cultivated",
+  "d": "These represent the various sounds made by speakers of Standard Australian English. There are regional differences, age-related differences and social differences.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Code switching",
+  "d": "The practice of moving back and forth between languages in a single interaction is a normal and natural feature of the conversations between speakers who know the same two (or more) languages.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Codification",
+  "d": "The process of developing a norm for a language can involve developing a writing system and official rules of orthography, pronunciation, syntax and vocabulary.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Colloquial language",
+  "d": "The use of language that includes informal words, phrases or ‘sayings’ and which is often specific to geographical areas. Colloquial language is typically used in informal settings and in the language mode of speaking.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Context",
+  "d": "This refers to an understanding of the environment in which a text appears together with real-world knowledge of speakers and listeners, writers and audiences.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Context-specific grapheme",
+  "d": "A written symbol, typically punctuation, which provides additional meaning within a context. For example, ‘#’ can be interpreted as a number, a unit of weight (lb) or a topic marker, depending on the context in which it is used.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Critical period of language acquisition",
+  "d": "The time between birth and puberty during which it is thought a child can acquire language easily, swiftly and without external intervention. After this period, acquisition of the grammar is difficult and, for some individuals, never fully achieved.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Dialect",
+  "d": "A language variety that identifies the geographical or social background of a person, which is characterised by distinctive words and grammar (and may also be associated with distinctive features of pronunciation or accent).",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Etymology",
+  "d": "The term used for the history of words and for the study of the history of words.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "First-language acquisition",
+  "d": "This refers to the processes by which individuals acquire a home language. VCE English Language focuses on two possible explanations for how children learn language: Universal Grammar and opposing usage-based accounts.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Functions of language",
+  "d": "Distinguishes six functions of language: referential (conveys information, e.g. statements like ‘The train leaves at 6.00 am.’) emotive (interprets feelings, desires, etc., e.g. interjections like ‘Yuck!’) conative (engages the addressee, e.g. commands like ‘Sit down!’) phatic (establishes a social connection, e.g. greetings like ‘How are you?’) metalinguistic (talks about language itself, e.g. ‘What does phatic mean?’) poetic (brings in the aesthetic dimension, e.g. embellishing a message with quotations like ‘To be, or not to be?’). This theory is proposed by Roman Jakobson.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Hypocoristic use of suffixes",
+  "d": "This is a characteristic of Australian English in which alternative forms of words or names – specifically through the use of abbreviation and suffixation like mozzie, sickie, tradie – share the same form and denotation as the original – mosquito, sick day, tradesperson – but have different connotations and levels of formality.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Indo-European",
+  "d": "The descriptive name given to the ancestor language of many language families in Europe and Asia, including Germanic, Slavic and Indo-Iranian.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "International Phonetic Alphabet (IPA)",
+  "d": "This standardised system (first published in 1888) provides a separate symbol for each distinctive speech sound. It is used to transcribe the sounds of a language because an alphabetic spelling (or orthography) does not represent the sounds of a language in a consistent manner. In this study, the sounds of Australian English are transcribed as described by Harrington, Cox & Evans (1997).",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Language",
+  "d": "A system of conventional spoken, signed or written symbols by means of which humans express themselves. Variation in language occurs through use and user and can be influenced by social, cultural and geographical contexts.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Language maintenance and shift",
+  "d": "The processes by which the users of language either resist encroaching language(s) to maintain a traditional or existing language, or switch to the encroaching language.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Language reclamation",
+  "d": "This refers to the process by which a language community attempts to revitalise a language that is in danger of being lost. It includes the politics of indigenous peoples’ rights and is associated with reclaiming identity and culture from which a people have been dissociated. Language revitalisation or revival can take many forms, and there are numerous strategies for retrieving information about a heritage language, including attempts to relearn the language from material recorded in another era, when the language was spoken. Barry Blake is an example of a Victorian linguist researching this area.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Lingua franca",
+  "d": "A common language used for communication (and often commerce) between groups of people who speak different languages.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Migrant ethnolect",
+  "d": "A variety of language associated with a certain ethnic or cultural subgroup where the features of English used in Australian society are combined with some features of the first language of the speaker(s). An ethnolect can be a distinguishing marker of social identity.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Multilingualism",
+  "d": "The ability to communicate in more than one language.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Multi-word lexemes",
+  "d": "These are sequences of words that are stored and retrieved as single units from our memory banks (they include such expressions as idioms (for example, to spill the beans) and phrasal verbs (for example, to switch off).",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Overt and covert prestige",
+  "d": "These terms refer to two contrasting forms of prestige: overt prestige associated with standard variants (for example, Standard Australian English) as used by powerful groups or institutions in society, and covert prestige associated with local language forms that emphasise identity and group solidarity. Both forms of prestige can be attained by people through the exploitation of overt and covert language norms.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Paralinguistic features",
+  "d": "These are the features of speech that are considered to be marginal to language (for example, voice quality such as a creaky voice). They include aspects of non-verbal communication such as stance, gesture and gaze.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Politeness",
+  "d": "Centres on the idea of politeness as an awareness of the public and/or personal image of another individual and includes face needs – either positive (our need to be well regarded) or negative (our need to have the freedom to act as we wish). Politeness strategies are used to mitigate face-threatening acts, both positive and negative. These ideas were proposed by Brown and Levison.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Purpose(s)",
+  "d": "This refers to the many reasons a text is created. Purpose(s) can include meeting politeness expectations, establishing expertise and authority, reinforcing social distance and hierarchies, and negotiating social taboos. Any given text can have more than one purpose and there is no set list of purposes.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Rapport",
+  "d": "This refers to agreement or sympathy between individuals, people and/or groups.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Rhetoric",
+  "d": "This refers to the study of persuasive speech and writing.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Semantic domain",
+  "d": "A lexical set of words that are grouped by meaning and share a common semantic property, often referred to as a semantic domain (for example, spaniel, corgi, collie and terrier are all part of the semantic domain of dogs).",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Setting",
+  "d": "The time and place in which a communicative act occurs.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Social distance",
+  "d": "The conceptual space between individuals or groups in society created or constructed by social class, ethnicity/race, gender, sexuality, education, social and economic status, occupation and social connections.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Standard English (SE)",
+  "d": "The variety of spoken and written English language that represents a common language standard agreed to by the general population and recorded in dictionaries, style guides and grammar manuals.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Standardisation",
+  "d": "The process of bringing and promoting uniformity to the writing and speaking of a language.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Swearing",
+  "d": "The use (deliberately or subconsciously) of offensive or vulgar language, including expletives.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Taboo language",
+  "d": "This refers to language and language use that is socially proscribed as improper or unacceptable. Taboo language also includes the use of dysphemism. Euphemism is often used to avoid the use of taboo language.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Great Vowel Shift",
+  "d": "A change in the pronunciation of English took place at the end of the Middle Ages when most long vowels, such as the vowel in see (which before the shift rhymed with the modern French thé), were raised, and the already close vowels in shine (which was pronounced like today’s sheen) and mouse (which was pronounced like today’s moose) became the diphthongs that they now are.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Universal grammar",
+  "d": "There is a hypothesis that children are born with innate knowledge about the structure of language; this innate grammar centres around a set of rules for language that are assumed to be universal; that is, shared by all languages of the world. Research in this area has been characterised as prioritising ‘nature’ over ‘nurture’. This theory was proposed by Noam Chomsky.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Usage-based theory",
+  "d": "This theory focuses on human cognitive abilities and social behaviours to account for language acquisition. A usage-based account proposes that children build the grammar of their language from tailored interaction, in combination with their general cognitive skills. The theory also emphasises the importance of child-directed speech, which is different from adult-to-adult speech across cultures. This theory is associated with a number of theorists including Michael Tomasello.",
+  "s": "eng",
+  "src": "VCE English Language Study Design, “Linguistic terms and theories used in this study”"
+ },
+ {
+  "t": "Current liabilities",
+  "d": "Current liabilities are obligations of the entity that are reasonably expected to be settled within 12 months after the end of the reporting period.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Non-current liabilities",
+  "d": "Non-current liabilities are obligations of the entity that are not required to be settled within 12 months after the end of the reporting period.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Documents for a business",
+  "d": "Documents used by a business to record financial transactions include: electronic funds transfer (EFT) receipt; electronic funds transfer (EFT) payment; cash receipt; sales invoice; purchase invoice; credit note; memo; statement of account; bank statement; order, shipping and order confirmation; and delivery docket. These documents may be prepared manually or be computer generated. Many documents satisfy the requirements of a tax invoice, which contains specified items of information that are required for effective operation of the GST system.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Goods and services tax",
+  "d": "The goods and services tax (GST) is to be included throughout the study design, except where it has been specifically excluded, as indicated in the relevant key knowledge dot points.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Inventory gain",
+  "d": "Inventory gains are determined by using the latest cost price recorded in the IN column of the inventory card. This follows the qualitative characteristic of faithful representation.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Sales returns",
+  "d": "The cost of each inventory item is identified on the business document or inventory card.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Purchases returns",
+  "d": "The cost of inventory returned to suppliers is calculated by using the cost price identified by the supplier’s credit note.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Inventory loss/gain",
+  "d": "The number of inventory items and their cost is revealed by a physical count.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Doubtful debts",
+  "d": "An allowance for doubtful debts is created using a percentage of net credit sales. Bad debts are written off using the allowance method.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Closing revenue accounts",
+  "d": "Only one General Journal entry is required to close all revenues (including Sales Returns) to the Profit and Loss Summary account, resulting in one entry in the General Ledger account.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Closing expense accounts",
+  "d": "Only one General Journal entry is required to close all expenses to the Profit and Loss Summary account, resulting in one entry in the General Ledger account. One General Journal entry is required to transfer the profit/loss from the Profit and Loss Summary account to the Capital account.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Ethical considerations",
+  "d": "Business decisions will be influenced not only by financial considerations but also by ethical considerations, including those that are social and environmental in nature. Ethical considerations often have a direct impact on the financial performance of the business. In all consultations and communications, accountants are required to maintain their integrity, impartiality, objectivity and confidentiality.",
+  "s": "acc",
+  "src": "VCE Accounting Study Design, “Characteristics of the study”"
+ },
+ {
+  "t": "Account of",
+  "d": "Describe a series of events or transactions.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Account for",
+  "d": "State reasons for; report on.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Analyse",
+  "d": "Identify components/elements and the significance of the relationship between them; draw out and relate implications; determine logic and reasonableness of information.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Apply",
+  "d": "Use; employ in a particular situation or context.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Assess",
+  "d": "Make a judgment about, or measure, determine or estimate, the value, quality, outcomes, results, size, significance, nature or extent of something.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Calculate",
+  "d": "Determine from given facts, figures or information; obtain a numerical answer showing the relevant stages in the working; determine or find (e.g. a number, answer) by using mathematical processes.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Clarify",
+  "d": "Make a statement or situation more comprehensible.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Compare",
+  "d": "Recognise similarities and differences and the significance of these similarities and differences.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Construct",
+  "d": "Make, build, create or put together by arranging ideas or items (e.g. an argument, artefact or solution); display information in a diagrammatic or logical form.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Contrast",
+  "d": "Show how things are different or opposite.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Deduce",
+  "d": "Draw a conclusion from given information, data, a narrative, an argument, an opinion, a design and/or a plan.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Define",
+  "d": "Give the precise meaning and identify essential qualities of a word, phrase, concept or physical quantity.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Demonstrate",
+  "d": "Show ideas, how something can be done or that something is true by using examples or practical applications, or by applying algorithms or formulas.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Describe",
+  "d": "Provide characteristics, features and qualities of a given concept, opinion, situation, event, process, effect, argument, narrative, text, experiment, artwork, performance piece or other artefact in an accurate way.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Discuss",
+  "d": "Present a clear, considered and balanced argument or prose that identifies issues and shows the strengths and weaknesses of, or points for and against, one or more arguments, concepts, factors, hypotheses, narratives and/or opinions.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Distinguish",
+  "d": "Make clear the differences between two or more arguments, concepts, opinions, narratives, artefacts, data points, trends and/or items.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Evaluate",
+  "d": "Ascertain the value or amount of; make a judgment using the information supplied, criteria and/or own knowledge and understanding to consider a logical argument and/or supporting evidence for and against different points, arguments, concepts, processes, opinions or other information.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Examine",
+  "d": "Consider an argument, concept, debate, data point, trend or artefact in a way that identifies assumptions, possibilities and interrelationships.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Explain",
+  "d": "Give a detailed account of why and/or how with reference to causes, effects, continuity, change, reasons or mechanisms; make the relationships between things evident.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Extract",
+  "d": "Select relevant and/or appropriate detail from an argument, issue or artefact.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Extrapolate",
+  "d": "Infer and/or extend information that may not be clearly stated from a narrative, opinion, graph or image by assuming existing trends will continue.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Identify",
+  "d": "Recognise and name and/or select an event, feature, ingredient, element, speaker and/or part from a list or extended narrative or argument, or within a diagram, structure, artwork or experiment.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Infer",
+  "d": "Derive conclusions from available information or evidence, or through reasoning, rather than through explicit statements.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Interpret",
+  "d": "Draw meaning from an argument, point of view, description or diagram, text, image or artwork and determine significance within context.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Investigate",
+  "d": "Observe, study or carry out an examination in order to establish facts and reach new conclusions.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Justify",
+  "d": "Show, prove or defend, with reasoning and evidence, an argument, decision and/or point of view using given data and/or other information.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "List",
+  "d": "Provide a series of related words, names, numbers or items that are arranged consecutively.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Name",
+  "d": "Provide a word or term (something that is known and distinguished from other people or things) used to identify an object, person, thing, place etc.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Outline",
+  "d": "Provide an overview or the main features of an argument, point of view, text, narrative, diagram or image.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Persuade",
+  "d": "Induce (someone) to do something through reasoning or argument; convince.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Predict",
+  "d": "Give an expected result of an upcoming action or event; suggest what may happen based on available information.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Propose",
+  "d": "Suggest or put forward a point of view, idea, argument, diagram, plan and/or suggestion based on given data or stimulus material for consideration or action.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Recall",
+  "d": "Present remembered ideas, facts and/or experiences.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Recommend",
+  "d": "Put forward and/or approve (someone or something) as being suitable for a particular purpose or role.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Recount",
+  "d": "Retell a series of events or steps in a process, usually in order.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "State",
+  "d": "Give a specific name or value or other brief answer without explanation or calculation.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Suggest",
+  "d": "Put forward for consideration a solution, hypothesis, idea or other possible answer.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Summarise",
+  "d": "Retell concisely the relevant and major details of one or more arguments, text, narratives, methodologies, processes, outcomes and/or sequences of events.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
+ },
+ {
+  "t": "Synthesise",
+  "d": "Combine various elements to make a whole or an overall point.",
+  "s": "cmd",
+  "src": "VCAA Glossary of command terms"
  }
 ]

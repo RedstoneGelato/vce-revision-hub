@@ -13,7 +13,7 @@ assert.deepEqual([v.q, v.ans], ["1 + 20 = 21.0", 21]);
 assert.equal(variant({ q: "[[=x*1000|,0]]", vars: { x: [12, 12, 1] }, ans: "x" }).q, "12,000");
 
 let n = 0;
-for (const f of readdirSync("content").filter((f) => f !== "glossary.json")) {
+for (const f of readdirSync("content").filter((f) => /^[a-z]+\d\d\.json$/.test(f)) /* unit files only */) {
   const d = JSON.parse(readFileSync(`content/${f}`, "utf8"));
   for (const a of d.aos) for (const t of a.topics) for (const q of t.qs.filter((q) => q.t === "n")) {
     n++;
