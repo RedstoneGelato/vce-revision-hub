@@ -1,0 +1,2487 @@
+{
+ "fetched": "2026-12-06",
+ "commandTerms": "https://www.vcaa.vic.edu.au/assessment/vce/glossary-command-terms",
+ "subjects": {
+  "chem": {
+   "sd": {
+    "t": "VCE Chemistry Study Design",
+    "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2023ChemistrySD.docx",
+    "page": "https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/chemistry/chemistry",
+    "period": "Units 1 and 2: 2023; Units 3 and 4: 2024"
+   },
+   "examPage": "https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/chemistry",
+   "specs": [
+    {
+     "t": "Examination specifications",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/chemistry_specs_w.docx"
+    },
+    {
+     "t": "Sample written examination",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/chemistry-sample-w.pdf"
+    },
+    {
+     "t": "2026 VCE Chemistry Data Book",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2026-ChemistryDataBook_0.pdf"
+    }
+   ],
+   "exams": [
+    {
+     "y": 2026,
+     "cur": true,
+     "items": [
+      {
+       "t": "2026 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-07/2026-NHT-Chemistry.pdf"
+      },
+      {
+       "t": "2026 VCE (NHT) Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2026-Chemistry-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2025,
+     "cur": true,
+     "items": [
+      {
+       "t": "2025 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-12/2025-Chemistry.pdf"
+      },
+      {
+       "t": "2025 VCE Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-07/2025-Chemistry-report.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-08/2025-NHT-chemistry.pdf"
+      },
+      {
+       "t": "2025 VCE (NHT) Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2025-NHT-chemistry-report_0.docx"
+      }
+     ]
+    },
+    {
+     "y": 2024,
+     "cur": true,
+     "items": [
+      {
+       "t": "2024 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024chemistry-w.pdf"
+      },
+      {
+       "t": "2024 VCE Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2024chemistry-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2024,
+     "cur": false,
+     "items": [
+      {
+       "t": "2024 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2024/NHT/2024chemistry-nht-w.pdf"
+      },
+      {
+       "t": "2024 VCE (NHT) Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2024/NHT/2024NHT-chemistry-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2023,
+     "cur": false,
+     "items": [
+      {
+       "t": "2023 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2023/2023chemistry-w.pdf"
+      },
+      {
+       "t": "2023 VCE Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2023/2023chemistry-report.docx"
+      },
+      {
+       "t": "2023 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2023/NHT/2023chem-nht-w.pdf"
+      },
+      {
+       "t": "2023 VCE (NHT) Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2023/NHT/2023chemistry-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2022,
+     "cur": false,
+     "items": [
+      {
+       "t": "2022 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2022/2022chem-w.pdf"
+      },
+      {
+       "t": "2022 VCE Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2022/2022chem-report.docx"
+      },
+      {
+       "t": "2022 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2022/NHT/2022ChemistryNHT-w.pdf"
+      },
+      {
+       "t": "2022 VCE (NHT) Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2022/NHT/2022-chemistry-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2021,
+     "cur": false,
+     "items": [
+      {
+       "t": "2021 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2021/2021chem-w.pdf"
+      },
+      {
+       "t": "2021 VCE Chemistry external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2021/2021Chemistry-report.docx"
+      },
+      {
+       "t": "2021 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2021/NHT/2021chem-nht-w.pdf"
+      },
+      {
+       "t": "2021 VCE (NHT) Chemistry examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2021/NHT/2021NHT-Chemistry-exam-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2020,
+     "cur": false,
+     "items": [
+      {
+       "t": "2020 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2020/2020chem-w.pdf"
+      },
+      {
+       "t": "2020 VCE Chemistry examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2020/2020VCEChemistry-exam-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2019,
+     "cur": false,
+     "items": [
+      {
+       "t": "2019 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2019/2019chem-w.pdf"
+      },
+      {
+       "t": "2019 VCE Chemistry examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2019/chemistry_examrep19.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2019/NHT/2019chem-nht-w.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Chemistry examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-03/chemistrynht_examrep19.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2018,
+     "cur": false,
+     "items": [
+      {
+       "t": "2018 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2018/2018chem-w.pdf"
+      },
+      {
+       "t": "2018 VCE Chemistry examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2018/chemistryexamrep18.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2018/nht/2018chem-nht-w.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Chemistry examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2018/nht/chemistrynht_examrep18.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2017,
+     "cur": false,
+     "items": [
+      {
+       "t": "2017 VCE Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2017/2017chem-w.pdf"
+      },
+      {
+       "t": "2017 VCE Chemistry examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2017/chemistry_examrep17.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Chemistry examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2017/nht/2017chem-nht-w.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Chemistry examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2017/nht/chemistrynht_examrep17.pdf"
+      }
+     ]
+    }
+   ],
+   "units": {
+    "12": [
+     {
+      "t": "Unit 1 · Area of Study 1: How do the chemical structures of materials explain their properties and reactions?",
+      "o": "On completion of this unit the student should be able to explain how elements form carbon compounds, metallic lattices and ionic compounds, experimentally investigate and model the properties of different materials, and use chromatography to separate the components of mixtures.",
+      "kk": [
+       [
+        "Elements and the periodic table",
+        [
+         "the definitions of elements, isotopes and ions, including appropriate notation: atomic number; mass number; and number of protons, neutrons and electrons",
+         "the periodic table as an organisational tool to identify patterns and trends in, and relationships between, the structures (including shell and subshell electronic configurations and atomic radii) and properties (including electronegativity, first ionisation energy, metallic and non-metallic character and reactivity) of elements",
+         "critical elements (for example, helium, phosphorus, rare-earth elements and post-transition metals and metalloids) and the importance of recycling processes for element recovery"
+        ]
+       ],
+       [
+        "Covalent substances",
+        [
+         "the use of Lewis (electron dot) structures, structural formulas and molecular formulas to model the following molecules: hydrogen, oxygen, chlorine, nitrogen, hydrogen chloride, carbon dioxide, water, ammonia, methane, ethane and ethene",
+         "shapes of molecules (linear, bent, pyramidal, and tetrahedral, excluding bond angles) as determined by the repulsion of electron pairs according to valence shell electron pair repulsion (VSEPR) theory",
+         "polar and non-polar character with reference to the shape of the molecule",
+         "the relative strengths of intramolecular bonding (covalent bonding) and intermolecular forces (dispersion forces, dipole-dipole attraction and hydrogen bonding)",
+         "physical properties of molecular substances (including melting points and boiling points and non-conduction of electricity) with reference to their structure and bonding",
+         "the structure and bonding of diamond and graphite that explain their properties (including heat conductivity and electrical conductivity and hardness) and their suitability for diverse applications"
+        ]
+       ],
+       [
+        "Reactions of metals",
+        [
+         "the common properties of metals (lustre, malleability, ductility, melting point, heat conductivity and electrical conductivity) with reference to the nature of metallic bonding and the existence of metallic crystals",
+         "experimental determination of a reactivity series of metals based on their relative ability to undergo oxidation with water, acids and oxygen",
+         "metal recycling as an example of a circular economy where metal is mined, refined, made into a product, used, disposed of via recycling and then reprocessed as the same original product or repurposed as a new product"
+        ]
+       ],
+       [
+        "Reactions of ionic compounds",
+        [
+         "the common properties of ionic compounds (brittleness, hardness, melting point, difference in electrical conductivity in solid and molten liquid states), with reference to the nature of ionic bonding and crystal structure",
+         "deduction of the formula and name of an ionic compound from its component ions, including polyatomic ions (NH4+, OH‾, NO3‾, HCO3‾, CO32‾, SO42‾ and PO43‾)",
+         "the formation of ionic compounds through the transfer of electrons from metals to non-metals, and the writing of ionic compound formulas, including those containing polyatomic ions and transition metal ions",
+         "the use of solubility tables to predict and identify precipitation reactions between ions in solution, represented by balanced full and ionic equations including the state symbols: (s), (l), (aq) and (g)"
+        ]
+       ],
+       [
+        "Separation and identification of the components of mixtures",
+        [
+         "polar and non-polar character with reference to the solubility of polar solutes dissolving in polar solvents, and non-polar solutes dissolving in non-polar solvents",
+         "experimental application of chromatography as a technique to determine the composition and purity of different types of substances, including calculation of Rf values"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 1 · Area of Study 2: How are materials quantified and classified?",
+      "o": "On completion of this unit the student should be able to calculate mole quantities, use systematic nomenclature to name organic compounds, explain how polymers can be designed for a purpose, and evaluate the consequences for human health and the environment of the production of organic materials and polymers.",
+      "kk": [
+       [
+        "Quantifying atoms and compounds",
+        [
+         "the relative isotopic masses of isotopes of elements and their values on the scale in which the relative isotopic mass of the carbon-12 isotope is assigned a value of 12 exactly",
+         "determination of the relative atomic mass of an element using mass spectrometry (details of instrument not required)",
+         "Avogadro’s constant as the number 6.02 × 1023 indicating the number of atoms or molecules in a mole of any substance; determination of the amount, in moles, of atoms (or molecules) in a pure sample of known mass",
+         "determination of the molar mass of compounds, the percentage composition by mass of covalent compounds, and the empirical and molecular formula of a compound from its percentage composition by mass"
+        ]
+       ],
+       [
+        "Families of organic compounds",
+        [
+         "the grouping of hydrocarbon compounds into families (alkanes, haloalkanes, alkenes, alcohols, carboxylic acids) based upon similarities in their physical and chemical properties, including general formulas and general uses based on their properties",
+         "representations of organic compounds (structural formulas, semi-structural formulas) and naming according to the International Union of Pure and Applied Chemistry (IUPAC) systematic nomenclature (limited to non-cyclic compounds up to C8, and structural isomers up to C5)",
+         "plant-based biomass as an alternative renewable source of organic chemicals (for example, solvents, pharmaceuticals, adhesives, dyes and paints) traditionally derived from fossil fuels",
+         "materials and products used in everyday life that are made from organic compounds (for example, synthetic fabrics, foods, natural medicines, pesticides, cosmetics, organic solvents, car parts, artificial hearts), the benefits of those products for society, and the health and/or environmental hazards they pose"
+        ]
+       ],
+       [
+        "Polymers and society",
+        [
+         "the differences between addition and condensation reactions as processes for producing natural and manufactured polymers from monomers",
+         "the formation of addition polymers by the polymerisation of alkene monomers",
+         "the distinction between linear (thermoplastic) and cross-linked (thermosetting) addition polymers with reference to structure and properties",
+         "the features of linear addition polymers designed for a particular purpose, including the selection of a suitable monomer (structure and properties), chain length and degree of branching",
+         "the categorisation of different plastics as fossil fuel based (HDPE, PVC, LDPE, PP, PS) and as bioplastics (PLA, Bio-PE, Bio-PP); plastic recycling (mechanical, chemical, organic), compostability, circularity and renewability of raw ingredients",
+         "innovations in polymer manufacture using condensation reactions, and the breakdown of polymers using hydrolysis reactions, contributing to the transition from a linear economy towards a circular economy"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 1 · Area of Study 3: How can chemical principles be applied to create a more sustainable future?",
+      "o": "On completion of this unit the student should be able to investigate and explain how chemical knowledge is used to create a more sustainable future in relation to the production or use of a selected material.",
+      "kk": [
+       [
+        "Investigation topic 1: Endangered elements in the periodic table",
+        [
+         "Which chemicals are used in the manufacture of fireworks, what is the environmental impact of the combustion of these chemicals to produce the colourful effects seen in fireworks displays, and what alternatives are available?",
+         "Based on their usefulness for society, how would you compare the value of lanthanoids and actinoids with the value of other metal groups in the periodic table?",
+         "Why is helium classified as a critical and endangered element, and how can it be saved given that its atmospheric recovery is almost impossible?",
+         "How is indium mined and used in the manufacture of products such as LCD screen televisions and computer monitors, mobile phones or photovoltaic panels, and what alternatives are available if indium becomes scarce?",
+         "How do the properties of the metalloids (such as germanium, antimony, tellurium) differ so much to their neighbours on the periodic table, and how have these properties made them highly important for society and consequentially scarce in supply?",
+         "How are precious metals from electronic waste (e-waste) recycled and what are the environmental and economic benefits of these recovery processes?"
+        ]
+       ],
+       [
+        "Investigation topic 2: Producing and using ‘greener’ polymers",
+        [
+         "What are plant-based biopolymers and what are the impacts of their production on the environment?",
+         "How do biodegradable and degradable polymers, compostable polymers and recyclable polymers differ in structure, production and environmental impacts?",
+         "What is the difference between micropolymers and nanopolymers, and how are used plastic materials and litter managed and repurposed?",
+         "Is the recycling of packaging products containing aluminium more sustainable than LDPE polymer-based packaging products?",
+         "Why is the sale of plastic water bottles and single-use plastics banned in many countries?",
+         "How do animal proteins compare with non-animal proteins for different applications, such as meat substitutes and non-animal leather?",
+         "How do the chemical structures of elastomers differ from the structures of thermosetting and thermoplastic polymers, and what are the implications of the production of elastomers for society?",
+         "What impact does the vulcanisation of rubber have on the environment and the communities where rubber is sourced and produced?",
+         "What are the risks and benefits to the environment of the manufacturing, production and application of synthetic fibres for the textile industry (for example, synthetic grass, active wear, shoes and single-use plastics such as takeaway cups, containers, and electrical and electronic products such as mobile phone cords and USB flash drives)?"
+        ]
+       ],
+       [
+        "Investigation topic 3: The chemistry of Aboriginal and Torres Strait Islander peoples’ practices",
+        [
+         "Which plants are important to Aboriginal and Torres Strait Islander peoples for their medicinal properties, how are the plants processed before they are used, and what are the active ingredients (for example, the terpineols, cineoles and pinenes as the active constituents of tea trees and eucalyptus resin)?",
+         "What are the chemical processes that occur when Aboriginal and Torres Strait Islander peoples detoxify poisonous food items: for example, the preparation of nardoo as a food source by heating, and the detoxification of cycad seeds through the removal of cycasins?",
+         "How do Aboriginal and Torres Islander peoples utilise animal fats, calcination and plant pigments to vary the properties of the paints they make, and how does this compare to Western paint production processes and materials?",
+         "How do binders and fixatives work to allow Aboriginal and Torres Islander peoples’ paintings to be preserved for thousands of years?",
+         "How do Aboriginal and Torres Islander peoples’ glue formulations parallel the use of modern epoxy resins, and how sustainable are the chemical processes involved in producing these materials?",
+         "How are plant-based toxins such as saponins used in Aboriginal and Torres Strait Islander peoples’ fishing practices, and how is this similar to other First Nation Peoples’ fishing practices around the world?",
+         "Kakadu plums have long been a component of Aboriginal and Torres Islander Peoples diets. What active ingredients do they contain that may make them a ‘super food’?"
+        ]
+       ],
+       [
+        "Investigation topic 4: The sustainability of a commercial product or material",
+        [
+         "What is ‘green steel’ and what are the implications of its production for human health and the environment?",
+         "Research a metal mined in Australia: for example, gold, copper or lithium. How is the metal processed and what are its useful properties? To what extent has the metal production and use moved towards a circular economy over the last decade? What innovations have led to the production of the metal being more sustainable over time?",
+         "Select a commercial product that is available in different formulations: for example, vinegar (fermented, synthetic); salt (river salt, sea salt, iodised salt, Himalayan salt); cleaning products (soaps and detergents); oil (fish oil, coconut oil, olive oil); or milk (whole milk, skim milk, low-fat milk, A2 milk, plant milks such as almond, soy and coconut). What ingredients are in the product? How do the ingredients compare in the different product formulations? How is the product made? To what extent does the production of the product involve a linear economy or a circular economy? How does the production and use of the product impact human health and the environment?",
+         "Select a product whose composition has changed over time: for example, hair comb (tortoiseshell to polymer); dental fillings (from silver amalgam and gold to porcelain and composite resin fillings); contact lenses (glass to polymers); paints (lead-based to oil-based and water-based); and tennis racquet strings (from cat gut to nylon and polyester). How have the properties and efficacies of the products changed over time? To what extent have the manufacturing processes become ‘greener’?",
+         "Examine the life cycle of a new product or material: for example, unbreakable glass inspired by seashells; new nanomaterials for the treatment of skin infections; and ultra-thin self-healing polymers to make water-resistant coatings. What is the relationship between the properties, structure and the nature and strength of the chemical bonding in the product or material? What are the raw materials used to make the product or material? How is the product or material manufactured? How are the by-products of production treated and managed? Is the product recyclable? Can any wastes during production or at the end of the product’s use be repurposed into a useful product or material?"
+        ]
+       ],
+       [
+        "Scientific evidence",
+        [
+         "the distinction between primary and secondary data",
+         "the nature of evidence and information: distinction between opinion, anecdote and evidence; and scientific and non-scientific ideas",
+         "the quality of evidence, including validity and authority of data and sources of possible errors or bias",
+         "methods of organising, analysing and evaluating secondary data",
+         "the use of a logbook to authenticate collated data"
+        ]
+       ],
+       [
+        "Sustainability",
+        [
+         "sustainability concepts and principles: green chemistry principles, sustainable development, and the transition from a linear economy towards a circular economy",
+         "identification of sustainability concepts and principles relevant to the selected research question"
+        ]
+       ],
+       [
+        "Scientific communication",
+        [
+         "chemical concepts specific to the investigation: definitions of key terms; and use of appropriate chemical terminology, conventions and representations",
+         "characteristics of effective science communication: accuracy of chemical information; clarity of explanation of chemical concepts, ideas and models; contextual clarity with reference to importance and implications of findings; conciseness and coherence; and appropriateness for purpose and audience",
+         "the use of data representations, models and theories in organising and explaining observed phenomena and chemical concepts, and their limitations",
+         "the influence of social, economic, legal and/or political factors relevant to the selected research question",
+         "conventions for referencing and acknowledging sources of information"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 2 · Area of Study 1: How do chemicals interact with water?",
+      "o": "On completion of this unit the student should be able to explain the properties of water in terms of structure and bonding, and experimentally investigate and analyse applications of acid-base and redox reactions in society.",
+      "kk": [
+       [
+        "Water as a unique chemical",
+        [
+         "the existence of water in all three states at Earth’s surface, including the distribution and proportion of available drinking water",
+         "explanation of the anomalous properties of H2O (ice and water), with reference to hydrogen bonding:",
+         "– trends in the boiling points of Group 16 hydrides",
+         "– the density of solid ice compared with liquid water at low temperatures",
+         "– specific heat capacity of water including units and symbols",
+         "the relatively high latent heat of vaporisation of water and its impact on the regulation of the temperature of the oceans and aquatic life"
+        ]
+       ],
+       [
+        "Acid-base (proton transfer) reactions",
+        [
+         "the Brønsted-Lowry theory of acids and bases, including polyprotic acids and amphiprotic species, and the writing of balanced ionic and full equations, with states, for their reactions in water",
+         "the distinction between strong and weak acids and strong and weak bases, and between concentrated and dilute acids and bases, including common examples",
+         "neutralisation reactions to produce salts:",
+         "– reactions of acids with metal carbonates and hydroxides, including balanced full and ionic equations, with states",
+         "– types of antacids and their use in the neutralisation of stomach acid",
+         "use of the logarithmic pH scale to rank solutions from most acidic to most basic; calculation of pH for strong acid and strong base solutions of known concentration using the ionic product of water (Kw at a given temperature)",
+         "accuracy and precision in measurement as illustrated by the comparison of natural indicators, commercial indicators, and pH meters to determine the relative strengths of acidic and basic solutions",
+         "applications of acid-base reactions in society: for example, natural acidity of rain due to dissolved CO2 and the distinction between the natural acidity of rain and acid rain, or the action of CO2 forming a weak acid in oceans and the consequences for shell growth in marine invertebrates"
+        ]
+       ],
+       [
+        "Redox (electron transfer) reactions",
+        [
+         "oxidising and reducing agents, and redox reactions, including writing of balanced half and overall redox equations (including in acidic conditions), with states",
+         "the reactivity series of metals and metal displacement reactions, including balanced redox equations, with states",
+         "applications of redox reactions in society: for example, corrosion or the use of simple primary cells in the production of electrical energy from chemical energy"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 2 · Area of Study 2: How are chemicals measured and analysed?",
+      "o": "On completion of this unit the student should be able to calculate solution concentrations and predict solubilities, use volumetric analysis and instrumental techniques to analyse for acids, bases and salts, and apply stoichiometry to calculate chemical quantities.",
+      "kk": [
+       [
+        "Measuring solubility and concentration",
+        [
+         "solution concentration as a measure of the quantity of solute dissolved in a given mass or volume of solution (mol L-1, g L-1, %(m/v), %(v/v), ppm), including unit conversions",
+         "the use of solubility tables and solubility graphs to predict experimental determination of ionic compound solubility; the effect of temperature on the solubility of a given solid, liquid or gas in water",
+         "the use of precipitation reactions to remove impurities from water"
+        ]
+       ],
+       [
+        "Analysis for acids and bases",
+        [
+         "volume-volume stoichiometry (solutions only) and application of volumetric analysis, including the use of indicators, calculations related to the preparation of standard solutions, dilution of solutions, and use of acid-base titrations (excluding back titrations) to determine the concentration of an acid or a base in a water sample"
+        ]
+       ],
+       [
+        "Measuring gases",
+        [
+         "CO2, CH4 and H2O as three of the major gases that contribute to the natural and enhanced greenhouse effects due to their ability to absorb infrared radiation",
+         "the definitions of gas pressure and standard laboratory conditions (SLC) at 25 °C and 100 kPa",
+         "calculations using the ideal gas equation (pV = nRT), limited to the units kPa, Pa, atm, mL, L ,°C, and K (including unit conversions)",
+         "the use of stoichiometry to solve calculations related to chemical reactions involving gases (including moles, mass and volume of gases)",
+         "calculations of the molar volume or molar mass of a gas produced by a chemical reaction"
+        ]
+       ],
+       [
+        "Analysis for salts",
+        [
+         "sources of salts found in water or soil (which may include minerals, heavy metals, organo-metallic substances) and the use of electrical conductivity to assess the salinity and quality of water or soil samples",
+         "quantitative analysis of salts:",
+         "– molar ratio of water of hydration for an ionic compound",
+         "– the application of mass-mass stoichiometry to determine the mass present of an ionic compound",
+         "– the application of colorimetry and/or UV-visible spectroscopy, including the use of a calibration curve to determine the concentration of ions or complexes in a water or soil sample"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 2 · Area of Study 3: How do quantitative scientific investigations develop our understanding of chemical reactions?",
+      "o": "On completion of this unit the student should be able to draw an evidence-based conclusion from primary data generated from a student-adapted or student-designed scientific investigation related to the production of gases, acid-base or redox reactions or the analysis of substances in water.",
+      "kk": [
+       [
+        "Investigation design",
+        [
+         "chemical science concepts specific to the selected scientific investigation and their significance, including the definition of key terms",
+         "scientific methodology relevant to the selected scientific investigation, selected from the following: classification and identification; controlled experiment; fieldwork; modelling; product, process or system development; or simulation",
+         "techniques of primary qualitative and quantitative data generation relevant to the investigation",
+         "accuracy, precision, repeatability, reproducibility, resolution, and validity of measurements in relation to the investigation",
+         "health, safety and ethical guidelines relevant to the selected scientific investigation"
+        ]
+       ],
+       [
+        "Scientific evidence",
+        [
+         "the distinction between an aim, a hypothesis, a model, a theory and a law",
+         "observations and investigations that are consistent with, or challenge, current scientific models or theories",
+         "the characteristics of primary data",
+         "ways of organising, analysing and evaluating generated primary data to identify patterns and relationships, and to identify sources of error",
+         "the use of a logbook to authenticate generated primary data",
+         "the limitations of investigation methodologies and methods, and of data generation and/or analysis"
+        ]
+       ],
+       [
+        "Science communication",
+        [
+         "the conventions of scientific report writing, including scientific terminology and representations, standard abbreviations and units of measurement",
+         "ways of presenting key findings and implications of the selected scientific investigation"
+        ]
+       ]
+      ]
+     }
+    ],
+    "34": [
+     {
+      "t": "Unit 3 · Area of Study 1: What are the current and future options for supplying energy?",
+      "o": "On completion of this unit the student should be able to compare fuels quantitatively with reference to combustion products and energy outputs, apply knowledge of the electrochemical series to design, construct and test primary cells and fuel cells, and evaluate the sustainability of electrochemical cells in producing energy for society.",
+      "kk": [
+       [
+        "Carbon-based fuels",
+        [
+         "the definition of a fuel, including the distinction between fossil fuels (coal, natural gas, petrol) and biofuels (biogas, bioethanol, biodiesel) with reference to their renewability (ability of a resource to be replaced by natural processes within a relatively short period of time)",
+         "fuel sources for the body measured in kJ g-1: carbohydrates, proteins and lipids (fats and oils)",
+         "photosynthesis as the process that converts light energy into chemical energy and as a source of glucose and oxygen for respiration in living things: 6CO2(g) + 6H2O(l) → C6H12O6(aq)+ 6O2(g)",
+         "oxidation of glucose as the primary carbohydrate energy source, including the balanced equation for cellular respiration: C6H12O6(aq) + 6O2(g) \" 6CO2(g) + 6H2O(l)",
+         "production of bioethanol by the fermentation of glucose and subsequent distillation to produce a more sustainable transport fuel: C6H12O6(aq) → 2C2H5OH(aq) + 2CO2(g)",
+         "comparison of exothermic and endothermic reactions, with reference to bond making and bond breaking, including enthalpy changes (∆H) measured in kJ, molar enthalpy changes measured in kJ mol-1 and enthalpy changes for mixtures measured in kJ g-1, and their representations in energy profile diagrams",
+         "determination of limiting reactants or reagents in chemical reactions",
+         "combustion (complete and incomplete) reactions of fuels as exothermic reactions: the writing of balanced thermochemical equations, including states, for the complete and incomplete combustion of organic molecules using experimental data and data tables"
+        ]
+       ],
+       [
+        "Measuring changes in chemical reactions",
+        [
+         "calculations related to the application of stoichiometry to reactions involving the combustion of fuels, including mass-mass, mass-volume and volume-volume stoichiometry, to determine heat energy released, reactant and product amounts and net volume or mass of major greenhouse gases (CO2, CH4 and H2O), limited to standard laboratory conditions (SLC) at 25 °C and 100 kPa",
+         "the use of specific heat capacity of water to approximate the quantity of heat energy released during the combustion of a known mass of fuel and food",
+         "the principles of solution calorimetry, including determination of calibration factor and consideration of the effects of heat loss; analysis of temperature-time graphs obtained from solution calorimetry",
+         "energy from fuels and food:",
+         "– calculation of energy transformation efficiency during combustion as a percentage of chemical energy converted to useful energy",
+         "– comparison and calculations of energy values of foods containing carbohydrates, proteins and fats and oils"
+        ]
+       ],
+       [
+        "Primary galvanic cells and fuel cells as sources of energy",
+        [
+         "redox reactions as simultaneous oxidation and reduction processes, and the use of oxidation numbers to identify the reducing agent, oxidising agent and conjugate redox pairs",
+         "the writing of balanced half-equations (including states) for oxidation and reduction reactions, and the overall redox cell reaction in both acidic and basic conditions",
+         "the common design features and general operating principles of non-rechargeable (primary) galvanic cells converting chemical energy into electrical energy, including electrode polarities and the role of the electrodes (inert and reactive) and electrolyte solutions (details of specific cells not required)",
+         "the use and limitations of the electrochemical series in designing galvanic cells and as a tool for predicting the products of redox reactions, for deducing overall equations from redox half-equations and for determining maximum cell voltage under standard conditions",
+         "the common design features and general operating principles of fuel cells, including the use of porous electrodes for gaseous reactants to increase cell efficiency (details of specific cells not required)",
+         "the application of Faraday’s Laws and stoichiometry to determine the quantity of galvanic or fuel cell reactant and product, and the current or time required to either use a particular quantity of reactant or produce a particular quantity of product",
+         "contemporary responses to challenges and the role of innovation in the design of fuel cells to meet society’s energy needs, with reference to green chemistry principles: design for energy efficiency, and use of renewable feedstocks"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 3 · Area of Study 2: How can the rate and yield of chemical reactions be optimised?",
+      "o": "On completion of this unit the student should be able to experimentally analyse chemical systems to predict how the rate and extent of chemical reactions can be optimised, explain how electrolysis is involved in the production of chemicals, and evaluate the sustainability of electrolytic processes in producing useful materials for society.",
+      "kk": [
+       [
+        "Rates of chemical reactions",
+        [
+         "factors affecting the frequency and success of reactant particle collisions and the rate of a chemical reaction in open and closed systems, including temperature, surface area, concentration, gas pressures, presence of a catalyst, activation energy and orientation",
+         "the role of catalysts in increasing the rate of specific reactions, with reference to alternative reaction pathways of lower activation energies and represented using energy profile diagrams"
+        ]
+       ],
+       [
+        "Extent of chemical reactions",
+        [
+         "the distinction between reversible and irreversible reactions, and between rate and extent of a reaction",
+         "the dynamic nature of homogeneous equilibria involving aqueous solutions or gases, and their representation by balanced chemical or thermochemical equations (including states) and by concentration-time graphs",
+         "the change in position of equilibrium that can occur when changes in temperature or species or volume (concentration or pressure) are applied to a system at equilibrium, and the representation of these changes using concentration-time graphs",
+         "the application of Le Chatelier’s principle to identify factors that favour the yield of a chemical reaction",
+         "calculations involving equilibrium expressions (including units) for a closed homogeneous equilibrium system and the dependence of the equilibrium constant (Kc) value on the system temperature and the equation used to represent the reaction",
+         "the reaction quotient (Q) as a quantitative measure of the extent of a chemical reaction: that is, the relative amounts of products and reactants present during a reaction at a given point in time",
+         "responses to the conflict between optimal rate and temperature considerations in producing equilibrium reaction products, with reference to the green chemistry principles of catalysis and designing for energy efficiency"
+        ]
+       ],
+       [
+        "Production of chemicals using electrolysis",
+        [
+         "the use and limitations of the electrochemical series to explain or predict the products of the electrolysis of particular chemicals, given their state (molten liquid or in aqueous solution) and the electrode materials used, including the writing of balanced equations (with states) for the reactions occurring at the anode and cathode and the overall redox reaction for the cell",
+         "the common design features and general operating principles of commercial electrolytic cells (including, where practicable, the removal of products as they form), and the selection of suitable electrode materials, the electrolyte (including its state) and any chemical additives that result in a desired electrolysis product (details of specific cells not required)",
+         "the common design features and general operating principles of rechargeable (secondary) cells, with reference to discharging as a galvanic cell and recharging as an electrolytic cell, including the conditions required for the cell reactions to be reversed and the electrode polarities in each mode (details of specific cells not required)",
+         "the role of innovation in designing cells to meet society’s energy needs in terms of producing ‘green’ hydrogen (including equations in acidic conditions) using the following methods:",
+         "– polymer electrolyte membrane electrolysis powered by either photovoltaic (solar) or wind energy",
+         "– artificial photosynthesis using a water oxidation and proton reduction catalyst system",
+         "the application of Faraday’s Laws and stoichiometry to determine the quantity of electrolytic reactant and product, and the current or time required to either use a particular quantity of reactant or produce a particular quantity of product"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 4 · Area of Study 1: How are organic compounds categorised and synthesised?",
+      "o": "On completion of this unit the student should be able to analyse the general structures and reactions of the major organic families of compounds, design reaction pathways for organic synthesis, and evaluate the sustainability of the manufacture of organic compounds used in society.",
+      "kk": [
+       [
+        "Structure, nomenclature and properties of organic compounds",
+        [
+         "characteristics of the carbon atom that contribute to the diversity of organic compounds formed, with reference to valence electron number, relative bond strength, relative stability of carbon bonds with other elements, degree of unsaturation (carbon-carbon double bonds), and the formation of structural isomers",
+         "molecular, structural and semi-structural (condensed) formulas and skeletal structures of alkanes (including cyclohexane), alkenes, benzene, haloalkanes, primary amines, primary amides, alcohols (primary, secondary and tertiary), aldehydes, ketones, carboxylic acids and non-branched esters",
+         "the International Union of Pure and Applied Chemistry (IUPAC) systematic naming of organic compounds up to C8, with no more than two functional groups for a molecule, limited to non-cyclic hydrocarbons, haloalkanes, primary amines, alcohols (primary, secondary and tertiary), aldehydes, ketones, carboxylic acids and non-branched esters",
+         "trends in physical properties within and between homologous series (boiling point and melting point, viscosity), with reference to structure and bonding"
+        ]
+       ],
+       [
+        "Reactions of organic compounds",
+        [
+         "organic reactions and pathways, including equations, reactants, products, reaction conditions and catalysts (specific enzymes not required):",
+         "– synthesis of primary haloalkanes and primary alcohols by substitution",
+         "– addition reactions of alkenes",
+         "– the esterification between an alcohol and a carboxylic acid",
+         "– hydrolysis of esters",
+         "– pathways for the synthesis of primary amines and carboxylic acids",
+         "– transesterification of plant triglycerides using alcohols to produce biodiesel",
+         "– hydrolytic reactions of proteins, carbohydrates and fats and oils to break down large biomolecules in food to produce smaller molecules",
+         "– condensation reactions to synthesise large biologically important molecules for storage as proteins, starch, glycogen and lipids (fats and oils)",
+         "calculations of percentage yield and atom economy of single-step or overall reaction pathways, and the advantages for society and for industry of developing chemical processes with a high atom economy",
+         "the sustainability of the production of chemicals, with reference to the green chemistry principles of use of renewable feedstocks, catalysis and designing safer chemicals"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 4 · Area of Study 2: How are organic compounds analysed and used?",
+      "o": "On completion of this unit the student should be able to apply qualitative and quantitative tests to analyse organic compounds and their structural characteristics, deduce structures of organic compounds using instrumental analysis data, explain how some medicines function, and experimentally analyse how some natural medicines can be extracted and purified.",
+      "kk": [
+       [
+        "Laboratory analysis of organic compounds",
+        [
+         "qualitative tests for the presence of carbon-carbon double bonds, hydroxyl and carboxyl functional groups",
+         "applications and principles of laboratory analysis techniques in verifying components and purity of consumer products, including melting point determination and distillation (simple and fractional)",
+         "measurement of the degree of unsaturation of compounds using iodine",
+         "volumetric analysis, including calculations of excess and limiting reactants using redox titrations (excluding back titrations)"
+        ]
+       ],
+       [
+        "Instrumental analysis of organic compounds",
+        [
+         "applications of mass spectrometry (excluding features of instrumentation and operation) and interpretation of qualitative and quantitative data, including identification of molecular ion peak, determination of molecular mass and identification of simple fragments",
+         "identification of bond types by qualitative infrared spectroscopy (IR) data analysis using characteristic absorption bands",
+         "structural determination of organic compounds by low resolution carbon-13 nuclear magnetic resonance (13C-NMR) spectral analysis, using chemical shift values to deduce the number and nature of different carbon environments",
+         "structural determination of organic compounds by low and high resolution proton nuclear magnetic resonance (1H-NMR) spectral analysis, using chemical shift values, integration curves (where the height is proportional to the area underneath a peak) and peak splitting patterns (excluding coupling constants), and application of the n+1 rule (where n is the number of neighbouring protons) to deduce the number and nature of different proton environments",
+         "the principles of chromatography, including high performance liquid chromatography (HPLC) and the use of retention times and the construction of a calibration curve to determine the concentration of an organic compound in a solution (excluding features of instrumentation and operation)",
+         "deduction of the structures of simple organic compounds using a combination of mass spectrometry (MS), infrared spectroscopy (IR), proton nuclear magnetic resonance (1H-NMR) and carbon-13 nuclear magnetic resonance (13C-NMR) (limited to data analysis)",
+         "the roles and applications of laboratory and instrumental analysis, with reference to product purity and the identification of organic compounds or functional groups in isolation or within a mixture"
+        ]
+       ],
+       [
+        "Medicinal chemistry",
+        [
+         "extraction and purification of natural plant compounds as possible active ingredients for medicines, using solvent extraction and distillation",
+         "identification of the structure and functional groups of organic molecules that are medicines",
+         "significance of isomers and the identification of chiral centres (carbon atom surrounded by four different groups) in the effectiveness of medicines",
+         "enzymes as protein-based catalysts in living systems: primary, secondary, tertiary and quaternary structures and changes in enzyme function in terms of structure and bonding as a result of increased temperature (denaturation), decreased temperature (lowered activity), or changes in pH (formation of zwitterions and denaturation)",
+         "medicines that function as competitive enzyme inhibitors: organic molecules that bind through lock-and-key mechanism to an active site preventing binding of the actual substrate"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 4 · Area of Study 3: How is scientific inquiry used to investigate the sustainable production of energy and/or materials?",
+      "o": "On completion of this unit the student should be able to design and conduct a scientific investigation related to the production of energy and/or chemicals and/or the analysis or synthesis of organic compounds, and present an aim, methodology and method, results, discussion and conclusion in a scientific poster.",
+      "kk": [
+       [
+        "Investigation design",
+        [
+         "chemical concepts specific to the selected scientific investigation and their significance, including definitions of key terms",
+         "characteristics of the selected scientific methodology and method, and appropriateness of the use of independent, dependent and controlled variables in the selected scientific investigation",
+         "techniques of primary quantitative data generation relevant to the selected scientific investigation",
+         "the accuracy, precision, repeatability, reproducibility, resolution and validity of measurements",
+         "the health, safety and ethical guidelines relevant to the selected scientific investigation"
+        ]
+       ],
+       [
+        "Scientific evidence",
+        [
+         "the nature of evidence that supports or refutes a hypothesis, model or theory",
+         "ways of organising, analysing and evaluating primary data to identify patterns and relationships, including sources of error and uncertainty",
+         "authentication of generated primary data through the use of a logbook",
+         "assumptions and limitations of investigation methodology and/or data generation and/or analysis methods"
+        ]
+       ],
+       [
+        "Science communication",
+        [
+         "conventions of science communication: scientific terminology and representations, symbols, formulas, standard abbreviations and units of measurement",
+         "conventions of scientific poster presentation, including succinct communication of the selected scientific investigation, and acknowledgements and references",
+         "the key findings and implications of the selected scientific investigation"
+        ]
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "eng": {
+   "sd": {
+    "t": "VCE English Language Study Design",
+    "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2024EnglishLanguageSD.docx",
+    "page": "https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/english-language/english-language",
+    "period": "Units 1–4 from 1 January 2024."
+   },
+   "examPage": "https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/english-language",
+   "specs": [
+    {
+     "t": "Examination specifications",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/engl-lang-specs-w.docx"
+    },
+    {
+     "t": "Sample written examination",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/english-language-sample-w.pdf"
+    },
+    {
+     "t": "Assessment criteria and expected qualities",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/englang-expected-qualities-criteria-w.docx"
+    }
+   ],
+   "exams": [
+    {
+     "y": 2025,
+     "cur": true,
+     "items": [
+      {
+       "t": "2025 VCE English Language examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-12/2025-EnglishLanguage.pdf"
+      },
+      {
+       "t": "2025 VCE English Language external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2025-English-Language-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2024,
+     "cur": true,
+     "items": [
+      {
+       "t": "2024 VCE English Language examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024english-language-w.pdf"
+      },
+      {
+       "t": "2024 VCE English Language external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024englishlanguage-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2023,
+     "cur": false,
+     "items": [
+      {
+       "t": "2023 English Language exam",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2023/2023englang-w.pdf"
+      },
+      {
+       "t": "2023 English Language exam report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2023/2023englang-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2022,
+     "cur": false,
+     "items": [
+      {
+       "t": "2022 English Language exam",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2022/2022englang-cpr-w.pdf"
+      },
+      {
+       "t": "2022 English Language exam report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2022/2022englang-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2021,
+     "cur": false,
+     "items": [
+      {
+       "t": "2021 English Language exam",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2021/2021englang-cpr-w.pdf"
+      },
+      {
+       "t": "2021 English Language exam report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2021/2021EngLang-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2020,
+     "cur": false,
+     "items": [
+      {
+       "t": "2020 English Language exam",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2020/2020englang-w.pdf"
+      },
+      {
+       "t": "2020 English Language exam report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2020/2020VCEEnglishLanguageexaminationreport.docx"
+      }
+     ]
+    },
+    {
+     "y": 2019,
+     "cur": false,
+     "items": [
+      {
+       "t": "2019 English Language exam",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-12/2019englang-cpr-w.pdf"
+      },
+      {
+       "t": "2019 English Language exam report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2019/englishlang_examrep19.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2018,
+     "cur": false,
+     "items": [
+      {
+       "t": "2018 English Language exam",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2018/2018englang-cpr-w.pdf"
+      },
+      {
+       "t": "2018 English Language exam report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2018/englang_examrep18.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2017,
+     "cur": false,
+     "items": [
+      {
+       "t": "2017 English Language exam",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2017/2017englang-cpr-w.pdf"
+      },
+      {
+       "t": "2017 English Language exam report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/englishlanguage/2017/englang_examrep17.pdf"
+      }
+     ]
+    }
+   ],
+   "units": {
+    "12": [
+     {
+      "t": "Unit 1 · Area of Study 1: The nature and functions of language",
+      "o": "On completion of this unit the student should be able to identify and describe primary aspects of the nature and functions of human language.",
+      "kk": [
+       [
+        "",
+        [
+         "language as a meaning-making system that can be both arbitrary and governed by conventions",
+         "major functions that language serves when used in a given context",
+         "the properties that distinguish human communication as unique",
+         "the influence of register, tenor and audience",
+         "the influence of situational and cultural contexts – including field, language mode, setting and text type – and authorial intent on language choice and preparedness",
+         "the subsystems of language: morphology, lexicology, syntax and semantics",
+         "introduction to the subsystems of language: phonetics and phonology, and discourse and pragmatics",
+         "features that distinguish speech from writing, such as paralinguistics and prosodics",
+         "metalanguage to discuss aspects of the nature and functions of human language"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 1 · Area of Study 2: Language acquisition",
+      "o": "On completion of this unit the student should be able to identify and describe types of language acquisition, and to discuss and investigate language acquisition in the context of linguistic theories.",
+      "kk": [
+       [
+        "",
+        [
+         "the characteristics and developmental stages for first- and additional-language learners",
+         "the universal grammar and usage-based theories of language acquisition",
+         "commonalities and differences between learning a language as a young child and as an adult, including first- and additional-language learning, and multilingualism",
+         "code switching in language learning",
+         "the subsystem of language, phonetics and phonology and the International Phonetic Alphabet (IPA)",
+         "the phonological, morphological, lexical, syntactic and semantic development of language in children, including speech sound production",
+         "understanding of linguistic field work, including acquiring consent",
+         "metalanguage to discuss how language is acquired"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 2 · Area of Study 1: English across time",
+      "o": "On completion of this unit the student should be able to identify and describe language change and its effects on the English language and analyse attitudes to language change.",
+      "kk": [
+       [
+        "",
+        [
+         "the historical development of English through key events and resulting language change",
+         "the relationship of English to the Indo-European languages",
+         "the codification and the evolution of Standard English, focusing on the origins of the English spelling and grammar systems",
+         "changes across the subsystems of language, including:",
+         "– phonetics and phonology – the Great Vowel Shift",
+         "– morphology – abbreviations, acronyms, shortenings, compounding, blends, backformation, affixation",
+         "– lexicology – borrowings, commonisation, archaisms, neologisms, obsolescence",
+         "– syntax – word order",
+         "– semantics – broadenings, narrowings, elevation, deterioration, shift",
+         "attitudes to changes in language, including prescriptivism and descriptivism",
+         "metalanguage to discuss language change"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 2 · Area of Study 2: Englishes in contact",
+      "o": "On completion of this unit the student should be able to identify and explain the effects of the global spread of English through spoken and written texts.",
+      "kk": [
+       [
+        "",
+        [
+         "factors in the development of English as a world language",
+         "the distinctive features of English-based varieties",
+         "the distinctive features of English-based pidgins and creoles",
+         "the role of English as a lingua franca",
+         "the role of language as an expression of cultures and worldviews, including representations of worldviews",
+         "the processes of language maintenance, shift and reclamation",
+         "cultural and social effects of language change and loss, with particular reference to Aboriginal and Torres Strait Islander languages",
+         "metalanguage to discuss the global spread of English"
+        ]
+       ]
+      ]
+     }
+    ],
+    "34": [
+     {
+      "t": "Unit 3 · Area of Study 1: Informality",
+      "o": "On completion of this unit the student should be able to identify, describe and analyse distinctive features of informal language in written and spoken texts.",
+      "kk": [
+       [
+        "",
+        [
+         "the role of Standard English in creating formal and informal texts",
+         "major functions that language serves when used in a given context",
+         "the influence of register, tenor and audience in informal texts",
+         "the features of informal writing and informal speech as represented in a range of texts",
+         "the relationship between context and features of language in informal texts",
+         "features of spoken discourse in creating informal texts",
+         "features of informal speech and writing, including:",
+         "– subsystem patterning",
+         "– colloquial language",
+         "– slang",
+         "– taboo language",
+         "– dysphemism",
+         "– swearing",
+         "– emoticons, emojis and context-specific graphemes",
+         "discourse strategies used by speakers and the ways in which cooperation can be achieved",
+         "the use of informal language for various purposes and intents, including:",
+         "– encouraging intimacy, solidarity and equality",
+         "– politeness strategies",
+         "– promoting linguistic innovation",
+         "– promoting social harmony, negotiating social taboos and building rapport",
+         "– supporting in-group membership",
+         "the role of discourse factors in creating textual cohesion and coherence in informal texts",
+         "conventions for the transcription of spoken English texts, including symbols, legend and line numbers",
+         "metalanguage to discuss informal language in texts"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 3 · Area of Study 2: Formality",
+      "o": "On completion of this unit the student should be able to identify, describe and analyse distinctive features of formal language in written and spoken texts.",
+      "kk": [
+       [
+        "",
+        [
+         "the role of Standard English in creating formal and informal texts",
+         "major functions that language serves when used in a given context",
+         "the influence of register, tenor and audience in formal texts",
+         "the relationship between context and features of language in formal texts",
+         "the features of formal writing and formal speech as represented in a range of texts",
+         "features of spoken discourse in creating formal texts",
+         "features in formal speech and writing, including:",
+         "– subsystem patterning",
+         "– rhetoric",
+         "– jargon",
+         "– euphemism",
+         "– double speak",
+         "– non-discriminatory language",
+         "discourse strategies used by speakers and the ways in which cooperation can be achieved",
+         "the use of formal language for various purposes and intents, including:",
+         "– politeness strategies",
+         "– reinforcing social distance and authority",
+         "– establishing expertise",
+         "– promoting social harmony, negotiating social taboos and building rapport",
+         "– clarifying, manipulating or obfuscating",
+         "the role of discourse factors in creating textual cohesion and coherence in formal texts",
+         "conventions for the transcription of spoken English texts, including symbols, legend and line numbers",
+         "metalanguage to discuss formal language in texts"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 4 · Area of Study 1: Language variation in Australian society",
+      "o": "On completion of this unit the student should be able to identify, describe and analyse varieties of English in Australian society, the attitudes towards them and the identities they reflect.",
+      "kk": [
+       [
+        "",
+        [
+         "the features of Standard Australian English and its role in Australian society",
+         "the ways in which a variety of identities are conveyed and reflected in Australian texts",
+         "the evolution of Broad, General and Cultivated Australian English accents",
+         "how English varies according to culture, including Standard Australian English, Aboriginal Australian Englishes and migrant ethnolects",
+         "attitudes within Australian society to different varieties of English, including prescriptivist and descriptivist attitudes",
+         "how English in Australian society is influenced by global contact and modern technologies",
+         "the role of language in conveying a perceived national identity",
+         "metalanguage to discuss varieties of English in Australian society"
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 4 · Area of Study 2: Individual and group identities",
+      "o": "On completion of this unit the student should be able to identify, describe and analyse how variation in language, linguistic repertoires and language choices reflects and conveys people’s identities.",
+      "kk": [
+       [
+        "",
+        [
+         "social and personal variation (sociolects and idiolects) in language according to factors such as age, gender, sexuality, occupation, interests, aspirations and education",
+         "representations of individual and group identities in a range of texts",
+         "the ways in which the language of individuals and the language of groups is shaped by social expectations and community attitudes",
+         "the ways in which people draw on their linguistic repertoire to gain power and prestige, including exploiting overt and covert norms",
+         "code switching as a means of demonstrating group membership and belonging",
+         "the relationship between social attitudes and language choices",
+         "metalanguage to discuss representations of identity in texts"
+        ]
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "acc": {
+   "sd": {
+    "t": "VCE Accounting Study Design",
+    "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2025AccountingSD.docx",
+    "page": "https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/accounting/accounting",
+    "period": "Units 1–4: 1 January 2025."
+   },
+   "examPage": "https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/accounting",
+   "specs": [
+    {
+     "t": "Examination specifications",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/accounting-specs.docx"
+    }
+   ],
+   "exams": [
+    {
+     "y": 2026,
+     "cur": true,
+     "items": [
+      {
+       "t": "2026 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-06/2026-NHT-Accounting.pdf"
+      },
+      {
+       "t": "2026 VCE (NHT) Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2026-Accounting-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2025,
+     "cur": true,
+     "items": [
+      {
+       "t": "2025 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-12/2025-Accounting.pdf"
+      },
+      {
+       "t": "2025 VCE Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2025-Accounting-report.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-08/2025-NHT-accounting.pdf"
+      },
+      {
+       "t": "2025 VCE (NHT) Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2025-NHT-accounting-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2024,
+     "cur": true,
+     "items": [
+      {
+       "t": "2024 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024-accounting-w.pdf"
+      },
+      {
+       "t": "2024 VCE Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024accounting-report.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2024/NHT/2024accounting-nht-w.pdf"
+      },
+      {
+       "t": "2024 VCE (NHT) Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2024/NHT/2024NHT-Accounting-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2023,
+     "cur": true,
+     "items": [
+      {
+       "t": "2023 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2023/2023account-w.pdf"
+      },
+      {
+       "t": "2023 VCE Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2023/2023accounting-report.docx"
+      },
+      {
+       "t": "2023 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2023/NHT/2023account-nht-w.pdf"
+      },
+      {
+       "t": "2023 VCE (NHT) Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2023/NHT/2023accounting-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2022,
+     "cur": true,
+     "items": [
+      {
+       "t": "2022 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2022/2022account-w.pdf"
+      },
+      {
+       "t": "2022 VCE Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2022/2022-Accounting-report.docx"
+      },
+      {
+       "t": "2022 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2022/NHT/2022accnt-NHT-w.pdf"
+      },
+      {
+       "t": "2022 VCE (NHT) Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2022/NHT/2022accnt-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2022,
+     "cur": false,
+     "items": [
+      {
+       "t": "2022 VCE Accounting 2 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/accounting_wr_ex.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2021,
+     "cur": true,
+     "items": [
+      {
+       "t": "2021 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2021/2021account-w.pdf"
+      },
+      {
+       "t": "2021 VCE Accounting external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/2021accounting-report.docx"
+      },
+      {
+       "t": "2021 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2021/NHT/2021account-nht-w.pdf"
+      },
+      {
+       "t": "2021 VCE (NHT) Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2021/NHT/2021NHT-Accounting-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2020,
+     "cur": true,
+     "items": [
+      {
+       "t": "2020 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2020/2020account-w.pdf"
+      },
+      {
+       "t": "2020 VCE Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2020/2020VCEAccountingExaminationReport.pdf"
+      },
+      {
+       "t": "2020 VCE Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/2020VCEAccountingExaminationReport.docx"
+      }
+     ]
+    },
+    {
+     "y": 2019,
+     "cur": true,
+     "items": [
+      {
+       "t": "2019 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2019/2019account-w.pdf"
+      },
+      {
+       "t": "2019 VCE Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2019/accounting_examrep19.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2019,
+     "cur": false,
+     "items": [
+      {
+       "t": "2019 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2019/NHT/2019account-nht-w.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2019/NHT/accountingnht_examrep19.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2018,
+     "cur": false,
+     "items": [
+      {
+       "t": "2018 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2018/2018account-w.pdf"
+      },
+      {
+       "t": "2018 VCE Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2018/accounting_examrep18.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2018/nht/2018account-nht-w.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2018/nht/accountingNHT_examrep18.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2017,
+     "cur": false,
+     "items": [
+      {
+       "t": "2017 VCE Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2017/2017account-w.pdf"
+      },
+      {
+       "t": "2017 VCE Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2017/accounting_examrep17.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Accounting examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2017/nht/2017account-nht-w.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Accounting examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/account/2017/nht/accnht_examrep17.pdf"
+      }
+     ]
+    }
+   ],
+   "units": {
+    "12": [
+     {
+      "t": "Unit 1 · Area of Study 1: The role of accounting",
+      "o": "On completion of this unit, the student should be able to describe the resources required to establish and operate a business, and select and use accounting reports and other information to discuss the success or otherwise of the business.",
+      "kk": [
+       [
+        "",
+        [
+         "reasons for establishing a business",
+         "resources required to establish a business, such as internally and externally sourced finance",
+         "factors that lead to the success or failure of a business",
+         "the role of professionals such as accountants, business advisors and professional organisations in providing advice to achieve business success",
+         "alternative investment opportunities to establishing a business",
+         "types of ownership structures, such as sole proprietor, partnership, private company and public company",
+         "the accounting elements: assets, liabilities, owner’s equity, revenues and expenses",
+         "current and non-current assets, and current and non-current liabilities",
+         "price-setting methods such as recommended retail price, mark-up and cost-volume-profit analysis",
+         "accounting reports and information used to assist in judging the success or failure of a business",
+         "ethical considerations when making decisions in relation to establishing or operating a business, and the financial implications of those choices for the reports."
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 1 · Area of Study 2: Recording financial data and reporting accounting information for a service business",
+      "o": "On completion of this unit, the student should be able to identify and record financial data, report and explain accounting information for a service business, and suggest and apply appropriate financial and non-financial indicators to measure business performance.",
+      "kk": [
+       [
+        "",
+        [
+         "accounting assumptions and qualitative characteristics",
+         "documents used by a business to record financial transactions",
+         "the nature of cash and credit transactions",
+         "the twofold effect of transactions on the accounting equation",
+         "the distinction between cash and profit",
+         "materials and supplies required by a service business",
+         "indicators of business performance (financial and non-financial)",
+         "the purpose and use of special journals:",
+         "– Sales Journal",
+         "– Purchases Journal",
+         "– Cash Receipts Journal",
+         "– Cash Payments Journal",
+         "internal control procedures to safeguard resources against theft and fraud",
+         "classified accounting reports for a service business:",
+         "– Cash Flow Statement",
+         "– Income Statement",
+         "– Balance Sheet",
+         "graphical representations of accounting information",
+         "ethical considerations when recording and reporting transactions, and the financial implications of those choices on the reports."
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 2 · Area of Study 1: Accounting for and managing inventory",
+      "o": "On completion of this unit, the student should be able to record and report for inventory and discuss the effects of relevant financial and non-financial factors, and ethical considerations, on the results of business decisions.",
+      "kk": [
+       [
+        "",
+        [
+         "the characteristics of a trading business",
+         "the accounting assumptions and qualitative characteristics",
+         "documents used by a business to record financial transactions",
+         "indicators used to measure business performance in relation to inventory",
+         "the accounting elements: assets, liabilities, owner’s equity, revenues and expenses",
+         "current and non-current assets and current and non-current liabilities",
+         "the purpose and use of special journals:",
+         "– Sales Journal",
+         "– Purchases Journal",
+         "– Cash Receipts Journal",
+         "– Cash Payments Journal",
+         "the cost price of inventory",
+         "the purpose and use of inventory cards using the FIFO and Identified Cost methods for recording:",
+         "– inventory sold",
+         "– inventory purchased",
+         "– inventory returned to suppliers",
+         "– inventory returned by customers",
+         "– drawings of inventory by the owner",
+         "– inventory used for advertising",
+         "– inventory loss/gain",
+         "historical and budgeted classified accounting reports for a trading business:",
+         "– Cash Flow Statement",
+         "– Income Statement",
+         "– Balance Sheet",
+         "the reporting of inventory and the impact it has on the Cash Flow Statement, Income Statement and Balance Sheet",
+         "strategies for effective inventory management, such as physical count, inventory rotation, expected inventory levels, range of complementary goods, delivery and handling procedures and internal controls to prevent theft and fraud",
+         "the potential effects of alternative inventory management strategies on business performance",
+         "ethical considerations when undertaking decision-making related to inventory."
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 2 · Area of Study 2: Accounting for and managing accounts receivable and accounts payable",
+      "o": "On completion of this unit, the student should be able to record and report for accounts receivable and accounts payable, and analyse and discuss the effects of relevant decisions, including the influence of ethical considerations, on the performance of the business.",
+      "kk": [
+       [
+        "",
+        [
+         "the accounting assumptions and qualitative characteristics",
+         "documents used by a business to record financial transactions",
+         "indicators used to measure business performance in relation to accounts receivable and accounts payable",
+         "the purpose and use of special journals:",
+         "– Sales Journal",
+         "– Purchases Journal",
+         "– Cash Receipts Journal",
+         "– Cash Payments Journal",
+         "transactions involving accounts receivable and accounts payable records:",
+         "– sales",
+         "– purchases",
+         "– sales returns",
+         "– purchase returns",
+         "– bad debts",
+         "– settlement discounts (GST to be excluded)",
+         "the reporting of accounts receivable and accounts payable in the Cash Flow Statement, Income Statement and Balance Sheet",
+         "strategies for effective management of accounts payable and accounts receivable",
+         "the use of both manual methods and ICT to model and analyse the potential financial outcomes of decisions relating to accounts receivable and accounts payable",
+         "non-financial factors and their impact on business performance in relation to accounts receivable and accounts payable",
+         "ethical considerations in relation to accounts receivable and accounts payable."
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 2 · Area of Study 3: Accounting for and managing non-current assets",
+      "o": "On completion of this unit, the student should be able to record and report for non-current assets and depreciation.",
+      "kk": [
+       [
+        "",
+        [
+         "the accounting assumptions and qualitative characteristics",
+         "documents used by a business to record financial transactions",
+         "indicators used to measure business performance in relation to non-current assets",
+         "valuation of a non-current asset",
+         "the straight-line method of depreciation",
+         "the reducing balance method of depreciation",
+         "selection of a depreciation method",
+         "the reporting of depreciation in the Income Statement and Balance Sheet",
+         "strategies for effective non-current asset management, including the use of asset registers",
+         "ethical considerations when purchasing and managing non-current assets."
+        ]
+       ]
+      ]
+     }
+    ],
+    "34": [
+     {
+      "t": "Unit 3 · Area of Study 1: Recording and analysing financial data",
+      "o": "On completion of this unit the student should be able to record financial data using a double entry system; explain the role of the General Journal, General Ledger and inventory cards in the recording process; and describe, discuss and analyse various aspects of accounting reports and the accounting system, including ethical considerations.",
+      "kk": [
+       [
+        "",
+        [
+         "the accounting assumptions and qualitative characteristics, as applicable",
+         "documents used by a business to record financial transactions",
+         "the accounting elements: assets, liabilities, owner’s equity, revenues and expenses",
+         "the classification of assets and liabilities into categories of current and non-current",
+         "the effects of transactions on the accounting equation",
+         "the characteristics of the General Ledger with T-form accounts for manual recording",
+         "the GST Clearing account",
+         "the General Journal and General Ledger and their use in recording transactions, both manually and using ICT, including:",
+         "– establishment of a double entry system",
+         "– cash payments (GST on settlement discounts excluded)",
+         "– cash receipts (GST on settlement discounts excluded)",
+         "– credit sales of inventory",
+         "– credit purchases of inventory",
+         "– Sales Returns from accounts receivable",
+         "– Purchase Returns to accounts payable",
+         "– inventory write-down",
+         "– inventory loss or gain",
+         "– correction of errors",
+         "– inventory used for advertising purposes (GST excluded)",
+         "– drawings of inventory by the owner (GST excluded)",
+         "– contribution of non-current assets at fair value by the owner",
+         "the purpose and preparation of the Trial Balance",
+         "inventory cards using the First-In, First-Out (FIFO) and Identified Cost methods for:",
+         "– inventory sold",
+         "– inventory purchased",
+         "– inventory returned",
+         "– drawings of inventory by the owner",
+         "– inventory used for advertising",
+         "– inventory loss or gain",
+         "– inventory write-down",
+         "inventory valuation",
+         "– product cost and period cost",
+         "– the lower of cost and net realisable value (NRV)",
+         "the creation of an allowance for doubtful debts using the Income Statement approach",
+         "the writing-off of bad debts using the allowance method in the subsequent period",
+         "internal control procedures to safeguard resources against theft and fraud",
+         "financial indicators: inventory turnover, accounts payable turnover, accounts receivable turnover",
+         "non-financial information available to assist analysis and decision-making in relation to inventory, accounts receivable and accounts payable",
+         "strategies to improve the management of inventory, accounts receivable and accounts payable",
+         "ethical considerations when making business decisions in relation to operating a trading business."
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 3 · Area of Study 2: Preparing and interpreting accounting reports",
+      "o": "On completion of this unit, the student should be able to record transactions and prepare, interpret and analyse accounting reports for a trading business.",
+      "kk": [
+       [
+        "",
+        [
+         "the accounting assumptions and qualitative characteristics",
+         "documents used by a business to record financial transactions",
+         "the recording of transactions using manual methods and ICT, including spreadsheets",
+         "the process of balancing General Ledger accounts for assets, liabilities and owner’s equity",
+         "the recording of closing entries for revenue and expenses in the General Journal and in the General Ledger",
+         "the preparation of the Profit and Loss Summary account in the General Ledger, with transfer of profit or loss to the Capital account in the General Journal and the General Ledger",
+         "the recording of the transfer of drawings to the Capital account in the General Journal and General Ledger",
+         "the characteristics and use of classified accounting reports:",
+         "– Income Statement",
+         "– Balance Sheet",
+         "– Cash Flow Statement",
+         "the effects of transactions on the accounting reports",
+         "the distinction between cash and profit",
+         "financial indicators and non-financial information used to measure business performance",
+         "graphical representations related to preparing and interpreting accounting reports",
+         "strategies to improve business performance",
+         "ethical considerations in relation to the recording and reporting of accounting information."
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 4 · Area of Study 1: Extension of recording and reporting",
+      "o": "On completion of this unit, the student should be able to record financial data and balance day adjustments using a double entry system, report accounting information using an accrual-based system, and evaluate the effects of balance day adjustments and alternative methods of depreciation on accounting reports.",
+      "kk": [
+       [
+        "",
+        [
+         "the accounting assumptions and qualitative characteristics, as applicable",
+         "documents used by a business to record financial transactions",
+         "indicators and other relevant information (financial and non-financial) to measure business performance",
+         "the recording of transactions in the General Journal and General Ledger and preparation of classified accounting reports using manual methods and ICT",
+         "the purchase of non-current depreciable assets for cash",
+         "the purchase of non-current depreciable assets financed by a loan",
+         "methods of depreciation: straight-line and reducing balance",
+         "the implications of alternative methods of depreciation for accounting reports",
+         "the recording and reporting of the disposal of a non-current depreciable asset",
+         "– GST will apply to the cash disposal of a non-current asset",
+         "– GST will not apply to a disposal where there is a trade in of a non-current asset",
+         "the recording and reporting of balance day adjustments:",
+         "– prepaid expenses (asset approach), with GST being recorded at the time of payment",
+         "– accrued expenses, with GST being recorded at the time of payment",
+         "– the payment of accrued expenses in the subsequent reporting period",
+         "– unearned revenue (liability approach), with no GST recorded at the time of the deposit",
+         "– accrued revenue, with GST being recorded at the time of receipt",
+         "– receipt of accrued revenue in the subsequent reporting period",
+         "the purpose and preparation of an adjusted Trial Balance",
+         "the characteristics and use of classified accounting reports:",
+         "– Cash Flow Statement",
+         "– Income Statement",
+         "– Balance Sheet",
+         "the effects of transactions on the accounting reports",
+         "the distinction between cash and profit",
+         "ethical considerations in relation to the recording and reporting of financial information, and business decision-making."
+        ]
+       ]
+      ]
+     },
+     {
+      "t": "Unit 4 · Area of Study 2: Budgeting and decision-making",
+      "o": "On completion of this unit, the student should be able to prepare budgeted accounting reports and variance reports for a trading business, using financial and other relevant information, and model, analyse and discuss the effects of alternative strategies on the performance of a business.",
+      "kk": [
+       [
+        "",
+        [
+         "the accounting assumptions and qualitative characteristics",
+         "indicators and other relevant information (financial and non-financial) used to measure business performance",
+         "the characteristics and use of classified budgeted accounting reports:",
+         "– Budgeted Cash Flow Statement",
+         "– Budgeted Income Statement",
+         "– Budgeted Balance Sheet",
+         "the use of variance reports and trends for Cash Flow Statements and Income Statements",
+         "the distinction between cash and profit",
+         "the analysis of historical and budgeted accounting reports, including a consideration of the limitations of analysis, to develop strategies to improve business performance",
+         "graphical representations related to preparing and interpreting budgeted accounting reports",
+         "strategies to improve business performance",
+         "ethical considerations in relation to business decision-making and the strategies used to improve business performance."
+        ]
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "meth": {
+   "sd": {
+    "t": "2023 Mathematics Study Design",
+    "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023MathematicsSD.docx",
+    "page": "https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/mathematical-methods/vce-mathematical-methods",
+    "period": "Units 1–4: 1 January 2023."
+   },
+   "examPage": "https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/mathematical-methods",
+   "specs": [
+    {
+     "t": "Examination specifications",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/mathmethods-specs-w.docx"
+    },
+    {
+     "t": "Sample questions for written examination 1",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/mathmethods1-samp-w.pdf"
+    },
+    {
+     "t": "Formula sheet",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/mathmethods1-formula-w.pdf"
+    },
+    {
+     "t": "Sample questions for written examination 2",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/mathmethods2-samp-w.pdf"
+    },
+    {
+     "t": "Formula sheet",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/mathmethods2-formula-w.pdf"
+    }
+   ],
+   "exams": [
+    {
+     "y": 2026,
+     "cur": true,
+     "items": [
+      {
+       "t": "2026 VCE Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-12/2026-MathMethods1.pdf"
+      },
+      {
+       "t": "2026 VCE Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-12/2026-MathMethods2.pdf"
+      },
+      {
+       "t": "2026 VCE Mathematical Methods examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-12/2026-MathMethods1-assessment-guide.docx"
+      },
+      {
+       "t": "2026 VCE Mathematical Methods examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-12/2026-MathsMethod2-assessment-guide.docx"
+      },
+      {
+       "t": "2026 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-06/2026-NHT-MathMethods1.pdf"
+      },
+      {
+       "t": "2026 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-06/2026-NHT-MathMethods2.pdf"
+      },
+      {
+       "t": "2026 VCE (NHT) Mathematical Methods examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-06/2026-NHT-MathMethods1-assessment-guide.docx"
+      },
+      {
+       "t": "2026 VCE (NHT) Mathematical Methods examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-06/2026-NHT-MathMethods2-assessment-guide.docx"
+      },
+      {
+       "t": "2026 VCE (NHT) Mathematical Methods examination 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2026-MathsMethods1-NHT-report.docx"
+      },
+      {
+       "t": "2026 VCE (NHT) Mathematical Methods examination 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2026-MathsMethods2-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2025,
+     "cur": true,
+     "items": [
+      {
+       "t": "2025 VCE Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-11/2025-MathMethods1.pdf"
+      },
+      {
+       "t": "2025 VCE Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-11/2025-MathMethods2.pdf"
+      },
+      {
+       "t": "2025 VCE Mathematical Methods examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-11/2025-MathMethods1-assessment-guide.docx"
+      },
+      {
+       "t": "2025 VCE Mathematical Methods examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-11/2025-MathMethods2-assessment-guide.docx"
+      },
+      {
+       "t": "2025 VCE Mathematical Methods 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-01/2025-MathematicalMethods1-report.docx"
+      },
+      {
+       "t": "2025 VCE Mathematical Methods 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2025-MathematicalMethods2-report_0.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-05/2025-NHT-mathsmethods1.pdf"
+      },
+      {
+       "t": "2025 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-05/2025-NHT-mathsmethods2.pdf"
+      },
+      {
+       "t": "2025 VCE (NHT) Mathematical Methods examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-06/2025NHT-MathMethods1-assessment-guide.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) Mathematical Methods examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-09/2025NHT-MathMethods2-assessment-guide.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) Mathematical Methods examination 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2025-NHT-math-methods1-report.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) Mathematical Methods examination 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2025-NHT-math-methods2-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2024,
+     "cur": true,
+     "items": [
+      {
+       "t": "2024 VCE Mathematical Methods 1 examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/2024MM1-w.pdf"
+      },
+      {
+       "t": "2024 VCE Mathematical Methods 2 examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/2024MM2-w.pdf"
+      },
+      {
+       "t": "2024 VCE Mathematical Methods exam 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/2024mathematicalmethods1-assessment-guide.docx"
+      },
+      {
+       "t": "2024 VCE Mathematical Methods exam 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/2024mathematicalmethods2-assessment-guide.docx"
+      },
+      {
+       "t": "2024 VCE Mathematical Methods 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2024mathematicalmethods1-report.docx"
+      },
+      {
+       "t": "2024 VCE Mathematical Methods 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2024mathematicalmethods2-report.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/NHT/2024MM1-nht-w.pdf"
+      },
+      {
+       "t": "2024 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/NHT/2024MM2-nht-w.pdf"
+      },
+      {
+       "t": "2024 VCE (NHT) Mathematical Methods examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2024-NHT-MM1-assessment-guide.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) Mathematical Methods examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2024-NHT-MM2-assessment-guide.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) Mathematical Methods examination 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/NHT/2024NHTmathmethods1-report.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) Mathematical Methods examination 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/NHT/2024NHTmathmethods-2-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2023,
+     "cur": true,
+     "items": [
+      {
+       "t": "2023 VCE Mathematical Methods 1 examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/2023MM1-w.pdf"
+      },
+      {
+       "t": "2023 VCE Mathematical Methods 2 examination",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/2023MM2-w.pdf"
+      },
+      {
+       "t": "2023 VCE Mathematical Methods examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2023-MathMethods1-assessment-guide.docx"
+      },
+      {
+       "t": "2023 VCE Mathematical Methods examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2023-MathMethods2-assessment-guide.docx"
+      },
+      {
+       "t": "2023 VCE Mathematical Methods 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/2023mathmethods1-report.docx"
+      },
+      {
+       "t": "2023 VCE Mathematical Methods 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/2023mathmethods2-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2023,
+     "cur": false,
+     "items": [
+      {
+       "t": "2023 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023MM1-nht-w.pdf"
+      },
+      {
+       "t": "2023 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023MM2-nht-w.pdf"
+      },
+      {
+       "t": "2023 VCE (NHT) Mathematical Methods examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2023-NHT-MM1-assessment-guide.docx"
+      },
+      {
+       "t": "2023 VCE (NHT) Mathematical Methods examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2023-NHT-MM2-assessment-guide.docx"
+      },
+      {
+       "t": "2023 VCE (NHT) Mathematical Methods exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023mathmethods1-NHT-report.docx"
+      },
+      {
+       "t": "2023 VCE (NHT) Mathematical Methods exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023mathsmethods2-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2022,
+     "cur": false,
+     "items": [
+      {
+       "t": "2022 Mathematical Methods exam 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/2022MM1-w.pdf"
+      },
+      {
+       "t": "2022 Mathematical Methods exam 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/2022MM2-w.pdf"
+      },
+      {
+       "t": "2022 Mathematical Methods exam 1 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/2022mm1-report.docx"
+      },
+      {
+       "t": "2022 Mathematical Methods exam 2 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/2022mm2-report.docx"
+      },
+      {
+       "t": "2022 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/NHT/2022mm1-nht-w.pdf"
+      },
+      {
+       "t": "2022 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/NHT/2022mm2-nht-w.pdf"
+      },
+      {
+       "t": "2022 VCE (NHT) Mathematical Methods exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/NHT/2022mm1-NHT-report.docx"
+      },
+      {
+       "t": "2022 VCE (NHT) Mathematical Methods exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/NHT/2022mm2-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2021,
+     "cur": false,
+     "items": [
+      {
+       "t": "2021 Mathematical Methods exam 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/2021MM1-w.pdf"
+      },
+      {
+       "t": "2021 Mathematical Methods exam 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/2021MM2-w.pdf"
+      },
+      {
+       "t": "2021 Mathematical Methods exam 1 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/2021mathmethods1-report.docx"
+      },
+      {
+       "t": "2021 Mathematical Methods exam 2 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/2021mathmethods2-report.docx"
+      },
+      {
+       "t": "2021 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/NHT/2021MM1-nht-w.pdf"
+      },
+      {
+       "t": "2021 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/NHT/2021MM2-nht-w.pdf"
+      },
+      {
+       "t": "2021 VCE (NHT) Mathematical Methods exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/NHT/2021NHT-MathsMethods1-exam-report.docx"
+      },
+      {
+       "t": "2021 VCE (NHT) Mathematical Methods exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/NHT/2021NHT-MathsMethods2-exam-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2020,
+     "cur": false,
+     "items": [
+      {
+       "t": "2020 Mathematical Methods exam 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2020/2020MM1-w.pdf"
+      },
+      {
+       "t": "2020 Mathematical Methods exam 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2020/2020MM2-w.pdf"
+      },
+      {
+       "t": "2020 Mathematical Methods exam 1 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2020/2020-mathsmethods-1-exam-report.docx"
+      },
+      {
+       "t": "2020 Mathematical Methods exam 2 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2020/2020mathsmethods2-exam-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2019,
+     "cur": false,
+     "items": [
+      {
+       "t": "2019 Mathematical Methods exam 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/2019MM1-w.pdf"
+      },
+      {
+       "t": "2019 Mathematical Methods exam 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/2019MM2-w.pdf"
+      },
+      {
+       "t": "2019 Mathematical Methods exam 1 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/MM1_examrep19.pdf"
+      },
+      {
+       "t": "2019 Mathematical Methods exam 2 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/MM2_examrep19.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/NHT/2019MM1-nht-w.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/NHT/2019MM2-nht-w.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Mathematical Methods exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/NHT/mm1nht_examrep19.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Mathematical Methods exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/NHT/mm2nht_examrep19.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2018,
+     "cur": false,
+     "items": [
+      {
+       "t": "2018 Mathematical Methods exam 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/2018MM1-w.pdf"
+      },
+      {
+       "t": "2018 Mathematical Methods exam 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/2018MM2-w.pdf"
+      },
+      {
+       "t": "2018 Mathematical Methods exam 1 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/mm1_examrep18.pdf"
+      },
+      {
+       "t": "2018 Mathematical Methods exam 2 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/mm2_examrep18.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/nht/2018MM1-nht-w.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/nht/2018MM2-nht-w.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Mathematical Methods exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/nht/mathsmethods1nht_examrep18.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Mathematical Methods exam report2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/nht/mathsmethods2nht_examrep18.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2017,
+     "cur": false,
+     "items": [
+      {
+       "t": "2017 Mathematical Methods exam 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/2017MM1-w.pdf"
+      },
+      {
+       "t": "2017 Mathematical Methods exam 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/2017MM2-w.pdf"
+      },
+      {
+       "t": "2017 Mathematical Methods exam 1 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/mm1_examrep17.pdf"
+      },
+      {
+       "t": "2017 Mathematical Methods exam 2 report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/mm2_examrep17.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Mathematical Methods examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/nht/2017MM1-nht-w.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Mathematical Methods examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/nht/2017MM2-nht-w.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Mathematical Methods exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/nht/mm1nht_examrep17.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Mathematical Methods exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/nht/mm2nht_examrep17.pdf"
+      }
+     ]
+    }
+   ],
+   "units": {}
+  },
+  "gen": {
+   "sd": {
+    "t": "2023 Mathematics Study Design",
+    "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023MathematicsSD.docx",
+    "page": "https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/general-mathematics/vce-general-mathematics",
+    "period": "Units 1–4: 1 January 2023."
+   },
+   "examPage": "https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/general-mathematics",
+   "specs": [
+    {
+     "t": "Examination specifications",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/genmath-specs-w.docx"
+    },
+    {
+     "t": "Sample written examination 1",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/genmath1-sample-w.pdf"
+    },
+    {
+     "t": "Sample written examination 2",
+     "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/genmath2-sample-w.pdf"
+    }
+   ],
+   "exams": [
+    {
+     "y": 2026,
+     "cur": true,
+     "items": [
+      {
+       "t": "2026 VCE General Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2026-GeneralMaths1.pdf"
+      },
+      {
+       "t": "2026 VCE General Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2026-GeneralMaths2.pdf"
+      },
+      {
+       "t": "2026 VCE General Mathematics examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-12/2026-GeneralMaths1-assessment-guide.docx"
+      },
+      {
+       "t": "2026 VCE General Mathematics examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-12/2026-GeneralMaths2-assessment-guide.docx"
+      },
+      {
+       "t": "2026 VCE (NHT) General Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-05/2026-NHT-GeneralMaths1.pdf"
+      },
+      {
+       "t": "2026 VCE (NHT) General Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-06/2026-NHT-GeneralMaths2.pdf"
+      },
+      {
+       "t": "2026 VCE (NHT) General Mathematics examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-06/2026-NHT-GeneralMaths1-assessment-guide_0.docx"
+      },
+      {
+       "t": "2026 VCE (NHT) General Mathematics examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-06/2026-NHT-GeneralMaths2-assessment-guide.docx"
+      },
+      {
+       "t": "2026 VCE (NHT) General Mathematics examination 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2026-GeneralMaths1-NHT-report.docx"
+      },
+      {
+       "t": "2026 VCE (NHT) General Mathematics examination 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2026-GeneralMaths2-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2025,
+     "cur": true,
+     "items": [
+      {
+       "t": "2025 VCE General Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-11/2025-GeneralMaths1_0.pdf"
+      },
+      {
+       "t": "2025 VCE General Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-11/2025-GeneralMaths2.pdf"
+      },
+      {
+       "t": "2025 VCE General Mathematics examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-11/2025-GeneralMaths1-assessment-guide.docx"
+      },
+      {
+       "t": "2025 VCE General Mathematics examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-11/2025-GeneralMaths2-assessment-guide.docx"
+      },
+      {
+       "t": "2025 VCE General Mathematics 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2025-GeneralMaths1-report.docx"
+      },
+      {
+       "t": "2025 VCE General Mathematics 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-01/2025-GeneralMaths2-report.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) General Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-05/2025-NHT-generalmaths1.pdf"
+      },
+      {
+       "t": "2025 VCE (NHT) General Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-05/2025-NHT-generalmaths2.pdf"
+      },
+      {
+       "t": "2025 VCE (NHT) General Mathematics examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-06/2025NHT-GeneralMath1-assessment-guide.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) General Mathematics examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-06/2025NHT-GeneralMath2-assessment-guide.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) General Mathematics examination 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2025-NHT-general-maths1-report.docx"
+      },
+      {
+       "t": "2025 VCE (NHT) General Mathematics examination 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2025-NHT-general-maths2-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2024,
+     "cur": true,
+     "items": [
+      {
+       "t": "2024 VCE General Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/2024GeneralMaths1-w.pdf"
+      },
+      {
+       "t": "2024 VCE General Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/2024GeneralMaths2-w.pdf"
+      },
+      {
+       "t": "2024 VCE General Mathematics exam 1 marking guidelines and sample responses",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/2024genmaths1-markguideresponses.pdf"
+      },
+      {
+       "t": "2024 VCE General Mathematics exam 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/2024generalmathematics2-assessment-guide.docx"
+      },
+      {
+       "t": "2024 VCE General Mathematics 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024generalmaths1-report.docx"
+      },
+      {
+       "t": "2024 VCE General Mathematics 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024generalmaths2-report.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) General Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/NHT/2024GM1-nht-w.pdf"
+      },
+      {
+       "t": "2024 VCE (NHT) General Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/NHT/2024GM2-nht-w.pdf"
+      },
+      {
+       "t": "2024 VCE (NHT) General Mathematics examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2024-NHT-GeneralMaths1-assessment-guide.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) General Mathematics examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2024-NHT-GeneralMaths2-assessment-guide.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) General Mathematics examination 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2024-NHTgeneralmaths1-report.docx"
+      },
+      {
+       "t": "2024 VCE (NHT) General Mathematics examination 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2024/NHT/2024NHTgeneralmaths2-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2023,
+     "cur": true,
+     "items": [
+      {
+       "t": "2023 VCE General Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/2023genmath1-w.pdf"
+      },
+      {
+       "t": "2023 VCE General Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/2023genmath2-w.pdf"
+      },
+      {
+       "t": "2023 VCE General Mathematics examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2023-GeneralMaths1-assessment-guide.docx"
+      },
+      {
+       "t": "2023 VCE General Mathematics examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-09/2023-GeneralMaths2-asessment-guide.docx"
+      },
+      {
+       "t": "2023 VCE General Mathematics 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2025-07/2023generalmaths1-report.docx"
+      },
+      {
+       "t": "2023 VCE General Mathematics 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/2023generalmaths2%20report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2023,
+     "cur": false,
+     "items": [
+      {
+       "t": "2023 VCE (NHT) Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023FM1-nht-w.pdf"
+      },
+      {
+       "t": "2023 VCE (NHT) Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023FM2-nht-w.pdf"
+      },
+      {
+       "t": "2023 VCE (NHT) Further Mathematics examination 1 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2023-NHTFurtherMaths1-assessment-guide.docx"
+      },
+      {
+       "t": "2023 VCE (NHT) Further Mathematics examination 2 assessment guide",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/2026-11/2023-NHTFurtherMaths2-assessment-guide.docx"
+      },
+      {
+       "t": "2023 VCE (NHT) Further Mathematics exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023furthermaths1NHT-report.docx"
+      },
+      {
+       "t": "2023 VCE (NHT) Further Mathematics exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2023/NHT/2023furthermaths2NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2022,
+     "cur": false,
+     "items": [
+      {
+       "t": "2022 Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/2022furmath1-w.pdf"
+      },
+      {
+       "t": "2022 Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/2022furmath2-w.pdf"
+      },
+      {
+       "t": "2022 Further Mathematics 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/2022furmaths1-report.docx"
+      },
+      {
+       "t": "2022 Further Mathematics 2 external assessment report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/2022furmaths2-report.docx"
+      },
+      {
+       "t": "2022 VCE (NHT) Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/NHT/2022furmath1-NHT-w.pdf"
+      },
+      {
+       "t": "2022 VCE (NHT) Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/NHT/2022furmath2-nht-w.pdf"
+      },
+      {
+       "t": "2022 VCE (NHT) Further Mathematics exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/NHT/2022furthmaths1-NHT-report.docx"
+      },
+      {
+       "t": "2022 VCE (NHT) Further Mathematics exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2022/NHT/2022-furthmaths2-NHT-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2021,
+     "cur": false,
+     "items": [
+      {
+       "t": "2021 Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/2021furmath1-w.pdf"
+      },
+      {
+       "t": "2021 Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/2021furmath2-w.pdf"
+      },
+      {
+       "t": "2021 Further Mathematics 1 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/2021furthermath1-report.docx"
+      },
+      {
+       "t": "2021 Further Mathematics 2 external assessment report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/2021furthermath2-report.docx"
+      },
+      {
+       "t": "2021 VCE (NHT) Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/NHT/2021FM1-nht-w.pdf"
+      },
+      {
+       "t": "2021 VCE (NHT) Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/NHT/2021FM2-nht-w.pdf"
+      },
+      {
+       "t": "2021 VCE (NHT) Further Mathematics exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/NHT/2021-NHT-Further-Maths-1-exam-report.docx"
+      },
+      {
+       "t": "2021 VCE (NHT) Further Mathematics exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2021/NHT/2021-NHT-Further-Maths-2-exam-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2020,
+     "cur": false,
+     "items": [
+      {
+       "t": "2020 Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2020/2020furmath1-w.pdf"
+      },
+      {
+       "t": "2020 Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2020/2020furmath2-w.pdf"
+      },
+      {
+       "t": "2020 Further Mathematics 1 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2020/2020furmaths1-exam-report.docx"
+      },
+      {
+       "t": "2020 Further Mathematics 2 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2020/2020furmaths2-exam-report.docx"
+      }
+     ]
+    },
+    {
+     "y": 2019,
+     "cur": false,
+     "items": [
+      {
+       "t": "2019 Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/2019furmath1-w.pdf"
+      },
+      {
+       "t": "2019 Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/2019furmath2-w.pdf"
+      },
+      {
+       "t": "2019 Further Mathematics 1 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/FM1_examrep19.pdf"
+      },
+      {
+       "t": "2019 Further Mathematics 2 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/FM2_examrep19.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/NHT/2019FM1-nht-w.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/NHT/2019FM2-nht-w.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Further Mathematics exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/NHT/fm1nht_examrep19.pdf"
+      },
+      {
+       "t": "2019 VCE (NHT) Further Mathematics exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2019/NHT/fm2nht_examrep19.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2018,
+     "cur": false,
+     "items": [
+      {
+       "t": "2018 Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/2018furmath1-w.pdf"
+      },
+      {
+       "t": "2018 Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/2018furmath2-w.pdf"
+      },
+      {
+       "t": "2018 Further Mathematics 1 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/fm1_examrep18.pdf"
+      },
+      {
+       "t": "2018 Further Mathematics 2 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/FM2_examrep18.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/nht/2018FM1-nht-w.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/nht/2018FM2-nht-w.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Further Mathematics exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/nht/furthermaths1nht_examrep18.pdf"
+      },
+      {
+       "t": "2018 VCE (NHT) Further Mathematics exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2018/nht/furthermaths2nht_examrep18.pdf"
+      }
+     ]
+    },
+    {
+     "y": 2017,
+     "cur": false,
+     "items": [
+      {
+       "t": "2017 Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/2017furmath1-w.pdf"
+      },
+      {
+       "t": "2017 Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/2017furmath2-w.pdf"
+      },
+      {
+       "t": "2017 Further Mathematics 1 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/fm1_examrep17.pdf"
+      },
+      {
+       "t": "2017 Further Mathematics 2 examination report",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/fm2_examrep17.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Further Mathematics examination 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/nht/2017FM1-nht-w.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Further Mathematics examination 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/nht/2017FM2-nht-w.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Further Mathematics exam report 1",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/nht/fm1nht_examrep17.pdf"
+      },
+      {
+       "t": "2017 VCE (NHT) Further Mathematics exam report 2",
+       "u": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/mathematics/2017/nht/fm2nht_examrep17.pdf"
+      }
+     ]
+    }
+   ],
+   "units": {}
+  }
+ }
+}
