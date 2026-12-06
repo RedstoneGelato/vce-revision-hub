@@ -132,6 +132,17 @@
        ]
       },
       {
+       "h": "Starting a business: what to know",
+       "p": [
+        "Reasons for establishing a business include independence, making a profit, turning a skill or passion into income, and flexibility. Alternative investments to compare it with include shares, property, managed funds and term deposits. Compare their expected return, risk and the work involved.",
+        "Resources needed: finance (internal, such as the owner's savings; external, such as bank loans, investors or grants), premises, equipment, inventory, staff and skills.",
+        "Businesses succeed with adequate finance, good planning, a suitable location, effective marketing, sound management and accurate records. Common causes of failure are poor cash flow, too little capital, poor records, strong competition and lack of experience.",
+        "Professionals help: accountants (records, tax, reports), business advisors (planning), banks (finance) and professional organisations such as CPA Australia and CA ANZ (standards and advice).",
+        "Price-setting methods: recommended retail price (the price suggested by the supplier), mark-up (cost plus a percentage) and cost–volume–profit analysis (the price and volume needed to break even or reach a target profit).",
+        "Owners judge success or failure using accounting reports (Income Statement, Balance Sheet, Cash Flow Statement), graphs of trends and indicators such as profit, cash and liquidity."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Mixing up the owner and the business; they are treated as separate in accounting even for a sole trader. Saying a sole trader has limited liability. Describing accounting as only “recording”: the purpose is to provide information for decisions. Treating loans and capital as the same thing."
@@ -1451,6 +1462,14 @@
        "h": "Comparing the two methods",
        "p": [
         "Identified Cost is the most accurate, since every unit is matched with its real cost, but it needs each unit to be labelled and tracked, which is only practical for individually distinguishable or high-value items. FIFO is easier for identical items and leaves the inventory on hand valued at the most recent costs. Whichever method is chosen should be used consistently, so that results can be compared from one period to the next (comparability)."
+       ]
+      },
+      {
+       "h": "Managing inventory and internal controls",
+       "p": [
+        "Strategies for effective inventory management: regular physical counts, inventory rotation (selling older stock first), expected levels with reorder points, stocking complementary goods (items bought together), and clear delivery and handling procedures.",
+        "Internal controls safeguard resources against theft and fraud: separate duties (the person who orders is not the person who pays), require authorisation for purchases and payments, keep inventory physically secure, use passwords and limited access in ICT systems, and keep source documents and do regular checks.",
+        "Non-current assets are tracked in an asset register: cost, date of purchase, location, depreciation and disposal of each asset."
        ]
       },
       {

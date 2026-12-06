@@ -471,6 +471,13 @@
        ]
       },
       {
+       "h": "Domain, co-domain and range",
+       "p": [
+        "A function maps each element of its domain to exactly one element of its co-domain. The range is the set of values actually produced, so it is a subset of the co-domain. Write a function as \\(f: D \\to \\mathbb{R}, f(x) = \\ldots\\), where D is the domain and \\(\\mathbb{R}\\) is the co-domain.",
+        "When no domain is given, use the maximal (natural or implied) domain: every x for which the rule makes sense. For \\(f(x) = \\sqrt{x - 2}\\) it is \\([2, \\infty)\\). For \\(g(x) = \\frac{1}{x+1}\\) it is \\(\\mathbb{R} \\setminus \\{-1\\}\\)."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Finding the range from the endpoints alone when there is a turning point in between. Using a round bracket for an included endpoint. Writing \\(f(a + 1) = f(a) + 1\\). Forgetting the brackets when substituting a negative number: \\(f(-1)\\) for \\(x^2\\) is \\((-1)^2 = 1\\), not \\(-1\\)."
@@ -1353,6 +1360,15 @@
          "Factorise \\(27x^3 + 1\\).",
          "\\((3x + 1)(9x^2 - 3x + 1)\\)."
         ]
+       ]
+      },
+      {
+       "h": "Rational roots and numerical methods",
+       "p": [
+        "Rational root theorem: if \\(\\frac{p}{q}\\) (in lowest terms) is a root of a polynomial with integer coefficients, then p divides the constant term and q divides the leading coefficient. For \\(2x^3 - 3x^2 - 3x + 2\\), the candidates are \\(\\pm1, \\pm2, \\pm\\frac{1}{2}\\). Testing them shows \\(x = 2\\), \\(x = -1\\) and \\(x = \\frac{1}{2}\\) are roots.",
+        "Bisection method: if f(a) and f(b) have opposite signs, there is a root between a and b. Find the midpoint m, then keep the half-interval where the sign changes. Repeat until the interval is small enough.",
+        "Pseudocode for bisection:\nwhile b − a > tolerance\n  m ← (a + b)/2\n  if f(a) × f(m) < 0 then b ← m else a ← m\nend while\nreturn (a + b)/2",
+        "Newton's method for a root of a cubic: start at \\(x_0\\) near the root, then repeat \\(x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}\\). Each step follows the tangent down to the x-axis. It converges quickly, but it fails if \\(f'(x_n) = 0\\), and a poor starting value can lead to a different root."
        ]
       },
       {
@@ -2703,6 +2719,14 @@
        ]
       },
       {
+       "h": "Limits, the central difference and differentiability",
+       "p": [
+        "The derivative is the limit of the gradient of a secant: \\(f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}\\).",
+        "The central difference approximation uses points on both sides: \\(f'(x) \\approx \\frac{f(x+h) - f(x-h)}{2h}\\). It is usually more accurate than a one-sided difference for the same h. Graphically, it is the gradient of the chord from x − h to x + h. Example: for \\(f(x) = x^3\\) at x = 1 with h = 0.1, \\(\\frac{1.331 - 0.729}{0.2} = 3.01\\), close to the exact value 3.",
+        "Informally, a function is continuous if its graph has no breaks, and differentiable at a point if the graph is smooth there (a single tangent exists). \\(|x|\\) is continuous at 0 but not differentiable there (it has a sharp corner)."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Differentiating a constant to itself instead of 0. Dropping the limit notation in first principles. Stating a maximum without showing the sign of the gradient either side. Forgetting to find the \\(y\\)-coordinate."
@@ -3380,6 +3404,13 @@
          "\\(\\Pr(A) = 0.3\\), \\(\\Pr(B) = 0.6\\), \\(\\Pr(A \\cap B) = 0.2\\). Are \\(A\\) and \\(B\\) independent?",
          "No: \\(0.3 \\times 0.6 = 0.18\\), which is not 0.2."
         ]
+       ]
+      },
+      {
+       "h": "The law of total probability, and simulation",
+       "p": [
+        "Law of total probability for two events: \\(\\Pr(A) = \\Pr(A \\mid B)\\Pr(B) + \\Pr(A \\mid B')\\Pr(B')\\). On a tree diagram, it means adding every branch that ends in A. Example: if \\(\\Pr(B) = 0.3\\), \\(\\Pr(A \\mid B) = 0.6\\) and \\(\\Pr(A \\mid B') = 0.2\\), then \\(\\Pr(A) = 0.18 + 0.14 = 0.32\\).",
+        "Simulation estimates probabilities by repeating a random experiment many times, using coins, dice, spinners or a random number generator. For selection with replacement each draw is independent; without replacement the probabilities change after each draw. More trials give estimates closer to the true probability."
        ]
       },
       {

@@ -323,6 +323,16 @@
        "p": [
         "Leaving out the negative sign on an exothermic ΔH, or adding a sign to “energy released”. Writing H₂O(g) when the data book value assumes liquid water. Calling biofuels carbon neutral without qualification."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Convert units from the Data Book before using them: 1 m³ = 1000 L. Getting this wrong early wrecked whole limiting-reagent calculations. (2025)",
+        "If the question asks how much of the excess reactant is left, finish the job: amount supplied minus amount that reacted. (2025)",
+        "Explaining why two fuels release different amounts of energy by quoting bond enthalpies was not accepted without full calculations. Argue from the data and equations you are given. (2025)",
+        "When weighing up a new process for sustainability, give specific, balanced points: atom economy and by-products (explained in words is fine), plus practical and ethical limits such as access to renewable energy and jobs. (2025)"
+       ]
       }
      ],
      "map": [
@@ -668,6 +678,15 @@
        "p": [
         "Using the mass of the fuel as m in q = mcΔT; m is the mass of water. Forgetting to convert J to kJ. Stating the sign of ΔH wrongly: a temperature rise means exothermic and negative."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Stoichiometry appears in both the multiple-choice and short-answer sections every year. The examiners' main advice is to practise it until it is automatic. (2024)",
+        "Use values from the current Data Book only. Some students used 0.997 g/mL for the density of water, which came from the old Data Book. (2024)",
+        "In bond-enthalpy calculations, include every bond broken and formed, such as ½ O=O or 2 O–H, not just the bond that differs between two molecules. (2024)"
+       ]
       }
      ],
      "map": [
@@ -964,9 +983,27 @@
        ]
       },
       {
+       "h": "Limitations of the electrochemical series",
+       "p": [
+        "E° values apply under standard conditions only (1.0 M solutions, 100 kPa gases, 25 °C). Other concentrations and temperatures change the cell voltage.",
+        "The series predicts whether a reaction can happen (it is spontaneous), not how fast it happens. A predicted reaction may be too slow to observe.",
+        "It predicts the maximum cell voltage. A real cell gives less because of internal resistance and energy lost as heat.",
+        "It does not account for side reactions with water, oxide layers on metals, or other species present in the cell."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Giving the anode a positive sign in a galvanic cell. Reversing the sign of E° and also subtracting. Writing a cell reaction in an alkaline fuel cell using H⁺."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Use exact redox language: the reductant loses electrons and is oxidised; the oxidant gains electrons and is reduced. Many students called a substance being oxidised 'the oxidant'. (2025)",
+        "Balancing half-equations in alkaline conditions was done poorly. Balance as if acidic, then add OH⁻ to both sides to turn every H⁺ into water. (2024)",
+        "If the question says the reaction is in acidic conditions, balance with H⁺ and H₂O only. Answers using OH⁻ scored nothing. (2024)"
        ]
       }
      ],
@@ -1269,6 +1306,15 @@
        "h": "Common mistakes",
        "p": [
         "Saying a catalyst “gives particles more energy”. Saying temperature only makes collisions more frequent. Saying a higher concentration gives particles more energy. Confusing rate (how fast) with yield (how much)."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "When a question is about a graph, refer to the graph: quote times, values or gradients. 'The rate was the same' on its own was not accepted. (2024)",
+        "For gas-collection experiments, sources of error include gas escaping before the stopper is fitted and gas not all reaching the burette or syringe. (2024)",
+        "High temperature denatures an enzyme (a protein). It is the enzyme that stops working; writing that 'the yeast is killed' was not accepted. (2024)"
        ]
       }
      ],
@@ -1633,9 +1679,26 @@
        ]
       },
       {
+       "h": "Reversible or irreversible? Rate or extent?",
+       "p": [
+        "An irreversible reaction goes essentially to completion in one direction, as in the combustion of a fuel. In a reversible reaction the products can re-form the reactants. In a closed system it reaches dynamic equilibrium, where the forward and reverse rates are equal.",
+        "Rate is how fast a reaction happens. Extent is how far it goes: the position of equilibrium or the yield, measured by K. Keep them separate.",
+        "A catalyst increases the rate (equilibrium is reached sooner) but does not change the extent. Temperature changes both the rate and the value of K. Concentration or pressure changes shift the position of equilibrium, but K stays the same at constant temperature."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Including solids or pure liquids in K. Saying K changes when concentration or pressure changes. Saying equilibrium shifts “to oppose the change completely”. On concentration–time graphs, drawing a sudden jump for a temperature change: only adding or removing a substance, or changing the volume, gives a sudden jump."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Equilibrium calculations often need both an ICE (reaction) table and the Kc expression. Many students did only one. (2025)",
+        "Check the quantity asked for. The most common error was leaving the answer as a concentration when the question asked for amount in mol (n = cV). (2025)",
+        "When explaining the effect of a change, link every point to the stress you chose: what changed, which way the position shifts, and why. Generic Le Chatelier statements lost marks. (2024)"
        ]
       }
      ],
@@ -1892,9 +1955,26 @@
        ]
       },
       {
+       "h": "Green hydrogen: PEM electrolysis",
+       "p": [
+        "A polymer electrolyte membrane (PEM) electrolyser splits water using electricity. At the anode: \\(\\mathrm{2H_2O(l) \\rightarrow O_2(g) + 4H^+(aq) + 4e^-}\\). The H⁺ ions pass through the membrane to the cathode: \\(\\mathrm{2H^+(aq) + 2e^- \\rightarrow H_2(g)}\\).",
+        "Powered by solar (photovoltaic) or wind electricity, it makes 'green' hydrogen with no CO₂ emissions. The hydrogen can be stored and later used in fuel cells. This links to the green chemistry principles of renewable feedstocks and design for energy efficiency.",
+        "Challenges include cost (platinum and iridium catalysts), energy losses in each conversion, the intermittent supply of solar and wind power, and storing hydrogen safely."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Leaving time in minutes. Forgetting the electron ratio in the half-equation. Predicting sodium metal from aqueous sodium chloride."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "In commercial electroplating the electrolyte concentration must stay constant (the anode, made of the plating metal, replaces the ions used up). Many students missed this mark. (2025)",
+        "Adding an aqueous acid does not 'add water that causes new reactions': the solution is already aqueous. Decide which species reacts at each electrode. (2025)",
+        "Faraday questions are multi-step. Write Q = It, then n(e⁻) = Q ÷ F, then use the half-equation ratio, then convert to mass. Each line can earn a mark. (2025)"
        ]
       }
      ],
@@ -2187,6 +2267,14 @@
        "h": "Common mistakes",
        "p": [
         "Including the carbon of –COOH or –CHO as a substituent instead of carbon 1 of the chain. Saying a molecule shows cis–trans isomerism when one double-bond carbon has two identical groups. Counting CH₃ and CH₂CH₃ as the same group."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "If the question asks for names, give IUPAC names. Many students gave formulas instead. (2025)",
+        "Write a terminal hydroxyl group properly: HOCH₂CH₂… or …CH₂OH. 'OHCH₂…' is an incorrect representation. (2024)"
        ]
       }
      ],
@@ -2498,6 +2586,15 @@
        "p": [
         "Leaving out reagents and conditions on the arrow. Oxidising a tertiary alcohol. Writing esterification with a single arrow or without water as a product. Adding the percentage yields of steps instead of multiplying."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Limewater is not a test for a carboxylic acid. To show an acid group, add a carbonate or hydrogencarbonate and observe bubbles of CO₂. (2024)",
+        "Atom economy and percentage yield are different calculations. If both are asked for, give both. (2024)",
+        "You can explain atom economy in words: compare the mass of the wanted product with the mass of by-products made. (2025)"
+       ]
       }
      ],
      "map": [
@@ -2781,6 +2878,14 @@
        "p": [
         "Calling the link in a protein an ester link. Saying denaturation breaks peptide bonds. Saying low temperature denatures enzymes. Confusing the energy content of food (how much) with glycaemic index (how fast)."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "When asked for a difference, compare both substances directly: 'oleic acid has one C=C double bond, stearic acid has none'. Describing only one of them was not enough. (2024)",
+        "Enzymes are proteins that are denatured by heat or pH changes. Answer in terms of the enzyme's shape and active site, not the organism. (2024)"
+       ]
       }
      ],
      "map": [
@@ -2953,6 +3058,15 @@
        "h": "Common mistakes",
        "p": [
         "Writing that bromine water “goes clear”; say it is decolourised or turns colourless. Saying an impurity raises the melting point. Claiming dichromate distinguishes a primary from a secondary alcohol by colour: both turn it green. Forgetting the mole ratio in a redox titration."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "A low melting point does not always mean an impure sample. It may be a different compound altogether, such as unreacted starting material. The melting range (sharp or broad) is the better guide to purity. (2025)",
+        "Recrystallisation purifies solids. An oil is purified by distillation. (2024)",
+        "In multi-step titration or back-calculation questions, the most common error was ignoring a dilution or the mole ratio. (2025)"
        ]
       }
      ],
@@ -3430,6 +3544,15 @@
        "p": [
         "Using the tallest peak as the molecular ion. Leaving the positive charge off a fragment. Counting hydrogens on the same carbon when working out splitting. Reading a concentration off a calibration curve beyond its range."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Link each structural feature to specific evidence: a named IR band, splitting pattern, integration ratio or the data table given. Loose references to chemical shift values were not credited. (2025)",
+        "m/z is not a unit. Write 'a peak at m/z = 56', not '56 m/z'. (2024)",
+        "Integration curves give the ratio of hydrogens in each environment. Relate the ratio back to the structure you are proposing, and read each part's wording carefully: two parts often ask about different terms. (2024, 2025)"
+       ]
       }
      ],
      "map": [
@@ -3557,6 +3680,13 @@
        "h": "Common mistakes",
        "p": [
         "Saying enantiomers have different chemical formulas or different boiling points. Saying an inhibitor denatures the enzyme. Describing the active site as matching only in shape and forgetting the intermolecular interactions. Choosing an extraction solvent without referring to polarity."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Enzymes are proteins: heat and extreme pH denature them by disrupting the bonds that hold their shape, so the substrate no longer fits the active site. Say the enzyme is denatured, not that the organism dies. (2024)"
        ]
       }
      ],
@@ -3762,9 +3892,29 @@
        ]
       },
       {
+       "h": "Designing the Unit 3 and 4 investigation",
+       "p": [
+        "Identify the independent variable (what you change), the dependent variable (what you measure) and the controlled variables (what you keep the same, and how). Name them for the method you chose, such as a controlled experiment or product development.",
+        "Record everything in a logbook as you go: it authenticates your primary data.",
+        "Evidence can support or refute a hypothesis but never proves it. One investigation adds evidence; repeated, reproducible results make it stronger.",
+        "When analysing data, look for patterns and relationships, identify sources of random and systematic error, and comment on uncertainty.",
+        "A scientific poster communicates succinctly: title, introduction, method, results, discussion and conclusion, with correct terms, symbols and units, and acknowledgements and references."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Writing everything you know about a topic and hoping some of it is relevant. Leaving multiple-choice questions blank. Giving one point for a three-mark question. Omitting states in equations. Spending too long on one hard question and running out of time for easier marks."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Resolution is the smallest change an instrument can show, and it needs a unit. For a digital balance it is the last displayed digit (for example 0.1 g). For a burette, check the scale markings. Many students could not state a burette's resolution. (2025)",
+        "Write final answers in the box provided and keep working out of answer boxes: extra working there can invalidate a correct answer. (2024)",
+        "Draw a diagram when you can: it often makes an explanation clearer and easier to mark. (2024)",
+        "Answer every part of the question. If it asks for a 'conflict' or a 'difference', state it explicitly. (2024)"
        ]
       }
      ],

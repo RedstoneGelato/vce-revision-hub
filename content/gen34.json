@@ -292,6 +292,15 @@
        "p": [
         "Applying the 68–95–99.7% rule to a skewed distribution. Subtracting in the wrong order in a \\(z\\)-score. Forgetting to halve the percentage outside the interval when one tail is needed. Reading a log scale as if it were linear."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "State outlier conditions separately: upper fence Q₃ + 1.5 × IQR, lower fence Q₁ − 1.5 × IQR. Combining them into one sentence produced incorrect statements. (2024)",
+        "Read what is asked: 'the number of values' is a count, not a data value. (2024)",
+        "Round only when the question tells you to. (2024, 2025)"
+       ]
       }
      ],
      "map": [
@@ -489,6 +498,14 @@
        "h": "Common mistakes",
        "p": [
         "Comparing counts instead of percentages in a two-way table. Calculating percentages across the wrong variable. Quoting r for a non-linear scatterplot. Saying “causes” or “leads to” for observational data. Leaving out context in a description."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Strength (weak, moderate, strong) comes from r, not r². (2023)",
+        "Interpret r² using both variables: 'x% of the variation in [response] is explained by the variation in [explanatory]'. (2024)"
        ]
       }
      ],
@@ -980,6 +997,17 @@
        "p": [
         "Writing the equation with \\(x\\) and \\(y\\) when the question names the variables. Interpreting \\(r\\) as a percentage. Calculating the residual as predicted minus actual. Forgetting to back-transform a prediction."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "To draw a least squares line, calculate two points from the equation and use a ruler. Lines drawn by eye lost marks. (2023, 2024)",
+        "Interpret only what is asked: the slope or the intercept, not both. (2023)",
+        "Interpolation is within the range of the data; extrapolation is outside it, even if the value fits on the axes. (2023)",
+        "Give coefficients to the significant figures asked. 1.05E6 on a calculator means 1 050 000. (2023, 2024, 2025)",
+        "A random residual plot supports a linear model. If the question says a prediction is unreliable, accept that and explain why. (2024)"
+       ]
       }
      ],
      "map": [
@@ -1298,9 +1326,24 @@
        ]
       },
       {
+       "h": "Smoothing with moving medians",
+       "p": [
+        "Moving medians smooth a time series with large fluctuations, using an odd number of points (3 or 5). For 3-median smoothing, take the first three points, mark the median time and the median value, then move along one point and repeat.",
+        "This is done graphically, on the plot. Mark each smoothed point and join them to show the trend. Because medians ignore extreme values, they are less affected by outliers than moving means."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Calling any up-and-down pattern seasonal. Forgetting to centre an even-point moving mean. Multiplying when you should divide by the index. Using the wrong numbering for time periods in the trend line."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Irregular fluctuations are present in every time series, so do not list them as a feature. Describe trend, seasonality, structural change or outliers. (2024, 2025)",
+        "When asked to describe seasonality in a plot, describe the pattern in this data, not the definition. (2023)"
        ]
       }
      ],
@@ -1686,6 +1729,16 @@
        "p": [
         "Using the annual rate as the per-period rate. Giving \\(R\\) as the percentage instead of the multiplier. Rounding the number of periods down when a target must be reached. Getting the signs of PV and FV the same."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Know a rule (Vₙ = …, in terms of n) from a recurrence relation (Vₙ₊₁ = …, V₀ = …). Many gave the same thing for both. (2025)",
+        "Write the recurrence relation exactly, with nothing extra on the end. (2024)",
+        "Show the recursive steps, and do not round in the middle of a calculation. (2023)",
+        "A weekly rate is the annual rate ÷ 52. Check the period. (2024)"
+       ]
       }
      ],
      "map": [
@@ -2006,6 +2059,15 @@
        "h": "Common mistakes",
        "p": [
         "Mismatching P/Y and C/Y with the payment frequency. Leaving N as years. Forgetting that paying only the interest never reduces the loan. Reporting total interest as the total repaid."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "The effective rate is higher than the nominal rate because interest is compounded within the year. Be able to say why in plain words. (2024)",
+        "Read loan questions closely: when the final payment is slightly different, find it and the total cost of the loan. (2024)",
+        "To the nearest cent means two decimal places. Watch signs in the finance solver, and whether a future value is added or subtracted. (2023, 2025)"
        ]
       }
      ],
@@ -2335,9 +2397,26 @@
        ]
       },
       {
+       "h": "More matrix types, and culling or restocking",
+       "p": [
+        "The transpose \\(A^T\\) swaps rows and columns: row 1 becomes column 1. A triangular matrix is a square matrix with all zeros below (upper triangular) or above (lower triangular) the leading diagonal.",
+        "To model a population with culling or restocking each step, use \\(S_{n+1} = TS_n + B\\), where the column matrix B holds the number added to each state (negative for culling). Calculate \\(TS_n\\) first, then add B."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Writing the transition matrix with rows adding to 1 instead of columns. Multiplying \\(S_0T\\) in the wrong order. Using \\(T^nS_0\\) for a model with an added matrix \\(B\\). Reading a transition diagram’s arrows backwards."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "eᵢⱼ is the element in row i, column j. Many students could not use this notation. (2024)",
+        "A diagonal matrix has zeros everywhere except the leading diagonal. Know which way rows and columns sum. (2025)",
+        "In transition matrices, read which entry is asked for (staying vs moving), and account for members who leave or join. (2023, 2024, 2025)",
+        "Use the notation the question gives, such as lower-case letters and subscript order. (2023)"
        ]
       }
      ],
@@ -2680,9 +2759,28 @@
        ]
       },
       {
+       "h": "Planar graphs, digraphs and precedence tables",
+       "p": [
+        "A planar graph can be drawn with no edges crossing. For a connected planar graph, Euler's rule is \\(v - e + f = 2\\), counting the outside region as a face.",
+        "A directed graph (digraph) has edges with arrows that can only be followed one way, as in one-way streets or flows.",
+        "A walk is any sequence of edges. A trail has no repeated edges, and a path has no repeated vertices. A circuit is a closed trail, and a cycle is a closed path.",
+        "A precedence table lists each activity, its duration and its immediate predecessors. Build the activity network from it, adding a dummy activity (dashed, zero time) when two activities would otherwise share the same start and end, or to show a dependency correctly."
+       ]
+      },
+      {
        "h": "Common mistakes",
        "p": [
         "Counting an edge that crosses a cut from the sink side to the source side. Taking the smallest value in the forward scan. Forgetting that reducing a non-critical activity saves no time. Stopping the Hungarian algorithm before the minimum number of covering lines equals the number of rows."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Know the difference between walk, trail, path, circuit and cycle. Answering 'path' when 'trail' was needed lost the mark. (2024)",
+        "Answer the question asked: a minimum distance is a number, not a route. A reduction in time is not the new completion time. (2023)",
+        "Do not add edges that are not in the original graph. (2025)",
+        "Maximum flow = minimum cut. Use the theorem or check the paths. (2023, 2024)"
        ]
       }
      ],
@@ -2826,6 +2924,17 @@
        "h": "Common mistakes",
        "p": [
         "Answers with no context or units. Giving a number when an interpretation is asked for. Rounding during working. Spending too long on one question. Leaving multiple-choice questions blank."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Know the formula sheet before the exam and bring a ruler. (2023, 2024)",
+        "Anything extra you write must also be correct, or the mark can be lost. (2024)",
+        "Show working for questions worth more than one mark. A 'show that' needs every step. (2023, 2025)",
+        "Round only when instructed and only at the end. Know decimal places from significant figures. (2023–2025)",
+        "Written answers can be in point form. (2024)"
        ]
       }
      ],
