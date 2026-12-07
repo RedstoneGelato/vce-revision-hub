@@ -2949,11 +2949,11 @@
          "yl": "number of particles",
          "fns": [
           {
-           "f": "60*x**2*exp(-x**2/4)/8",
+           "f": "60*x**2*exp(-(x**2)/4)/8",
            "label": "lower T"
           },
           {
-           "f": "60*x**2*exp(-x**2/9)/27",
+           "f": "60*x**2*exp(-(x**2)/9)/27",
            "label": "higher T"
           }
          ],
