@@ -1297,8 +1297,8 @@
       },
       {
        "t": "c",
-       "q": "A debtor owing $400 goes bankrupt. Record the write-off.",
-       "a": "Dr Bad Debts 400; Cr Accounts Receivable 400",
+       "q": "A debtor owing $440 (including GST) goes bankrupt. Record the write-off against the allowance.",
+       "a": "Dr Allowance for Doubtful Debts 400; Dr GST Clearing 40; Cr Accounts Receivable 440 (no expense now: it was recognised when the allowance was created)",
        "e": ""
       },
       {
@@ -1524,8 +1524,8 @@
       {
        "h": "The Income Statement approach to doubtful debts",
        "p": [
-        "The study design calls the method you use for the allowance for doubtful debts the Income Statement approach. The doubtful debts expense is estimated as a percentage of net credit sales, then added to the existing balance of the Allowance for Doubtful Debts.",
-        "Entry at balance day: debit Doubtful Debts Expense, credit Allowance for Doubtful Debts. In the next period, write off a bad debt against the allowance: debit Allowance for Doubtful Debts, credit Accounts Receivable."
+        "The study design calls the method you use for the allowance for doubtful debts the Income Statement approach. The bad debts expense is estimated as a percentage of net credit sales, then added to the existing balance of the Allowance for Doubtful Debts.",
+        "Entry at balance day: debit Bad Debts, credit Allowance for Doubtful Debts. In the next period, write off a bad debt against the allowance: debit Allowance for Doubtful Debts (excluding GST) and GST Clearing (its GST), credit Accounts Receivable (the full amount)."
        ]
       },
       {

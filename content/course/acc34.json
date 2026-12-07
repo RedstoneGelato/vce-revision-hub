@@ -672,7 +672,7 @@
        "h": "Settling GST with the ATO",
        "p": [
         "At the end of each quarter, the balance of GST Clearing is settled. If it has a credit balance of $3 450 (more GST collected than paid), Coastal Surf pays the ATO: Dr GST Clearing 3 450, Cr Bank 3 450. If it has a debit balance of $900 (for example after buying expensive equipment), the ATO refunds the business: Dr Bank 900, Cr GST Clearing 900.",
-        "In the Cash Flow Statement, the GST settlement is an operating activity. GST paid or received inside other cash flows (cash sales, payments to suppliers) is simply part of those amounts."
+        "In the Cash Flow Statement, the GST settlement is an operating activity. So are 'GST received' (on cash sales) and 'GST paid' (on cash purchases and expenses), shown as separate lines; receipts from accounts receivable and payments to accounts payable are shown in full."
        ],
        "fig": [
         {
@@ -6041,9 +6041,9 @@
      "points": [
       "Some accounts receivable will never be collected; the accrual basis says to expect this in the period of the sale.",
       "Allowance for Doubtful Debts is created with the Income Statement approach: a percentage of net credit sales.",
-      "Entry: Dr Doubtful Debts (expense), Cr Allowance for Doubtful Debts.",
+      "Entry: Dr Bad Debts (expense), Cr Allowance for Doubtful Debts.",
       "The allowance is deducted from Accounts Receivable in the Balance Sheet (it is a contra asset).",
-      "In a later period, a bad debt is written off against the allowance: Dr Allowance for Doubtful Debts, Cr Accounts Receivable."
+      "In a later period, a bad debt is written off against the allowance: Dr Allowance for Doubtful Debts (excl. GST), Dr GST Clearing, Cr Accounts Receivable."
      ],
      "explain": "Explain why a business creates an allowance for doubtful debts before it knows which customers will not pay.",
      "map": [
@@ -6059,7 +6059,7 @@
        "Create",
        [
         "% of net credit sales",
-        "Dr Doubtful Debts",
+        "Dr Bad Debts",
         "Cr Allowance"
        ]
       ],
@@ -6082,9 +6082,9 @@
       {
        "h": "The Income Statement approach",
        "p": [
-        "The study design uses the Income Statement approach: the doubtful debts expense is a percentage of net credit sales for the period. If net credit sales for the year were $180 000 and experience shows 2% are never paid, the expense is $3 600.",
+        "The study design uses the Income Statement approach: the bad debts expense is a percentage of net credit sales for the period. If net credit sales for the year were $180 000 and experience shows 2% are never paid, the expense is $3 600.",
         "The $3 600 is added to any balance already in the allowance. If the allowance had $500 left from last year, the new balance is $4 100. VCAA's 2024 report found students struggled when there was an opening balance, so always read the ledger first.",
-        "In the Balance Sheet: Accounts Receivable $40 000 less Allowance for Doubtful Debts $4 100 = $35 900, shown as a current asset. In the Income Statement, Doubtful Debts is an other expense."
+        "In the Balance Sheet: Accounts Receivable $40 000 less Allowance for Doubtful Debts $4 100 = $35 900, shown as a current asset. In the Income Statement, Bad Debts is an other expense."
        ],
        "fig": [
         {
@@ -6098,7 +6098,7 @@
          "rows": [
           [
            "30/6",
-           "Doubtful Debts",
+           "Bad Debts",
            "3 600",
            ""
           ],
@@ -6122,20 +6122,20 @@
       {
        "h": "Writing off a bad debt in a later period",
        "p": [
-        "Next year, a customer, K. Moss, who owes $770, is declared bankrupt. The debt is written off against the allowance (the expense was already recognised last year): Dr Allowance for Doubtful Debts 770, Cr Accounts Receivable – K. Moss 770.",
-        "This entry has no effect on profit. It only removes the debt from Accounts Receivable and uses up part of the allowance. The evidence is a memo, or the letter from the bankruptcy trustee."
+        "Next year, a customer, K. Moss, who owes $770, is declared bankrupt. The debt is written off against the allowance (the expense was already recognised last year): Dr Allowance for Doubtful Debts 700, Dr GST Clearing 70, Cr Accounts Receivable – K. Moss 770. The GST is reversed because it will never be collected, so it is no longer owed to the ATO.",
+        "This entry has no effect on profit. It removes the debt from Accounts Receivable, uses up part of the allowance (by the GST-exclusive amount) and reduces the GST liability. The evidence is a memo, or the letter from the bankruptcy trustee."
        ],
        "check": [
         [
-         "Allowance balance $4 100; bad debts of $1 300 are written off. New balance?",
-         "$2 800 (credit)."
+         "Allowance balance $4 100; a debt of $1 430 including GST is written off. New allowance balance?",
+         "$4 100 − $1 300 (the GST-exclusive amount) = $2 800 (credit). GST Clearing is debited $130."
         ]
        ]
       },
       {
        "h": "Exam-style: the allowance over two years",
        "p": [
-        "Year 1 (to 30 June 2026): net credit sales $200 000; the allowance is 2% of net credit sales; opening balance of the allowance $0. Year 2: debts of $2 900 are written off; net credit sales $240 000.",
+        "Year 1 (to 30 June 2026): net credit sales $200 000; the allowance is 2% of net credit sales; opening balance of the allowance $0. Year 2: debts of $3 190 including GST ($2 900 excluding GST) are written off; net credit sales $240 000.",
         "Note how the bad debts in year 2 did not touch profit: they used the allowance created in year 1. Year 2's profit carries its own estimate, $4 800."
        ],
        "fig": [
@@ -6163,7 +6163,7 @@
            "Balance c/d",
            "5 900",
            "30/6/27",
-           "Doubtful Debts",
+           "Bad Debts",
            "4 800"
           ]
          ],
@@ -6188,7 +6188,7 @@
      "qs": [
       {
        "t": "n",
-       "q": "Net credit sales were $[[=s|,0]]. The allowance is [[r]]% of net credit sales. What is the doubtful debts expense?",
+       "q": "Net credit sales were $[[=s|,0]]. The allowance is [[r]]% of net credit sales. What is the bad debts expense?",
        "vars": {
         "s": [
          50000,
@@ -6215,9 +6215,9 @@
        "t": "m",
        "q": "The entry to create the allowance is…",
        "o": [
-        "Dr Allowance, Cr Doubtful Debts",
-        "Dr Doubtful Debts, Cr Allowance for Doubtful Debts",
-        "Dr Accounts Receivable, Cr Doubtful Debts",
+        "Dr Allowance, Cr Bad Debts",
+        "Dr Bad Debts, Cr Allowance for Doubtful Debts",
+        "Dr Accounts Receivable, Cr Bad Debts",
         "Dr Bad Debts, Cr Bank"
        ],
        "a": 1,
@@ -6282,7 +6282,7 @@
       },
       {
        "t": "n",
-       "q": "The allowance has a credit balance of $[[=o|,0]]. Bad debts of $[[=w|,0]] are written off, then [[r]]% of net credit sales of $[[=s|,0]] is added. Closing balance?",
+       "q": "The allowance has a credit balance of $[[=o|,0]]. Bad debts of $[[=w|,0]] (excluding GST) are written off, then [[r]]% of net credit sales of $[[=s|,0]] is added. Closing balance?",
        "vars": {
         "o": [
          1000,
@@ -6320,7 +6320,7 @@
        "q": "Writing off a bad debt against the allowance affects…",
        "o": [
         "profit only",
-        "Accounts Receivable and the allowance only",
+        "Accounts Receivable, the allowance and GST Clearing, but not profit",
         "cash",
         "revenue"
        ],
@@ -6335,7 +6335,7 @@
       },
       {
        "t": "m",
-       "q": "Doubtful Debts appears in the…",
+       "q": "Bad Debts appears in the…",
        "o": [
         "Income Statement as an other expense",
         "Balance Sheet as a liability",
@@ -6943,6 +6943,235 @@
        "e": ""
       }
      ]
+    },
+    {
+     "id": "c-exam-u3a1",
+     "title": "Exam practice: recording and analysing (multi-part)",
+     "points": [
+      "One scenario combines source documents, journal entries, a FIFO inventory card, NRV, internal control and ethics.",
+      "Read every document before writing anything.",
+      "Use the inventory card for costs and the documents for selling prices.",
+      "Theory parts need you to apply the idea to this business."
+     ],
+     "explain": "After finishing, explain to a friend how the inventory card and the General Journal connect.",
+     "map": [
+      [
+       "Parts",
+       [
+        "purchase",
+        "sale",
+        "return",
+        "card",
+        "loss",
+        "NRV",
+        "control",
+        "ethics"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "This is a full, multi-part question in the style of the VCAA exam: one business, several connected parts, each building on the last. Work through every part on paper first, then open the answers. Allow about 25 minutes.",
+        "Kelp & Co. Surf Wear is owned by Jordan Ng and uses FIFO and a perpetual inventory system. One item is the Reef hoodie. On 1 March there were 30 hoodies on hand at $40 each. March documents:"
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Date",
+          "Document",
+          "Details"
+         ],
+         "rows": [
+          [
+           "4/3",
+           "Invoice RW-55 (received)",
+           "50 hoodies at $44 each plus GST, on credit from Reefwear"
+          ],
+          [
+           "10/3",
+           "Invoice 301 (issued)",
+           "60 hoodies at $80 each plus GST, on credit to Bells Surf School"
+          ],
+          [
+           "14/3",
+           "Credit Note CN-8 (issued)",
+           "Bells returned 5 hoodies with a faulty print"
+          ],
+          [
+           "20/3",
+           "Memo 17",
+           "Jordan took 2 hoodies for personal use"
+          ],
+          [
+           "31/3",
+           "Stocktake",
+           "21 hoodies counted"
+          ]
+         ],
+         "cap": "Kelp & Co. March documents for the Reef hoodie."
+        }
+       ]
+      },
+      {
+       "h": "Parts (a)–(c): journal entries",
+       "p": [
+        "Record the General Journal entries for 4 March, 10 March and 14 March. Narrations are not required."
+       ],
+       "check": [
+        [
+         "(a) 4 March",
+         "Dr Inventory 2 200; Dr GST Clearing 220; Cr Accounts Payable – Reefwear 2 420."
+        ],
+        [
+         "(b) 10 March",
+         "Dr Accounts Receivable – Bells 5 280; Cr Sales 4 800; Cr GST Clearing 480. Dr Cost of Sales 2 520; Cr Inventory 2 520 (FIFO: 30 × $40 + 30 × $44)."
+        ],
+        [
+         "(c) 14 March",
+         "Dr Sales Returns 400; Dr GST Clearing 40; Cr Accounts Receivable – Bells 440. Dr Inventory 220; Cr Cost of Sales 220 (5 × $44, the latest OUT cost)."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (d)–(f): the inventory card and gross profit",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Reef hoodie: key figures",
+         "head": [
+          "Item",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "(d) Balance after the sale on 10/3 (units)",
+           {
+            "a": 20
+           }
+          ],
+          [
+           "(d) Balance after the sale on 10/3 ($)",
+           {
+            "a": 880
+           }
+          ],
+          [
+           "(d) Cost of the drawings on 20/3 ($)",
+           {
+            "a": 88
+           }
+          ],
+          [
+           "(e) Inventory loss on 31/3 ($)",
+           {
+            "a": 88
+           }
+          ],
+          [
+           "(e) Closing inventory 31/3 ($)",
+           {
+            "a": 924
+           }
+          ],
+          [
+           "(f) Gross profit on hoodies for March ($)",
+           {
+            "a": 2100
+           }
+          ],
+          [
+           "(f) Adjusted gross profit after the loss ($)",
+           {
+            "a": 2012
+           }
+          ]
+         ],
+         "cap": "Before the count the card shows 23 hoodies; 21 are counted."
+        }
+       ],
+       "check": [
+        [
+         "Working for (d)–(f)",
+         "After the sale: 20 @ $44 = $880. Return: +5 @ $44 → 25 ($1 100). Drawings: 2 @ $44 = $88 → 23 ($1 012). Count 21: loss 2 @ $44 (oldest cost on hand) = $88 → 21 @ $44 = $924. Net sales 4 800 − 400 = 4 400; cost of sales 2 520 − 220 = 2 300; gross profit $2 100; less loss $88 = $2 012."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (g)–(i): valuation, control and ethics",
+       "p": [
+        "(g) Ten of the hoodies on hand are a colour that has been discontinued. They are now expected to sell for $45 each, with $5 each in selling costs. Calculate any write-down and record it.",
+        "(h) Describe one internal control that would reduce inventory losses at Kelp & Co.",
+        "(i) Jordan suggests repairing the faulty print on the 5 returned hoodies with iron-on patches and selling them as new at full price. Discuss one financial and one ethical consideration, and recommend."
+       ],
+       "check": [
+        [
+         "(g) Write-down",
+         "NRV = $45 − $5 = $40, below cost of $44. Write-down = 10 × $4 = $40: Dr Inventory Write-down 40; Cr Inventory 40 (Memo)."
+        ],
+        [
+         "(h) Internal control",
+         "e.g. Monthly stocktakes compared with the inventory cards, with differences investigated immediately by someone other than the person who handles inventory, so losses are detected quickly and theft is discouraged."
+        ],
+        [
+         "(i) Discussion",
+         "Financial: selling at full price recovers $80 each rather than a discounted price, improving gross profit. Ethical: customers would be misled about the condition of the goods; if discovered, returns, complaints and reputation damage (and consumer-law issues) could cost more. Recommend: repair them and sell them as 'seconds' at a discount, disclosing the repair."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "(Exam) Using FIFO, explain why the returned hoodies were recorded at $44 each.",
+       "a": "The study design requires FIFO sales returns to use the latest cost in the OUT column (reversing the last out); the last hoodies out on 10/3 cost $44.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "(Exam) Explain why drawings of inventory are recorded at cost and not at selling price.",
+       "a": "Drawings reduce the business's assets by what the inventory cost; no sale has occurred, so there is no revenue and no selling price involved.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "(Exam) Hoodies: [[a]] on hand at $40, then 50 bought at $44. [[s]] are sold (more than [[a]]). Cost of sales (FIFO)?",
+       "vars": {
+        "a": [
+         20,
+         35,
+         1
+        ],
+        "s": [
+         40,
+         60,
+         1
+        ]
+       },
+       "ans": "a*40+(s-a)*44",
+       "dp": 0,
+       "s": [
+        "[[a]] × 40 = $[[=a*40]]",
+        "[[=s-a]] × 44 = $[[=(s-a)*44]]",
+        "Total = $[[=a*40+(s-a)*44]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "(Exam) Which document is the evidence for the 14 March entry?",
+       "o": [
+        "Purchase invoice",
+        "Credit note issued by Kelp & Co.",
+        "Memo",
+        "Cash receipt"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
     }
    ]
   },
@@ -7174,6 +7403,70 @@
          "cap": "Balance c/d = debits − credits; totals equal the larger side."
         }
        ]
+      },
+      {
+       "h": "More practice: balancing three accounts",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Balance each account at 31 May",
+         "head": [
+          "Account",
+          "Debit total $",
+          "Credit total $",
+          "Balance c/d $",
+          "Side of Balance b/d (1 = Dr, 2 = Cr)"
+         ],
+         "rows": [
+          [
+           "Inventory",
+           "41 300",
+           "15 800",
+           {
+            "a": 25500
+           },
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Loan",
+           "2 000",
+           "30 000",
+           {
+            "a": 28000
+           },
+           {
+            "a": 2
+           }
+          ],
+          [
+           "GST Clearing",
+           "3 100",
+           "4 450",
+           {
+            "a": 1350
+           },
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Allowance for Doubtful Debts",
+           "600",
+           "2 100",
+           {
+            "a": 1500
+           },
+           {
+            "a": 2
+           }
+          ]
+         ],
+         "cap": "Balance c/d goes on the smaller side; Balance b/d on the larger side next period."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7278,6 +7571,45 @@
        "q": "What should you check if an asset account ends with a credit balance?",
        "a": "That entries are on the correct sides and amounts are right; an asset should have a debit balance (except an overdrawn Bank account).",
        "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Accumulated Depreciation is balanced with Balance b/d on the…",
+       "o": [
+        "debit side",
+        "credit side",
+        "either side",
+        "it is closed instead"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why the total of both sides of a balanced account must be equal.",
+       "a": "Balance c/d is the difference between the two sides, added to the smaller side, so both sides then add to the same total.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Bank: debits $[[=d|,0]], credits $[[=c|,0]]. Balance c/d (enter negative if it is an overdraft)?",
+       "vars": {
+        "d": [
+         20000,
+         60000,
+         500
+        ],
+        "c": [
+         15000,
+         65000,
+         500
+        ]
+       },
+       "ans": "d-c",
+       "dp": 0,
+       "s": [
+        "[[=d|,0]] − [[=c|,0]] = $[[=d-c|,0]] (negative means a credit balance: an overdraft)"
+       ]
       }
      ]
     },
@@ -7425,7 +7757,7 @@
           ],
           [
            "",
-           "    Doubtful Debts",
+           "    Bad Debts",
            "",
            "1 800"
           ],
@@ -7647,6 +7979,47 @@
          "Net loss $3 500: Dr Capital 3 500; Cr Profit and Loss Summary 3 500."
         ]
        ]
+      },
+      {
+       "h": "More practice: closing a loss",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Close the ledger",
+         "head": [
+          "Item",
+          "$"
+         ],
+         "rows": [
+          [
+           "Revenues closed (Sales 58 000 + Interest Revenue 200 − Sales Returns 1 200)",
+           {
+            "a": 57000
+           }
+          ],
+          [
+           "Expenses closed (Cost of Sales 34 800 + other expenses 25 100)",
+           {
+            "a": 59900
+           }
+          ],
+          [
+           "Net loss",
+           {
+            "a": 2900
+           }
+          ],
+          [
+           "Closing capital (opening 30 000, loss as above, drawings 6 000)",
+           {
+            "a": 21100
+           }
+          ]
+         ],
+         "cap": "A loss is transferred by Dr Capital, Cr Profit and Loss Summary."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7786,6 +8159,56 @@
        ],
        "a": 1,
        "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write the entry to transfer a net loss of $2 900.",
+       "a": "Dr Capital 2 900; Cr Profit and Loss Summary 2 900.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which account is NOT closed to the Profit and Loss Summary?",
+       "o": [
+        "Sales Returns",
+        "Inventory Loss",
+        "Drawings",
+        "Discount Revenue"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Opening capital $[[=c|,0]]; revenues $[[=r|,0]]; expenses $[[=e|,0]]; drawings $[[=d|,0]]. Closing capital?",
+       "vars": {
+        "c": [
+         40000,
+         80000,
+         1000
+        ],
+        "r": [
+         60000,
+         100000,
+         1000
+        ],
+        "e": [
+         40000,
+         80000,
+         1000
+        ],
+        "d": [
+         2000,
+         12000,
+         1000
+        ]
+       },
+       "ans": "c+r-e-d",
+       "dp": 0,
+       "s": [
+        "Profit (loss) = [[=r|,0]] − [[=e|,0]] = $[[=r-e|,0]]",
+        "Closing = [[=c|,0]] + [[=r-e|,0]] − [[=d|,0]] = $[[=c+r-e-d|,0]]"
+       ]
       }
      ]
     },
@@ -7913,7 +8336,7 @@
            ""
           ],
           [
-           "Doubtful Debts",
+           "Bad Debts",
            "1 800",
            ""
           ],
@@ -8121,6 +8544,91 @@
          "Selling prices were cut to win sales; supplier costs rose without a matching price increase; more inventory losses or write-downs; a change in sales mix towards lower-margin products."
         ]
        ]
+      },
+      {
+       "h": "More practice: a second Income Statement",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Income Statement for April",
+         "head": [
+          "Item",
+          "$"
+         ],
+         "rows": [
+          [
+           "Sales",
+           "75 000"
+          ],
+          [
+           "less Sales Returns",
+           "1 500"
+          ],
+          [
+           "Net Sales",
+           {
+            "a": 73500
+           }
+          ],
+          [
+           "less Cost of Sales",
+           "44 100"
+          ],
+          [
+           "Gross Profit",
+           {
+            "a": 29400
+           }
+          ],
+          [
+           "less Inventory Write-down",
+           "600"
+          ],
+          [
+           "add Inventory Gain",
+           "200"
+          ],
+          [
+           "Adjusted Gross Profit",
+           {
+            "a": 29000
+           }
+          ],
+          [
+           "add Interest Revenue",
+           "150"
+          ],
+          [
+           "less Other Expenses: Wages 14 000, Rent 5 000, Advertising 1 400, Bad Debts 750, Depreciation 900, Discount Expense 300",
+           {
+            "a": 22350
+           }
+          ],
+          [
+           "Net Profit",
+           {
+            "a": 6800
+           }
+          ],
+          [
+           "Gross profit margin %",
+           {
+            "a": 40,
+            "dp": 1
+           }
+          ],
+          [
+           "Net profit margin % (1 d.p.)",
+           {
+            "a": 9.25,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "Follow the VCAA layout line by line."
+        }
+       ]
       }
      ],
      "qs": [
@@ -8258,6 +8766,50 @@
        ],
        "a": 1,
        "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Discount Expense is classified as…",
+       "o": [
+        "a reduction in Sales",
+        "an other expense",
+        "an adjustment to gross profit",
+        "drawings"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is interest on a loan an expense, but the loan repayment is not?",
+       "a": "Interest is the cost of borrowing, which reduces owner's equity; repaying principal reduces a liability and does not affect owner's equity.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Net sales $[[=s|,0]]; gross profit margin [[g]]%. Cost of sales?",
+       "vars": {
+        "s": [
+         40000,
+         200000,
+         1000
+        ],
+        "g": {
+         "pick": [
+          30,
+          35,
+          40,
+          45,
+          50
+         ]
+        }
+       },
+       "ans": "s*(1-g/100)",
+       "dp": 0,
+       "s": [
+        "Gross profit = [[=s|,0]] × [[g]]% = $[[=s*g/100|,0]]",
+        "Cost of sales = [[=s|,0]] − [[=s*g/100|,0]] = $[[=s*(1-g/100)|,0]]"
+       ]
       }
      ]
     },
@@ -8517,6 +9069,77 @@
          "It will be used up (consumed) within 12 months."
         ]
        ]
+      },
+      {
+       "h": "More practice: classify these items",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Classify: 1 = current asset, 2 = non-current asset, 3 = current liability, 4 = non-current liability, 5 = owner's equity, 0 = not in the Balance Sheet",
+         "head": [
+          "Item",
+          "Class"
+         ],
+         "rows": [
+          [
+           "Prepaid Rent",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Unearned Sales Revenue",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Delivery Van",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Loan repayable in 3 years",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "Accrued Interest Revenue",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Wages",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Drawings",
+           {
+            "a": 5
+           }
+          ],
+          [
+           "GST Clearing (credit balance)",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Accumulated Depreciation – Van",
+           {
+            "a": 2
+           }
+          ]
+         ],
+         "cap": "Drawings reduces owner's equity; Accumulated Depreciation is deducted from its non-current asset."
+        }
+       ]
       }
      ],
      "qs": [
@@ -8649,6 +9272,50 @@
        "q": "Explain why the Balance Sheet must balance.",
        "a": "It is the accounting equation: every asset is funded either by liabilities or by the owner (owner's equity), and every transaction was recorded with equal debits and credits.",
        "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A credit balance in GST Clearing is…",
+       "o": [
+        "a current asset",
+        "a current liability",
+        "revenue",
+        "owner's equity"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Total assets $[[=a|,0]]; current liabilities $[[=c|,0]]; non-current liabilities $[[=n|,0]]. Owner's equity?",
+       "vars": {
+        "a": [
+         60000,
+         150000,
+         1000
+        ],
+        "c": [
+         10000,
+         25000,
+         500
+        ],
+        "n": [
+         5000,
+         30000,
+         1000
+        ]
+       },
+       "ans": "a-c-n",
+       "dp": 0,
+       "s": [
+        "OE = [[=a|,0]] − [[=c|,0]] − [[=n|,0]] = $[[=a-c-n|,0]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Explain why Unearned Sales Revenue is a liability.",
+       "a": "The business has received cash but has not yet supplied the goods: it has a present obligation to provide the goods (or refund the deposit) as a result of a past event.",
+       "e": ""
       }
      ]
     },
@@ -8704,7 +9371,7 @@
        "h": "The three sections",
        "p": [
         "Operating activities are the day-to-day trading activities: cash sales, receipts from accounts receivable, interest received, payments to suppliers and for expenses, interest paid, and GST settlements. Investing activities: buying and selling non-current assets such as fittings and vehicles. Financing activities: capital contributed, drawings, loans received and loan principal repaid.",
-        "Amounts are the actual cash, including GST. VCAA's 2024 report: use the exact section titles; examiners saw cash flows correctly calculated but put in the wrong section."
+        "Receipts from accounts receivable and payments to accounts payable are shown in full (the debts already include GST). Cash sales, cash purchases and cash expenses are shown excluding GST, with separate operating lines for GST received, GST paid and the GST settlement with the ATO. VCAA's 2024 report: use the exact section titles; examiners saw cash flows correctly calculated but put in the wrong section."
        ]
       },
       {
@@ -8726,7 +9393,12 @@
           ],
           [
            "Cash sales",
-           "66 000",
+           "60 000",
+           ""
+          ],
+          [
+           "GST received",
+           "6 000",
            ""
           ],
           [
@@ -8751,12 +9423,12 @@
           ],
           [
            "Rent",
-           "(19 800)",
+           "(18 000)",
            ""
           ],
           [
            "Advertising",
-           "(4 620)",
+           "(4 200)",
            ""
           ],
           [
@@ -8765,14 +9437,19 @@
            ""
           ],
           [
-           "GST paid to ATO",
+           "GST paid",
+           "(2 720)",
+           ""
+          ],
+          [
+           "GST settlement",
            "(5 600)",
            ""
           ],
           [
            "Net cash flows from operating activities",
            "",
-           "24 280"
+           "23 780"
           ],
           [
            "Cash flows from investing activities",
@@ -8780,14 +9457,14 @@
            ""
           ],
           [
-           "Purchase of shop fittings",
-           "(5 500)",
+           "Shop fittings",
+           "(5 000)",
            ""
           ],
           [
            "Net cash flows from investing activities",
            "",
-           "(5 500)"
+           "(5 000)"
           ],
           [
            "Cash flows from financing activities",
@@ -8825,7 +9502,7 @@
            "9 600"
           ]
          ],
-         "cap": "Brackets show outflows. The closing bank balance matches the Balance Sheet."
+         "cap": "Cash sales, rent, advertising and fittings are GST-exclusive; GST paid ($2 720) is the GST on rent, advertising and fittings. The closing balance matches the Balance Sheet."
         }
        ]
       },
@@ -8936,6 +9613,67 @@
          "Opening AP $9 000, credit purchases $88 000, purchase returns $1 000, discount revenue $500, closing AP $11 000. Payments to AP?",
          "9 000 + 88 000 − 1 000 − 500 − 11 000 = $84 500."
         ]
+       ]
+      },
+      {
+       "h": "More practice: a Cash Flow Statement from the Bank account",
+       "p": [
+        "Kelp & Co.'s Bank account for May shows: opening balance $2 300; cash sales $8 800 including GST; receipts from accounts receivable $14 300; loan received $10 000; payments to accounts payable $9 900; wages $5 200; rent $1 650 including GST; new shelving $3 300 including GST; loan repayment $800 principal and $90 interest; drawings $1 200; GST settlement $700."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Cash Flow Statement for May",
+         "head": [
+          "Item",
+          "$"
+         ],
+         "rows": [
+          [
+           "Cash sales (excl. GST)",
+           {
+            "a": 8000
+           }
+          ],
+          [
+           "GST received",
+           {
+            "a": 800
+           }
+          ],
+          [
+           "GST paid (rent and shelving)",
+           {
+            "a": 450
+           }
+          ],
+          [
+           "Net cash flows from operating activities",
+           {
+            "a": 5260
+           }
+          ],
+          [
+           "Net cash flows from investing activities (enter as negative)",
+           {
+            "a": -3000
+           }
+          ],
+          [
+           "Net cash flows from financing activities",
+           {
+            "a": 8000
+           }
+          ],
+          [
+           "Bank balance at end",
+           {
+            "a": 12560
+           }
+          ]
+         ],
+         "cap": "Operating: 8 000 + 800 + 14 300 − 9 900 − 5 200 − 1 500 − 90 − 450 − 700. Financing: 10 000 − 800 − 1 200."
+        }
        ]
       }
      ],
@@ -9081,6 +9819,41 @@
        ],
        "a": 1,
        "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Interest paid on a loan is classified as…",
+       "o": [
+        "financing",
+        "investing",
+        "operating",
+        "excluded"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Cash sales of $[[=c|,0]] including GST. What is shown as 'Cash sales' and what as 'GST received'? Enter the GST received.",
+       "vars": {
+        "c": [
+         1100,
+         22000,
+         110
+        ]
+       },
+       "ans": "c/11",
+       "dp": 0,
+       "s": [
+        "GST received = [[=c|,0]] ÷ 11 = $[[=c/11|,0]]",
+        "Cash sales (excl. GST) = $[[=c/1.1|,0]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Explain one benefit of the Cash Flow Statement for the owner.",
+       "a": "It shows where cash came from and went, by activity, so the owner can see whether day-to-day operations generate enough cash, and plan for loan repayments, drawings and asset purchases.",
+       "e": ""
       }
      ]
     },
@@ -9119,7 +9892,7 @@
       {
        "h": "Why they differ",
        "p": [
-        "Coastal Surf made a net profit of $28 400 but its bank balance rose only $780, and net operating cash was $24 280.",
+        "Coastal Surf made a net profit of $28 400 but its bank balance rose only $780, and net operating cash was $23 780.",
         "Non-cash expenses reduced profit but not cash: depreciation $2 000, doubtful debts $1 800, inventory loss $600, write-down $400.",
         "Timing: credit sales count as revenue when made, but cash arrives later. Inventory bought and paid for but not yet sold is cash out but not yet an expense.",
         "Cash flows that are not revenue or expenses: $12 000 drawings and a $6 000 loan repayment (financing), and $5 500 for new fittings (investing), reduced cash but not profit.",
@@ -9240,6 +10013,87 @@
          "cap": "A reconciliation makes the explanation concrete."
         }
        ]
+      },
+      {
+       "h": "More practice: profit or cash?",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Effect of each transaction (type the change: negative for a decrease, 0 for none)",
+         "head": [
+          "Transaction",
+          "Net profit $",
+          "Cash $"
+         ],
+         "rows": [
+          [
+           "Credit sale $3 300 incl. GST, cost $1 800",
+           {
+            "a": 1200
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Payment of wages $900",
+           {
+            "a": -900
+           },
+           {
+            "a": -900
+           }
+          ],
+          [
+           "Depreciation $400",
+           {
+            "a": -400
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Owner contributes $5 000 cash",
+           {
+            "a": 0
+           },
+           {
+            "a": 5000
+           }
+          ],
+          [
+           "Bad debts expense $250",
+           {
+            "a": -250
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Receipt from a debtor $1 100",
+           {
+            "a": 0
+           },
+           {
+            "a": 1100
+           }
+          ],
+          [
+           "Repayment of loan principal $2 000",
+           {
+            "a": 0
+           },
+           {
+            "a": -2000
+           }
+          ]
+         ],
+         "cap": "Profit follows the accrual basis; cash follows the bank."
+        }
+       ]
       }
      ],
      "qs": [
@@ -9348,6 +10202,36 @@
        ],
        "a": 1,
        "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which increases cash but not profit?",
+       "o": [
+        "A cash sale",
+        "A loan received",
+        "Discount revenue",
+        "An inventory gain"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why a growing business can run short of cash even while profitable.",
+       "a": "Growth ties up cash in more inventory and more accounts receivable before customers pay, while suppliers, wages and loans must be paid now; profit is recorded on sales, but the cash arrives later.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which affects profit but not cash?",
+       "o": [
+        "Drawings",
+        "Bad debts expense",
+        "Loan repayment",
+        "Capital contribution"
+       ],
+       "a": 1,
+       "e": ""
       }
      ]
     },
@@ -9452,7 +10336,7 @@
           [
            "Cash flow cover",
            "net cash flow from operating activities ÷ average current liabilities",
-           "24 280 ÷ 20 400 = 1.19 times"
+           "23 780 ÷ 20 400 = 1.17 times"
           ],
           [
            "Debt ratio",
@@ -9532,7 +10416,7 @@
           [
            "Cash flow cover",
            "1.5 times",
-           "1.19 times"
+           "1.17 times"
           ],
           [
            "Debt ratio",
@@ -9554,6 +10438,72 @@
          "Working capital ratio improved but quick assets ratio fell. What does that suggest?",
          "The extra current assets are mostly inventory (or prepayments), which are harder to turn into cash quickly, so liquidity may not really have improved."
         ]
+       ]
+      },
+      {
+       "h": "More practice: indicators from figures",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Calculate",
+         "head": [
+          "Indicator",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Gross profit margin % (GP 54 000; net sales 150 000)",
+           {
+            "a": 36,
+            "dp": 1
+           }
+          ],
+          [
+           "Net profit margin % (NP 15 000)",
+           {
+            "a": 10,
+            "dp": 1
+           }
+          ],
+          [
+           "Return on assets % (average total assets 75 000)",
+           {
+            "a": 20,
+            "dp": 1
+           }
+          ],
+          [
+           "Asset turnover (times)",
+           {
+            "a": 2,
+            "dp": 2
+           }
+          ],
+          [
+           "Working capital ratio (CA 30 000; CL 12 000)",
+           {
+            "a": 2.5,
+            "dp": 2
+           }
+          ],
+          [
+           "Quick assets ratio (inventory 14 000; prepayments 1 000)",
+           {
+            "a": 1.25,
+            "dp": 2
+           }
+          ],
+          [
+           "Debt ratio % (total liabilities 30 000; total assets 80 000)",
+           {
+            "a": 37.5,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "Use the study design formulas."
+        }
        ]
       }
      ],
@@ -9719,6 +10669,399 @@
        "q": "Give one strategy to improve the quick assets ratio, and explain how it works.",
        "a": "Reduce excess inventory by a clearance sale and buying less: inventory is turned into cash or receivables (quick assets), so quick assets rise relative to current liabilities.",
        "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Net cash flow from operating activities $[[=o|,0]]; current liabilities $[[=a|,0]] (start) and $[[=b|,0]] (end). Cash flow cover? (2 d.p.)",
+       "vars": {
+        "o": [
+         5000,
+         40000,
+         500
+        ],
+        "a": [
+         5000,
+         25000,
+         500
+        ],
+        "b": [
+         5000,
+         25000,
+         500
+        ]
+       },
+       "ans": "o/((a+b)/2)",
+       "dp": 2,
+       "s": [
+        "Average current liabilities = $[[=(a+b)/2|,0]]",
+        "[[=o|,0]] ÷ [[=(a+b)/2|,0]] = [[=o/((a+b)/2)|2]] times"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Which change indicates improving stability?",
+       "o": [
+        "Debt ratio falls",
+        "Debt ratio rises",
+        "Inventory turnover slows",
+        "Gross profit margin falls"
+       ],
+       "a": 0,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain one limitation of comparing Kelp & Co.'s indicators with another surf shop's.",
+       "a": "The other business may use different methods (e.g. depreciation or cost assignment), have a different size, location or mix of products, or a different balance date, so differences may not reflect performance.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Net profit margin improves but gross profit margin is unchanged. The most likely cause is…",
+       "o": [
+        "lower other expenses relative to sales",
+        "higher cost of sales",
+        "more sales returns",
+        "lower selling prices"
+       ],
+       "a": 0,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-exam-u3a2",
+     "title": "Exam practice: preparing and interpreting reports (multi-part)",
+     "points": [
+      "One adjusted Trial Balance is used for closing entries, the Income Statement, the Balance Sheet and analysis.",
+      "Classify each account before preparing any report.",
+      "Indicators must use the study design formulas and the correct words for trends.",
+      "Recommendations must be justified and consider ethics."
+     ],
+     "explain": "Explain how the closing entries connect the Income Statement to the Balance Sheet.",
+     "map": [
+      [
+       "Parts",
+       [
+        "closing entries",
+        "P&L Summary",
+        "Income Statement",
+        "Balance Sheet",
+        "indicators",
+        "analysis",
+        "ethics"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "This is a full, multi-part question in the style of the VCAA exam: one business, several connected parts, each building on the last. Work through every part on paper first, then open the answers. Allow about 25 minutes."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Kelp & Co. – adjusted Trial Balance at 30 June 2026",
+          "Debit $",
+          "Credit $"
+         ],
+         "rows": [
+          [
+           "Bank",
+           "7 400",
+           ""
+          ],
+          [
+           "Accounts Receivable",
+           "15 400",
+           ""
+          ],
+          [
+           "Allowance for Doubtful Debts",
+           "",
+           "900"
+          ],
+          [
+           "Inventory",
+           "26 000",
+           ""
+          ],
+          [
+           "Equipment",
+           "30 000",
+           ""
+          ],
+          [
+           "Accumulated Depreciation – Equipment",
+           "",
+           "9 000"
+          ],
+          [
+           "Accounts Payable",
+           "",
+           "12 100"
+          ],
+          [
+           "GST Clearing",
+           "",
+           "1 300"
+          ],
+          [
+           "Loan (repayable $5 000 a year)",
+           "",
+           "15 000"
+          ],
+          [
+           "Capital (1 July 2025)",
+           "",
+           "33 400"
+          ],
+          [
+           "Drawings",
+           "14 000",
+           ""
+          ],
+          [
+           "Sales",
+           "",
+           "180 000"
+          ],
+          [
+           "Sales Returns",
+           "3 000",
+           ""
+          ],
+          [
+           "Discount Revenue",
+           "",
+           "600"
+          ],
+          [
+           "Cost of Sales",
+           "99 000",
+           ""
+          ],
+          [
+           "Inventory Loss",
+           "400",
+           ""
+          ],
+          [
+           "Wages",
+           "36 000",
+           ""
+          ],
+          [
+           "Rent",
+           "12 000",
+           ""
+          ],
+          [
+           "Bad Debts",
+           "900",
+           ""
+          ],
+          [
+           "Depreciation of Equipment",
+           "3 000",
+           ""
+          ],
+          [
+           "Interest Expense",
+           "1 300",
+           ""
+          ],
+          [
+           "Advertising",
+           "3 900",
+           ""
+          ],
+          [
+           "Totals",
+           "252 300",
+           "252 300"
+          ]
+         ],
+         "cap": "Kelp & Co. Surf Wear."
+        }
+       ]
+      },
+      {
+       "h": "Parts (a)–(c): closing the ledger",
+       "p": [
+        "(a) State the amounts in the closing entries for revenues and for expenses. (b) What is the balance of the Profit and Loss Summary, and the entry to transfer it? (c) Calculate closing capital."
+       ],
+       "check": [
+        [
+         "(a)",
+         "Revenues: Dr Sales 180 000, Dr Discount Revenue 600, Cr Sales Returns 3 000, Cr Profit and Loss Summary 177 600. Expenses: Dr Profit and Loss Summary 156 500; Cr Cost of Sales 99 000, Inventory Loss 400, Wages 36 000, Rent 12 000, Bad Debts 900, Depreciation 3 000, Interest 1 300, Advertising 3 900."
+        ],
+        [
+         "(b)",
+         "Credit balance (net profit) of $21 100: Dr Profit and Loss Summary 21 100; Cr Capital 21 100."
+        ],
+        [
+         "(c)",
+         "33 400 + 21 100 − 14 000 = $40 500 (after transferring drawings: Dr Capital 14 000; Cr Drawings 14 000)."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (d)–(e): the reports",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Income Statement and Balance Sheet figures",
+         "head": [
+          "Item",
+          "$"
+         ],
+         "rows": [
+          [
+           "Net Sales",
+           {
+            "a": 177000
+           }
+          ],
+          [
+           "Gross Profit",
+           {
+            "a": 78000
+           }
+          ],
+          [
+           "Adjusted Gross Profit",
+           {
+            "a": 77600
+           }
+          ],
+          [
+           "Total other expenses",
+           {
+            "a": 57100
+           }
+          ],
+          [
+           "Net Profit",
+           {
+            "a": 21100
+           }
+          ],
+          [
+           "Total current assets",
+           {
+            "a": 47900
+           }
+          ],
+          [
+           "Total non-current assets",
+           {
+            "a": 21000
+           }
+          ],
+          [
+           "Total current liabilities",
+           {
+            "a": 18400
+           }
+          ],
+          [
+           "Non-current liabilities",
+           {
+            "a": 10000
+           }
+          ],
+          [
+           "Total equities",
+           {
+            "a": 68900
+           }
+          ]
+         ],
+         "cap": "Current assets: Bank + (AR − Allowance) + Inventory. Current liabilities: AP + GST + loan due this year."
+        }
+       ],
+       "check": [
+        [
+         "Why is $5 000 of the loan a current liability?",
+         "That part is repayable within 12 months of balance date; the remaining $10 000 is non-current."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (f)–(h): analysis and advice",
+       "p": [
+        "(f) Calculate the gross profit margin, net profit margin, working capital ratio, quick assets ratio and debt ratio. (g) Last year the gross profit margin was 47.0% and the quick assets ratio 1.45 : 1. Analyse the changes and recommend one strategy. (h) Jordan wants to leave the inventory loss out of the reports to make the business look better to the bank. Discuss."
+       ],
+       "check": [
+        [
+         "(f) Indicators",
+         "GPM 78 000 ÷ 177 000 = 44.1%. NPM 21 100 ÷ 177 000 = 11.9%. WCR 47 900 ÷ 18 400 = 2.60 : 1. QAR (47 900 − 26 000) ÷ 18 400 = 1.19 : 1. Debt ratio 28 400 ÷ 68 900 = 41.2%."
+        ],
+        [
+         "(g) Analysis",
+         "The gross profit margin fell from 47.0% to 44.1%: each dollar of sales earns less gross profit, perhaps from discounting or higher supplier costs. The quick assets ratio fell from 1.45 to 1.19: more current assets are tied up in inventory (which also had a loss), so the ability to pay short-term debts quickly has weakened, although it is still above 1. Strategy: review supplier prices and the pricing of slow lines; clear excess inventory to convert it to cash."
+        ],
+        [
+         "(h) Ethics",
+         "Omitting the loss would overstate profit and inventory, so the reports would not be a faithful representation. The bank could lend on false information; if discovered, Jordan's credibility and the business relationship would be damaged. Recommend reporting the loss honestly and explaining the controls being introduced."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "(Exam) Revenues closed: Sales $[[=s|,0]] + Discount Revenue $[[r]] − Sales Returns $[[=t|,0]]. What is credited to the Profit and Loss Summary?",
+       "vars": {
+        "s": [
+         100000,
+         250000,
+         1000
+        ],
+        "r": [
+         0,
+         900,
+         100
+        ],
+        "t": [
+         1000,
+         5000,
+         500
+        ]
+       },
+       "ans": "s+r-t",
+       "dp": 0,
+       "s": [
+        "[[=s|,0]] + [[r]] − [[=t|,0]] = $[[=s+r-t|,0]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "(Exam) Explain why Drawings is not included in the expense closing entry.",
+       "a": "Drawings is not an expense: it is a distribution to the owner. It is transferred directly to Capital, not to the Profit and Loss Summary.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "(Exam) The quick assets ratio excludes…",
+       "o": [
+        "Bank and Accounts Receivable",
+        "Inventory and prepayments",
+        "Accounts Payable",
+        "Allowance for Doubtful Debts"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "(Exam) Net cash from operating activities was $18 600 but net profit was $21 100. Give two reasons, using Kelp & Co.'s figures.",
+       "a": "Accounts receivable or inventory may have increased (revenue or purchases without matching cash); some revenue was earned on credit but not yet collected. (Non-cash expenses such as depreciation $3 000 and bad debts $900 work the other way, making cash higher than profit, so another item must outweigh them.)",
+       "e": ""
       }
      ]
     }
@@ -9839,7 +11182,7 @@
        "check": [
         [
          "In the Cash Flow Statement, where do the deposit, the loan and the repayments go?",
-         "The deposit (cash paid for the van) is investing. The loan is not a cash flow here because the bank paid the supplier directly. Principal repayments are financing, and interest paid is operating."
+         "The deposit is split: the GST in it ($4 100) is GST paid (operating) and the rest ($1 000) is investing. The loan is not a cash flow here because the bank paid the supplier directly. Principal repayments are financing, and interest paid is operating."
         ]
        ]
       },
@@ -10654,7 +11997,7 @@
        "h": "Trade-in (no GST on the trade-in)",
        "p": [
         "Later, Coastal Surf trades in its van (cost $41 000, accumulated depreciation $18 000, carrying value $23 000) for a new one costing $50 000 plus GST $5 000. The dealer gives a trade-in allowance of $25 000, and Coastal Surf pays the rest.",
-        "The trade-in is not cash. In the Disposal ledger, its cross-reference is the new asset (Van), not Bank, as VCAA's 2025 report stressed. In the Cash Flow Statement only the $30 000 actually paid appears, as investing. The 2025 report also found students who wrongly treated a trade-in as a cash sale, and the reverse in 2024: read the source document."
+        "The trade-in is not cash. In the Disposal ledger, its cross-reference is the new asset (Van), not Bank, as VCAA's 2025 report stressed. In the Cash Flow Statement only the $30 000 actually paid appears: $5 000 as GST paid (operating) and $25 000 for the van (investing). The 2025 report also found students who wrongly treated a trade-in as a cash sale, and the reverse in 2024: read the source document."
        ],
        "fig": [
         {
@@ -11350,8 +12693,8 @@
      "title": "Balance day adjustments: unearned and accrued revenue",
      "points": [
       "Unearned revenue (liability approach): cash received before goods or services are supplied.",
-      "Deposit received: Dr Bank, Cr Unearned Revenue, with no GST at the time of the deposit.",
-      "When earned: Dr Unearned Revenue (and Dr AR or Bank for the rest), Cr Sales/Revenue, Cr GST Clearing.",
+      "A deposit on goods: Dr Bank, Cr Unearned Sales Revenue, with no GST at the time of the deposit; GST is recorded at the sale.",
+      "Full payment in advance for a service (e.g. rent or hire): Dr Bank, Cr Unearned Revenue (excl. GST), Cr GST Clearing; later Dr Unearned Revenue, Cr Revenue as it is earned.",
       "Accrued revenue: earned but not yet received. At balance day: Dr Accrued Revenue (asset), Cr Revenue.",
       "Next period, the receipt: Dr Bank, Cr Accrued Revenue, Cr GST Clearing (GST recorded at the time of receipt)."
      ],
@@ -11480,9 +12823,9 @@
       {
        "h": "Exam-style: unearned revenue over balance day",
        "p": [
-        "On 1 May Coastal Surf receives $6 600 (incl. GST) in advance from a surf school for 6 months of board hire, May to October. Under the study design, no GST is recorded at the time of the deposit: Dr Bank 6 600, Cr Unearned Hire Revenue 6 600.",
-        "At 30 June, 2 months have been earned. Each month is worth $1 000 plus GST. Recognise the revenue and the GST on the part earned: Dr Unearned Hire Revenue 2 200, Cr Hire Revenue 2 000, Cr GST Clearing 200. The remaining $4 400 is a current liability.",
-        "So GST is recorded when the revenue is earned (when the service or goods are supplied), not when the deposit is received."
+        "On 1 May Coastal Surf receives $6 600 including GST from a surf school, paying in advance for 6 months of board hire, May to October. This is full payment for a service, not a deposit on goods, so the GST is recorded when the cash is received: Dr Bank 6 600, Cr Unearned Hire Revenue 6 000, Cr GST Clearing 600.",
+        "At 30 June, 2 of the 6 months have been earned: 6 000 × 2/6 = $2 000. Dr Unearned Hire Revenue 2 000, Cr Hire Revenue 2 000 (no GST: it was recorded on receipt). The remaining $4 000 is a current liability.",
+        "Compare a deposit on goods (previous section): no GST is recorded when the deposit is received, because it only secures a future sale; the GST is recorded at the point of sale."
        ],
        "fig": [
         {
@@ -11504,7 +12847,13 @@
            "",
            "    Unearned Hire Revenue",
            "",
-           "6 600"
+           "6 000"
+          ],
+          [
+           "",
+           "    GST Clearing",
+           "",
+           "600"
           ],
           [
            "",
@@ -11515,7 +12864,7 @@
           [
            "30/6",
            "Unearned Hire Revenue",
-           "2 200",
+           "2 000",
            ""
           ],
           [
@@ -11526,18 +12875,12 @@
           ],
           [
            "",
-           "    GST Clearing",
-           "",
-           "200"
-          ],
-          [
-           "",
            "Hire revenue earned May–June, Memo 115",
            "",
            ""
           ]
          ],
-         "cap": "Liability approach for unearned revenue."
+         "cap": "Full payment in advance for a service: GST on receipt, revenue as it is earned."
         }
        ]
       },
@@ -11614,7 +12957,7 @@
         "recorded as revenue"
        ],
        "a": 1,
-       "e": ""
+       "e": "A deposit on goods carries no GST until the sale. (Full payment in advance for a service does record GST on receipt.)"
       },
       {
        "t": "c",
@@ -11660,7 +13003,7 @@
       },
       {
        "t": "n",
-       "q": "$[[=p|,0]] is received in advance for [[n]] months of services, starting [[k]] months before balance day. How much of it is still a liability at balance day?",
+       "q": "$[[=p|,0]] (excluding GST) is received in advance for [[n]] months of services, starting [[k]] months before balance day. How much of it is still a liability at balance day?",
        "vars": {
         "p": [
          1200,
@@ -11900,7 +13243,7 @@
            }
           ],
           [
-           "Doubtful Debts (Dr)",
+           "Bad Debts (Dr)",
            "0",
            "2% of net credit sales $120 000",
            {
@@ -12044,6 +13387,205 @@
        "e": ""
       }
      ]
+    },
+    {
+     "id": "c-exam-u4a1",
+     "title": "Exam practice: non-current assets and balance day adjustments (multi-part)",
+     "points": [
+      "One scenario combines depreciation, a trade-in, and five balance day adjustments.",
+      "Update depreciation to the disposal date first.",
+      "Record GST exactly where the study design says.",
+      "Trace each adjustment to the Income Statement and Balance Sheet."
+     ],
+     "explain": "Explain why the trade-in produced a loss on disposal.",
+     "map": [
+      [
+       "Parts",
+       [
+        "depreciation update",
+        "trade-in",
+        "cash flow",
+        "BDAs",
+        "effects",
+        "method choice"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "This is a full, multi-part question in the style of the VCAA exam: one business, several connected parts, each building on the last. Work through every part on paper first, then open the answers. Allow about 25 minutes.",
+        "Kelp & Co. depreciates equipment straight-line at 10% of cost a year. Its year ends 30 June 2027.",
+        "On 31 December 2026 it traded in a sewing machine (cost $12 000; accumulated depreciation at 1 July 2026 $4 800) for a new embroidery machine costing $16 000 plus GST. The trade-in allowance was $5 000 and the balance was paid by EFT.",
+        "Balance day information at 30 June 2027: (1) insurance of $4 800 plus GST was paid on 1 April 2027 for 12 months and recorded as Prepaid Insurance; (2) wages owing $1 750; (3) on 1 June a tenant paid $3 300 including GST for 3 months' rent of a storeroom (June to August), recorded as Unearned Rent Revenue with GST on receipt; (4) interest of $150 has been earned on a term deposit but not received; (5) bad debts are 1% of net credit sales of $160 000; (6) depreciation of the embroidery machine for the half-year."
+       ]
+      },
+      {
+       "h": "Parts (a)–(c): the trade-in",
+       "p": [
+        "(a) Record the depreciation update on 31 December. (b) Record the trade-in and calculate the profit or loss on disposal. (c) How does the trade-in appear in the Cash Flow Statement?"
+       ],
+       "check": [
+        [
+         "(a)",
+         "$12 000 × 10% × 6/12 = $600: Dr Depreciation of Equipment 600; Cr Accumulated Depreciation – Equipment 600. Accumulated depreciation is now $5 400."
+        ],
+        [
+         "(b)",
+         "Dr Disposal of Equipment 12 000; Cr Equipment 12 000. Dr Accumulated Depreciation 5 400; Cr Disposal 5 400. Dr Equipment (new) 16 000; Dr GST Clearing 1 600; Cr Disposal 5 000; Cr Bank 12 600. Carrying value 6 600 − trade-in 5 000 = loss $1 600: Dr Loss on Disposal 1 600; Cr Disposal 1 600."
+        ],
+        [
+         "(c)",
+         "Only the $12 600 cash paid: GST paid $1 600 (operating) and equipment $11 000 (investing). The $5 000 trade-in is not cash."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (d)–(f): balance day adjustments",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Balance day adjustments at 30 June 2027",
+         "head": [
+          "Adjustment",
+          "Expense or revenue recognised $",
+          "Balance Sheet item and amount $"
+         ],
+         "rows": [
+          [
+           "(1) Insurance used (3 months)",
+           {
+            "a": 1200
+           },
+           {
+            "a": 3600
+           }
+          ],
+          [
+           "(2) Accrued wages",
+           {
+            "a": 1750
+           },
+           {
+            "a": 1750
+           }
+          ],
+          [
+           "(3) Rent earned (1 month)",
+           {
+            "a": 1000
+           },
+           {
+            "a": 2000
+           }
+          ],
+          [
+           "(4) Accrued interest revenue",
+           {
+            "a": 150
+           },
+           {
+            "a": 150
+           }
+          ],
+          [
+           "(5) Bad debts",
+           {
+            "a": 1600
+           },
+           "—"
+          ],
+          [
+           "(6) Depreciation, new machine (6 months)",
+           {
+            "a": 800
+           },
+           "—"
+          ]
+         ],
+         "cap": "Balance Sheet amounts: Prepaid Insurance, Accrued Wages, Unearned Rent Revenue, Accrued Interest Revenue."
+        }
+       ],
+       "check": [
+        [
+         "(e) Net effect of the six adjustments on net profit",
+         "−1 200 − 1 750 + 1 000 + 150 − 1 600 − 800 = −$4 200."
+        ],
+        [
+         "(f) Classify the Balance Sheet items",
+         "Prepaid Insurance $3 600 and Accrued Interest Revenue $150: current assets. Accrued Wages $1 750 and Unearned Rent Revenue $2 000: current liabilities."
+        ]
+       ]
+      },
+      {
+       "h": "Part (g): choosing a method",
+       "p": [
+        "(g) Jordan is considering reducing-balance depreciation for the new embroidery machine. Explain the effect on this year's net profit and Balance Sheet, and one reason it might be appropriate."
+       ],
+       "check": [
+        [
+         "(g)",
+         "Reducing balance would give a higher expense in the early years, so net profit and the machine's carrying value would be lower this year (no effect on cash). It suits the machine if it gives more benefit, or loses more value, early in its life, or if repair costs will rise as it ages."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "(Exam) Cost $[[=c|,0]], straight-line [[r]]% of cost a year, held [[m]] months this year. Depreciation this year?",
+       "vars": {
+        "c": [
+         6000,
+         30000,
+         1000
+        ],
+        "r": {
+         "pick": [
+          10,
+          20,
+          25
+         ]
+        },
+        "m": [
+         1,
+         12,
+         1
+        ]
+       },
+       "ans": "c*r/100*m/12",
+       "dp": 0,
+       "s": [
+        "[[=c|,0]] × [[r]]% × [[m]]/12 = $[[=c*r/100*m/12|,0]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "(Exam) Why is no GST recorded on the trade-in allowance?",
+       "a": "The study design states GST does not apply to a disposal where there is a trade-in; GST is recorded only on the purchase of the new asset.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "(Exam) The tenant's rent was paid in advance for a service. When is the GST recorded, and why is this different from a customer deposit on goods?",
+       "a": "On receipt of the cash, because it is full payment in advance for the service. A deposit on goods only secures a future sale, so its GST is recorded at the point of sale.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "(Exam) Which adjustment increases net profit?",
+       "o": [
+        "Accrued wages",
+        "Accrued interest revenue",
+        "Prepaid insurance used",
+        "Bad debts"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
     }
    ]
   },
@@ -12055,7 +13597,7 @@
      "title": "The Budgeted Cash Flow Statement",
      "points": [
       "A budget is a financial plan: it estimates future cash flows, profit and financial position.",
-      "The Budgeted Cash Flow Statement uses the same three sections as the actual one, with cash amounts (including GST).",
+      "The Budgeted Cash Flow Statement uses the same three sections as the actual one, with GST received, GST paid and the GST settlement shown separately.",
       "Receipts from customers depend on the collection pattern; payments to suppliers on payment terms.",
       "Non-cash items (depreciation, doubtful debts) are never included.",
       "It shows whether the business will have enough cash, so it can plan overdrafts, loans or delays."
@@ -12107,7 +13649,7 @@
        "p": [
         "Coastal Surf sells only on credit. Customers pay 70% in the month of sale and 30% the following month. Credit sales including GST: June $44 000, July $55 000 (budget). July receipts = 70% × 55 000 + 30% × 44 000 = 38 500 + 13 200 = $51 700.",
         "Suppliers are paid in the month after purchase: June purchases of $33 000 including GST are paid in July.",
-        "Other July budget items: wages $8 000; rent $2 200 including GST; advertising $1 100 including GST; loan repayment $1 800 ($1 500 principal, $300 interest); drawings $2 000; a new computer $3 300 cash; GST paid to the ATO $1 800. Depreciation of $500 and doubtful debts of $500 are expected, but they are not cash."
+        "Other July budget items: wages $8 000; rent $2 000 plus GST; advertising $1 000 plus GST; loan repayment $1 800 ($1 500 principal, $300 interest); drawings $2 000; a new computer $3 000 plus GST, paid in cash; a GST settlement of $1 800 with the ATO. GST paid on rent, advertising and the computer = 200 + 100 + 300 = $600. Depreciation of $500 and doubtful debts of $500 are expected, but they are not cash."
        ],
        "check": [
         [
@@ -12119,7 +13661,7 @@
       {
        "h": "The statement",
        "p": [
-        "Cash falls by $1 500 even though operations generate $5 300, because of the computer, the loan and drawings. If the bank balance were heading below zero, the owner could delay the computer, reduce drawings, arrange an overdraft, or chase customers to pay sooner."
+        "Cash falls by $1 500 even though operations generate $5 000, because of the computer, the loan and drawings. If the bank balance were heading below zero, the owner could delay the computer, reduce drawings, arrange an overdraft, or chase customers to pay sooner."
        ],
        "fig": [
         {
@@ -12152,12 +13694,12 @@
           ],
           [
            "Rent",
-           "(2 200)",
+           "(2 000)",
            ""
           ],
           [
            "Advertising",
-           "(1 100)",
+           "(1 000)",
            ""
           ],
           [
@@ -12166,24 +13708,29 @@
            ""
           ],
           [
-           "GST paid to ATO",
+           "GST paid",
+           "(600)",
+           ""
+          ],
+          [
+           "GST settlement",
            "(1 800)",
            ""
           ],
           [
            "Net cash flows from operating activities",
            "",
-           "5 300"
+           "5 000"
           ],
           [
            "Cash flows from investing activities: Computer",
-           "(3 300)",
+           "(3 000)",
            ""
           ],
           [
            "Net cash flows from investing activities",
            "",
-           "(3 300)"
+           "(3 000)"
           ],
           [
            "Cash flows from financing activities: Loan repayment",
@@ -12260,7 +13807,7 @@
       {
        "h": "Exam-style: a three-month cash budget",
        "p": [
-        "Coastal Surf's budget assumptions for October–December: credit sales (incl. GST) Sep $33 000, Oct $44 000, Nov $55 000, Dec $77 000; collected 60% in the month of sale and 40% the next month. Purchases (incl. GST) are 60% of the same month's credit sales, paid the following month. Wages $9 000 a month; rent $2 200 a month; a $6 000 loan repayment (principal) in November. Opening bank on 1 October $4 000.",
+        "Coastal Surf's budget assumptions for October–December: credit sales (incl. GST) Sep $33 000, Oct $44 000, Nov $55 000, Dec $77 000; collected 60% in the month of sale and 40% the next month. Purchases (incl. GST) are 60% of the same month's credit sales, paid the following month. Wages $9 000 a month; rent $2 000 plus GST ($200) a month; a $6 000 loan repayment (principal) in November. Opening bank on 1 October $4 000.",
         "The budget shows strong cash by December, in time for the busy summer. Mia might plan to buy extra summer stock in November, or to repay the loan early."
        ],
        "fig": [
@@ -12293,9 +13840,15 @@
           ],
           [
            "Rent",
-           "(2 200)",
-           "(2 200)",
-           "(2 200)"
+           "(2 000)",
+           "(2 000)",
+           "(2 000)"
+          ],
+          [
+           "GST paid (on rent)",
+           "(200)",
+           "(200)",
+           "(200)"
           ],
           [
            "Loan repayment",
@@ -12554,7 +14107,7 @@
            ""
           ],
           [
-           "Doubtful Debts",
+           "Bad Debts",
            "500",
            "12 300"
           ],
@@ -13055,7 +14608,7 @@
            "U"
           ]
          ],
-         "cap": "November cash variances."
+         "cap": "November cash variances. For simplicity, rent and advertising are shown here including their GST."
         }
        ]
       },
@@ -13429,6 +14982,209 @@
         "Loan interest"
        ],
        "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-exam-u4a2",
+     "title": "Exam practice: budgeting and decision-making (multi-part)",
+     "points": [
+      "One scenario combines a Budgeted Cash Flow Statement, a Budgeted Income Statement, a variance report and a decision.",
+      "Cash budgets use cash amounts; income budgets use the accrual basis.",
+      "Variances are favourable or unfavourable by their effect on profit or cash.",
+      "Model each option with the same method, then recommend."
+     ],
+     "explain": "Explain to the owner why the budget shows a profit but a falling bank balance.",
+     "map": [
+      [
+       "Parts",
+       [
+        "receipts",
+        "payments",
+        "budgeted cash",
+        "budgeted profit",
+        "variances",
+        "options",
+        "recommendation"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "This is a full, multi-part question in the style of the VCAA exam: one business, several connected parts, each building on the last. Work through every part on paper first, then open the answers. Allow about 25 minutes.",
+        "Kelp & Co.'s budget assumptions for October. Credit sales including GST: September $27 500, October $33 000; 50% is collected in the month of sale and 50% the next month. Credit purchases are 60% of each month's credit sales (including GST) and are paid the following month. Cash payments in October: wages $6 000; rent $1 500 plus GST; advertising $800 plus GST; interest $120; loan principal $1 000; drawings $1 500; a display unit $2 000 plus GST; GST settlement $1 100. Opening bank on 1 October: $3 200. The mark-up is 50% on cost; depreciation is $250 a month; bad debts are 1% of credit sales (excluding GST)."
+       ]
+      },
+      {
+       "h": "Parts (a)–(c): the budgets",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "October budget figures",
+         "head": [
+          "Item",
+          "$"
+         ],
+         "rows": [
+          [
+           "(a) Receipts from accounts receivable",
+           {
+            "a": 30250
+           }
+          ],
+          [
+           "(a) Payments to accounts payable",
+           {
+            "a": 16500
+           }
+          ],
+          [
+           "(a) GST paid (rent, advertising, display unit)",
+           {
+            "a": 430
+           }
+          ],
+          [
+           "(b) Net cash flows from operating activities",
+           {
+            "a": 3800
+           }
+          ],
+          [
+           "(b) Budgeted closing bank balance",
+           {
+            "a": 2500
+           }
+          ],
+          [
+           "(c) Budgeted sales (excl. GST)",
+           {
+            "a": 30000
+           }
+          ],
+          [
+           "(c) Budgeted cost of sales",
+           {
+            "a": 20000
+           }
+          ],
+          [
+           "(c) Budgeted net profit",
+           {
+            "a": 1030
+           }
+          ]
+         ],
+         "cap": "Receipts: 50% × 33 000 + 50% × 27 500. Payments: 60% × September's 27 500."
+        }
+       ],
+       "check": [
+        [
+         "Working for (b) and (c)",
+         "Operating: 30 250 − 16 500 − 6 000 − 1 500 − 800 − 120 − 430 − 1 100 = 3 800. Investing −2 000; financing −2 500 (loan 1 000, drawings 1 500). Net change −700, so closing bank = 3 200 − 700 = 2 500. Income: sales 30 000; cost of sales 30 000 ÷ 1.5 = 20 000; gross profit 10 000; expenses wages 6 000 + rent 1 500 + advertising 800 + interest 120 + depreciation 250 + bad debts 300 = 8 970; net profit 1 030."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (d)–(e): variances",
+       "p": [
+        "Actual October results: sales $27 000 (excl. GST), cost of sales $18 000, wages $6 400, advertising $1 200; other expenses as budgeted (bad debts 1% of actual sales)."
+       ],
+       "check": [
+        [
+         "(d) Variances",
+         "Sales $3 000 U; cost of sales $2 000 F (only because fewer goods were sold); wages $400 U; advertising $400 U; bad debts $30 F. Actual net profit = 9 000 − (6 400 + 1 500 + 1 200 + 120 + 250 + 270) = −$740, a net loss; variance $1 770 U."
+        ],
+        [
+         "(e) Explain the result",
+         "Sales were 10% below budget, which reduced gross profit by $1 000 even though cost of sales was lower. Wages and advertising were both $400 over budget, so a budgeted profit of $1 030 became a loss of $740. Extra advertising did not lift sales, which suggests it was poorly targeted or a competitor took customers."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (f)–(g): choosing a strategy",
+       "p": [
+        "(f) Jordan considers two options for November (base: sales $30 000, cost of sales $20 000). Option A: cut prices 10%, expecting volume to rise 20%. Option B: spend an extra $600 on targeted advertising, expecting volume to rise 10% at current prices. Calculate the effect of each on gross profit less any extra cost. (g) Recommend one option, with financial and ethical reasons and one limitation."
+       ],
+       "check": [
+        [
+         "(f)",
+         "Base gross profit $10 000. A: sales 30 000 × 0.9 × 1.2 = 32 400; cost of sales 20 000 × 1.2 = 24 000; gross profit 8 400 (−$1 600). B: sales 33 000; cost of sales 22 000; gross profit 11 000 − 600 = 10 400 (+$400)."
+        ],
+        [
+         "(g)",
+         "Recommend B: it is the only option that increases profit, and it does not train customers to expect discounts. Ethically, advertising must be honest about the products, and a price war could hurt small local competitors. Limitation: the 10% volume increase is an estimate; after October's experience the advertising should be targeted and its results checked against budget."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "(Exam) Credit sales incl. GST: last month $[[=a|,0]], this month $[[=b|,0]]; 50% collected each month. Receipts this month?",
+       "vars": {
+        "a": [
+         10000,
+         40000,
+         500
+        ],
+        "b": [
+         10000,
+         40000,
+         500
+        ]
+       },
+       "ans": "(a+b)/2",
+       "dp": 0,
+       "s": [
+        "50% × [[=b|,0]] + 50% × [[=a|,0]] = $[[=(a+b)/2|,0]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "(Exam) Budgeted sales $[[=s|,0]] with a [[m]]% mark-up on cost. Budgeted gross profit?",
+       "vars": {
+        "s": [
+         10000,
+         60000,
+         1000
+        ],
+        "m": {
+         "pick": [
+          25,
+          50,
+          60,
+          100
+         ]
+        }
+       },
+       "ans": "s-s/(1+m/100)",
+       "dp": 0,
+       "s": [
+        "Cost of sales = [[=s|,0]] ÷ [[=1+m/100]] = $[[=s/(1+m/100)|,0]]",
+        "Gross profit = $[[=s-s/(1+m/100)|,0]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "(Exam) Explain why a favourable cost of sales variance is not good news in October.",
+       "a": "It arose only because sales were below budget: fewer goods were sold, so gross profit fell.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "(Exam) In the Budgeted Income Statement, which of these appears?",
+       "o": [
+        "Loan principal",
+        "Drawings",
+        "Depreciation",
+        "GST settlement"
+       ],
+       "a": 2,
        "e": ""
       }
      ]
