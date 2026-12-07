@@ -233,3 +233,8 @@ button.gl:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; 
 .vcaa li { margin: 3px 0; overflow-wrap: anywhere; }
 .vcaa li.sub { margin-left: 1.3em; list-style: circle; }
 #app > .c-chem, #app > .c-eng, #app > .c-acc, #app > .c-meth, #app > .c-gen { margin-bottom: 16px; }
+/* Full lessons / Revision tabs */
+.tabs { display: flex; gap: 4px; border-bottom: 2px solid var(--line); margin: 4px 0 8px; }
+.tabs a { padding: 8px 16px; border-radius: 8px 8px 0 0; text-decoration: none; color: var(--soft); font-weight: 600; margin-bottom: -2px; border-bottom: 2px solid transparent; }
+.tabs a[aria-current=page] { color: var(--ink); border-bottom-color: var(--c, var(--brand)); background: var(--panel); }
+.fig:has(.fig-table) { max-width: 100%; } /* wide tables (inventory cards, ledgers) use the full lesson width */
