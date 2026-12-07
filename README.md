@@ -76,7 +76,7 @@ Each subject and unit has its own file in `content/`, for example `chem12.json` 
 
 ### Full lessons and Revision
 
-Each unit page has two tabs. **Revision** shows the lessons in `content/<unit>.json`. **Full lessons** shows `content/course/<unit>.json`: a complete, step-by-step course in the same format (`aos` → `topics`), with topic ids that start with `c-`. A unit without a course file shows a "being written" note on that tab. Full lessons so far: Accounting Units 3 & 4.
+Each unit page has two tabs. **Revision** shows the lessons in `content/<unit>.json`. **Full lessons** shows `content/course/<unit>.json`: a complete, step-by-step course in the same format (`aos` → `topics`), with topic ids that start with `c-`. A unit without a course file shows a "being written" note on that tab. Full lessons so far: Accounting Units 3 & 4, Chemistry Units 3 & 4.
 
 ### Glossary
 

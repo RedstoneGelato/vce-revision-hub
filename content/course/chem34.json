@@ -4864,6 +4864,3392 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Unit 4 · Categorising and synthesising organic compounds",
+   "topics": [
+    {
+     "id": "c-carbon-formulas",
+     "title": "Carbon compounds: why so many, and how we draw them",
+     "points": [
+      "Carbon has 4 valence electrons, so forms 4 covalent bonds, including C–C chains and rings.",
+      "C–C and C–H bonds are strong and relatively unreactive, so long chains are stable.",
+      "Carbon also bonds strongly with O, N and halogens, giving functional groups; double bonds give unsaturation.",
+      "Formulas: molecular (C₄H₁₀), structural (all bonds), semi-structural (CH₃CH₂CH₂CH₃), skeletal (zigzag lines).",
+      "Structural isomers have the same molecular formula but different structures (chain, position or functional group)."
+     ],
+     "explain": "Explain why carbon forms far more compounds than any other element.",
+     "map": [
+      [
+       "Carbon",
+       [
+        "4 valence electrons",
+        "4 bonds",
+        "strong C–C",
+        "chains, rings"
+       ]
+      ],
+      [
+       "Formulas",
+       [
+        "molecular",
+        "structural",
+        "semi-structural",
+        "skeletal"
+       ]
+      ],
+      [
+       "Isomers",
+       [
+        "chain",
+        "position",
+        "functional group"
+       ]
+      ],
+      [
+       "Unsaturation",
+       [
+        "C=C",
+        "benzene"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Unit 4 is organic chemistry: how carbon compounds are named, made and identified. Keep the Data Book open at the functional group and spectroscopy pages."
+       ]
+      },
+      {
+       "h": "Why carbon is special",
+       "p": [
+        "Carbon has four valence electrons, so it forms four covalent bonds. Carbon–carbon bonds are strong, so carbon atoms link into long chains, branches and rings. C–H bonds are also strong and non-polar, so hydrocarbon chains are stable. Carbon bonds strongly with oxygen, nitrogen and the halogens, forming functional groups, and it forms double (and triple) bonds: a molecule with C=C double bonds is unsaturated. Benzene, C₆H₆, has a ring of six carbons with delocalised electrons."
+       ]
+      },
+      {
+       "h": "Four ways to write a formula",
+       "p": [
+        "In a skeletal structure, each line end and corner is a carbon atom, and hydrogens on carbon are not shown. Cyclohexane is a hexagon; benzene is a hexagon with a circle (or alternating double bonds).",
+        "Structural isomers share a molecular formula but differ in structure. Chain isomers: butane and 2-methylpropane (C₄H₁₀). Position isomers: propan-1-ol and propan-2-ol. Functional group isomers: propanal (an aldehyde) and propanone (a ketone), both C₃H₆O."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Formula type",
+          "Butan-1-ol",
+          "Notes"
+         ],
+         "rows": [
+          [
+           "Molecular",
+           "C₄H₁₀O",
+           "atoms only"
+          ],
+          [
+           "Structural",
+           "every atom and bond drawn",
+           "shows all bonds"
+          ],
+          [
+           "Semi-structural (condensed)",
+           "CH₃CH₂CH₂CH₂OH",
+           "groups atom by atom"
+          ],
+          [
+           "Skeletal",
+           "zigzag of 4 carbons with OH at one end",
+           "C and H on carbon are implied"
+          ]
+         ],
+         "cap": "Representations of the same molecule."
+        }
+       ],
+       "check": [
+        [
+         "How many structural isomers does C₅H₁₂ have? Name them.",
+         "Three: pentane, 2-methylbutane and 2,2-dimethylpropane."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Carbon forms four bonds because it has…",
+       "o": [
+        "4 protons",
+        "4 valence electrons",
+        "4 shells",
+        "a charge of +4"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "CH₃CH(OH)CH₃ is an example of a…",
+       "o": [
+        "molecular formula",
+        "semi-structural formula",
+        "skeletal structure",
+        "empirical formula"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give the molecular formula of the alkene with 5 carbons and one double bond.",
+       "a": "C₅H₁₀",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain what makes two compounds structural isomers.",
+       "a": "They have the same molecular formula but a different arrangement of atoms (different structural formula).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which pair are functional group isomers?",
+       "o": [
+        "Butane and 2-methylpropane",
+        "Propan-1-ol and propan-2-ol",
+        "Propanal and propanone",
+        "Ethane and ethene"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why long carbon chains are stable.",
+       "a": "C–C and C–H bonds are strong covalent bonds, so a lot of energy is needed to break them.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-naming",
+     "title": "Naming organic compounds (IUPAC, up to C₈)",
+     "points": [
+      "Find the longest chain containing the functional group; its length gives the stem (meth to oct).",
+      "Number to give the functional group the lowest number; then substituents.",
+      "Suffixes: -ane, -ene, -ol, -al, -one, -oic acid, -amine, -amide; prefixes: methyl, ethyl, fluoro, chloro, bromo, iodo.",
+      "Esters (non-branched) are named alkyl alkanoate: the alcohol part first, then the acid part.",
+      "Alcohols are primary, secondary or tertiary depending on how many carbons are bonded to the C–OH carbon."
+     ],
+     "explain": "Explain how to name the ester formed from propan-1-ol and ethanoic acid.",
+     "map": [
+      [
+       "Steps",
+       [
+        "longest chain",
+        "lowest numbers",
+        "alphabetical prefixes"
+       ]
+      ],
+      [
+       "Suffixes",
+       [
+        "-ol",
+        "-al",
+        "-one",
+        "-oic acid",
+        "-amine",
+        "-amide"
+       ]
+      ],
+      [
+       "Esters",
+       [
+        "alkyl alkanoate"
+       ]
+      ],
+      [
+       "Alcohols",
+       [
+        "primary",
+        "secondary",
+        "tertiary"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Rules",
+       "p": [
+        "1. Choose the longest carbon chain that contains the functional group (for alkenes, the double bond). 2. Number from the end that gives the functional group the lowest number. Carboxylic acids, aldehydes and amides are always on carbon 1, so their position is not stated. 3. Name substituents as prefixes in alphabetical order with locants (di-, tri- for repeats). 4. Up to two functional groups are within the study design."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Family",
+          "Example",
+          "Name"
+         ],
+         "rows": [
+          [
+           "Alkane (branched)",
+           "CH₃CH(CH₃)CH₂CH₃",
+           "2-methylbutane"
+          ],
+          [
+           "Alkene",
+           "CH₂=CHCH₂CH₃",
+           "but-1-ene"
+          ],
+          [
+           "Haloalkane",
+           "CH₃CHBrCH₃",
+           "2-bromopropane"
+          ],
+          [
+           "Alcohol (primary)",
+           "CH₃CH₂CH₂OH",
+           "propan-1-ol"
+          ],
+          [
+           "Alcohol (secondary)",
+           "CH₃CH(OH)CH₃",
+           "propan-2-ol"
+          ],
+          [
+           "Alcohol (tertiary)",
+           "(CH₃)₃COH",
+           "2-methylpropan-2-ol"
+          ],
+          [
+           "Aldehyde",
+           "CH₃CH₂CHO",
+           "propanal"
+          ],
+          [
+           "Ketone",
+           "CH₃COCH₂CH₃",
+           "butanone"
+          ],
+          [
+           "Carboxylic acid",
+           "CH₃CH₂COOH",
+           "propanoic acid"
+          ],
+          [
+           "Primary amine",
+           "CH₃CH₂CH₂NH₂",
+           "propan-1-amine"
+          ],
+          [
+           "Primary amide",
+           "CH₃CH₂CONH₂",
+           "propanamide"
+          ],
+          [
+           "Ester",
+           "CH₃COOCH₂CH₃",
+           "ethyl ethanoate"
+          ],
+          [
+           "Two groups",
+           "CH₂ClCH₂COOH",
+           "3-chloropropanoic acid"
+          ]
+         ],
+         "cap": "Examples to learn from."
+        }
+       ]
+      },
+      {
+       "h": "Esters",
+       "p": [
+        "An ester forms from an alcohol and a carboxylic acid. Its name is alkyl (from the alcohol) + alkanoate (from the acid). Methanol and butanoic acid give methyl butanoate, CH₃CH₂CH₂COOCH₃. In the semi-structural formula, the acid part is usually written first (CH₃CH₂CH₂COO–) and the alcohol part last (–CH₃), but the name puts the alcohol part first. VCAA reports: give names when names are asked, not formulas."
+       ]
+      },
+      {
+       "h": "Primary, secondary and tertiary alcohols",
+       "p": [
+        "Primary: the carbon with the OH is bonded to one other carbon (propan-1-ol). Secondary: two other carbons (propan-2-ol). Tertiary: three (2-methylpropan-2-ol). This matters in Unit 4 because they react differently with oxidising agents."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Name these: type the number of carbons in the longest chain",
+         "head": [
+          "Formula",
+          "Carbons in main chain"
+         ],
+         "rows": [
+          [
+           "CH₃CH₂CH₂CH₂CH₂OH (pentan-1-ol)",
+           {
+            "a": 5
+           }
+          ],
+          [
+           "CH₃CH(CH₃)CH₂COOH (3-methylbutanoic acid)",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "CH₃CH₂COOCH₂CH₂CH₃ (propyl propanoate): acid part",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "CH₃CH₂CH(CH₃)CH₂CH₂CH₃ (3-methylhexane)",
+           {
+            "a": 6
+           }
+          ]
+         ],
+         "cap": "Count along the longest chain containing the functional group."
+        }
+       ],
+       "check": [
+        [
+         "Name CH₃CH₂CH₂COOCH₂CH₃.",
+         "Ethyl butanoate."
+        ],
+        [
+         "Name CH₃CH(NH₂)CH₃.",
+         "Propan-2-amine (note: this is a primary amine, as N is bonded to one carbon)."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Name CH₃CH₂CH₂CH₂OH.",
+       "a": "Butan-1-ol",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Name CH₃COCH₃.",
+       "a": "Propanone",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Name the ester formed from ethanol and propanoic acid, and give its semi-structural formula.",
+       "a": "Ethyl propanoate, CH₃CH₂COOCH₂CH₃",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Draw (describe) the semi-structural formula of 2-chlorobutane.",
+       "a": "CH₃CHClCH₂CH₃",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "2-methylpropan-2-ol is a…",
+       "o": [
+        "primary alcohol",
+        "secondary alcohol",
+        "tertiary alcohol",
+        "ketone"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Name CH₃CH₂CH₂CHO.",
+       "a": "Butanal",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The correct name of CH₂=CHCH₂CH₂CH₃ is…",
+       "o": [
+        "pent-4-ene",
+        "pent-1-ene",
+        "pentene-1",
+        "1-pentene"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give the semi-structural formula of butanamide.",
+       "a": "CH₃CH₂CH₂CONH₂",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-properties",
+     "title": "Physical properties of organic compounds",
+     "points": [
+      "Boiling point and viscosity increase with chain length within a homologous series (stronger dispersion forces).",
+      "Branching lowers boiling point: less surface contact between molecules.",
+      "Hydrogen bonding (O–H, N–H) raises boiling points: alcohols, carboxylic acids, amines and amides.",
+      "Carboxylic acids have the highest boiling points for similar size (two H-bonding sites).",
+      "Explain trends by naming the intermolecular forces and comparing their strength."
+     ],
+     "explain": "Explain why ethanol (78 °C) boils at a much higher temperature than propane (−42 °C) despite similar molar masses.",
+     "map": [
+      [
+       "Forces",
+       [
+        "dispersion",
+        "dipole–dipole",
+        "hydrogen bonding"
+       ]
+      ],
+      [
+       "Trends",
+       [
+        "longer chain: higher b.p.",
+        "branching: lower b.p.",
+        "viscosity"
+       ]
+      ],
+      [
+       "Between series",
+       [
+        "alkanes < aldehydes < alcohols < acids"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Intermolecular forces decide physical properties",
+       "p": [
+        "When an organic liquid boils, the molecules separate but the covalent bonds inside them do not break. So boiling point depends on the intermolecular forces: dispersion forces (all molecules; stronger for larger molecules with more electrons and more contact), dipole–dipole attraction (polar groups such as C=O and C–Cl), and hydrogen bonding (H bonded to O or N, as in alcohols, carboxylic acids, amines and amides)."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Compound",
+          "Molar mass",
+          "Boiling point (°C)",
+          "Strongest force"
+         ],
+         "rows": [
+          [
+           "propane",
+           "44",
+           "−42",
+           "dispersion"
+          ],
+          [
+           "ethanol",
+           "46",
+           "78",
+           "hydrogen bonding"
+          ],
+          [
+           "butane",
+           "58",
+           "−1",
+           "dispersion"
+          ],
+          [
+           "propanone",
+           "58",
+           "56",
+           "dipole–dipole"
+          ],
+          [
+           "propan-1-ol",
+           "60",
+           "97",
+           "hydrogen bonding"
+          ],
+          [
+           "ethanoic acid",
+           "60",
+           "118",
+           "hydrogen bonding (two sites)"
+          ]
+         ],
+         "cap": "Compounds of similar size from different series."
+        }
+       ]
+      },
+      {
+       "h": "Trends within a series",
+       "p": [
+        "Alkanes: methane −162, ethane −89, propane −42, butane −1, pentane 36, hexane 69 °C. Each extra CH₂ adds electrons and contact area, so dispersion forces and boiling point increase. Viscosity also increases: longer molecules tangle and attract more, so they flow less easily (compare petrol with lubricating oil).",
+        "Branching: pentane (36 °C), 2-methylbutane (28 °C) and 2,2-dimethylpropane (10 °C) all have the formula C₅H₁₂. More branched molecules are more compact, with less surface contact, so weaker dispersion forces and lower boiling points.",
+        "Model answer: 'Ethanol molecules can form hydrogen bonds with each other through their O–H groups, whereas propane molecules are attracted only by weak dispersion forces. More energy is needed to separate ethanol molecules, so its boiling point is higher.'"
+       ],
+       "check": [
+        [
+         "Rank in increasing boiling point: butan-1-ol, pentane, butanoic acid.",
+         "Pentane < butan-1-ol < butanoic acid."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Within the alkanes, boiling point increases with chain length because…",
+       "o": [
+        "covalent bonds get stronger",
+        "dispersion forces get stronger",
+        "hydrogen bonding increases",
+        "molecules become polar"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which has the highest boiling point?",
+       "o": [
+        "Butane",
+        "Propanal",
+        "Propan-1-ol",
+        "Propanoic acid"
+       ],
+       "a": 3,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why 2-methylpropane boils at a lower temperature than butane.",
+       "a": "Branching makes the molecule more compact, reducing surface contact between molecules, so dispersion forces are weaker and less energy is needed to separate them.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why viscosity increases with chain length.",
+       "a": "Longer molecules have stronger dispersion forces and can tangle, so they resist flowing past each other.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "When propan-1-ol boils, which are broken?",
+       "o": [
+        "C–C bonds",
+        "O–H covalent bonds",
+        "hydrogen bonds and dispersion forces between molecules",
+        "C–O bonds"
+       ],
+       "a": 2,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-substitution-addition",
+     "title": "Substitution and addition reactions",
+     "points": [
+      "Substitution: one atom or group replaces another.",
+      "Alkane + Cl₂ (UV light) → chloroalkane + HCl; haloalkane + OH⁻(aq) → alcohol; haloalkane + NH₃ → amine.",
+      "Addition to alkenes: the C=C opens and two atoms add across it.",
+      "Alkene + H₂ (Ni or Pt catalyst) → alkane; + X₂ → dihaloalkane; + HX → haloalkane; + H₂O (H₃PO₄ catalyst, heat, pressure) → alcohol.",
+      "Addition has 100% atom economy; substitution always gives a by-product."
+     ],
+     "explain": "Explain why the addition of water to ethene is preferred to the substitution route from chloroethane for making ethanol.",
+     "map": [
+      [
+       "Substitution",
+       [
+        "alkane + Cl₂ (UV)",
+        "haloalkane + OH⁻ → alcohol",
+        "haloalkane + NH₃ → amine"
+       ]
+      ],
+      [
+       "Addition",
+       [
+        "+ H₂ (Ni)",
+        "+ Br₂",
+        "+ HCl",
+        "+ H₂O (H₃PO₄)"
+       ]
+      ],
+      [
+       "Atom economy",
+       [
+        "addition 100%",
+        "substitution < 100%"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Substitution reactions",
+       "p": [
+        "Making primary haloalkanes: CH₃CH₃(g) + Cl₂(g) → CH₃CH₂Cl(g) + HCl(g), in ultraviolet light. Further substitution gives a mixture of products, which is a disadvantage.",
+        "Making primary alcohols: CH₃CH₂Cl(l) + OH⁻(aq) → CH₃CH₂OH(aq) + Cl⁻(aq), heated with aqueous sodium hydroxide.",
+        "Making primary amines: CH₃CH₂Cl + NH₃ → CH₃CH₂NH₂ + HCl, with ammonia (often in ethanol)."
+       ]
+      },
+      {
+       "h": "Addition reactions of alkenes",
+       "p": [
+        "For unsymmetrical alkenes such as propene, adding HCl or H₂O can give two products (for example propan-1-ol and propan-2-ol). The rapid decolourising of bromine water by an alkene is the test for C=C (next area of study)."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Reagent",
+          "Conditions",
+          "Example product (from ethene, CH₂=CH₂)"
+         ],
+         "rows": [
+          [
+           "H₂",
+           "Ni or Pt catalyst, heat",
+           "ethane, CH₃CH₃"
+          ],
+          [
+           "Cl₂ or Br₂",
+           "room temperature",
+           "1,2-dichloroethane, CH₂ClCH₂Cl"
+          ],
+          [
+           "HCl",
+           "room temperature",
+           "chloroethane, CH₃CH₂Cl"
+          ],
+          [
+           "H₂O (steam)",
+           "H₃PO₄ catalyst, about 300 °C, high pressure",
+           "ethanol, CH₃CH₂OH"
+          ]
+         ],
+         "cap": "Addition reactions: the double bond becomes a single bond."
+        }
+       ],
+       "check": [
+        [
+         "Give the equation for the addition of hydrogen chloride to but-2-ene.",
+         "CH₃CH=CHCH₃ + HCl → CH₃CH₂CHClCH₃ (2-chlorobutane)."
+        ]
+       ]
+      },
+      {
+       "h": "Choosing a route",
+       "p": [
+        "Addition reactions give one product with no by-product, so their atom economy is 100%. Substitution reactions always produce a by-product (HCl, NaCl, Cl⁻), so their atom economy is lower and there is waste to deal with. This is why industry makes ethanol by hydrating ethene rather than from chloroethane (and by fermentation where renewable feedstocks are preferred)."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Ethene + bromine → 1,2-dibromoethane is…",
+       "o": [
+        "substitution",
+        "addition",
+        "condensation",
+        "oxidation"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give the reagent and conditions to make ethanol from ethene.",
+       "a": "Steam (water) with a phosphoric acid catalyst, about 300 °C and high pressure.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write an equation for making propan-1-ol from 1-chloropropane.",
+       "a": "CH₃CH₂CH₂Cl + OH⁻(aq) → CH₃CH₂CH₂OH + Cl⁻(aq)",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write an equation for making ethanamine from chloroethane.",
+       "a": "CH₃CH₂Cl + NH₃ → CH₃CH₂NH₂ + HCl",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which catalyst is used to add hydrogen to an alkene?",
+       "o": [
+        "H₃PO₄",
+        "Ni or Pt",
+        "concentrated H₂SO₄",
+        "UV light"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does adding water to propene give two products?",
+       "a": "Propene is unsymmetrical: the OH can add to carbon 1 or carbon 2, giving propan-1-ol or propan-2-ol.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-esters-pathways",
+     "title": "Oxidation, esters and reaction pathways",
+     "points": [
+      "Primary alcohols are oxidised (acidified Cr₂O₇²⁻ or MnO₄⁻) to carboxylic acids (via aldehydes); secondary alcohols to ketones; tertiary alcohols do not react.",
+      "Esterification: carboxylic acid + alcohol ⇌ ester + water, with a concentrated H₂SO₄ catalyst and heat (reflux).",
+      "Ester hydrolysis reverses it: ester + water (acid or base) → carboxylic acid (or its salt) + alcohol.",
+      "Pathways: alkene → alcohol → carboxylic acid; haloalkane → amine; alcohol + acid → ester.",
+      "In a pathway question give each reactant, product, reagent, condition and catalyst."
+     ],
+     "explain": "Describe a two-step pathway from ethene to ethanoic acid.",
+     "map": [
+      [
+       "Oxidation",
+       [
+        "1° alcohol → acid",
+        "2° → ketone",
+        "3° no reaction",
+        "Cr₂O₇²⁻ orange → green"
+       ]
+      ],
+      [
+       "Esters",
+       [
+        "acid + alcohol ⇌ ester + water",
+        "H₂SO₄",
+        "hydrolysis"
+       ]
+      ],
+      [
+       "Pathways",
+       [
+        "alkene → alcohol → acid",
+        "haloalkane → amine"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Oxidising alcohols",
+       "p": [
+        "Heated with acidified potassium dichromate (orange Cr₂O₇²⁻ → green Cr³⁺) or acidified permanganate (purple MnO₄⁻ → colourless Mn²⁺), a primary alcohol is oxidised first to an aldehyde and then to a carboxylic acid: CH₃CH₂OH → CH₃CHO → CH₃COOH. A secondary alcohol gives a ketone: propan-2-ol → propanone. A tertiary alcohol has no H on the C–OH carbon and is not oxidised.",
+        "Using half-equations in acid: CH₃CH₂OH(aq) + H₂O(l) → CH₃COOH(aq) + 4H⁺(aq) + 4e⁻."
+       ]
+      },
+      {
+       "h": "Esterification and hydrolysis",
+       "p": [
+        "Ethanoic acid + ethanol ⇌ ethyl ethanoate + water: CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O. Concentrated sulfuric acid catalyses the reaction; heating under reflux lets it react without losing volatile liquids. It is a condensation reaction (a small molecule, water, is released) and is reversible, so yields are below 100%.",
+        "Hydrolysis: heating an ester with dilute acid reverses this. Heating with NaOH(aq) gives the alcohol and the salt of the acid: CH₃COOCH₂CH₃ + OH⁻ → CH₃COO⁻ + CH₃CH₂OH."
+       ]
+      },
+      {
+       "h": "Reaction pathways",
+       "p": [
+        "VCAA's 2024 report noted that limewater is not a test for a carboxylic acid, and that a terminal OH must be written correctly (HOCH₂… or …CH₂OH, not OHCH₂…)."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Target",
+          "Pathway"
+         ],
+         "rows": [
+          [
+           "Ethanoic acid from ethene",
+           "ethene + H₂O (H₃PO₄, heat, pressure) → ethanol; ethanol + acidified K₂Cr₂O₇ (heat) → ethanoic acid"
+          ],
+          [
+           "Ethyl ethanoate from ethene",
+           "make ethanol (as above); oxidise some to ethanoic acid; react acid + ethanol with conc. H₂SO₄"
+          ],
+          [
+           "Propan-1-amine from propane",
+           "propane + Cl₂ (UV) → 1-chloropropane; + NH₃ → propan-1-amine"
+          ],
+          [
+           "Propanoic acid from 1-chloropropane",
+           "+ NaOH(aq) → propan-1-ol; + acidified KMnO₄ → propanoic acid"
+          ]
+         ],
+         "cap": "Name each reagent and condition; write each intermediate."
+        }
+       ],
+       "check": [
+        [
+         "Give the products of hydrolysing methyl propanoate with dilute acid.",
+         "Propanoic acid and methanol."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Propan-2-ol is oxidised by acidified dichromate to…",
+       "o": [
+        "propanoic acid",
+        "propanal",
+        "propanone",
+        "nothing"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write the equation for the esterification of methanol with butanoic acid, naming the product.",
+       "a": "CH₃CH₂CH₂COOH + CH₃OH ⇌ CH₃CH₂CH₂COOCH₃ + H₂O; methyl butanoate.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which alcohol does not react with acidified dichromate?",
+       "o": [
+        "Ethanol",
+        "Propan-2-ol",
+        "2-methylpropan-2-ol",
+        "Butan-1-ol"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give a two-step pathway from ethene to ethanoic acid, with reagents and conditions.",
+       "a": "Ethene + steam, H₃PO₄ catalyst, heat and pressure → ethanol; ethanol + acidified K₂Cr₂O₇ (or KMnO₄), heat → ethanoic acid.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What colour change shows that acidified dichromate has oxidised an alcohol?",
+       "a": "Orange (Cr₂O₇²⁻) to green (Cr³⁺).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is concentrated sulfuric acid used in esterification?",
+       "a": "It is a catalyst (speeds up the reaction); it also absorbs water, which helps shift the equilibrium towards the ester.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-biomolecule-reactions",
+     "title": "Condensation and hydrolysis of biomolecules; biodiesel",
+     "points": [
+      "Condensation joins small molecules into large ones, releasing water: amino acids → proteins (peptide/amide links); glucose → starch and glycogen (glycosidic links); glycerol + 3 fatty acids → triglycerides (ester links).",
+      "Hydrolysis breaks these links with water (and enzymes in digestion), releasing the small molecules.",
+      "Proteins are made for structure and enzymes; starch (plants) and glycogen (animals) store glucose; fats and oils store energy.",
+      "Transesterification: triglyceride + 3 methanol → 3 fatty acid methyl esters (biodiesel) + glycerol, with a NaOH or KOH catalyst.",
+      "Biodiesel is renewable and biodegradable but has a higher viscosity and can gel in cold weather."
+     ],
+     "explain": "Explain why digestion is described as hydrolysis.",
+     "map": [
+      [
+       "Condensation",
+       [
+        "peptide link",
+        "glycosidic link",
+        "ester link",
+        "water released"
+       ]
+      ],
+      [
+       "Hydrolysis",
+       [
+        "water added",
+        "enzymes",
+        "digestion"
+       ]
+      ],
+      [
+       "Biodiesel",
+       [
+        "transesterification",
+        "methanol",
+        "KOH",
+        "glycerol by-product"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Building biomolecules by condensation",
+       "p": [
+        "Proteins: the amine group of one 2-amino acid reacts with the carboxyl group of another, forming an amide (peptide) link –CONH– and water. Many links make a polypeptide. The Data Book lists the 2-amino acids and their side chains.",
+        "Carbohydrates: glucose molecules join through glycosidic (C–O–C) links, releasing water, to form starch (plants' energy store) and glycogen (animals' energy store). n C₆H₁₂O₆ → (C₆H₁₀O₅)ₙ + n H₂O.",
+        "Fats and oils (triglycerides): glycerol (propane-1,2,3-triol) reacts with three fatty acids, forming three ester links and three water molecules. Fats are mostly saturated (solid); oils have more C=C double bonds (liquid)."
+       ]
+      },
+      {
+       "h": "Breaking them down by hydrolysis",
+       "p": [
+        "In digestion, enzymes catalyse hydrolysis: water is added across each link, breaking proteins into amino acids, starch into glucose, and triglycerides into glycerol and fatty acids. These smaller molecules can be absorbed and used for energy or to build new molecules."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Biomolecule",
+          "Link",
+          "Hydrolysis products"
+         ],
+         "rows": [
+          [
+           "Protein",
+           "amide (peptide)",
+           "2-amino acids"
+          ],
+          [
+           "Starch / glycogen",
+           "glycosidic",
+           "glucose"
+          ],
+          [
+           "Triglyceride",
+           "ester",
+           "glycerol + 3 fatty acids"
+          ]
+         ],
+         "cap": "Condensation forms these links; hydrolysis breaks them."
+        }
+       ]
+      },
+      {
+       "h": "Biodiesel by transesterification",
+       "p": [
+        "A plant oil (a triglyceride) reacts with methanol, using a strong base catalyst (KOH or NaOH): triglyceride + 3CH₃OH → 3 fatty acid methyl esters + glycerol. The methyl esters are biodiesel. The glycerol by-product can be sold for soap and cosmetics.",
+        "Compared with diesel, biodiesel is renewable, biodegradable and contains no sulfur, and its CO₂ was recently absorbed by the plants. But it releases slightly less energy per gram, it is more viscous and can gel in cold weather, and growing oil crops competes for land."
+       ],
+       "check": [
+        [
+         "How many water molecules are released when a tripeptide forms?",
+         "Two (one per peptide link)."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "The link formed between two amino acids is…",
+       "o": [
+        "an ester link",
+        "a glycosidic link",
+        "an amide (peptide) link",
+        "a hydrogen bond"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Hydrolysis of starch gives…",
+       "o": [
+        "amino acids",
+        "glucose",
+        "glycerol",
+        "fatty acids"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write a word equation for the transesterification of a triglyceride with methanol.",
+       "a": "Triglyceride + 3 methanol → 3 fatty acid methyl esters (biodiesel) + glycerol (KOH catalyst).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why the formation of a triglyceride is a condensation reaction.",
+       "a": "Glycerol and fatty acids join through ester links, and a small molecule (water) is released for each link formed.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "How many water molecules are released when [[n]] glucose molecules join in a straight chain?",
+       "vars": {
+        "n": [
+         2,
+         50,
+         1
+        ]
+       },
+       "ans": "n-1",
+       "dp": 0,
+       "s": [
+        "Each glycosidic link releases one water molecule",
+        "A chain of [[n]] units has [[=n-1]] links: [[=n-1]] water molecules"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Give one advantage and one disadvantage of biodiesel compared with diesel.",
+       "a": "Advantage: renewable and biodegradable, and its CO₂ was recently absorbed by plants. Disadvantage: more viscous, can gel in cold weather; crops compete with food for land.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-yield-atom-economy",
+     "title": "Percentage yield, atom economy and green chemistry",
+     "points": [
+      "% yield = actual yield ÷ theoretical yield × 100.",
+      "Overall yield of a multi-step pathway = product of the step yields.",
+      "% atom economy = molar mass of desired product ÷ molar mass of all reactants × 100 (from the balanced equation).",
+      "High atom economy means less waste: addition reactions are 100%.",
+      "Green chemistry: renewable feedstocks, catalysis and designing safer chemicals."
+     ],
+     "explain": "Explain the difference between percentage yield and atom economy.",
+     "map": [
+      [
+       "Yield",
+       [
+        "actual ÷ theoretical",
+        "multi-step: multiply"
+       ]
+      ],
+      [
+       "Atom economy",
+       [
+        "desired ÷ all reactants",
+        "from equation"
+       ]
+      ],
+      [
+       "Green chemistry",
+       [
+        "renewable feedstocks",
+        "catalysis",
+        "safer chemicals"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Percentage yield",
+       "p": [
+        "6.00 g of ethanoic acid (M = 60.0) reacts with excess ethanol. Theoretical: 0.100 mol of ethyl ethanoate (M = 88.0), 8.80 g. Actual: 5.72 g. % yield = 5.72 ÷ 8.80 × 100 = 65.0%. Yields are below 100% because of reversible reactions, side reactions, incomplete reactions and losses during purification.",
+        "Multi-step: if step 1 has an 80% yield and step 2 a 70% yield, the overall yield is 0.80 × 0.70 = 56%. Long pathways lose a lot of material, which is a reason to find shorter routes."
+       ]
+      },
+      {
+       "h": "Atom economy",
+       "p": [
+        "Atom economy measures how many reactant atoms end up in the desired product. From the balanced equation: % atom economy = M(desired product) ÷ total M(all reactants) × 100.",
+        "Atom economy and yield answer different questions: yield is how much product you actually got compared with the maximum; atom economy is how much of the reactants could ever become product. VCAA's 2024 report: when both are asked, calculate both."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Route to ethanol",
+          "Equation",
+          "Atom economy"
+         ],
+         "rows": [
+          [
+           "Hydration of ethene",
+           "C₂H₄ + H₂O → C₂H₅OH",
+           "46.0 ÷ (28.0 + 18.0) = 100%"
+          ],
+          [
+           "Fermentation",
+           "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+           "92.0 ÷ 180.0 = 51.1%"
+          ],
+          [
+           "Substitution",
+           "C₂H₅Cl + NaOH → C₂H₅OH + NaCl",
+           "46.0 ÷ (64.5 + 40.0) = 44.0%"
+          ]
+         ],
+         "cap": "Same product, very different atom economies."
+        }
+       ],
+       "check": [
+        [
+         "Fermentation has a low atom economy. Give one reason it is still considered sustainable.",
+         "It uses a renewable feedstock (glucose from crops), at low temperatures with enzyme catalysts; the CO₂ by-product was recently absorbed by the crop."
+        ]
+       ]
+      },
+      {
+       "h": "Green chemistry and sustainability",
+       "p": [
+        "Three principles are emphasised here. Use of renewable feedstocks: plant-based materials rather than fossil fuels (bioethanol, biodiesel, bioplastics). Catalysis: catalysts that give the same product with less waste and energy. Designing safer chemicals: products that do their job with minimal toxicity. High atom economy supports the prevention of waste."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Practice",
+         "head": [
+          "Question",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "% yield: theoretical 12.5 g, actual 9.0 g",
+           {
+            "a": 72,
+            "dp": 1
+           }
+          ],
+          [
+           "Overall % yield of 3 steps at 90%, 80%, 75%",
+           {
+            "a": 54,
+            "dp": 1
+           }
+          ],
+          [
+           "% atom economy: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O (M: 60.0, 46.0, 88.0)",
+           {
+            "a": 83.0,
+            "dp": 1
+           }
+          ],
+          [
+           "% atom economy: C₃H₆ + Br₂ → C₃H₆Br₂",
+           {
+            "a": 100,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "Atom economy uses the balanced equation."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Theoretical yield [[t]] g, actual yield [[a]] g. % yield (1 d.p.)?",
+       "vars": {
+        "t": [
+         10,
+         30,
+         0.5
+        ],
+        "a": [
+         3,
+         9.5,
+         0.5
+        ]
+       },
+       "ans": "a/t*100",
+       "dp": 1,
+       "s": [
+        "[[a]] ÷ [[t]] × 100 = [[=a/t*100|1]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "n",
+       "q": "Step yields are [[a]]% and [[b]]%. Overall % yield (1 d.p.)?",
+       "vars": {
+        "a": [
+         50,
+         95,
+         5
+        ],
+        "b": [
+         50,
+         95,
+         5
+        ]
+       },
+       "ans": "a*b/100",
+       "dp": 1,
+       "s": [
+        "[[a]]% × [[b]]% = [[=a*b/100|1]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "c",
+       "q": "Calculate the atom economy of making chloroethane by C₂H₆ + Cl₂ → C₂H₅Cl + HCl (M: 30.0, 71.0, 64.5).",
+       "a": "64.5 ÷ (30.0 + 71.0) × 100 = 63.9%.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which reaction type always has 100% atom economy?",
+       "o": [
+        "Substitution",
+        "Addition",
+        "Condensation",
+        "Hydrolysis"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why a high atom economy benefits industry and society.",
+       "a": "Less of the reactants is wasted as by-products, so fewer raw materials are used, less waste must be treated or disposed of, and costs and environmental impacts are lower.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one example of the green chemistry principle 'use of renewable feedstocks'.",
+       "a": "Making ethanol by fermenting sugar from crops, or biodiesel from plant oils, instead of from crude oil.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 4 · Analysing and using organic compounds",
+   "topics": [
+    {
+     "id": "c-lab-tests",
+     "title": "Qualitative tests, melting points and distillation",
+     "points": [
+      "C=C: bromine water decolourises rapidly (orange-brown → colourless) at room temperature.",
+      "Hydroxyl (primary and secondary alcohols): acidified dichromate turns orange → green, or acidified permanganate purple → colourless.",
+      "Carboxyl: add sodium carbonate or hydrogencarbonate: effervescence of CO₂.",
+      "Melting point: a pure substance melts sharply at its known value; impurities usually lower it and broaden the range.",
+      "Distillation separates liquids by boiling point: simple for very different boiling points, fractional for close ones."
+     ],
+     "explain": "Explain why a broad melting range suggests an impure sample.",
+     "map": [
+      [
+       "Tests",
+       [
+        "bromine water: C=C",
+        "dichromate: OH",
+        "carbonate: COOH"
+       ]
+      ],
+      [
+       "Purity",
+       [
+        "melting point",
+        "range"
+       ]
+      ],
+      [
+       "Separation",
+       [
+        "simple distillation",
+        "fractional distillation"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Area of Study 2 is about finding out what is in a sample and how pure it is. Laboratory tests and techniques come first; instruments follow."
+       ]
+      },
+      {
+       "h": "Qualitative tests for functional groups",
+       "p": [
+        "VCAA's 2024 report: limewater on its own is not a test for a carboxylic acid; it tests the CO₂ released when the acid reacts with a carbonate."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Group",
+          "Test",
+          "Positive result"
+         ],
+         "rows": [
+          [
+           "C=C (alkene)",
+           "shake with bromine water at room temperature",
+           "orange-brown colour disappears quickly"
+          ],
+          [
+           "–OH (primary or secondary alcohol)",
+           "warm with acidified K₂Cr₂O₇ (or KMnO₄)",
+           "orange → green (purple → colourless)"
+          ],
+          [
+           "–COOH (carboxylic acid)",
+           "add Na₂CO₃ or NaHCO₃ solution",
+           "bubbles of CO₂ (which turn limewater milky)"
+          ]
+         ],
+         "cap": "Tertiary alcohols do not change the dichromate colour."
+        }
+       ]
+      },
+      {
+       "h": "Melting point and purity",
+       "p": [
+        "A pure crystalline substance melts over a narrow range (1 to 2 °C) at its known melting point. Impurities usually lower the melting point and spread it over a wider range. Comparing a sample's melting range with the literature value tests its identity and purity.",
+        "VCAA's 2025 report warns: a different melting point does not always mean an impure sample. It may be a different compound altogether, such as unreacted starting material. The sharpness of the range is the better indicator of purity."
+       ]
+      },
+      {
+       "h": "Distillation",
+       "p": [
+        "Simple distillation separates a liquid from dissolved solids, or liquids whose boiling points differ greatly: the more volatile liquid boils, its vapour is condensed and collected. Fractional distillation adds a fractionating column with a temperature gradient, giving many evaporation–condensation cycles, so liquids with close boiling points can be separated (ethanol 78 °C from water 100 °C). Distillation is used to purify consumer products and to check them: a pure liquid boils at a constant temperature."
+       ],
+       "check": [
+        [
+         "Which technique purifies an oil, simple distillation or recrystallisation?",
+         "Distillation: recrystallisation is for solids (VCAA 2024)."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Which compound rapidly decolourises bromine water?",
+       "o": [
+        "Hexane",
+        "Hex-1-ene",
+        "Hexan-1-ol",
+        "Hexanoic acid"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Acidified dichromate stays orange when warmed with…",
+       "o": [
+        "ethanol",
+        "propan-2-ol",
+        "2-methylpropan-2-ol",
+        "butan-1-ol"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Describe a test to show a compound is a carboxylic acid.",
+       "a": "Add sodium carbonate (or hydrogencarbonate) solution: effervescence (CO₂) shows an acid; the gas turns limewater milky.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A sample of aspirin melts from 128–133 °C; pure aspirin melts at 135–136 °C. What can you conclude?",
+       "a": "The lower and broader melting range suggests the sample is impure.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is fractional distillation used instead of simple distillation for ethanol and water?",
+       "a": "Their boiling points are relatively close; the fractionating column gives many vaporisation–condensation steps, giving a much better separation.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A pure liquid distils at…",
+       "o": [
+        "a steadily rising temperature",
+        "a constant temperature",
+        "room temperature",
+        "any temperature"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-volumetric",
+     "title": "Degree of unsaturation and redox titrations",
+     "points": [
+      "Each C=C double bond reacts with one I₂ molecule (addition).",
+      "Iodine number: mass of I₂ (g) that reacts with 100 g of a fat or oil; higher = more unsaturated.",
+      "Moles of I₂ ÷ moles of compound = number of C=C double bonds per molecule.",
+      "Redox titration: a standard oxidant (e.g. acidified KMnO₄, self-indicating) reacts with a reductant (e.g. Fe²⁺).",
+      "Use n = cV for the titrant, the mole ratio from the overall equation, then find the unknown; identify the limiting and excess reactants."
+     ],
+     "explain": "Explain why acidified permanganate needs no separate indicator in a redox titration.",
+     "map": [
+      [
+       "Unsaturation",
+       [
+        "I₂ adds across C=C",
+        "iodine number",
+        "mol I₂ ÷ mol compound"
+       ]
+      ],
+      [
+       "Redox titration",
+       [
+        "standard solution",
+        "titre",
+        "n = cV",
+        "mole ratio"
+       ]
+      ],
+      [
+       "Accuracy",
+       [
+        "concordant titres",
+        "rinsing"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Measuring unsaturation with iodine",
+       "p": [
+        "Iodine adds across C=C double bonds just as bromine does. One mole of I₂ reacts with each mole of C=C. The iodine number is the mass of iodine in grams that reacts with 100 g of the fat or oil.",
+        "Oleic acid, C₁₈H₃₄O₂ (M = 282.0), has one C=C. 100 g = 0.3546 mol, which reacts with 0.3546 mol I₂ (M = 253.8): 90.0 g, so its iodine number is 90. Linoleic acid, C₁₈H₃₂O₂ (M = 280.0), has two C=C: 100 g = 0.3571 mol, needs 0.7143 mol I₂ = 181 g, iodine number 181.",
+        "Finding the number of double bonds: 0.0100 mol of an oil reacts with 7.62 g of I₂ = 0.0300 mol, so each molecule has 3 C=C bonds."
+       ]
+      },
+      {
+       "h": "Redox titrations",
+       "p": [
+        "Acidified potassium permanganate is a standard oxidant: MnO₄⁻(aq) + 8H⁺(aq) + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l). Purple MnO₄⁻ becomes nearly colourless Mn²⁺, so the end point is the first permanent pale pink: it is self-indicating.",
+        "Worked example: a 20.00 mL aliquot of Fe²⁺ solution needs an average (concordant) titre of 18.50 mL of 0.0200 M KMnO₄. n(MnO₄⁻) = 0.0200 × 0.01850 = 3.70 × 10⁻⁴ mol. n(Fe²⁺) = 5 × 3.70 × 10⁻⁴ = 1.85 × 10⁻³ mol. c(Fe²⁺) = 1.85 × 10⁻³ ÷ 0.02000 = 0.0925 M.",
+        "Limiting and excess: mixing 0.00100 mol MnO₄⁻ with 0.00400 mol Fe²⁺: Fe²⁺ needs 0.00080 mol MnO₄⁻, so Fe²⁺ is limiting and 0.00020 mol MnO₄⁻ is in excess (the solution stays purple).",
+        "VCAA's 2025 report: the most common titration error is ignoring a dilution or the mole ratio. Back titrations are not in the study design."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Practice",
+         "head": [
+          "Question",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Iodine number of an oil: 5.00 g reacts with 6.60 g I₂",
+           {
+            "a": 132
+           }
+          ],
+          [
+           "C=C per molecule: 0.0200 mol fat reacts with 0.0400 mol I₂",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "c(Fe²⁺) M: 25.00 mL aliquot, titre 22.40 mL of 0.0150 M KMnO₄",
+           {
+            "a": 0.0672,
+            "dp": 4
+           }
+          ],
+          [
+           "n(Cr₂O₇²⁻) needed for 0.00600 mol Fe²⁺ (Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → …)",
+           {
+            "a": 0.001,
+            "dp": 4
+           }
+          ]
+         ],
+         "cap": "Iodine number = mass of I₂ per 100 g."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "[[m]] g of an oil reacts with [[i]] g of iodine. Iodine number? (nearest whole)",
+       "vars": {
+        "m": [
+         2,
+         10,
+         0.5
+        ],
+        "i": [
+         1,
+         15,
+         0.5
+        ]
+       },
+       "ans": "i/m*100",
+       "dp": 0,
+       "s": [
+        "Iodine number = g I₂ per 100 g oil = [[i]] ÷ [[m]] × 100 = [[=i/m*100|0]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "A [[a]] mL aliquot of Fe²⁺ needs [[t]] mL of [[c]] M KMnO₄. c(Fe²⁺) in M (4 d.p.)?",
+       "vars": {
+        "a": {
+         "pick": [
+          10.0,
+          20.0,
+          25.0
+         ]
+        },
+        "t": [
+         10,
+         25,
+         0.05
+        ],
+        "c": {
+         "pick": [
+          0.01,
+          0.02,
+          0.025
+         ]
+        }
+       },
+       "ans": "5*c*t/a",
+       "dp": 4,
+       "s": [
+        "n(MnO₄⁻) = [[c]] × [[t]]/1000 = [[=c*t/1000|6]] mol",
+        "n(Fe²⁺) = 5 × that = [[=5*c*t/1000|6]] mol",
+        "c = ÷ [[a]]/1000 = [[=5*c*t/a|4]] M"
+       ],
+       "unit": "M"
+      },
+      {
+       "t": "m",
+       "q": "Each C=C double bond reacts with…",
+       "o": [
+        "half an I₂",
+        "one I₂",
+        "two I₂",
+        "one I⁻"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why a higher iodine number indicates a more unsaturated oil.",
+       "a": "Iodine adds across C=C double bonds, so more iodine reacting per 100 g means more C=C bonds.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is KMnO₄ called self-indicating?",
+       "a": "Its intense purple colour disappears as it is reduced to nearly colourless Mn²⁺; the first permanent pink shows excess permanganate, so no indicator is needed.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why are concordant titres (within 0.10 mL) required?",
+       "a": "They show precision; averaging concordant results reduces random error.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-mass-spec",
+     "title": "Mass spectrometry",
+     "points": [
+      "A mass spectrum shows the m/z of ions formed from the molecule and its fragments, with relative abundance.",
+      "The molecular ion peak (M⁺) at the highest m/z (ignoring small isotope peaks) gives the molecular mass.",
+      "The base peak is the tallest (most abundant) ion; it is set to 100%.",
+      "Common fragments: 15 CH₃⁺, 29 C₂H₅⁺ or CHO⁺, 31 CH₂OH⁺, 43 CH₃CO⁺ or C₃H₇⁺, 45 COOH⁺; losses: M − 15 (CH₃), M − 17 (OH), M − 18 (H₂O).",
+      "Chlorine gives M and M+2 peaks in a 3 : 1 ratio; bromine 1 : 1. m/z has no unit."
+     ],
+     "explain": "Explain how a mass spectrum shows the molecular mass of a compound.",
+     "map": [
+      [
+       "Peaks",
+       [
+        "molecular ion",
+        "base peak",
+        "fragments"
+       ]
+      ],
+      [
+       "Fragments",
+       [
+        "15",
+        "29",
+        "31",
+        "43",
+        "45"
+       ]
+      ],
+      [
+       "Isotopes",
+       [
+        "Cl 3:1",
+        "Br 1:1"
+       ]
+      ],
+      [
+       "Language",
+       [
+        "m/z, no unit"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Reading a mass spectrum",
+       "p": [
+        "In a mass spectrometer, molecules are ionised and some break into fragments. Each positive ion is detected by its mass-to-charge ratio, m/z. For singly charged ions, m/z equals the ion's mass. (Features of the instrument are not required.)",
+        "The molecular ion, M⁺, is the whole molecule minus one electron. Its m/z is the molecular mass, so it is usually the peak furthest to the right, apart from tiny peaks caused by ¹³C isotopes. The base peak is the most abundant ion and may be a fragment."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Compound (M)",
+          "Key peaks (m/z)",
+          "Assignment"
+         ],
+         "rows": [
+          [
+           "Ethanol (46)",
+           "46, 45, 31, 29, 15",
+           "M⁺; CH₂OH⁺ (31) is the base peak; C₂H₅⁺ (29); CH₃⁺ (15)"
+          ],
+          [
+           "Propanone (58)",
+           "58, 43, 15",
+           "M⁺; CH₃CO⁺ (43) base peak; CH₃⁺"
+          ],
+          [
+           "Ethanoic acid (60)",
+           "60, 45, 43, 15",
+           "M⁺; COOH⁺ (45); CH₃CO⁺ (43); CH₃⁺"
+          ],
+          [
+           "Chloroethane (64.5 avg)",
+           "64 and 66 (3 : 1), 29",
+           "³⁵Cl and ³⁷Cl molecular ions; C₂H₅⁺"
+          ]
+         ],
+         "cap": "Interpreting fragments."
+        }
+       ]
+      },
+      {
+       "h": "Using fragment differences",
+       "p": [
+        "The difference between M⁺ and a fragment shows what was lost: M − 15 lost CH₃, M − 17 lost OH, M − 29 lost C₂H₅ or CHO, M − 45 lost COOH. Quantitative data: relative abundances compare how much of each ion forms.",
+        "VCAA's 2024 report: m/z is not a unit. Write 'a peak at m/z = 56', not '56 m/z'."
+       ],
+       "check": [
+        [
+         "A compound has M⁺ at m/z 74 and a strong peak at 45. Suggest a functional group.",
+         "COOH⁺ (45) suggests a carboxylic acid, such as propanoic acid (M = 74)."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "The molecular ion peak gives the compound's…",
+       "o": [
+        "empirical formula",
+        "molecular mass",
+        "functional groups",
+        "number of H environments"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A peak at m/z = 43 in a ketone is most likely…",
+       "o": [
+        "CH₃⁺",
+        "C₂H₅⁺",
+        "CH₃CO⁺",
+        "COOH⁺"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Two molecular ion peaks at m/z 78 and 80 in a 3 : 1 ratio suggest what?",
+       "a": "The molecule contains one chlorine atom (³⁵Cl and ³⁷Cl in a 3 : 1 ratio).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "M⁺ is at m/z [[m]]; a fragment is at m/z [[=m-15]]. What mass (in amu) was lost, and what group might it be? Enter the mass.",
+       "vars": {
+        "m": [
+         46,
+         120,
+         2
+        ]
+       },
+       "ans": "15",
+       "dp": 0,
+       "s": [
+        "[[m]] − [[=m-15]] = 15: loss of CH₃"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Define the base peak.",
+       "a": "The tallest peak (most abundant ion) in the spectrum, given a relative abundance of 100%.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which is written correctly?",
+       "o": [
+        "a peak at 56 m/z",
+        "a peak at m/z = 56",
+        "56 g mol⁻¹ m/z",
+        "m/z 56 units"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-ir",
+     "title": "Infrared spectroscopy",
+     "points": [
+      "Bonds absorb infrared radiation at characteristic wavenumbers (cm⁻¹), shown as troughs in the spectrum.",
+      "O–H (alcohols) 3200–3600 cm⁻¹; O–H (acids) 2500–3500 cm⁻¹, very broad.",
+      "C=O 1630–1750 cm⁻¹ (exact range depends on the group); C–H 2850–3090 cm⁻¹; N–H 3300–3500 cm⁻¹.",
+      "IR identifies bond types (functional groups), not the full structure.",
+      "The fingerprint region (below about 1500 cm⁻¹) is unique to each compound."
+     ],
+     "explain": "Explain how IR distinguishes an alcohol from a carboxylic acid.",
+     "map": [
+      [
+       "Key bands",
+       [
+        "O–H alcohol",
+        "O–H acid (broad)",
+        "C=O",
+        "C–H",
+        "N–H"
+       ]
+      ],
+      [
+       "Use",
+       [
+        "bond types",
+        "functional groups"
+       ]
+      ],
+      [
+       "Fingerprint",
+       [
+        "< 1500 cm⁻¹",
+        "unique"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "How IR works",
+       "p": [
+        "Covalent bonds vibrate. A bond absorbs infrared radiation of a particular energy (wavenumber, in cm⁻¹), so an IR spectrum shows a trough (low transmittance) wherever a bond absorbs. The Data Book lists characteristic ranges."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Bond",
+          "Wavenumber (cm⁻¹)",
+          "Appearance"
+         ],
+         "rows": [
+          [
+           "O–H (alcohols)",
+           "3200–3600",
+           "broad"
+          ],
+          [
+           "O–H (acids)",
+           "2500–3500",
+           "very broad, overlapping C–H"
+          ],
+          [
+           "N–H (amines, amides)",
+           "3300–3500",
+           "medium"
+          ],
+          [
+           "C–H",
+           "2850–3090",
+           "sharp"
+          ],
+          [
+           "C=O (esters)",
+           "1720–1750",
+           "strong, sharp"
+          ],
+          [
+           "C=O (aldehydes)",
+           "1660–1745",
+           "strong"
+          ],
+          [
+           "C=O (ketones)",
+           "1680–1700",
+           "strong"
+          ],
+          [
+           "C=O (acids)",
+           "1680–1740",
+           "strong"
+          ],
+          [
+           "C=O (amides)",
+           "1630–1680",
+           "strong"
+          ]
+         ],
+         "cap": "From the VCE Chemistry Data Book."
+        }
+       ]
+      },
+      {
+       "h": "Interpreting spectra",
+       "p": [
+        "Ethanol: broad trough at about 3350 (O–H alcohol), troughs near 2950 (C–H), no C=O. Ethanoic acid: very broad trough from 2500 to 3500 (O–H acid) and a strong trough near 1710 (C=O). Ethyl ethanoate: strong C=O near 1740 but no O–H.",
+        "Answer pattern: 'The broad absorption at 3300 cm⁻¹ indicates an O–H (alcohol) bond; the absence of absorption between 1680 and 1750 cm⁻¹ shows there is no C=O.' VCAA's 2025 report rewarded linking each feature to specific data."
+       ],
+       "check": [
+        [
+         "A spectrum shows a strong trough at 1715 cm⁻¹ and no absorption above 3000 cm⁻¹ apart from C–H. Is the compound more likely a ketone or a carboxylic acid?",
+         "A ketone (or aldehyde/ester): a carboxylic acid would also show the very broad O–H from 2500 to 3500 cm⁻¹."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A very broad absorption from 2500 to 3500 cm⁻¹ indicates…",
+       "o": [
+        "O–H in an alcohol",
+        "O–H in a carboxylic acid",
+        "N–H",
+        "C=O"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which bond absorbs at 1720–1750 cm⁻¹?",
+       "o": [
+        "C=O (ester)",
+        "O–H",
+        "C–H",
+        "N–H"
+       ],
+       "a": 0,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How would IR distinguish propan-1-ol from propanal?",
+       "a": "Propan-1-ol shows a broad O–H at 3200–3600 cm⁻¹ and no C=O; propanal shows a strong C=O at 1660–1745 cm⁻¹ and no O–H.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why can't IR alone identify the exact compound?",
+       "a": "It shows which bonds (functional groups) are present, not how the atoms are arranged; many compounds share the same bonds (although the fingerprint region can match a known spectrum).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The fingerprint region is…",
+       "o": [
+        "above 3000 cm⁻¹",
+        "below about 1500 cm⁻¹",
+        "between 1700 and 1750 cm⁻¹",
+        "not used"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-nmr-c13",
+     "title": "¹³C NMR spectroscopy",
+     "points": [
+      "Each different carbon environment gives one peak (low resolution, no splitting).",
+      "The number of peaks = the number of distinct carbon environments; symmetry reduces it.",
+      "Chemical shift (ppm, relative to TMS = 0) shows the type of environment (Data Book table).",
+      "C=O carbons appear far downfield: acids and esters 160–185, aldehydes 190–200, ketones 205–220 ppm.",
+      "Carbons bonded to O, N or halogens appear at higher shifts than alkane carbons."
+     ],
+     "explain": "Explain why propan-2-ol shows two peaks in its ¹³C NMR spectrum but propan-1-ol shows three.",
+     "map": [
+      [
+       "Peaks",
+       [
+        "one per environment",
+        "symmetry"
+       ]
+      ],
+      [
+       "Shifts",
+       [
+        "8–45 alkyl",
+        "50–90 C–O",
+        "110–150 C=C, arenes",
+        "160–220 C=O"
+       ]
+      ],
+      [
+       "Use",
+       [
+        "count environments",
+        "identify types"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Carbon environments",
+       "p": [
+        "Carbons are in the same environment if they are bonded to identical groups, so they are interchangeable by the molecule's symmetry. Propan-1-ol, CH₃CH₂CH₂OH: three different carbons, three peaks. Propan-2-ol, CH₃CH(OH)CH₃: the two CH₃ carbons are equivalent, so two peaks."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Compound",
+          "Environments",
+          "Peaks (approximate shift, ppm)"
+         ],
+         "rows": [
+          [
+           "Propan-1-ol",
+           "3",
+           "CH₂OH 50–90; CH₂ 20–45; CH₃ 8–25"
+          ],
+          [
+           "Propan-2-ol",
+           "2",
+           "CH–OH 50–90; 2 × CH₃ 8–25"
+          ],
+          [
+           "Propanone",
+           "2",
+           "C=O 205–220; 2 × CH₃"
+          ],
+          [
+           "Ethyl ethanoate",
+           "4",
+           "C=O 165–175; O–CH₂; two CH₃"
+          ],
+          [
+           "Benzene",
+           "1",
+           "110–150"
+          ]
+         ],
+         "cap": "Count environments, then match shifts to the Data Book."
+        }
+       ],
+       "check": [
+        [
+         "How many peaks are expected for butanone, CH₃COCH₂CH₃?",
+         "Four: C=O, the CH₃ next to C=O, the CH₂ and the end CH₃."
+        ]
+       ]
+      },
+      {
+       "h": "Using shifts",
+       "p": [
+        "The Data Book table gives ranges: R–CH₃ 8–25; R–CH₂–R 20–45; R–CH₂–OH 50–90; R₂C=CR₂ and arenes 110–150; RCOOH 160–185; esters 165–175; aldehydes 190–200; ketones 205–220 ppm. A peak above 160 ppm means a C=O carbon; between 190 and 220 ppm suggests an aldehyde or ketone rather than an acid or ester."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "How many ¹³C NMR peaks does pentan-3-one, CH₃CH₂COCH₂CH₃, show?",
+       "o": [
+        "2",
+        "3",
+        "5",
+        "4"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A ¹³C peak at 210 ppm suggests…",
+       "o": [
+        "an alkane carbon",
+        "a ketone C=O",
+        "a C–OH carbon",
+        "a benzene carbon"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why propan-2-ol has two peaks.",
+       "a": "The two CH₃ carbons are in identical environments (each bonded to the same CH(OH) carbon), so they give one peak; the CH(OH) carbon gives the other.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "How many peaks would a straight-chain alkane with [[n]] carbons show? (Hint: symmetry.)",
+       "vars": {
+        "n": [
+         3,
+         8,
+         1
+        ]
+       },
+       "ans": "Math.ceil(n/2)",
+       "dp": 0,
+       "s": [
+        "The chain is symmetrical: carbons pair up from each end",
+        "Peaks = ceil([[n]] ÷ 2) = [[=Math.ceil(n/2)]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Which compound, ethanal or ethanoic acid, would show a ¹³C peak at 195 ppm?",
+       "a": "Ethanal: aldehyde carbons are 190–200 ppm; carboxylic acid carbons are 160–185 ppm.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-nmr-h1",
+     "title": "¹H NMR spectroscopy",
+     "points": [
+      "The number of signals = the number of distinct hydrogen environments.",
+      "Chemical shift (ppm) shows the type of environment (Data Book table).",
+      "The integration (relative peak area) gives the ratio of hydrogens in each environment.",
+      "Splitting (high resolution), the n + 1 rule: a signal is split into n + 1 peaks by n hydrogens on neighbouring carbons.",
+      "O–H and N–H signals are usually singlets and their shifts vary."
+     ],
+     "explain": "Use the n + 1 rule to predict the splitting of each signal in ethyl ethanoate.",
+     "map": [
+      [
+       "Information",
+       [
+        "number of signals",
+        "shift",
+        "integration",
+        "splitting"
+       ]
+      ],
+      [
+       "n + 1 rule",
+       [
+        "singlet 0",
+        "doublet 1",
+        "triplet 2",
+        "quartet 3"
+       ]
+      ],
+      [
+       "Patterns",
+       [
+        "ethyl: triplet + quartet",
+        "isopropyl: doublet + septet"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Four pieces of information",
+       "p": [
+        "Number of signals: one per H environment. Chemical shift: where it appears (Data Book). Integration: the height of the integration curve step is proportional to the area of the signal, so the ratio of steps gives the ratio of H atoms. Splitting: in high resolution, each signal is split by H atoms on the adjacent carbon(s): n neighbouring H gives n + 1 peaks."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Neighbouring H (n)",
+          "Peaks (n + 1)",
+          "Name"
+         ],
+         "rows": [
+          [
+           "0",
+           "1",
+           "singlet"
+          ],
+          [
+           "1",
+           "2",
+           "doublet"
+          ],
+          [
+           "2",
+           "3",
+           "triplet"
+          ],
+          [
+           "3",
+           "4",
+           "quartet"
+          ],
+          [
+           "6",
+           "7",
+           "septet"
+          ]
+         ],
+         "cap": "The n + 1 rule."
+        }
+       ]
+      },
+      {
+       "h": "Worked example: ethyl ethanoate, CH₃COOCH₂CH₃",
+       "p": [
+        "An ethyl group (CH₃CH₂–) always gives a triplet (3H) and a quartet (2H). An isopropyl group ((CH₃)₂CH–) gives a doublet (6H) and a septet (1H).",
+        "VCAA's 2024 report: relate integration back to the structure you propose; and read the two parts of an integration question carefully, as they often ask about different terms."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Environment",
+          "Shift (Data Book range)",
+          "Integration",
+          "Splitting"
+         ],
+         "rows": [
+          [
+           "CH₃ next to C=O (CH₃COO–)",
+           "2.0",
+           "3",
+           "singlet (no H on neighbouring carbons)"
+          ],
+          [
+           "O–CH₂ (–COOCH₂–)",
+           "3.7–4.8",
+           "2",
+           "quartet (3 H on the neighbouring CH₃)"
+          ],
+          [
+           "CH₃ of the ethyl group",
+           "about 0.9–1.3",
+           "3",
+           "triplet (2 H on the neighbouring CH₂)"
+          ]
+         ],
+         "cap": "Three signals in a 3 : 2 : 3 ratio."
+        }
+       ],
+       "check": [
+        [
+         "Predict the ¹H NMR of propan-2-ol, (CH₃)₂CHOH.",
+         "Three signals in ratio 6 : 1 : 1: the CH₃ groups (doublet, 6H), the CH (septet, 1H, at 3.3–4.5 ppm), and the OH (singlet, 1H)."
+        ]
+       ]
+      },
+      {
+       "h": "Practice",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Predict for each compound",
+         "head": [
+          "Compound",
+          "Number of signals",
+          "Splitting of the CH₃ signal (1 singlet, 2 doublet, 3 triplet, 4 quartet)"
+         ],
+         "rows": [
+          [
+           "Ethanol, CH₃CH₂OH",
+           {
+            "a": 3
+           },
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Propanone, CH₃COCH₃",
+           {
+            "a": 1
+           },
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Chloroethane, CH₃CH₂Cl",
+           {
+            "a": 2
+           },
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Methyl propanoate, CH₃CH₂COOCH₃ (the ester's OCH₃)",
+           {
+            "a": 3
+           },
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "Count environments; apply n + 1 to neighbours on adjacent carbons."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A signal split into a quartet has how many H atoms on the neighbouring carbon(s)?",
+       "o": [
+        "2",
+        "3",
+        "4",
+        "1"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The integration ratio in an ¹H NMR spectrum tells you…",
+       "o": [
+        "the number of carbons",
+        "the relative number of H atoms in each environment",
+        "the molecular mass",
+        "the bond types"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Predict the number of signals, integration ratio and splitting for chloroethane.",
+       "a": "Two signals: CH₂Cl (quartet, 2H, 3.0–4.5 ppm) and CH₃ (triplet, 3H); ratio 2 : 3.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A spectrum has a triplet (3H) and a quartet (2H). What group is present?",
+       "a": "An ethyl group, CH₃CH₂–.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which compound shows only one ¹H NMR signal?",
+       "o": [
+        "Ethanol",
+        "Propanone",
+        "Propan-1-ol",
+        "Ethyl ethanoate"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does the OH proton in ethanol usually appear as a singlet?",
+       "a": "Under normal conditions the OH proton exchanges rapidly, so it is not split by (and does not split) neighbouring protons.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-structure",
+     "title": "Putting the spectra together",
+     "points": [
+      "MS gives the molecular mass (and fragments); IR gives the bond types; ¹³C NMR gives carbon environments; ¹H NMR gives H environments, ratios and neighbours.",
+      "Start with the formula or M⁺, use IR to find the functional group, then NMR to build the skeleton.",
+      "Check your structure against every piece of data, including integration ratios.",
+      "Justify each feature with a specific piece of evidence.",
+      "Lab tests and melting/boiling points can confirm the result."
+     ],
+     "explain": "Explain why no single technique is enough to identify an unknown organic compound.",
+     "map": [
+      [
+       "MS",
+       [
+        "M⁺",
+        "fragments"
+       ]
+      ],
+      [
+       "IR",
+       [
+        "functional group"
+       ]
+      ],
+      [
+       "¹³C NMR",
+       [
+        "carbon environments"
+       ]
+      ],
+      [
+       "¹H NMR",
+       [
+        "environments",
+        "ratio",
+        "splitting"
+       ]
+      ],
+      [
+       "Check",
+       [
+        "every datum",
+        "justify"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "An unknown compound has the molecular formula C₃H₆O₂. MS: M⁺ at m/z 74, strong peak at 45. IR: very broad trough 2500–3300 cm⁻¹ and a strong trough at 1715 cm⁻¹. ¹³C NMR: three peaks, one at 180 ppm. ¹H NMR: 11.5 ppm (1H, singlet), 2.4 ppm (2H, quartet), 1.1 ppm (3H, triplet).",
+        "Reasoning: M = 74 matches C₃H₆O₂. The broad O–H (acid) and C=O at 1715 cm⁻¹ indicate a carboxylic acid; the m/z 45 fragment is COOH⁺. Three carbon environments, one a C=O (180 ppm, acid range). ¹H NMR: the 11.5 ppm singlet is COOH (9.0–13.0); the quartet and triplet with a 2 : 3 ratio form an ethyl group, the CH₂ at 2.4 ppm being next to the C=O (2.1–2.7).",
+        "Structure: CH₃CH₂COOH, propanoic acid.",
+        "VCAA's 2025 report: support each structural feature with a specific piece of data from the spectra or tables; loose references to shift values were not credited."
+       ]
+      },
+      {
+       "h": "A second case for practice",
+       "p": [
+        "Unknown C₄H₈O₂. IR: strong trough at 1740 cm⁻¹; no O–H absorption. ¹³C NMR: four peaks, one at 171 ppm. ¹H NMR: 4.1 ppm (2H, quartet), 2.0 ppm (3H, singlet), 1.2 ppm (3H, triplet). MS: M⁺ at m/z 88, peak at 43."
+       ],
+       "check": [
+        [
+         "Identify the compound, with reasons.",
+         "Ethyl ethanoate, CH₃COOCH₂CH₃: C=O at 1740 with no O–H suggests an ester; 171 ppm is an ester C=O; the 3H singlet at 2.0 is CH₃ next to C=O (43 = CH₃CO⁺); the 2H quartet at 4.1 (O–CH₂) and 3H triplet form an ethyl group on the oxygen; M = 88."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "A compound has M⁺ at 60, a broad IR trough at 3300 cm⁻¹ and no C=O, three ¹³C peaks and four ¹H signals. Suggest a structure.",
+       "a": "Propan-1-ol, CH₃CH₂CH₂OH (M = 60; alcohol O–H; three carbon environments; four H environments: CH₃, CH₂, CH₂O, OH).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Which technique would best distinguish propan-1-ol from propan-2-ol, and how?",
+       "a": "¹³C NMR (three peaks vs two) or ¹H NMR (four signals vs three, with a 6H doublet and 1H septet for propan-2-ol).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which technique gives the molecular mass?",
+       "o": [
+        "IR",
+        "¹³C NMR",
+        "Mass spectrometry",
+        "¹H NMR"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "An unknown has a ¹H NMR doublet (6H) and septet (1H). What group does this indicate?",
+       "a": "An isopropyl group, (CH₃)₂CH–.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Strong IR absorption at 1700 cm⁻¹ with no O–H, and a ¹³C peak at 210 ppm, suggest…",
+       "o": [
+        "an alcohol",
+        "a carboxylic acid",
+        "a ketone",
+        "an ester"
+       ],
+       "a": 2,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-hplc",
+     "title": "Chromatography and HPLC",
+     "points": [
+      "Chromatography separates components by their different attraction to a stationary phase and solubility in a mobile phase.",
+      "HPLC pumps a liquid mobile phase at high pressure through a column of fine stationary-phase particles.",
+      "Retention time identifies a component (under the same conditions); peak area measures its amount.",
+      "A calibration curve from standards of known concentration gives the concentration of a sample.",
+      "Allow for any dilution of the sample when giving the final concentration."
+     ],
+     "explain": "Explain why two compounds have different retention times in HPLC.",
+     "map": [
+      [
+       "Principle",
+       [
+        "stationary phase",
+        "mobile phase",
+        "adsorb vs dissolve"
+       ]
+      ],
+      [
+       "HPLC",
+       [
+        "retention time: identity",
+        "peak area: amount"
+       ]
+      ],
+      [
+       "Quantify",
+       [
+        "standards",
+        "calibration curve",
+        "dilution factor"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "How chromatography separates",
+       "p": [
+        "Each component is attracted to the stationary phase (it adsorbs) and dissolves in the mobile phase (it is carried along). A component strongly attracted to the stationary phase moves slowly; one more soluble in the mobile phase moves quickly. With a polar stationary phase, polar compounds are held longer.",
+        "In HPLC, the stationary phase is a column of tiny particles and the liquid mobile phase is pumped through at high pressure, giving fast, sharp separations. The time each component takes to reach the detector is its retention time. (Instrument details are not required.)"
+       ]
+      },
+      {
+       "h": "Quantitative analysis with a calibration curve",
+       "p": [
+        "Standards of known concentration are run under identical conditions; their peak areas are plotted against concentration. The sample's peak area is read off the line. If the sample was diluted (for example, 10.0 mL made up to 100.0 mL, a dilution factor of 10) before analysis, multiply: 26 × 10 = 260 mg L⁻¹ in the original.",
+        "VCAA's 2025 report: the most common error was not allowing for dilution or stoichiometry."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          45
+         ],
+         "y": [
+          0,
+          7
+         ],
+         "xstep": 10,
+         "ystep": 1,
+         "xl": "concentration (mg L⁻¹)",
+         "yl": "peak area (× 10⁴)",
+         "fns": [
+          {
+           "f": "0.15*x",
+           "dom": [
+            0,
+            45
+           ]
+          }
+         ],
+         "dots": [
+          [
+           0,
+           0
+          ],
+          [
+           10,
+           1.5
+          ],
+          [
+           20,
+           3.0
+          ],
+          [
+           30,
+           4.5
+          ],
+          [
+           40,
+           6.0
+          ]
+         ],
+         "segs": [
+          [
+           0,
+           3.9,
+           26,
+           3.9
+          ],
+          [
+           26,
+           0,
+           26,
+           3.9
+          ]
+         ],
+         "pts": [
+          [
+           26,
+           3.9,
+           "sample: 26 mg L⁻¹",
+           8,
+           -8
+          ]
+         ],
+         "cap": "HPLC calibration curve from standards. The sample's peak area (3.9 × 10⁴) is read across to the line and down: 26 mg L⁻¹."
+        }
+       ],
+       "check": [
+        [
+         "Why must the sample be run under the same conditions as the standards?",
+         "Retention time and peak response depend on the column, mobile phase, flow rate and temperature; only under identical conditions can retention times be compared and areas read from the same calibration line."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "In HPLC, the identity of a component is indicated by its…",
+       "o": [
+        "peak area",
+        "retention time",
+        "peak height only",
+        "colour"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A calibration line has gradient [[g]] (area per mg L⁻¹, through the origin). A sample gives an area of [[a]]. Concentration (mg L⁻¹, 1 d.p.)?",
+       "vars": {
+        "g": [
+         0.1,
+         0.5,
+         0.05
+        ],
+        "a": [
+         1,
+         9,
+         0.5
+        ]
+       },
+       "ans": "a/g",
+       "dp": 1,
+       "s": [
+        "c = area ÷ gradient = [[a]] ÷ [[g]] = [[=a/g|1]] mg L⁻¹"
+       ],
+       "unit": "mg/L"
+      },
+      {
+       "t": "n",
+       "q": "The diluted sample's concentration is [[c]] mg L⁻¹. It was made by diluting [[v]] mL to 100.0 mL. Original concentration (mg L⁻¹)?",
+       "vars": {
+        "c": [
+         5,
+         40,
+         1
+        ],
+        "v": {
+         "pick": [
+          5.0,
+          10.0,
+          20.0,
+          25.0
+         ]
+        }
+       },
+       "ans": "c*100/v",
+       "dp": 1,
+       "s": [
+        "Dilution factor = 100.0 ÷ [[v]] = [[=100/v]]",
+        "Original = [[c]] × [[=100/v]] = [[=c*100/v|1]] mg L⁻¹"
+       ],
+       "unit": "mg/L"
+      },
+      {
+       "t": "c",
+       "q": "Explain why a polar compound has a longer retention time than a non-polar one when the stationary phase is polar.",
+       "a": "It is more strongly attracted (adsorbed) to the polar stationary phase, so it spends more time held on the column and moves more slowly.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is a calibration curve needed rather than a single standard?",
+       "a": "It shows the relationship between peak area and concentration over a range, reducing the effect of a single measurement error and checking linearity.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-medicines",
+     "title": "Medicines from plants; structure and chirality",
+     "points": [
+      "Natural active ingredients are extracted from plants by solvent extraction, then purified by distillation (including steam distillation).",
+      "A good extraction solvent dissolves the compound, does not mix with water, does not react, and is volatile.",
+      "Identify functional groups in medicine structures: e.g. aspirin (carboxylic acid, ester, benzene ring), paracetamol (amide, hydroxyl on a benzene ring).",
+      "A chiral carbon has four different groups attached; it gives two enantiomers (non-superimposable mirror images).",
+      "Enantiomers can act differently in the body: one may be active and the other inactive or harmful."
+     ],
+     "explain": "Explain why the shape of a medicine molecule, including its chirality, affects how well it works.",
+     "map": [
+      [
+       "Extraction",
+       [
+        "solvent",
+        "separating funnel",
+        "distillation",
+        "steam distillation"
+       ]
+      ],
+      [
+       "Structures",
+       [
+        "aspirin",
+        "paracetamol",
+        "functional groups"
+       ]
+      ],
+      [
+       "Chirality",
+       [
+        "4 different groups",
+        "enantiomers",
+        "different activity"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "From plant to medicine",
+       "p": [
+        "Many medicines began as plant compounds: salicin from willow bark (leading to aspirin), morphine from poppies, eucalyptol from eucalyptus leaves. The plant material is crushed and mixed with a solvent in which the compound is very soluble. A separating funnel separates the solvent layer from the water layer; evaporating or distilling off the volatile solvent leaves the crude compound. Distillation, including steam distillation for volatile oils that would decompose at their boiling points, purifies it. Purity is then checked by melting point, chromatography or spectroscopy."
+       ]
+      },
+      {
+       "h": "Recognising functional groups",
+       "p": [
+        "Hydrolysis matters in the body and on the shelf: aspirin's ester group slowly hydrolyses in moist air to salicylic acid and ethanoic acid (a vinegar smell from old tablets)."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Medicine",
+          "Functional groups"
+         ],
+         "rows": [
+          [
+           "Aspirin (acetylsalicylic acid)",
+           "carboxylic acid, ester, benzene ring"
+          ],
+          [
+           "Paracetamol",
+           "amide, hydroxyl (on a benzene ring), benzene ring"
+          ],
+          [
+           "Ibuprofen",
+           "carboxylic acid, benzene ring, branched alkyl groups; one chiral carbon"
+          ],
+          [
+           "Salbutamol",
+           "hydroxyls, secondary amine, benzene ring; one chiral carbon"
+          ]
+         ],
+         "cap": "Name the groups precisely: 'ester', not 'C=O'."
+        }
+       ]
+      },
+      {
+       "h": "Chirality",
+       "p": [
+        "A carbon atom bonded to four different groups is a chiral centre. The molecule then exists as two enantiomers: mirror images that cannot be superimposed, like left and right hands. Enantiomers have the same physical properties but can interact differently with the chiral molecules of the body, such as enzyme active sites and receptors.",
+        "Ibuprofen's S-enantiomer is the active pain reliever; thalidomide's enantiomers had very different effects, one causing birth defects. Making a single enantiomer avoids giving patients an inactive or harmful isomer."
+       ],
+       "check": [
+        [
+         "Is butan-2-ol, CH₃CH(OH)CH₂CH₃, chiral? Explain.",
+         "Yes: carbon 2 is bonded to four different groups: H, OH, CH₃ and CH₂CH₃."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Which carbon is a chiral centre?",
+       "o": [
+        "A carbon bonded to two CH₃ groups",
+        "A carbon in a C=O group",
+        "A carbon bonded to H, OH, CH₃ and C₂H₅",
+        "Any carbon in benzene"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give three properties of a good solvent for extracting a plant compound from crushed leaves.",
+       "a": "The compound is very soluble in it; it is immiscible with water (forms a separate layer); it does not react with the compound; it is volatile, so it can be removed easily.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Identify two functional groups in aspirin.",
+       "a": "Carboxylic acid and ester (also a benzene ring).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why one enantiomer of a medicine may be active and the other not.",
+       "a": "The body's receptors and enzyme active sites are chiral, so only one enantiomer fits and binds correctly; its mirror image does not fit the same way.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Propan-2-ol, CH₃CH(OH)CH₃, is…",
+       "o": [
+        "chiral",
+        "not chiral, because two groups on C2 are identical",
+        "chiral at C1",
+        "an enantiomer of propan-1-ol"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-enzymes",
+     "title": "Enzymes and enzyme inhibitors",
+     "points": [
+      "Enzymes are protein catalysts with an active site that binds a specific substrate (lock and key).",
+      "Protein structure: primary (amino acid sequence), secondary (α-helices, β-sheets: hydrogen bonds between backbone C=O and N–H), tertiary (3D folding: side-chain interactions), quaternary (several polypeptides).",
+      "High temperature denatures enzymes: the bonds holding the shape break and the active site changes. Low temperature lowers activity (fewer successful collisions) without denaturing.",
+      "pH changes the charges on side chains (and zwitterions), disrupting ionic bonds and hydrogen bonds: denaturation outside the optimum range.",
+      "Competitive inhibitor medicines have a shape similar to the substrate and block the active site."
+     ],
+     "explain": "Explain how a competitive inhibitor medicine reduces an enzyme's activity.",
+     "map": [
+      [
+       "Structure",
+       [
+        "primary",
+        "secondary",
+        "tertiary",
+        "quaternary"
+       ]
+      ],
+      [
+       "Activity",
+       [
+        "optimum T and pH",
+        "high T: denatured",
+        "low T: slower",
+        "pH: charges change"
+       ]
+      ],
+      [
+       "Inhibition",
+       [
+        "competitive",
+        "similar shape",
+        "blocks active site"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Protein structure",
+       "p": [
+        "Primary: the sequence of 2-amino acids joined by peptide (amide) bonds. Secondary: the chain folds into α-helices and β-pleated sheets, held by hydrogen bonds between the C=O of one peptide group and the N–H of another. Tertiary: the whole chain folds into a specific 3D shape, held by interactions between side chains (R groups): hydrogen bonds, ionic bonds between charged groups, covalent disulfide bridges, and dispersion forces. Quaternary: two or more polypeptide chains held together.",
+        "An enzyme's tertiary (and quaternary) structure creates its active site, whose shape fits a particular substrate."
+       ]
+      },
+      {
+       "h": "Temperature and pH",
+       "p": [
+        "Raising the temperature towards the optimum increases activity (more frequent, more energetic collisions). Above the optimum, the hydrogen bonds and other interactions holding the tertiary structure are disrupted: the enzyme is denatured, the active site loses its shape and the substrate no longer fits. This is usually irreversible. At low temperature, activity is lower because there are fewer successful collisions, but the shape is intact, so activity returns on warming.",
+        "pH: amino acids can exist as zwitterions, H₃N⁺–CHR–COO⁻. In acid, –COO⁻ groups gain H⁺ (becoming –COOH); in base, –NH₃⁺ groups lose H⁺ (becoming –NH₂). Changing these charges on side chains breaks ionic bonds and changes hydrogen bonding, altering the active site and denaturing the enzyme.",
+        "VCAA's 2024 report: say that the enzyme is denatured, not that 'the yeast is killed'."
+       ]
+      },
+      {
+       "h": "Competitive inhibitors as medicines",
+       "p": [
+        "A competitive inhibitor has a shape similar to the substrate, so it binds to the active site (lock and key) and prevents the substrate from binding. Many medicines work this way, for example by blocking an enzyme in a bacterium or one that produces a pain-signalling molecule in the body. The more inhibitor present relative to substrate, the more active sites are blocked."
+       ],
+       "check": [
+        [
+         "Why must a competitive inhibitor have a shape similar to the substrate?",
+         "To fit into the enzyme's active site, which is shaped for the substrate (lock and key)."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "The secondary structure of a protein is held by…",
+       "o": [
+        "peptide bonds",
+        "hydrogen bonds between backbone C=O and N–H groups",
+        "disulfide bridges only",
+        "ionic bonds between side chains only"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "At a temperature well above the optimum, an enzyme…",
+       "o": [
+        "works faster",
+        "is denatured: its active site changes shape",
+        "is unaffected",
+        "changes its primary structure"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why lowering the temperature reduces enzyme activity without denaturing the enzyme.",
+       "a": "Fewer collisions have enough energy to react, so the rate falls, but the bonds holding the enzyme's shape are not broken; activity returns when warmed.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Draw (describe) the zwitterion of glycine.",
+       "a": "H₃N⁺–CH₂–COO⁻",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain how a change in pH can denature an enzyme.",
+       "a": "It changes the charges on amino acid side chains (protonating –COO⁻ in acid or deprotonating –NH₃⁺ in base), breaking ionic bonds and changing hydrogen bonding, so the tertiary structure and active site change shape.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A competitive inhibitor…",
+       "o": [
+        "binds to the substrate",
+        "binds to the active site, blocking the substrate",
+        "speeds up the enzyme",
+        "denatures the enzyme"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 4 · Scientific investigation",
+   "topics": [
+    {
+     "id": "c-investigation",
+     "title": "The scientific investigation and poster",
+     "points": [
+      "Variables: independent (changed), dependent (measured), controlled (kept the same, and how).",
+      "Data quality terms: accuracy (close to the true value), precision (close to each other), repeatability, reproducibility, resolution, validity.",
+      "Errors: random errors affect precision (reduce by repeating); systematic errors affect accuracy (fix the method or calibration); mistakes are not errors and are repeated.",
+      "A logbook authenticates primary data; evidence can support or refute a hypothesis but never prove it.",
+      "The poster communicates the investigation succinctly with correct conventions, and acknowledges sources."
+     ],
+     "explain": "Explain the difference between accuracy and precision, using a titration as an example.",
+     "map": [
+      [
+       "Design",
+       [
+        "variables",
+        "methodology",
+        "safety and ethics"
+       ]
+      ],
+      [
+       "Data quality",
+       [
+        "accuracy",
+        "precision",
+        "repeatability",
+        "reproducibility",
+        "resolution",
+        "validity"
+       ]
+      ],
+      [
+       "Errors",
+       [
+        "random",
+        "systematic",
+        "mistakes",
+        "uncertainty"
+       ]
+      ],
+      [
+       "Communication",
+       [
+        "logbook",
+        "poster",
+        "conventions",
+        "references"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Designing the investigation",
+       "p": [
+        "Unit 4 Area of Study 3 is a student-designed investigation into the sustainable production of energy or materials, reported as a scientific poster. Example question: 'How does the concentration of yeast affect the rate of fermentation of glucose?' Independent variable: mass of yeast. Dependent variable: volume of CO₂ collected per minute. Controlled variables: temperature (water bath at 35 °C), glucose concentration and volume, time, and equipment.",
+        "Follow health, safety and ethical guidelines: a risk assessment, safety data sheets, PPE, correct disposal, and honest reporting of all data."
+       ]
+      },
+      {
+       "h": "Quality of data",
+       "p": [
+        "These definitions come from the study design (see the Glossary). Accuracy: how close a measurement is to the true value. Precision: how close repeated measurements are to each other. Repeatability: the same person, method and equipment get the same result. Reproducibility: a different person, method or equipment get the same result. Resolution: the smallest change an instrument can detect, given with its unit (a digital balance reading 0.1 g; VCAA's 2025 report found many students unable to state a burette's resolution). Validity: the experiment actually tests what it claims to.",
+        "Random errors cause scatter and affect precision; repeat and average to reduce their effect. Systematic errors shift every result the same way (a balance not zeroed, heat loss in calorimetry) and affect accuracy; they are reduced by improving the method or calibrating. Mistakes (spilling, misreading) are not errors: repeat the measurement. Uncertainty is treated qualitatively in VCE Chemistry."
+       ],
+       "check": [
+        [
+         "Titres of 21.40, 21.45 and 21.40 mL are obtained, but the burette was not rinsed with the titrant first. Comment on precision and accuracy.",
+         "The titres are precise (close together), but likely inaccurate: water left in the burette dilutes the titrant, a systematic error that makes every titre too large."
+        ]
+       ]
+      },
+      {
+       "h": "Evidence, logbook and poster",
+       "p": [
+        "Keep a logbook: dated, ongoing records of plans, raw data, observations and changes, authenticating your work. Evidence can support or refute a hypothesis, but one investigation cannot prove it. Discuss the assumptions and limitations of your method and data.",
+        "The poster: title, introduction (aim, hypothesis, background chemistry with key terms), methodology, results (tables and graphs with units and correct significant figures), discussion (patterns, errors, limitations, link to sustainability), conclusion, and acknowledgements and references. Use correct conventions: chemical formulas, states, SI units and abbreviations. Be succinct: posters are read quickly."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Define the independent, dependent and controlled variables.",
+       "a": "Independent: the variable deliberately changed. Dependent: the variable measured in response. Controlled: variables kept constant so the test is fair.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Results that are close together but far from the true value are…",
+       "o": [
+        "accurate and precise",
+        "precise but not accurate",
+        "accurate but not precise",
+        "neither"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Distinguish random errors from systematic errors.",
+       "a": "Random errors are unpredictable variations that scatter results and affect precision (reduced by repetition). Systematic errors shift all results in the same direction and affect accuracy (reduced by improving the method or calibration).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The purpose of a logbook is to…",
+       "o": [
+        "make the poster look professional",
+        "authenticate the primary data and record the process",
+        "replace the poster",
+        "store references only"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "State the resolution of a digital balance that reads to two decimal places of a gram.",
+       "a": "0.01 g.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why can an investigation support but not prove a hypothesis?",
+       "a": "Results apply to the conditions tested and are subject to error; further evidence could later contradict the hypothesis.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Exam practice",
+   "topics": [
+    {
+     "id": "c-exam-energy",
+     "title": "Exam practice: energy, fuels and cells (multi-part)",
+     "points": [
+      "Combines thermochemical equations, stoichiometry at SLC, calorimetry, efficiency, half-equations and Faraday's laws.",
+      "Write every step: each earns marks.",
+      "Use Data Book values exactly."
+     ],
+     "explain": "After finishing, explain why a fuel cell is more efficient than burning the same fuel.",
+     "map": [
+      [
+       "Parts",
+       [
+        "equation",
+        "energy",
+        "calorimetry",
+        "efficiency",
+        "CO₂ volume",
+        "fuel cell",
+        "Faraday"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "A full, multi-part question in the style of the VCAA exam: one scenario, several connected parts. Work every part on paper first, then open the answers. Allow about 25 minutes.",
+        "A camping stove burns butane, C₄H₁₀ (M = 58.0 g mol⁻¹; molar enthalpy of combustion −2877 kJ mol⁻¹). A portable device is powered by a methanol fuel cell with an acidic electrolyte (CH₃OH, M = 32.0)."
+       ]
+      },
+      {
+       "h": "Parts (a)–(d): the stove",
+       "p": [
+        "(a) Write the thermochemical equation for the complete combustion of butane with whole-number coefficients. (b) How much energy can a 250 g canister release? (c) The stove heats 2.00 L of water from 15.0 °C to 100.0 °C using 35.0 g of butane. Calculate the energy absorbed by the water and the efficiency. (d) What volume of CO₂ at SLC does burning 35.0 g of butane produce?"
+       ],
+       "check": [
+        [
+         "(a)",
+         "2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l), ΔH = −5754 kJ"
+        ],
+        [
+         "(b)",
+         "n = 250 ÷ 58.0 = 4.310 mol; energy = 4.310 × 2877 = 1.24 × 10⁴ kJ"
+        ],
+        [
+         "(c)",
+         "q = 2000 × 4.18 × 85.0 = 710 600 J = 711 kJ. Energy released = (35.0 ÷ 58.0) × 2877 = 1736 kJ. Efficiency = 711 ÷ 1736 × 100 = 40.9%."
+        ],
+        [
+         "(d)",
+         "n(C₄H₁₀) = 0.6034 mol; n(CO₂) = 4 × 0.6034 = 2.414 mol; V = 2.414 × 24.8 = 59.9 L"
+        ]
+       ]
+      },
+      {
+       "h": "Parts (e)–(g): the fuel cell",
+       "p": [
+        "(e) Write the anode and cathode half-equations and the overall equation for the methanol fuel cell (acidic). (f) The device draws 0.500 A for 4.00 h. What mass of methanol is used? (g) Explain why the fuel cell is more efficient than burning methanol to generate electricity, and link one feature to a green chemistry principle."
+       ],
+       "check": [
+        [
+         "(e)",
+         "Anode: CH₃OH(l) + H₂O(l) → CO₂(g) + 6H⁺(aq) + 6e⁻. Cathode: O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l). Overall: 2CH₃OH(l) + 3O₂(g) → 2CO₂(g) + 4H₂O(l)."
+        ],
+        [
+         "(f)",
+         "Q = 0.500 × 14 400 = 7200 C; n(e⁻) = 7200 ÷ 96 500 = 0.07461 mol; n(CH₃OH) = 0.07461 ÷ 6 = 0.01244 mol; m = 0.01244 × 32.0 = 0.398 g."
+        ],
+        [
+         "(g)",
+         "It converts chemical energy directly to electrical energy, without the heat and mechanical steps of combustion, where most energy is lost as heat. Porous electrodes and catalysts increase efficiency (design for energy efficiency); methanol made from biomass would be a renewable feedstock."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "(Exam) A stove burns [[m]] g of butane (M 58.0, −2877 kJ mol⁻¹) and the water absorbs [[u]] kJ. Efficiency (%, 1 d.p.)?",
+       "vars": {
+        "m": [
+         10,
+         60,
+         5
+        ],
+        "u": [
+         100,
+         600,
+         20
+        ]
+       },
+       "ans": "u/(m/58*2877)*100",
+       "dp": 1,
+       "s": [
+        "Energy released = [[m]] ÷ 58.0 × 2877 = [[=m/58*2877|0]] kJ",
+        "Efficiency = [[u]] ÷ [[=m/58*2877|0]] × 100 = [[=u/(m/58*2877)*100|1]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "c",
+       "q": "(Exam) Give two reasons the stove's efficiency is well below 100%.",
+       "a": "Heat is lost to the air and the pot; some butane may burn incompletely; water evaporates; energy is released as light and sound.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "(Exam) In the methanol fuel cell, H⁺ ions move…",
+       "o": [
+        "from cathode to anode",
+        "from anode to cathode",
+        "through the external wire",
+        "nowhere"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-exam-rate",
+     "title": "Exam practice: rate, equilibrium and electrolysis (multi-part)",
+     "points": [
+      "Combines the Kc expression and units, an ICE table, Q, Le Chatelier, industrial conditions and Faraday's laws.",
+      "State the change, the shift and why.",
+      "Check whether the question wants mol or M."
+     ],
+     "explain": "Explain to a friend why industry does not simply use the conditions that give the highest equilibrium yield.",
+     "map": [
+      [
+       "Parts",
+       [
+        "Kc",
+        "ICE",
+        "Q",
+        "temperature",
+        "pressure",
+        "industry",
+        "green hydrogen"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "A full, multi-part question in the style of the VCAA exam: one scenario, several connected parts. Work every part on paper first, then open the answers. Allow about 25 minutes.",
+        "Methanol is made industrially: CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = −91 kJ mol⁻¹, using a copper-based catalyst at about 250 °C and 5000–10 000 kPa. The hydrogen can be made by PEM electrolysis."
+       ]
+      },
+      {
+       "h": "Parts (a)–(d): equilibrium",
+       "p": [
+        "(a) Write the Kc expression with units. (b) 1.00 mol CO and 2.00 mol H₂ are placed in a 2.00 L vessel; at equilibrium there are 0.40 mol CH₃OH. Calculate Kc. (c) At another moment [CO] = 0.50 M, [H₂] = 1.00 M and [CH₃OH] = 0.50 M. Calculate Q and predict the direction of net reaction. (d) Predict the effect on the yield of methanol of (i) raising the temperature and (ii) halving the volume. Explain."
+       ],
+       "check": [
+        [
+         "(a)",
+         "Kc = [CH₃OH] / ([CO][H₂]²); units M⁻²."
+        ],
+        [
+         "(b)",
+         "Change: CO −0.40, H₂ −0.80, CH₃OH +0.40 mol. Equilibrium: 0.60, 1.20, 0.40 mol → 0.30, 0.60, 0.20 M. Kc = 0.20 ÷ (0.30 × 0.60²) = 0.20 ÷ 0.108 = 1.85 M⁻²."
+        ],
+        [
+         "(c)",
+         "Q = 0.50 ÷ (0.50 × 1.00²) = 1.0 M⁻² < 1.85, so the net reaction is forward (more methanol forms) until Q = Kc."
+        ],
+        [
+         "(d)",
+         "(i) The forward reaction is exothermic, so raising the temperature shifts equilibrium left (endothermic direction): yield falls and Kc decreases. (ii) 3 mol of gas → 1 mol; halving the volume increases pressure, so the system shifts right to fewer gas particles: yield increases (Kc unchanged)."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (e)–(g): industry and hydrogen",
+       "p": [
+        "(e) Explain why 250 °C is used rather than a lower temperature, and the role of the catalyst, referring to a green chemistry principle. (f) Write the half-equations for producing hydrogen by PEM electrolysis. (g) How long would a 1000 A PEM electrolyser take to produce 1.00 kg of H₂?"
+       ],
+       "check": [
+        [
+         "(e)",
+         "A lower temperature would give a higher yield but too slow a rate; 250 °C is a compromise. The catalyst provides a lower-activation-energy pathway, giving an acceptable rate at a lower temperature than otherwise needed (catalysis; design for energy efficiency)."
+        ],
+        [
+         "(f)",
+         "Anode: 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻. Cathode: 4H⁺(aq) + 4e⁻ → 2H₂(g)."
+        ],
+        [
+         "(g)",
+         "n(H₂) = 1000 ÷ 2.0 = 500 mol; n(e⁻) = 1000 mol; Q = 1000 × 96 500 = 9.65 × 10⁷ C; t = 9.65 × 10⁷ ÷ 1000 = 96 500 s = 26.8 h."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "(Exam) For CO + 2H₂ ⇌ CH₃OH, equilibrium concentrations are [CO] = [[a]] M, [H₂] = [[b]] M, [CH₃OH] = [[c]] M. Kc (M⁻², 2 d.p.)?",
+       "vars": {
+        "a": [
+         0.1,
+         0.5,
+         0.05
+        ],
+        "b": [
+         0.2,
+         1,
+         0.1
+        ],
+        "c": [
+         0.1,
+         0.5,
+         0.05
+        ]
+       },
+       "ans": "c/(a*b*b)",
+       "dp": 2,
+       "s": [
+        "Kc = [[c]] ÷ ([[a]] × [[b]]²) = [[=c/(a*b*b)|2]] M⁻²"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "(Exam) Explain why adding the catalyst does not increase the equilibrium yield of methanol.",
+       "a": "It speeds up the forward and reverse reactions equally, so equilibrium is reached sooner but its position is unchanged.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "(Exam) Removing methanol from the reactor as it forms…",
+       "o": [
+        "lowers the yield",
+        "shifts equilibrium right, increasing conversion",
+        "changes Kc",
+        "has no effect"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-exam-organic",
+     "title": "Exam practice: synthesis and analysis (multi-part)",
+     "points": [
+      "Combines a reaction pathway, yield, atom economy, spectroscopy and purity tests.",
+      "Give reagents, conditions and catalysts for every step.",
+      "Justify structures with specific data."
+     ],
+     "explain": "Explain how you would prove that the ester product is pure.",
+     "map": [
+      [
+       "Parts",
+       [
+        "pathway",
+        "conditions",
+        "yield",
+        "atom economy",
+        "IR",
+        "NMR",
+        "MS",
+        "purity"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "A full, multi-part question in the style of the VCAA exam: one scenario, several connected parts. Work every part on paper first, then open the answers. Allow about 25 minutes.",
+        "A flavour company makes ethyl propanoate (pineapple aroma), CH₃CH₂COOCH₂CH₃ (M = 102.0), from ethene and propan-1-ol."
+       ]
+      },
+      {
+       "h": "Parts (a)–(c): the synthesis",
+       "p": [
+        "(a) Give a pathway with reagents, conditions and catalysts. (b) 7.40 g of propanoic acid (M = 74.0) reacts with excess ethanol, giving 6.12 g of ester. Calculate the percentage yield. (c) Calculate the atom economy of the esterification step (ethanol M = 46.0) and give one reason the yield is below 100%."
+       ],
+       "check": [
+        [
+         "(a)",
+         "Ethene + steam, H₃PO₄ catalyst, about 300 °C and high pressure → ethanol. Propan-1-ol + acidified K₂Cr₂O₇ (or KMnO₄), heat → propanoic acid. Propanoic acid + ethanol, concentrated H₂SO₄ catalyst, heat under reflux ⇌ ethyl propanoate + water."
+        ],
+        [
+         "(b)",
+         "n(acid) = 0.100 mol, so the theoretical yield is 0.100 × 102.0 = 10.2 g. % yield = 6.12 ÷ 10.2 × 100 = 60.0%."
+        ],
+        [
+         "(c)",
+         "102.0 ÷ (74.0 + 46.0) × 100 = 85.0%. The yield is below 100% because esterification is reversible (equilibrium), and product is lost during separation and purification."
+        ]
+       ]
+      },
+      {
+       "h": "Parts (d)–(f): analysis",
+       "p": [
+        "(d) Describe how IR would show the acid has been converted to the ester. (e) Predict the ¹H NMR spectrum of ethyl propanoate (number of signals, integration, splitting) and its molecular ion peak. (f) Describe two ways to check the product's purity."
+       ],
+       "check": [
+        [
+         "(d)",
+         "Propanoic acid shows a very broad O–H (2500–3500 cm⁻¹) and C=O near 1700 cm⁻¹; the pure ester shows a C=O at 1720–1750 cm⁻¹ and no O–H absorption."
+        ],
+        [
+         "(e)",
+         "Four signals: O–CH₂ (2H, quartet, 3.7–4.8 ppm); CH₂ next to C=O (2H, quartet, 2.1–2.7 ppm); two CH₃ groups (3H each, triplets). Ratio 2 : 2 : 3 : 3. M⁺ at m/z = 102."
+        ],
+        [
+         "(f)",
+         "Distil it and check that it boils at a constant, known temperature; test with sodium carbonate (no effervescence shows no acid remains); compare its IR or NMR spectrum with a pure sample, or run HPLC for a single peak."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "(Exam) [[m]] g of propanoic acid (M 74.0) gives [[p]] g of ethyl propanoate (M 102.0). % yield (1 d.p.)?",
+       "vars": {
+        "m": [
+         3.7,
+         14.8,
+         0.74
+        ],
+        "p": [
+         2,
+         10,
+         0.5
+        ]
+       },
+       "ans": "p/(m/74*102)*100",
+       "dp": 1,
+       "s": [
+        "Theoretical = [[m]] ÷ 74.0 × 102.0 = [[=m/74*102|2]] g",
+        "% yield = [[p]] ÷ [[=m/74*102|2]] × 100 = [[=p/(m/74*102)*100|1]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "c",
+       "q": "(Exam) Give the products of heating ethyl propanoate with NaOH(aq).",
+       "a": "Sodium propanoate (CH₃CH₂COO⁻ Na⁺) and ethanol.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "(Exam) How many ¹³C NMR peaks does ethyl propanoate show?",
+       "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "a": 2,
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ]
 }
