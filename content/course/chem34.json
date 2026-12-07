@@ -1,0 +1,4869 @@
+{
+ "title": "Chemistry Units 3 & 4: full lessons",
+ "aos": [
+  {
+   "name": "Unit 3 · Options for supplying energy",
+   "topics": [
+    {
+     "id": "c-fuels",
+     "title": "Fuels: fossil fuels and biofuels",
+     "points": [
+      "A fuel is a substance that reacts (usually by combustion) to release useful energy.",
+      "Fossil fuels (coal, natural gas, petrol) formed over millions of years: non-renewable.",
+      "Biofuels (biogas, bioethanol, biodiesel) come from recent biomass: renewable, because the resource is replaced by natural processes within a relatively short time.",
+      "Bioethanol: fermentation of glucose, C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g), then distillation.",
+      "Compare fuels by energy released, emissions, renewability, cost and land and water use."
+     ],
+     "explain": "Explain why bioethanol is described as renewable but petrol is not.",
+     "map": [
+      [
+       "Fossil fuels",
+       [
+        "coal",
+        "natural gas",
+        "petrol",
+        "non-renewable"
+       ]
+      ],
+      [
+       "Biofuels",
+       [
+        "biogas",
+        "bioethanol",
+        "biodiesel",
+        "renewable"
+       ]
+      ],
+      [
+       "Bioethanol",
+       [
+        "fermentation",
+        "yeast",
+        "distillation"
+       ]
+      ],
+      [
+       "Compare",
+       [
+        "energy (kJ g⁻¹)",
+        "CO₂",
+        "land use",
+        "cost"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "This is the first full lesson for Chemistry Units 3 and 4. Unit 3 asks how we can supply energy now and in the future. We start with the fuels themselves, then measure the energy they release, then look at cells that turn chemical energy straight into electricity.",
+        "Keep the VCE Chemistry Data Book beside you: the lessons use its values (molar volume 24.8 L mol⁻¹ at SLC, energy of combustion tables, the electrochemical series)."
+       ]
+      },
+      {
+       "h": "What makes a fuel?",
+       "p": [
+        "A fuel is a substance that undergoes a chemical reaction, usually combustion with oxygen, to release useful energy. Fossil fuels formed from ancient plants and animals buried and compressed over millions of years: coal, natural gas (mainly methane) and petrol (a mixture of hydrocarbons, mainly C₅ to C₁₂). Because they form far more slowly than we use them, they are non-renewable.",
+        "Biofuels are made from biomass, material from living or recently living things. The study design defines renewability as the ability of a resource to be replaced by natural processes within a relatively short period of time. Crops and waste can be regrown or produced again each season, so biofuels are renewable."
+       ]
+      },
+      {
+       "h": "Three biofuels",
+       "p": [
+        "Biogas is produced by the anaerobic digestion (without oxygen) of organic waste such as manure, sewage or food scraps by bacteria. It is mainly methane (45% to 75% by volume) and carbon dioxide, so its energy content varies (14 to 24 kJ g⁻¹ in the Data Book).",
+        "Bioethanol is made by fermenting glucose from crops such as sugar cane or wheat. Yeast enzymes convert glucose to ethanol and carbon dioxide in the absence of oxygen at about 30 to 35 °C: C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g). Fermentation stops at about 15% ethanol, so the mixture is distilled (fractional distillation, using ethanol's lower boiling point of 78 °C) to concentrate it into a usable fuel.",
+        "Biodiesel is made from plant oils or animal fats by transesterification with methanol (Unit 4). It can be used in diesel engines."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Fuel",
+          "Source",
+          "Renewable?",
+          "Heat of combustion (Data Book)"
+         ],
+         "rows": [
+          [
+           "Petrol",
+           "crude oil",
+           "No",
+           "45 kJ g⁻¹"
+          ],
+          [
+           "Natural gas",
+           "underground deposits",
+           "No",
+           "54 kJ g⁻¹"
+          ],
+          [
+           "Biodiesel",
+           "plant oils, animal fats",
+           "Yes",
+           "about 37 kJ g⁻¹"
+          ],
+          [
+           "Bioethanol",
+           "fermented sugars",
+           "Yes",
+           "29.7 kJ g⁻¹"
+          ],
+          [
+           "Biogas",
+           "digested waste",
+           "Yes",
+           "14–24 kJ g⁻¹"
+          ]
+         ],
+         "cap": "Energy per gram is lower for the biofuels that contain oxygen (ethanol) or CO₂ (biogas)."
+        }
+       ]
+      },
+      {
+       "h": "Comparing fuels",
+       "p": [
+        "Is a biofuel 'carbon neutral'? The CO₂ released when it burns was recently absorbed by the plants during photosynthesis, so the net addition is much smaller than for fossil fuels. But it is not zero: farming, fertilisers, transport and distillation all use energy, often from fossil fuels.",
+        "Other points to weigh: bioethanol releases less energy per gram than petrol, so more fuel is needed for the same distance; growing fuel crops uses land and water that could grow food; biogas makes use of waste and reduces methane escaping from landfill. VCE questions often ask you to compare two fuels: give a specific advantage and a specific disadvantage for each, with numbers where possible."
+       ],
+       "check": [
+        [
+         "Why must fermented mixtures be distilled before the ethanol is used as fuel?",
+         "Fermentation produces only about 15% ethanol in water; distillation separates and concentrates the ethanol (b.p. 78 °C) from the water (b.p. 100 °C) so it burns effectively."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Which is a renewable fuel?",
+       "o": [
+        "Coal",
+        "Natural gas",
+        "Biodiesel",
+        "Petrol"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Fermentation of glucose produces…",
+       "o": [
+        "ethanol and oxygen",
+        "ethanol and carbon dioxide",
+        "methane and carbon dioxide",
+        "glucose and water"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Define 'renewable' as used in the VCE Chemistry study design.",
+       "a": "A resource that can be replaced by natural processes within a relatively short period of time.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one advantage and one disadvantage of bioethanol compared with petrol.",
+       "a": "Advantage: renewable, and the CO₂ released was recently absorbed by the crop. Disadvantage: lower energy per gram (29.7 vs 45 kJ g⁻¹), so more fuel is needed; crops use land and water that could grow food.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Fermentation converts [[m]] g of glucose (M = 180.0 g mol⁻¹). What mass of ethanol (M = 46.0) forms? (1 d.p.)",
+       "vars": {
+        "m": [
+         50,
+         900,
+         10
+        ]
+       },
+       "ans": "m/180*2*46",
+       "dp": 1,
+       "s": [
+        "n(glucose) = [[m]] ÷ 180.0 = [[=m/180|4]] mol",
+        "Ratio 1 : 2, so n(ethanol) = [[=2*m/180|4]] mol",
+        "m = [[=2*m/180|4]] × 46.0 = [[=m/180*2*46|1]] g"
+       ],
+       "unit": "g"
+      },
+      {
+       "t": "m",
+       "q": "Biogas is produced by…",
+       "o": [
+        "fractional distillation of crude oil",
+        "anaerobic digestion of organic waste",
+        "fermentation of glucose by yeast",
+        "transesterification of oils"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why biofuels are not completely carbon neutral.",
+       "a": "Growing, harvesting, transporting and processing them (fertiliser, machinery, distillation) uses energy, often from fossil fuels, which releases CO₂.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-food-energy",
+     "title": "Photosynthesis, respiration and food as fuel",
+     "points": [
+      "Photosynthesis stores light energy as chemical energy: 6CO₂(g) + 6H₂O(l) → C₆H₁₂O₆(aq) + 6O₂(g) (endothermic).",
+      "Cellular respiration releases it: C₆H₁₂O₆(aq) + 6O₂(g) → 6CO₂(g) + 6H₂O(l) (exothermic).",
+      "Glucose is the body's primary carbohydrate energy source.",
+      "Energy content (Data Book): fats and oils 37, proteins 17, carbohydrates 16 kJ g⁻¹.",
+      "Food energy = Σ (mass of each nutrient × its energy content)."
+     ],
+     "explain": "Explain why fats provide more energy per gram than carbohydrates.",
+     "map": [
+      [
+       "Photosynthesis",
+       [
+        "light → chemical",
+        "endothermic",
+        "CO₂ + H₂O → glucose + O₂"
+       ]
+      ],
+      [
+       "Respiration",
+       [
+        "glucose oxidised",
+        "exothermic",
+        "energy for the body"
+       ]
+      ],
+      [
+       "Food values",
+       [
+        "fats 37",
+        "proteins 17",
+        "carbs 16 kJ g⁻¹"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Two reactions that run the living world",
+       "p": [
+        "Photosynthesis: 6CO₂(g) + 6H₂O(l) → C₆H₁₂O₆(aq) + 6O₂(g). Plants absorb light energy and store it as chemical energy in glucose. It is endothermic: the products have more chemical energy than the reactants.",
+        "Cellular respiration: C₆H₁₂O₆(aq) + 6O₂(g) → 6CO₂(g) + 6H₂O(l). Cells oxidise glucose in a series of enzyme-controlled steps, releasing energy that the body uses. Overall it releases the same energy as burning glucose, 2803 kJ per mole (Data Book), but slowly and in controlled steps rather than as a flame.",
+        "Glucose is the primary carbohydrate fuel. Starch and glycogen are broken down (hydrolysed) to glucose first."
+       ]
+      },
+      {
+       "h": "Energy from food",
+       "p": [
+        "The Data Book gives typical energy available to the body: fats and oils 37 kJ g⁻¹, proteins 17 kJ g⁻¹, carbohydrates 16 kJ g⁻¹. Fats store more energy per gram because their molecules are mostly long hydrocarbon chains with few oxygen atoms: they are less oxidised to begin with, so more energy is released when they are fully oxidised.",
+        "Worked example: a muesli bar contains 6.0 g fat, 3.0 g protein and 25.0 g carbohydrate. Energy = 6.0 × 37 + 3.0 × 17 + 25.0 × 16 = 222 + 51 + 400 = 673 kJ."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Energy in foods",
+         "head": [
+          "Food (per serve)",
+          "Fat g",
+          "Protein g",
+          "Carbohydrate g",
+          "Energy kJ"
+         ],
+         "rows": [
+          [
+           "Toast with butter",
+           "5.0",
+           "4.0",
+           "20.0",
+           {
+            "a": 573
+           }
+          ],
+          [
+           "Yoghurt",
+           "3.0",
+           "8.0",
+           "15.0",
+           {
+            "a": 487
+           }
+          ],
+          [
+           "Banana",
+           "0.3",
+           "1.3",
+           "27.0",
+           {
+            "a": 465
+           }
+          ]
+         ],
+         "cap": "Energy = 37 × fat + 17 × protein + 16 × carbohydrate. Banana: 11.1 + 22.1 + 432 = 465.2, so 465 to the nearest kJ."
+        }
+       ],
+       "check": [
+        [
+         "Which food group supplies most of the energy in the muesli bar?",
+         "Carbohydrate: 400 of the 673 kJ."
+        ]
+       ]
+      },
+      {
+       "h": "Linking to the energy unit",
+       "p": [
+        "Respiration and combustion of glucose have the same overall equation and the same ΔH. The difference is the rate and the form of the energy: combustion releases it rapidly as heat and light; respiration captures much of it in the body's energy-carrying molecules. You will meet ΔH in the next lesson."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Photosynthesis is…",
+       "o": [
+        "exothermic, releasing energy",
+        "endothermic, storing light energy as chemical energy",
+        "the same as respiration",
+        "a combustion reaction"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write the balanced equation for cellular respiration, with states.",
+       "a": "C₆H₁₂O₆(aq) + 6O₂(g) → 6CO₂(g) + 6H₂O(l)",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A snack contains [[f]] g fat, [[p]] g protein and [[c]] g carbohydrate. Energy available (kJ, nearest whole)?",
+       "vars": {
+        "f": [
+         1,
+         15,
+         1
+        ],
+        "p": [
+         1,
+         10,
+         1
+        ],
+        "c": [
+         5,
+         40,
+         1
+        ]
+       },
+       "ans": "37*f+17*p+16*c",
+       "dp": 0,
+       "s": [
+        "37 × [[f]] + 17 × [[p]] + 16 × [[c]]",
+        "= [[=37*f]] + [[=17*p]] + [[=16*c]] = [[=37*f+17*p+16*c]] kJ"
+       ],
+       "unit": "kJ"
+      },
+      {
+       "t": "m",
+       "q": "Which provides the most energy per gram?",
+       "o": [
+        "Carbohydrate",
+        "Protein",
+        "Fat",
+        "All are equal"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why fats release more energy per gram than carbohydrates.",
+       "a": "Fat molecules are mostly long hydrocarbon chains with few oxygen atoms, so they are less oxidised; more energy is released when they are fully oxidised to CO₂ and H₂O.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "How much energy (kJ) does respiration of [[m]] g of glucose release? (ΔH = −2803 kJ mol⁻¹, M = 180.0; nearest kJ)",
+       "vars": {
+        "m": [
+         5,
+         100,
+         5
+        ]
+       },
+       "ans": "m/180*2803",
+       "dp": 0,
+       "s": [
+        "n = [[m]] ÷ 180.0 = [[=m/180|4]] mol",
+        "Energy = [[=m/180|4]] × 2803 = [[=m/180*2803|0]] kJ"
+       ],
+       "unit": "kJ"
+      }
+     ]
+    },
+    {
+     "id": "c-enthalpy",
+     "title": "Exothermic and endothermic reactions, and ΔH",
+     "points": [
+      "Breaking bonds absorbs energy; making bonds releases energy.",
+      "Exothermic: more energy released making bonds than absorbed breaking them; ΔH negative; surroundings heat up.",
+      "Endothermic: ΔH positive; surroundings cool down.",
+      "ΔH units: kJ for an equation as written, kJ mol⁻¹ for one mole, kJ g⁻¹ for mixtures such as fuels.",
+      "Energy profile diagrams show reactants, products, ΔH and activation energy."
+     ],
+     "explain": "Explain, in terms of bonds, why a combustion reaction is exothermic.",
+     "map": [
+      [
+       "Bonds",
+       [
+        "breaking absorbs",
+        "making releases"
+       ]
+      ],
+      [
+       "ΔH",
+       [
+        "exothermic −",
+        "endothermic +",
+        "H(products) − H(reactants)"
+       ]
+      ],
+      [
+       "Units",
+       [
+        "kJ",
+        "kJ mol⁻¹",
+        "kJ g⁻¹"
+       ]
+      ],
+      [
+       "Diagrams",
+       [
+        "Ea",
+        "ΔH",
+        "products level"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Bonds and energy",
+       "p": [
+        "Every chemical reaction breaks some bonds and forms new ones. Breaking a bond always absorbs energy; forming a bond always releases energy. Whether a reaction is exothermic or endothermic depends on which is larger.",
+        "Exothermic: the energy released forming the products' bonds is greater than the energy absorbed breaking the reactants' bonds. Energy flows to the surroundings, which warm up. ΔH = H(products) − H(reactants) is negative. Combustion, respiration and neutralisation are exothermic.",
+        "Endothermic: more energy is absorbed than released. The surroundings cool, and ΔH is positive. Photosynthesis, the decomposition of calcium carbonate and the melting of ice are endothermic."
+       ]
+      },
+      {
+       "h": "Energy profile diagrams",
+       "p": [
+        "On a diagram, label the reactants and products with their formulas, draw ΔH as an arrow from the reactant level to the product level, and draw the activation energy (Ea) from the reactant level to the top of the curve. Activation energy is the minimum energy colliding particles need to react: even exothermic fuels need a spark to start."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          10
+         ],
+         "y": [
+          0,
+          100
+         ],
+         "xstep": 10,
+         "ystep": 50,
+         "fns": [
+          {
+           "f": "70 - 40/(1+exp(-2*(x-5))) + 45*exp(-((x-5)**2)/1.2)",
+           "label": ""
+          }
+         ],
+         "dash": [
+          {
+           "y": 70
+          },
+          {
+           "y": 30
+          }
+         ],
+         "pts": [
+          [
+           1,
+           70,
+           "reactants"
+          ],
+          [
+           9,
+           30,
+           "products",
+           -8,
+           -8
+          ]
+         ],
+         "xl": "reaction progress",
+         "yl": "energy",
+         "cap": "Exothermic: the products are lower than the reactants. ΔH is negative; Ea is the climb from reactants to the peak."
+        },
+        {
+         "t": "plot",
+         "x": [
+          0,
+          10
+         ],
+         "y": [
+          0,
+          100
+         ],
+         "xstep": 10,
+         "ystep": 50,
+         "fns": [
+          {
+           "f": "30 + 40/(1+exp(-2*(x-5))) + 45*exp(-((x-5)**2)/1.2)",
+           "label": ""
+          }
+         ],
+         "dash": [
+          {
+           "y": 30
+          },
+          {
+           "y": 70
+          }
+         ],
+         "pts": [
+          [
+           1,
+           30,
+           "reactants"
+          ],
+          [
+           9,
+           70,
+           "products",
+           -8,
+           -8
+          ]
+         ],
+         "xl": "reaction progress",
+         "yl": "energy",
+         "cap": "Endothermic: the products are higher. ΔH is positive, and Ea is larger than ΔH."
+        }
+       ]
+      },
+      {
+       "h": "Units of ΔH",
+       "p": [
+        "For an equation as written: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ. Double the equation and ΔH doubles to −1780 kJ. Reverse it and the sign changes. ΔH values are equation-dependent (Data Book).",
+        "Molar enthalpy, in kJ mol⁻¹, is the change per mole of a stated substance: the molar enthalpy of combustion of methane is −890 kJ mol⁻¹.",
+        "For mixtures that have no single formula, such as petrol or a food, energy is given per gram: petrol releases 45 kJ g⁻¹."
+       ],
+       "check": [
+        [
+         "N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −92 kJ. What is ΔH for 2NH₃(g) → N₂(g) + 3H₂(g)?",
+         "+92 kJ: reversing the equation reverses the sign."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "In an exothermic reaction…",
+       "o": [
+        "energy absorbed breaking bonds is greater than energy released forming bonds",
+        "energy released forming bonds is greater than energy absorbed breaking bonds",
+        "no bonds are broken",
+        "ΔH is positive"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A reaction makes its container feel cold. The reaction is…",
+       "o": [
+        "exothermic, ΔH negative",
+        "endothermic, ΔH positive",
+        "exothermic, ΔH positive",
+        "neither"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "2H₂(g) + O₂(g) → 2H₂O(l), ΔH = −572 kJ. What is ΔH (kJ) for [[k]]H₂(g) + [[=k/2]]O₂(g) → [[k]]H₂O(l)?",
+       "vars": {
+        "k": {
+         "pick": [
+          1,
+          4,
+          6,
+          8
+         ]
+        }
+       },
+       "ans": "-572*k/2",
+       "dp": 0,
+       "s": [
+        "ΔH scales with the coefficients: −572 × [[k]]/2 = [[=-572*k/2]] kJ"
+       ],
+       "unit": "kJ"
+      },
+      {
+       "t": "c",
+       "q": "Explain the term 'activation energy'.",
+       "a": "The minimum energy that colliding reactant particles need for a successful collision that forms products; on an energy profile, the difference between the reactants and the peak.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which unit is used for the energy released by burning petrol, a mixture?",
+       "o": [
+        "kJ mol⁻¹",
+        "kJ g⁻¹",
+        "J mol⁻¹ K⁻¹",
+        "kPa"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "For an endothermic reaction, which is larger: the activation energy or ΔH? Explain using the energy profile.",
+       "a": "Ea is larger: the peak must be above the product level, so the climb from reactants to the peak (Ea) is greater than the rise from reactants to products (ΔH).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ. For 3CH₄, ΔH is…",
+       "o": [
+        "−890 kJ",
+        "−2670 kJ",
+        "+2670 kJ",
+        "−297 kJ"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-combustion",
+     "title": "Combustion and thermochemical equations",
+     "points": [
+      "Complete combustion of an organic fuel gives CO₂ and H₂O; incomplete combustion (limited O₂) gives CO and/or C (soot) as well.",
+      "A thermochemical equation is balanced, includes states, and gives ΔH for the equation as written.",
+      "Data Book enthalpies are at SLC with H₂O(l) as a product.",
+      "Balance C first, then H, then O (use halves if needed, then double).",
+      "Incomplete combustion releases less energy and produces toxic CO and particulates."
+     ],
+     "explain": "Write the thermochemical equation for the complete combustion of ethanol, and explain where the ΔH value comes from.",
+     "map": [
+      [
+       "Complete",
+       [
+        "CO₂ + H₂O",
+        "plenty of O₂"
+       ]
+      ],
+      [
+       "Incomplete",
+       [
+        "CO",
+        "C (soot)",
+        "less energy",
+        "toxic"
+       ]
+      ],
+      [
+       "Thermochemical equations",
+       [
+        "balanced",
+        "states",
+        "ΔH for equation"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Complete and incomplete combustion",
+       "p": [
+        "With plenty of oxygen, the carbon in a fuel is fully oxidised to carbon dioxide and the hydrogen to water: complete combustion. With limited oxygen, some carbon forms carbon monoxide (a toxic gas) or carbon (soot): incomplete combustion. Incomplete combustion releases less energy, because the carbon is not fully oxidised, and the products harm health.",
+        "Methane: complete CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l); incomplete 2CH₄(g) + 3O₂(g) → 2CO(g) + 4H₂O(l), or CH₄(g) + O₂(g) → C(s) + 2H₂O(l)."
+       ]
+      },
+      {
+       "h": "Writing thermochemical equations",
+       "p": [
+        "Step 1: write the formulas. Step 2: balance C with CO₂. Step 3: balance H with H₂O. Step 4: balance O last; if you need a half, double everything. Step 5: add states (at SLC water is liquid). Step 6: scale the molar ΔH to the number of moles of fuel in your equation.",
+        "Octane, C₈H₁₈: 8 C gives 8CO₂; 18 H gives 9H₂O; O needed = 16 + 9 = 25 atoms = 12½ O₂. Double: 2C₈H₁₈(l) + 25O₂(g) → 16CO₂(g) + 18H₂O(l). The Data Book gives −5470 kJ mol⁻¹, and the equation has 2 mol of octane, so ΔH = −10 940 kJ."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Fuel",
+          "Balanced equation (complete combustion, SLC)",
+          "ΔH (kJ)"
+         ],
+         "rows": [
+          [
+           "Methane",
+           "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+           "−890"
+          ],
+          [
+           "Propane",
+           "C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l)",
+           "−2220"
+          ],
+          [
+           "Ethanol",
+           "C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l)",
+           "−1367"
+          ],
+          [
+           "Butane",
+           "2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l)",
+           "−5754"
+          ],
+          [
+           "Glucose",
+           "C₆H₁₂O₆(s) + 6O₂(g) → 6CO₂(g) + 6H₂O(l)",
+           "−2803"
+          ]
+         ],
+         "cap": "Molar enthalpies of combustion from the Data Book, scaled to each equation."
+        }
+       ],
+       "check": [
+        [
+         "Write the balanced equation for the complete combustion of methanol, CH₃OH(l), with ΔH.",
+         "2CH₃OH(l) + 3O₂(g) → 2CO₂(g) + 4H₂O(l), ΔH = −1452 kJ (2 × −726)."
+        ]
+       ]
+      },
+      {
+       "h": "Using experimental data",
+       "p": [
+        "Sometimes ΔH comes from an experiment instead of the Data Book. If burning 0.050 mol of a fuel releases 68.4 kJ, the molar enthalpy is −68.4 ÷ 0.050 = −1368 kJ mol⁻¹. For an equation with 2 mol of the fuel, write ΔH = −2736 kJ. VCAA's 2025 report noted that bond-enthalpy arguments for differences in energy content are beyond the study design unless calculations are asked for: use Data Book or experimental values."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Write a balanced equation for the incomplete combustion of propane producing carbon monoxide.",
+       "a": "2C₃H₈(g) + 7O₂(g) → 6CO(g) + 8H₂O(l)",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Why does incomplete combustion release less energy?",
+       "o": [
+        "Fewer bonds are broken",
+        "Carbon is not fully oxidised to CO₂",
+        "Water is not formed",
+        "It is endothermic"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The coefficient of O₂ in the balanced equation 2C₄H₁₀ + __O₂ → 8CO₂ + 10H₂O is…",
+       "o": [
+        "9",
+        "13",
+        "26",
+        "6.5"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Burning [[n]] mol of a fuel releases [[q]] kJ. What is the molar enthalpy of combustion (kJ mol⁻¹, nearest whole)?",
+       "vars": {
+        "n": {
+         "pick": [
+          0.02,
+          0.025,
+          0.04,
+          0.05
+         ]
+        },
+        "q": {
+         "pick": [
+          27.3,
+          34.2,
+          54.7,
+          68.4
+         ]
+        }
+       },
+       "ans": "-q/n",
+       "dp": 0,
+       "s": [
+        "ΔH = −q ÷ n = −[[q]] ÷ [[n]] = [[=-q/n|0]] kJ mol⁻¹ (negative: exothermic)"
+       ],
+       "unit": "kJ/mol"
+      },
+      {
+       "t": "c",
+       "q": "Write the thermochemical equation for the complete combustion of ethane using the Data Book value (−1560 kJ mol⁻¹) and whole-number coefficients.",
+       "a": "2C₂H₆(g) + 7O₂(g) → 4CO₂(g) + 6H₂O(l), ΔH = −3120 kJ",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two harmful effects of incomplete combustion.",
+       "a": "Carbon monoxide is toxic (reduces oxygen transport in blood); soot particles damage lungs and dirty equipment; less energy is obtained from the fuel.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-stoich-fuels",
+     "title": "Stoichiometry of fuels: masses, gas volumes and limiting reactants",
+     "points": [
+      "n = m/M for masses; n = V/Vm for gases at SLC, with Vm = 24.8 L mol⁻¹ (25 °C, 100 kPa).",
+      "Use the mole ratio from the balanced equation to go from one substance to another.",
+      "Volume–volume: for gases at the same temperature and pressure, volume ratio = mole ratio.",
+      "The limiting reactant is used up first; it decides how much product forms.",
+      "Energy released = n(fuel) × |molar ΔH| (using the limiting reactant)."
+     ],
+     "explain": "Explain why the limiting reactant, not the reactant with the smaller mass, decides how much product forms.",
+     "map": [
+      [
+       "Mole paths",
+       [
+        "mass ↔ n (M)",
+        "gas volume ↔ n (Vm 24.8)",
+        "mole ratio"
+       ]
+      ],
+      [
+       "Limiting",
+       [
+        "compare need vs have",
+        "excess left over"
+       ]
+      ],
+      [
+       "Outputs",
+       [
+        "energy",
+        "CO₂ mass or volume",
+        "O₂ needed"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Every fuel calculation follows one path: convert what you are given to moles, use the mole ratio from the balanced equation, then convert moles to what you are asked for. At standard laboratory conditions (SLC: 25 °C and 100 kPa) one mole of any gas occupies 24.8 L (Data Book)."
+       ]
+      },
+      {
+       "h": "Worked example: burning octane",
+       "p": [
+        "100.0 g of octane burns completely: 2C₈H₁₈(l) + 25O₂(g) → 16CO₂(g) + 18H₂O(l), ΔH = −10 940 kJ. M(C₈H₁₈) = 8 × 12.0 + 18 × 1.0 = 114.0 g mol⁻¹.",
+        "n(octane) = 100.0 ÷ 114.0 = 0.8772 mol. Energy released = 0.8772 × 5470 = 4798 kJ, or 4.80 × 10³ kJ to 3 significant figures.",
+        "n(O₂) = 0.8772 × 25/2 = 10.96 mol, so V(O₂) at SLC = 10.96 × 24.8 = 272 L.",
+        "n(CO₂) = 0.8772 × 16/2 = 7.018 mol, so m(CO₂) = 7.018 × 44.0 = 309 g, and V(CO₂) = 7.018 × 24.8 = 174 L at SLC."
+       ],
+       "check": [
+        [
+         "Volume–volume: what volume of O₂ is needed to burn 5.0 L of propane, C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l), at the same temperature and pressure? What volume of CO₂ forms?",
+         "O₂ 25.0 L and CO₂ 15.0 L: for gases at the same T and P the volume ratio equals the mole ratio."
+        ]
+       ]
+      },
+      {
+       "h": "Limiting reactants",
+       "p": [
+        "10.0 g of methane is ignited with 30.0 g of oxygen. CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ.",
+        "n(CH₄) = 10.0 ÷ 16.0 = 0.625 mol; n(O₂) = 30.0 ÷ 32.0 = 0.9375 mol. Burning all the methane needs 2 × 0.625 = 1.25 mol O₂, but only 0.9375 mol is available. Oxygen is the limiting reactant.",
+        "Use oxygen: n(CH₄) reacting = 0.9375 ÷ 2 = 0.469 mol. Energy = 0.469 × 890 = 417 kJ. CO₂ formed = 0.469 mol = 11.6 L at SLC. Excess methane = 0.625 − 0.469 = 0.156 mol = 2.50 g.",
+        "VCAA's 2025 report: students lost marks by not converting m³ to L from the Data Book (1 m³ = 1000 L) before using Vm, and by stopping before finding the excess remaining when asked. Read the units and the question to the end."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Step",
+          "Methane",
+          "Oxygen"
+         ],
+         "rows": [
+          [
+           "Have (mol)",
+           "0.625",
+           "0.9375"
+          ],
+          [
+           "Mole ratio",
+           "1",
+           "2"
+          ],
+          [
+           "Have ÷ ratio",
+           "0.625",
+           "0.469 (smaller: limiting)"
+          ],
+          [
+           "Reacts (mol)",
+           "0.469",
+           "0.9375"
+          ],
+          [
+           "Left over (mol)",
+           "0.156",
+           "0"
+          ]
+         ],
+         "cap": "Divide each amount by its coefficient: the smallest result is the limiting reactant."
+        }
+       ]
+      },
+      {
+       "h": "Greenhouse gases per unit of energy",
+       "p": [
+        "Fuels can be compared by the CO₂ released for each kJ of energy. Methane: 1 mol CO₂ (44.0 g) per 890 kJ = 0.049 g kJ⁻¹. Octane: 8 mol CO₂ (352 g) per 5470 kJ = 0.064 g kJ⁻¹. So natural gas releases about 23% less CO₂ than petrol for the same energy. Hydrogen releases none, only water."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Practice: stoichiometry at SLC",
+         "head": [
+          "Question",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Volume (L) of 0.250 mol CO₂ at SLC",
+           {
+            "a": 6.2,
+            "dp": 1
+           }
+          ],
+          [
+           "Mass (g) of CO₂ from burning 32.0 g CH₄ completely",
+           {
+            "a": 88.0,
+            "dp": 1
+           }
+          ],
+          [
+           "Energy (kJ) from 1.00 kg of ethanol (M = 46.0, −1367 kJ mol⁻¹), nearest kJ",
+           {
+            "a": 29717
+           }
+          ],
+          [
+           "Volume of O₂ (L, SLC) to burn 2.00 mol CH₄",
+           {
+            "a": 99.2,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "n = V/24.8 at SLC; use mole ratios from the balanced equations."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "What volume (L) does [[n]] mol of a gas occupy at SLC? (1 d.p.)",
+       "vars": {
+        "n": [
+         0.1,
+         3,
+         0.05
+        ]
+       },
+       "ans": "n*24.8",
+       "dp": 1,
+       "s": [
+        "V = n × 24.8 = [[n]] × 24.8 = [[=n*24.8|1]] L"
+       ],
+       "unit": "L"
+      },
+      {
+       "t": "n",
+       "q": "What mass of CO₂ (g) forms when [[m]] g of methane burns completely? (1 d.p.)",
+       "vars": {
+        "m": [
+         2,
+         80,
+         1
+        ]
+       },
+       "ans": "m/16*44",
+       "dp": 1,
+       "s": [
+        "n(CH₄) = [[m]] ÷ 16.0 = [[=m/16|4]] mol",
+        "1 : 1 ratio, so n(CO₂) = [[=m/16|4]] mol",
+        "m = [[=m/16|4]] × 44.0 = [[=m/16*44|1]] g"
+       ],
+       "unit": "g"
+      },
+      {
+       "t": "n",
+       "q": "[[a]] g of methane is burnt with [[b]] g of oxygen. How much energy (kJ) is released? (nearest kJ)",
+       "vars": {
+        "a": [
+         4,
+         20,
+         1
+        ],
+        "b": [
+         16,
+         96,
+         4
+        ]
+       },
+       "ans": "Math.min(a/16, b/64)*890",
+       "dp": 0,
+       "s": [
+        "n(CH₄) = [[a]] ÷ 16.0 = [[=a/16|4]]; n(O₂) = [[b]] ÷ 32.0 = [[=b/32|4]]",
+        "Methane that can react = min([[=a/16|4]], [[=b/32|4]] ÷ 2) = [[=Math.min(a/16,b/64)|4]] mol",
+        "Energy = [[=Math.min(a/16,b/64)|4]] × 890 = [[=Math.min(a/16,b/64)*890|0]] kJ"
+       ],
+       "unit": "kJ"
+      },
+      {
+       "t": "m",
+       "q": "For gases at the same temperature and pressure, the ratio of volumes equals…",
+       "o": [
+        "the ratio of masses",
+        "the ratio of moles",
+        "the ratio of molar masses",
+        "1 : 1 always"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain how to identify the limiting reactant.",
+       "a": "Convert each reactant to moles, divide by its coefficient in the balanced equation; the smallest result is the limiting reactant (it is used up first).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "SLC is…",
+       "o": [
+        "0 °C and 101.3 kPa",
+        "25 °C and 100 kPa",
+        "25 °C and 101.3 kPa",
+        "20 °C and 100 kPa"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Natural gas releases [[e]] kJ. Assuming pure methane, what volume of CO₂ (L at SLC) is released? (1 d.p.)",
+       "vars": {
+        "e": [
+         200,
+         4000,
+         100
+        ]
+       },
+       "ans": "e/890*24.8",
+       "dp": 1,
+       "s": [
+        "n(CH₄) = n(CO₂) = [[e]] ÷ 890 = [[=e/890|4]] mol",
+        "V = [[=e/890|4]] × 24.8 = [[=e/890*24.8|1]] L"
+       ],
+       "unit": "L"
+      }
+     ]
+    },
+    {
+     "id": "c-energy-calcs",
+     "title": "Energy from fuels and food: calculations and efficiency",
+     "points": [
+      "Energy from a mass of pure fuel: n = m/M, then energy = n × |ΔH|.",
+      "Energy from a fuel mixture: energy = mass × heat of combustion (kJ g⁻¹).",
+      "Convert between kJ g⁻¹ and kJ mol⁻¹ with the molar mass.",
+      "Efficiency (%) = useful energy ÷ chemical energy released × 100.",
+      "Energy is lost as heat to the surroundings, as sound and light, and through incomplete combustion."
+     ],
+     "explain": "Explain why a car engine's efficiency is far below 100%.",
+     "map": [
+      [
+       "Pure fuels",
+       [
+        "n = m/M",
+        "× |ΔH|"
+       ]
+      ],
+      [
+       "Mixtures",
+       [
+        "kJ g⁻¹ × mass"
+       ]
+      ],
+      [
+       "Conversions",
+       [
+        "kJ g⁻¹ ↔ kJ mol⁻¹"
+       ]
+      ],
+      [
+       "Efficiency",
+       [
+        "useful ÷ released × 100",
+        "losses"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Pure fuels and mixtures",
+       "p": [
+        "For a pure substance with a molar enthalpy: 50.0 g of propane (M = 44.0) gives n = 1.136 mol and energy = 1.136 × 2220 = 2522 kJ.",
+        "For a mixture, use kJ g⁻¹: 50.0 L of petrol with a density of 0.74 g mL⁻¹ has a mass of 37 000 g and releases 37 000 × 45 = 1 665 000 kJ, or 1.67 × 10⁶ kJ. The Data Book also gives petrol as 34 kJ mL⁻¹: 50 000 mL × 34 = 1.70 × 10⁶ kJ, close to the same.",
+        "Converting: ethanol releases 1367 kJ mol⁻¹ ÷ 46.0 g mol⁻¹ = 29.7 kJ g⁻¹, the Data Book value for bioethanol."
+       ]
+      },
+      {
+       "h": "Energy transformation efficiency",
+       "p": [
+        "Efficiency = (useful energy output ÷ chemical energy released) × 100. A gas heater that releases 2000 kJ of chemical energy and delivers 1500 kJ of heat to the room is 75% efficient. A petrol car engine typically converts only about 20% to 30% of the fuel's energy into motion; the rest is lost as heat (exhaust, cooling system), sound and friction. Electricity from a coal power station is about 30% to 40% efficient.",
+        "Worked example: a camp stove burns 12.0 g of butane (M = 58.0) to heat water, and the water gains 320 kJ. Energy released = (12.0 ÷ 58.0) × 2877 = 595 kJ. Efficiency = 320 ÷ 595 × 100 = 53.8%."
+       ],
+       "check": [
+        [
+         "A power station burns coal releasing 5.0 × 10⁶ kJ and produces 1.8 × 10⁶ kJ of electricity. Efficiency?",
+         "36%."
+        ]
+       ]
+      },
+      {
+       "h": "Comparing foods and fuels",
+       "p": [
+        "Food energy uses the same idea: 100 g of almonds with 50 g fat, 21 g protein and 22 g carbohydrate provides 50 × 37 + 21 × 17 + 22 × 16 = 1850 + 357 + 352 = 2559 kJ. A food label gives this per serve and per 100 g."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Practice",
+         "head": [
+          "Question",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Energy (kJ) from 23.0 g of ethanol (M 46.0; −1367 kJ mol⁻¹)",
+           {
+            "a": 683.5,
+            "dp": 1
+           }
+          ],
+          [
+           "Molar enthalpy of combustion of a fuel with heat of combustion 50.0 kJ g⁻¹ and M 44.0 (kJ mol⁻¹, magnitude)",
+           {
+            "a": 2200
+           }
+          ],
+          [
+           "Efficiency (%) of a heater: 900 kJ useful from 1200 kJ released",
+           {
+            "a": 75,
+            "dp": 1
+           }
+          ],
+          [
+           "Energy (kJ) from 2.00 kg of diesel (45 kJ g⁻¹)",
+           {
+            "a": 90000
+           }
+          ]
+         ],
+         "cap": "Show the mole step for pure substances."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Energy (kJ) released by burning [[m]] g of propane (M 44.0, −2220 kJ mol⁻¹)? Nearest kJ.",
+       "vars": {
+        "m": [
+         5,
+         200,
+         5
+        ]
+       },
+       "ans": "m/44*2220",
+       "dp": 0,
+       "s": [
+        "n = [[m]] ÷ 44.0 = [[=m/44|4]] mol",
+        "Energy = [[=m/44|4]] × 2220 = [[=m/44*2220|0]] kJ"
+       ],
+       "unit": "kJ"
+      },
+      {
+       "t": "n",
+       "q": "A heater releases [[r]] kJ of chemical energy and delivers [[u]] kJ of useful heat. Efficiency (%)? (1 d.p.)",
+       "vars": {
+        "r": [
+         1000,
+         3000,
+         100
+        ],
+        "u": [
+         300,
+         900,
+         50
+        ]
+       },
+       "ans": "u/r*100",
+       "dp": 1,
+       "s": [
+        "[[u]] ÷ [[r]] × 100 = [[=u/r*100|1]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "n",
+       "q": "Convert [[q]] kJ mol⁻¹ to kJ g⁻¹ for a fuel with M = [[M]] g mol⁻¹ (1 d.p.).",
+       "vars": {
+        "q": {
+         "pick": [
+          726,
+          890,
+          1367,
+          2220,
+          5470
+         ]
+        },
+        "M": {
+         "pick": [
+          32.0,
+          16.0,
+          46.0,
+          44.0,
+          114.0
+         ]
+        }
+       },
+       "ans": "q/M",
+       "dp": 1,
+       "s": [
+        "[[q]] ÷ [[M]] = [[=q/M|1]] kJ g⁻¹"
+       ],
+       "unit": "kJ/g"
+      },
+      {
+       "t": "c",
+       "q": "Give three ways energy is lost when a fuel is burnt to heat water in a beaker.",
+       "a": "Heat to the air and the beaker or can; incomplete combustion (soot, CO); energy as light and sound; evaporation of water.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Petrol is a mixture. Its energy content is best given in…",
+       "o": [
+        "kJ mol⁻¹",
+        "kJ g⁻¹ or kJ mL⁻¹",
+        "J mol⁻¹ K⁻¹",
+        "M"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why diesel and biodiesel are compared by kJ g⁻¹ rather than kJ mol⁻¹.",
+       "a": "Both are mixtures of many compounds with no single molar mass, so energy per gram (or per mL) is the meaningful measure.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-calorimetry-fuel",
+     "title": "Measuring energy from fuels and food with water",
+     "points": [
+      "q = mcΔT, with c(water) = 4.18 J g⁻¹ K⁻¹ and 1 mL of water = 1.0 g.",
+      "A change of 1 °C is a change of 1 K, so ΔT can be in either.",
+      "Heating water with a burning fuel or food estimates the energy released per gram or per mole.",
+      "Results are usually lower than Data Book values because heat is lost and combustion may be incomplete.",
+      "Improve accuracy: insulate, use a lid, shield from draughts, put the flame close, stir."
+     ],
+     "explain": "Explain why experimental energy values from a spirit burner are lower than Data Book values.",
+     "map": [
+      [
+       "Formula",
+       [
+        "q = mcΔT",
+        "c = 4.18",
+        "m of water"
+       ]
+      ],
+      [
+       "Method",
+       [
+        "weigh fuel before/after",
+        "measure ΔT"
+       ]
+      ],
+      [
+       "Errors",
+       [
+        "heat loss",
+        "incomplete combustion",
+        "evaporation"
+       ]
+      ],
+      [
+       "Improve",
+       [
+        "insulate",
+        "lid",
+        "draught shield"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The specific heat capacity of water",
+       "p": [
+        "It takes 4.18 J to raise the temperature of 1 g of water by 1 °C (or 1 K). So heat absorbed q = m × c × ΔT, where m is the mass of water in grams. Water's density at 25 °C is 1.0 g mL⁻¹ (Data Book), so 200 mL of water has a mass of 200 g. Using the old value 0.997 was criticised in VCAA's 2024 report: use the current Data Book."
+       ]
+      },
+      {
+       "h": "Worked example: a spirit burner",
+       "p": [
+        "A spirit burner containing ethanol heats 200 mL of water from 20.0 °C to 45.0 °C. The burner's mass falls by 1.20 g.",
+        "q = 200 × 4.18 × 25.0 = 20 900 J = 20.9 kJ. Energy per gram = 20.9 ÷ 1.20 = 17.4 kJ g⁻¹. n(ethanol) = 1.20 ÷ 46.0 = 0.0261 mol, so experimental molar enthalpy = −20.9 ÷ 0.0261 = −801 kJ mol⁻¹.",
+        "The Data Book value is −1367 kJ mol⁻¹. The experiment captured only 801 ÷ 1367 × 100 = 58.6% of the energy. Heat was lost to the air, the can and the clamp; some ethanol may have burnt incompletely (soot on the can) or evaporated without burning."
+       ],
+       "check": [
+        [
+         "Why must the burner be weighed with its cap on immediately after the experiment?",
+         "Ethanol is volatile: some would evaporate, making the mass loss (and so the fuel burnt) appear larger and the energy per gram too small."
+        ]
+       ]
+      },
+      {
+       "h": "Food in a calorimeter",
+       "p": [
+        "The same method can estimate the energy in food: burn a weighed sample under a can of water. A bomb calorimeter, which burns the food in pure oxygen inside a sealed, insulated container, gives far more accurate values because almost no heat escapes and combustion is complete."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Practice: q = mcΔT",
+         "head": [
+          "Situation",
+          "Energy (kJ)"
+         ],
+         "rows": [
+          [
+           "150 g water, ΔT = 12.0 °C",
+           {
+            "a": 7.52,
+            "dp": 2
+           }
+          ],
+          [
+           "250 mL water warmed from 18.5 to 41.0 °C",
+           {
+            "a": 23.51,
+            "dp": 2
+           }
+          ],
+          [
+           "1.00 kg water, ΔT = 5.0 K",
+           {
+            "a": 20.9,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "q (J) = m (g) × 4.18 × ΔT; divide by 1000 for kJ."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "[[m]] g of water is heated by [[d]] °C. Energy absorbed (kJ, 2 d.p.)?",
+       "vars": {
+        "m": [
+         50,
+         500,
+         10
+        ],
+        "d": [
+         2,
+         40,
+         0.5
+        ]
+       },
+       "ans": "m*4.18*d/1000",
+       "dp": 2,
+       "s": [
+        "q = [[m]] × 4.18 × [[d]] = [[=m*4.18*d|1]] J",
+        "= [[=m*4.18*d/1000|2]] kJ"
+       ],
+       "unit": "kJ"
+      },
+      {
+       "t": "n",
+       "q": "Burning [[f]] g of a fuel heats [[m]] g of water by [[d]] °C. Experimental energy per gram (kJ g⁻¹, 1 d.p.)?",
+       "vars": {
+        "f": [
+         0.5,
+         2.5,
+         0.1
+        ],
+        "m": [
+         100,
+         300,
+         50
+        ],
+        "d": [
+         10,
+         40,
+         1
+        ]
+       },
+       "ans": "m*4.18*d/1000/f",
+       "dp": 1,
+       "s": [
+        "q = [[m]] × 4.18 × [[d]] = [[=m*4.18*d/1000|2]] kJ",
+        "Per gram = [[=m*4.18*d/1000|2]] ÷ [[f]] = [[=m*4.18*d/1000/f|1]] kJ g⁻¹"
+       ],
+       "unit": "kJ/g"
+      },
+      {
+       "t": "m",
+       "q": "A change in temperature of 15 °C is equal to a change of…",
+       "o": [
+        "15 K",
+        "288 K",
+        "258 K",
+        "−258 K"
+       ],
+       "a": 0,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Suggest two improvements to a spirit-burner experiment to make it more accurate.",
+       "a": "Insulate the can and use a lid; shield the flame from draughts; place the can close to the flame; stir the water; weigh the burner with its cap on.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does a bomb calorimeter give more accurate values than a can of water over a burner?",
+       "a": "It is sealed and insulated, so almost no heat escapes, and burning in pure oxygen gives complete combustion.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-solution-calorimetry",
+     "title": "Solution calorimetry and calibration",
+     "points": [
+      "A calorimeter is calibrated to find its calibration factor (CF): the energy needed to raise its temperature by 1 °C.",
+      "Electrical calibration: E = VIt (J), then CF = E/ΔT (J °C⁻¹).",
+      "Chemical calibration uses a reaction of known ΔH: CF = nΔH/ΔT.",
+      "Energy from a reaction = CF × ΔT; molar ΔH = −(CF × ΔT)/n for an exothermic reaction.",
+      "Temperature–time graphs: extrapolate the cooling line back to the time of mixing to correct for heat loss."
+     ],
+     "explain": "Explain why a calorimeter must be calibrated, rather than just using q = mcΔT.",
+     "map": [
+      [
+       "Calibration",
+       [
+        "E = VIt",
+        "CF = E/ΔT",
+        "chemical: nΔH/ΔT"
+       ]
+      ],
+      [
+       "Measure",
+       [
+        "ΔT",
+        "energy = CF × ΔT",
+        "ΔH = −CFΔT/n"
+       ]
+      ],
+      [
+       "Graphs",
+       [
+        "extrapolate",
+        "heat loss"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Why calibrate?",
+       "p": [
+        "In a solution calorimeter (an insulated container with a stirrer and a thermometer), heat goes into the solution, the container, the thermometer and the stirrer. q = mcΔT for the water alone would underestimate it. Calibrating measures how much energy the whole calorimeter, with its contents, absorbs per degree: the calibration factor, CF."
+       ]
+      },
+      {
+       "h": "Worked example: electrical calibration then a reaction",
+       "p": [
+        "Calibration: a heater at 6.00 V and 2.50 A runs for 120 s. E = VIt = 6.00 × 2.50 × 120 = 1800 J. The temperature rises 1.20 °C. CF = 1800 ÷ 1.20 = 1500 J °C⁻¹ = 1.50 kJ °C⁻¹.",
+        "Reaction: 50.0 mL of 1.00 M HCl is mixed with 50.0 mL of 1.00 M NaOH in the same calorimeter (same total volume). The temperature rises 1.90 °C. Energy released = 1.50 × 1.90 = 2.85 kJ. n(H₂O formed) = 0.0500 mol. ΔH = −2.85 ÷ 0.0500 = −57.0 kJ mol⁻¹: H⁺(aq) + OH⁻(aq) → H₂O(l), ΔH = −57.0 kJ.",
+        "The sign: the temperature rose, so the reaction released energy, so ΔH is negative. A temperature fall means an endothermic process and positive ΔH (for example, dissolving ammonium nitrate)."
+       ],
+       "check": [
+        [
+         "Why must the calibration and the reaction use the same volume of liquid?",
+         "The calibration factor depends on everything being heated, including the amount of solution; changing the volume changes the CF."
+        ]
+       ]
+      },
+      {
+       "h": "Temperature–time graphs",
+       "p": [
+        "Heat starts leaking out as soon as the temperature rises. To correct for this, extend (extrapolate) the cooling section of the graph back to the moment of mixing. The corrected maximum (27.8 °C here) is higher than the highest reading (27.4 °C). VCAA's reports note students describing the graph loosely; refer to the graph's actual values and features."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          8
+         ],
+         "y": [
+          18,
+          30
+         ],
+         "xstep": 1,
+         "ystep": 2,
+         "xl": "time (min)",
+         "yl": "temperature (°C)",
+         "lines": [
+          {
+           "pts": [
+            [
+             0,
+             20.0
+            ],
+            [
+             1,
+             20.0
+            ],
+            [
+             2,
+             20.0
+            ],
+            [
+             2.3,
+             23.5
+            ],
+            [
+             2.6,
+             26.2
+            ],
+            [
+             3,
+             27.4
+            ],
+            [
+             4,
+             27.0
+            ],
+            [
+             5,
+             26.6
+            ],
+            [
+             6,
+             26.2
+            ],
+            [
+             7,
+             25.8
+            ],
+            [
+             8,
+             25.4
+            ]
+           ]
+          }
+         ],
+         "segs": [
+          [
+           2,
+           27.8,
+           4,
+           27.0
+          ],
+          [
+           2,
+           18,
+           2,
+           27.8
+          ]
+         ],
+         "pts": [
+          [
+           2,
+           27.8,
+           "27.8 °C (extrapolated)",
+           8,
+           -6
+          ],
+          [
+           2,
+           20.0,
+           "20.0 °C",
+           8,
+           16
+          ]
+         ],
+         "cap": "Solution calorimetry: the reactants are mixed at 2 min. Extrapolating the cooling line back to the time of mixing corrects for heat lost while the temperature was rising: ΔT = 27.8 − 20.0 = 7.8 °C."
+        }
+       ]
+      },
+      {
+       "h": "Practice",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Calibration and ΔH",
+         "head": [
+          "Question",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "E (J): 5.00 V, 2.00 A, 180 s",
+           {
+            "a": 1800
+           }
+          ],
+          [
+           "CF (J °C⁻¹) if that energy raised the temperature 1.25 °C",
+           {
+            "a": 1440
+           }
+          ],
+          [
+           "Energy (kJ) from a reaction giving ΔT = 3.10 °C in that calorimeter",
+           {
+            "a": 4.464,
+            "dp": 3
+           }
+          ],
+          [
+           "Molar ΔH (kJ mol⁻¹) if 0.0400 mol reacted (exothermic)",
+           {
+            "a": -111.6,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "E = VIt; CF = E/ΔT; energy = CF × ΔT; ΔH = −energy/n."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A heater at [[V]] V and [[I]] A runs for [[t]] s. Energy supplied (J)?",
+       "vars": {
+        "V": [
+         4,
+         12,
+         0.5
+        ],
+        "I": [
+         1,
+         4,
+         0.5
+        ],
+        "t": [
+         60,
+         300,
+         30
+        ]
+       },
+       "ans": "V*I*t",
+       "dp": 0,
+       "s": [
+        "E = VIt = [[V]] × [[I]] × [[t]] = [[=V*I*t]] J"
+       ],
+       "unit": "J"
+      },
+      {
+       "t": "n",
+       "q": "Calibration supplies [[=E|,0]] J and raises the temperature [[d]] °C. Calibration factor (J °C⁻¹)?",
+       "vars": {
+        "E": [
+         1000,
+         5000,
+         100
+        ],
+        "d": [
+         0.5,
+         3,
+         0.25
+        ]
+       },
+       "ans": "E/d",
+       "dp": 0,
+       "s": [
+        "CF = E ÷ ΔT = [[=E|,0]] ÷ [[d]] = [[=E/d|0]] J °C⁻¹"
+       ],
+       "unit": "J/°C"
+      },
+      {
+       "t": "n",
+       "q": "CF = [[cf]] kJ °C⁻¹. A reaction of [[n]] mol raises the temperature by [[d]] °C. Molar ΔH (kJ mol⁻¹, 1 d.p.)?",
+       "vars": {
+        "cf": [
+         0.5,
+         2.5,
+         0.1
+        ],
+        "n": {
+         "pick": [
+          0.01,
+          0.02,
+          0.025,
+          0.05
+         ]
+        },
+        "d": [
+         0.5,
+         5,
+         0.1
+        ]
+       },
+       "ans": "-cf*d/n",
+       "dp": 1,
+       "s": [
+        "Energy = [[cf]] × [[d]] = [[=cf*d|3]] kJ",
+        "ΔH = −[[=cf*d|3]] ÷ [[n]] = [[=-cf*d/n|1]] kJ mol⁻¹"
+       ],
+       "unit": "kJ/mol"
+      },
+      {
+       "t": "m",
+       "q": "When dissolving a salt makes the solution colder, ΔH for dissolving is…",
+       "o": [
+        "negative",
+        "positive",
+        "zero",
+        "impossible to tell"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why the cooling line of a temperature–time graph is extrapolated back to the time of mixing.",
+       "a": "Heat is lost to the surroundings while the temperature is rising, so the highest reading underestimates the true rise; extrapolating gives the temperature that would have been reached with no heat loss.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one advantage of electrical calibration over calibrating with a known reaction.",
+       "a": "The energy supplied (E = VIt) is measured directly and precisely, and does not rely on a reaction going to completion or on a ΔH value.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-redox",
+     "title": "Redox reactions and oxidation numbers",
+     "points": [
+      "Oxidation is loss of electrons (oxidation number increases); reduction is gain of electrons (oxidation number decreases).",
+      "Both happen together: redox.",
+      "The oxidising agent (oxidant) is reduced; the reducing agent (reductant) is oxidised.",
+      "Oxidation number rules: elements 0; monatomic ions = charge; O usually −2; H usually +1; the sum equals the overall charge.",
+      "A conjugate redox pair is an oxidant and the reductant it forms, e.g. Cu²⁺/Cu."
+     ],
+     "explain": "Explain why the substance that is oxidised is called the reducing agent.",
+     "map": [
+      [
+       "Definitions",
+       [
+        "OIL RIG",
+        "oxidation no. ↑ / ↓"
+       ]
+      ],
+      [
+       "Agents",
+       [
+        "oxidant is reduced",
+        "reductant is oxidised"
+       ]
+      ],
+      [
+       "Oxidation numbers",
+       [
+        "element 0",
+        "O −2",
+        "H +1",
+        "sum = charge"
+       ]
+      ],
+      [
+       "Conjugate pairs",
+       [
+        "Cu²⁺/Cu",
+        "Zn²⁺/Zn"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Galvanic cells, fuel cells and electrolysis are all redox. This lesson gives you the language and the tool (oxidation numbers) to analyse any redox reaction."
+       ]
+      },
+      {
+       "h": "Electron transfer",
+       "p": [
+        "Put zinc into copper(II) sulfate solution: the zinc dissolves, the blue colour fades and copper forms. Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). Zinc atoms lose electrons: Zn(s) → Zn²⁺(aq) + 2e⁻ (oxidation). Copper(II) ions gain them: Cu²⁺(aq) + 2e⁻ → Cu(s) (reduction).",
+        "Zinc is the reducing agent: it causes the reduction of Cu²⁺ by giving it electrons, and is itself oxidised. Cu²⁺ is the oxidising agent: it is reduced. VCAA's 2025 report: students often called the substance being oxidised the oxidant. Use the precise terms.",
+        "The conjugate redox pairs are Zn²⁺/Zn and Cu²⁺/Cu: each pair is the oxidised and reduced form of the same element, as listed in the electrochemical series."
+       ]
+      },
+      {
+       "h": "Oxidation numbers",
+       "p": [
+        "Rules: an element on its own is 0; a monatomic ion has its charge; oxygen is −2 (except in peroxides, −1); hydrogen is +1 (except in metal hydrides, −1); the oxidation numbers in a molecule add to 0 and in an ion add to its charge.",
+        "In the combustion of methane, carbon goes from −4 to +4 (oxidised) and oxygen from 0 to −2 (reduced). So combustion is a redox reaction, with the fuel as the reductant and oxygen as the oxidant."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Species",
+          "Working",
+          "Oxidation number"
+         ],
+         "rows": [
+          [
+           "Mn in MnO₄⁻",
+           "x + 4(−2) = −1",
+           "+7"
+          ],
+          [
+           "Cr in Cr₂O₇²⁻",
+           "2x + 7(−2) = −2",
+           "+6"
+          ],
+          [
+           "S in SO₄²⁻",
+           "x + 4(−2) = −2",
+           "+6"
+          ],
+          [
+           "N in NH₄⁺",
+           "x + 4(+1) = +1",
+           "−3"
+          ],
+          [
+           "C in CH₄",
+           "x + 4(+1) = 0",
+           "−4"
+          ],
+          [
+           "C in CO₂",
+           "x + 2(−2) = 0",
+           "+4"
+          ],
+          [
+           "O in H₂O₂",
+           "2(+1) + 2x = 0",
+           "−1"
+          ]
+         ],
+         "cap": "Working out oxidation numbers."
+        }
+       ],
+       "check": [
+        [
+         "In 2Fe³⁺(aq) + 2I⁻(aq) → 2Fe²⁺(aq) + I₂(s), identify the oxidant and reductant.",
+         "Fe³⁺ is reduced (+3 → +2): oxidant. I⁻ is oxidised (−1 → 0): reductant."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "In Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g), the reducing agent is…",
+       "o": [
+        "H⁺",
+        "Mg",
+        "Mg²⁺",
+        "H₂"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The oxidation number of Cr in Cr₂O₇²⁻ is…",
+       "o": [
+        "+3",
+        "+6",
+        "+7",
+        "+12"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The oxidation number of N in NO₃⁻ is…",
+       "o": [
+        "+3",
+        "+5",
+        "−3",
+        "+6"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Define oxidation in terms of electrons and of oxidation numbers.",
+       "a": "Loss of electrons; an increase in oxidation number.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "In Cl₂(g) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(l), give the oxidant, the reductant and the two conjugate pairs.",
+       "a": "Oxidant Cl₂ (reduced to Cl⁻); reductant Br⁻ (oxidised to Br₂). Conjugate pairs: Cl₂/Cl⁻ and Br₂/Br⁻.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which change is a reduction?",
+       "o": [
+        "Fe²⁺ → Fe³⁺",
+        "Cl⁻ → Cl₂",
+        "MnO₄⁻ → Mn²⁺",
+        "H₂ → H⁺"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Show that the combustion of ethanol is a redox reaction.",
+       "a": "C changes from −2 (in C₂H₅OH, average) to +4 in CO₂: oxidised. O changes from 0 in O₂ to −2: reduced. Electrons are transferred, so it is redox.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-half-equations",
+     "title": "Writing half-equations in acidic and basic conditions",
+     "points": [
+      "Acidic conditions (KOHES): balance Key atoms, then O with H₂O, then H with H⁺, then charge with electrons, then States.",
+      "Basic conditions: balance as if acidic, then add OH⁻ to both sides to turn every H⁺ into H₂O, and cancel water.",
+      "Electrons appear on the left in reduction and on the right in oxidation.",
+      "Overall equation: multiply the half-equations so the electrons cancel, then add.",
+      "If the question says acidic, never use OH⁻; if basic, never leave H⁺."
+     ],
+     "explain": "Explain why you add OH⁻ to both sides when converting an acidic half-equation to basic conditions.",
+     "map": [
+      [
+       "Acidic",
+       [
+        "key atoms",
+        "O: H₂O",
+        "H: H⁺",
+        "charge: e⁻",
+        "states"
+       ]
+      ],
+      [
+       "Basic",
+       [
+        "balance as acidic",
+        "+OH⁻ both sides",
+        "cancel H₂O"
+       ]
+      ],
+      [
+       "Overall",
+       [
+        "equal electrons",
+        "add",
+        "cancel"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Acidic conditions, step by step",
+       "p": [
+        "Example: dichromate is reduced to chromium(III) in acid. Cr₂O₇²⁻ → Cr³⁺.",
+        "K: balance key atoms: Cr₂O₇²⁻ → 2Cr³⁺. O: add 7H₂O on the right. H: add 14H⁺ on the left. E: charge left = −2 + 14 = +12, right = +6, so add 6e⁻ on the left. S: add states.",
+        "Cr₂O₇²⁻(aq) + 14H⁺(aq) + 6e⁻ → 2Cr³⁺(aq) + 7H₂O(l). Check: this matches the Data Book line.",
+        "An oxidation: ethanol to CO₂ in an acidic fuel cell. C₂H₅OH → 2CO₂. O: left 1, right 4, add 3H₂O on the left. H: left 6 + 6 = 12, add 12H⁺ on the right. Charge: add 12e⁻ on the right. C₂H₅OH(l) + 3H₂O(l) → 2CO₂(g) + 12H⁺(aq) + 12e⁻."
+       ]
+      },
+      {
+       "h": "Basic (alkaline) conditions",
+       "p": [
+        "VCAA's 2024 report found alkaline half-equations poorly done. Method: balance as if acidic, then add as many OH⁻ to both sides as there are H⁺, combine H⁺ + OH⁻ into H₂O, and cancel water.",
+        "Example: zinc in an alkaline cell forms ZnO. Acidic first: Zn(s) + H₂O(l) → ZnO(s) + 2H⁺(aq) + 2e⁻. Add 2OH⁻ to both sides: Zn + H₂O + 2OH⁻ → ZnO + 2H₂O + 2e⁻. Cancel one H₂O: Zn(s) + 2OH⁻(aq) → ZnO(s) + H₂O(l) + 2e⁻.",
+        "Example: oxygen reduced in an alkaline fuel cell. Acidic: O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l). Add 4OH⁻ both sides: O₂ + 4H₂O + 4e⁻ → 2H₂O + 4OH⁻. Cancel: O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq), the Data Book line."
+       ],
+       "check": [
+        [
+         "Write the half-equation for H₂ oxidation in an alkaline fuel cell.",
+         "Acidic: H₂(g) → 2H⁺(aq) + 2e⁻. Add 2OH⁻: H₂(g) + 2OH⁻(aq) → 2H₂O(l) + 2e⁻."
+        ]
+       ]
+      },
+      {
+       "h": "Combining half-equations",
+       "p": [
+        "Multiply each half-equation so the electrons lost equal the electrons gained, add them, and cancel anything on both sides.",
+        "Example: acidified permanganate oxidises iron(II). MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O and Fe²⁺ → Fe³⁺ + e⁻ (× 5). Overall: MnO₄⁻(aq) + 8H⁺(aq) + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l)."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Half-equation (acidic)",
+          "Type"
+         ],
+         "rows": [
+          [
+           "SO₂(g) + 2H₂O(l) → SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻",
+           "oxidation"
+          ],
+          [
+           "H₂O₂(aq) + 2H⁺(aq) + 2e⁻ → 2H₂O(l)",
+           "reduction"
+          ],
+          [
+           "CH₃OH(l) + H₂O(l) → CO₂(g) + 6H⁺(aq) + 6e⁻",
+           "oxidation"
+          ],
+          [
+           "NO₃⁻(aq) + 4H⁺(aq) + 3e⁻ → NO(g) + 2H₂O(l)",
+           "reduction"
+          ]
+         ],
+         "cap": "More balanced half-equations to study."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Balance in acidic conditions: MnO₄⁻ → Mn²⁺.",
+       "a": "MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l)",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Balance in acidic conditions: CH₄ → CO₂.",
+       "a": "CH₄(g) + 2H₂O(l) → CO₂(g) + 8H⁺(aq) + 8e⁻",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Convert to basic conditions: CH₃OH(l) + H₂O(l) → CO₂(g) + 6H⁺(aq) + 6e⁻.",
+       "a": "Add 6OH⁻: CH₃OH + H₂O + 6OH⁻ → CO₂ + 6H₂O + 6e⁻; cancel: CH₃OH(l) + 6OH⁻(aq) → CO₂(g) + 5H₂O(l) + 6e⁻",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In a reduction half-equation, electrons appear…",
+       "o": [
+        "on the right (products)",
+        "on the left (reactants)",
+        "on both sides",
+        "nowhere"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Combine Cl₂ + 2e⁻ → 2Cl⁻ and Fe²⁺ → Fe³⁺ + e⁻ into an overall equation.",
+       "a": "Cl₂(aq) + 2Fe²⁺(aq) → 2Cl⁻(aq) + 2Fe³⁺(aq)",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A question states that a reaction occurs in acidic solution. Which species must NOT appear in your half-equation?",
+       "o": [
+        "H⁺",
+        "H₂O",
+        "OH⁻",
+        "e⁻"
+       ],
+       "a": 2,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-galvanic",
+     "title": "Primary galvanic cells",
+     "points": [
+      "A galvanic cell converts chemical energy into electrical energy using a spontaneous redox reaction.",
+      "Oxidation at the anode (negative); reduction at the cathode (positive).",
+      "Electrons flow through the external circuit from anode to cathode; ions move through the salt bridge and electrolyte.",
+      "Salt bridge: anions move to the anode half-cell, cations to the cathode half-cell, keeping each half-cell neutral.",
+      "Inert electrodes (platinum, graphite) are used when the half-cell has no solid metal conductor; primary cells cannot be recharged."
+     ],
+     "explain": "Explain the role of the salt bridge in a galvanic cell.",
+     "map": [
+      [
+       "Electrodes",
+       [
+        "anode: oxidation, −",
+        "cathode: reduction, +",
+        "inert: Pt, graphite"
+       ]
+      ],
+      [
+       "Flow",
+       [
+        "electrons: wire, anode → cathode",
+        "ions: salt bridge"
+       ]
+      ],
+      [
+       "Primary cells",
+       [
+        "not rechargeable",
+        "reactants used up"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Separating the reaction",
+       "p": [
+        "When zinc sits in copper(II) sulfate, electrons transfer directly and the energy is released as heat. A galvanic cell separates the oxidant and reductant into two half-cells, so electrons must travel through an external wire, where they can do useful work.",
+        "Zn/Cu cell: a zinc electrode in Zn²⁺(aq) and a copper electrode in Cu²⁺(aq), joined by a wire and a salt bridge (filter paper soaked in KNO₃(aq)). Zinc is oxidised at the anode: Zn(s) → Zn²⁺(aq) + 2e⁻. Copper ions are reduced at the cathode: Cu²⁺(aq) + 2e⁻ → Cu(s). E°cell = 0.34 − (−0.76) = 1.10 V."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Feature",
+          "Anode",
+          "Cathode"
+         ],
+         "rows": [
+          [
+           "Reaction",
+           "oxidation",
+           "reduction"
+          ],
+          [
+           "Polarity in a galvanic cell",
+           "negative (−)",
+           "positive (+)"
+          ],
+          [
+           "Zn/Cu cell",
+           "Zn(s) → Zn²⁺(aq) + 2e⁻",
+           "Cu²⁺(aq) + 2e⁻ → Cu(s)"
+          ],
+          [
+           "Electrode mass",
+           "decreases (zinc dissolves)",
+           "increases (copper deposits)"
+          ],
+          [
+           "Salt-bridge ions arriving",
+           "anions (NO₃⁻)",
+           "cations (K⁺)"
+          ]
+         ],
+         "cap": "The Zn/Cu galvanic cell."
+        }
+       ]
+      },
+      {
+       "h": "Inside the cell",
+       "p": [
+        "Electrons flow through the wire from the anode to the cathode. Ions carry the charge inside the cell. Without the salt bridge, the anode half-cell would build up positive charge (new Zn²⁺) and the cathode half-cell negative charge (Cu²⁺ removed), and the current would stop. Anions from the salt bridge move to the anode half-cell and cations move to the cathode half-cell.",
+        "The salt bridge's electrolyte must not form a precipitate with the ions in either half-cell: KNO₃ is chosen because nitrates and potassium salts are all soluble.",
+        "Inert electrodes: a half-cell such as Fe³⁺/Fe²⁺ or Cl₂/Cl⁻ has no metal to act as a conductor, so a platinum or graphite electrode provides the surface for electron transfer without reacting."
+       ],
+       "check": [
+        [
+         "In a Mg/Ag cell, which electrode gains mass?",
+         "The silver cathode: Ag⁺(aq) + e⁻ → Ag(s) deposits silver."
+        ]
+       ]
+      },
+      {
+       "h": "Primary cells",
+       "p": [
+        "Primary (non-rechargeable) cells, like everyday alkaline batteries, use a paste electrolyte so they can be portable. Once the reactants are used up, the cell is flat; the reaction cannot practically be reversed because products move away from the electrodes or change form. Specific cell designs are not required, but you should be able to apply these principles to any cell you are given."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "In a galvanic cell, the anode is…",
+       "o": [
+        "positive, where reduction occurs",
+        "negative, where oxidation occurs",
+        "positive, where oxidation occurs",
+        "negative, where reduction occurs"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Electrons in the external circuit flow…",
+       "o": [
+        "from cathode to anode",
+        "from anode to cathode",
+        "through the salt bridge",
+        "in both directions"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In the salt bridge, anions move towards…",
+       "o": [
+        "the cathode half-cell",
+        "the anode half-cell",
+        "the wire",
+        "neither"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is KNO₃ often used in salt bridges?",
+       "a": "Potassium and nitrate salts are soluble, so they will not form a precipitate with ions in the half-cells, and the ions do not react at the electrodes.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Calculate E°cell (V) for a cell made of the Ag⁺/Ag half-cell (+0.80 V) and a metal half-cell with E° = [[e]] V.",
+       "vars": {
+        "e": {
+         "pick": [
+          -0.76,
+          -0.24,
+          -0.13,
+          0.34,
+          -0.44,
+          -2.36
+         ]
+        }
+       },
+       "ans": "0.80-e",
+       "dp": 2,
+       "s": [
+        "Silver is the cathode (higher E°)",
+        "E°cell = E°(reduction) − E°(oxidation) = 0.80 − ([[e]]) = [[=0.80-e|2]] V"
+       ],
+       "unit": "V"
+      },
+      {
+       "t": "c",
+       "q": "Explain why a platinum electrode is used in a Fe³⁺/Fe²⁺ half-cell.",
+       "a": "Neither species is a solid conductor; Pt is inert, conducts electrons and provides a surface for the reaction without reacting itself.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why the reaction in a galvanic cell produces electricity rather than just heat.",
+       "a": "The oxidant and reductant are separated, so electrons must travel through the external circuit to get from the reductant to the oxidant, which is an electric current.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-echem-series",
+     "title": "Using the electrochemical series",
+     "points": [
+      "The series lists reduction half-equations by E°: strongest oxidants at the top left, strongest reductants at the bottom right.",
+      "A reaction is predicted when an oxidant is higher in the series than a reductant.",
+      "The higher half-equation is the reduction (cathode); the lower one runs in reverse as oxidation (anode).",
+      "E°cell = E°(reduction half-cell) − E°(oxidation half-cell), the maximum voltage under standard conditions.",
+      "Limitations: standard conditions only; says nothing about rate; ignores other species and side reactions."
+     ],
+     "explain": "Use the series to explain why copper metal does not react with zinc ions.",
+     "map": [
+      [
+       "Reading it",
+       [
+        "oxidants left",
+        "reductants right",
+        "E° order"
+       ]
+      ],
+      [
+       "Predict",
+       [
+        "oxidant above reductant",
+        "reverse the lower",
+        "add half-equations"
+       ]
+      ],
+      [
+       "E°cell",
+       [
+        "reduction − oxidation",
+        "maximum voltage"
+       ]
+      ],
+      [
+       "Limits",
+       [
+        "standard conditions",
+        "rate",
+        "other reactions"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Reading the series",
+       "p": [
+        "Each line is a reduction: oxidant + electrons ⇌ reductant, at SLC with soluble species at 1.00 M (Data Book). The higher the E°, the stronger the oxidant on the left; the lower the E°, the stronger the reductant on the right. F₂ is the strongest oxidant listed; Li is the strongest reductant."
+       ]
+      },
+      {
+       "h": "Predicting reactions",
+       "p": [
+        "A reaction is predicted when an oxidant (left) is above a reductant (right). Example: will Ag⁺ react with Cu? Ag⁺/Ag (+0.80) is above Cu²⁺/Cu (+0.34), so Ag⁺ (oxidant) can oxidise Cu (reductant). Reduction: Ag⁺(aq) + e⁻ → Ag(s) (× 2). Oxidation (the lower line reversed): Cu(s) → Cu²⁺(aq) + 2e⁻. Overall: 2Ag⁺(aq) + Cu(s) → 2Ag(s) + Cu²⁺(aq), E°cell = 0.80 − 0.34 = 0.46 V.",
+        "Will Cu react with Zn²⁺? Zn²⁺ (oxidant, −0.76) is below Cu (reductant, +0.34): no reaction is predicted.",
+        "Designing a cell: choose the higher half-cell as the cathode (+) and the lower as the anode (−). The bigger the gap, the larger the voltage."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Predict: 1 = reaction predicted, 0 = no reaction; give E°cell if it reacts (else 0)",
+         "head": [
+          "Mixture",
+          "Reaction?",
+          "E°cell (V)"
+         ],
+         "rows": [
+          [
+           "Zn(s) in Cu²⁺(aq)",
+           {
+            "a": 1
+           },
+           {
+            "a": 1.1,
+            "dp": 2
+           }
+          ],
+          [
+           "Cu(s) in Fe²⁺(aq)",
+           {
+            "a": 0
+           },
+           {
+            "a": 0,
+            "dp": 2
+           }
+          ],
+          [
+           "Cl₂(g) bubbled into Br⁻(aq)",
+           {
+            "a": 1
+           },
+           {
+            "a": 0.28,
+            "dp": 2
+           }
+          ],
+          [
+           "I₂ added to Br⁻(aq)",
+           {
+            "a": 0
+           },
+           {
+            "a": 0,
+            "dp": 2
+           }
+          ],
+          [
+           "Fe(s) in H⁺(aq)",
+           {
+            "a": 1
+           },
+           {
+            "a": 0.44,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Oxidant above reductant means a reaction is predicted."
+        }
+       ]
+      },
+      {
+       "h": "Limitations",
+       "p": [
+        "E° values apply only at standard conditions (1.00 M, 100 kPa, 25 °C); real concentrations and temperatures change the voltage. The series says whether a reaction can occur, not how fast: a predicted reaction may be too slow to observe (for example, some metals are protected by an oxide layer). It ignores other species that may react, such as water, and it predicts the maximum voltage: real cells give less because of internal resistance."
+       ],
+       "check": [
+        [
+         "A student predicts that a cell with Zn and Cu half-cells at 0.10 M will give 1.10 V. Comment.",
+         "1.10 V is for standard conditions (1.00 M); at other concentrations the voltage will differ, and the actual voltage is also reduced by internal resistance."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "The strongest oxidant in the Data Book series is…",
+       "o": [
+        "Li⁺",
+        "F₂",
+        "Li",
+        "F⁻"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which pair will react spontaneously?",
+       "o": [
+        "Cu(s) + Zn²⁺(aq)",
+        "Ag(s) + H⁺(aq)",
+        "Mg(s) + Fe²⁺(aq)",
+        "Au(s) + Cu²⁺(aq)"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "E° for the cathode half-cell is [[a]] V and for the anode half-cell [[b]] V. E°cell (V)?",
+       "vars": {
+        "a": [
+         0.15,
+         1.5,
+         0.01
+        ],
+        "b": [
+         -2.4,
+         0.1,
+         0.01
+        ]
+       },
+       "ans": "a-b",
+       "dp": 2,
+       "s": [
+        "E°cell = [[a]] − ([[b]]) = [[=a-b|2]] V"
+       ],
+       "unit": "V"
+      },
+      {
+       "t": "c",
+       "q": "Write the overall equation for the reaction predicted between Fe³⁺(aq) and Zn(s).",
+       "a": "2Fe³⁺(aq) + Zn(s) → 2Fe²⁺(aq) + Zn²⁺(aq)",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two limitations of the electrochemical series.",
+       "a": "It applies only to standard conditions; it gives no information about rate; it does not account for other species or side reactions; it gives the maximum voltage, not the actual voltage.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In a galvanic cell made from the Ni²⁺/Ni and Pb²⁺/Pb half-cells, the cathode is…",
+       "o": [
+        "Ni",
+        "Pb",
+        "either",
+        "neither"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-fuel-cells",
+     "title": "Fuel cells",
+     "points": [
+      "A fuel cell converts chemical energy from a continuously supplied fuel and oxidant directly into electricity.",
+      "Porous electrodes let gas, electrolyte and electrode meet, increasing the surface area and efficiency; catalysts speed the reactions.",
+      "Hydrogen–oxygen cell (acidic): anode H₂ → 2H⁺ + 2e⁻; cathode O₂ + 4H⁺ + 4e⁻ → 2H₂O.",
+      "Alkaline: anode H₂ + 2OH⁻ → 2H₂O + 2e⁻; cathode O₂ + 2H₂O + 4e⁻ → 4OH⁻.",
+      "Compared with burning fuel: more efficient, quieter, fewer emissions; but costly catalysts and hydrogen storage."
+     ],
+     "explain": "Explain why fuel cells use porous electrodes.",
+     "map": [
+      [
+       "Design",
+       [
+        "continuous supply",
+        "porous electrodes",
+        "catalysts",
+        "electrolyte"
+       ]
+      ],
+      [
+       "H₂/O₂",
+       [
+        "acidic",
+        "alkaline",
+        "water product"
+       ]
+      ],
+      [
+       "Compare",
+       [
+        "vs combustion",
+        "vs primary cells"
+       ]
+      ],
+      [
+       "Innovation",
+       [
+        "green chemistry",
+        "renewable feedstocks",
+        "energy efficiency"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "How a fuel cell differs",
+       "p": [
+        "A primary cell contains all its reactants and stops when they run out. A fuel cell has the fuel (such as hydrogen, methane or methanol) and the oxidant (oxygen from air) fed in continuously, and the products removed, so it keeps producing electricity as long as fuel is supplied. Like a galvanic cell, oxidation occurs at the negative anode and reduction at the positive cathode.",
+        "The electrodes are porous: gaseous reactants diffuse into them, so gas, electrolyte and electrode meet over a large surface area. This increases the rate of the electrode reactions and the cell's efficiency. The electrodes carry catalysts (often platinum) to lower the activation energy."
+       ]
+      },
+      {
+       "h": "The hydrogen–oxygen fuel cell",
+       "p": [
+        "In the acidic cell, H⁺ ions move through the electrolyte from the anode to the cathode. In the alkaline cell, OH⁻ ions move from the cathode to the anode. Maximum voltage from the series: 1.23 − 0.00 = 1.23 V."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Electrolyte",
+          "Anode (−): oxidation",
+          "Cathode (+): reduction",
+          "Overall"
+         ],
+         "rows": [
+          [
+           "Acidic (e.g. a proton exchange membrane)",
+           "H₂(g) → 2H⁺(aq) + 2e⁻",
+           "O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)",
+           "2H₂(g) + O₂(g) → 2H₂O(l)"
+          ],
+          [
+           "Alkaline (e.g. KOH)",
+           "H₂(g) + 2OH⁻(aq) → 2H₂O(l) + 2e⁻",
+           "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)",
+           "2H₂(g) + O₂(g) → 2H₂O(l)"
+          ]
+         ],
+         "cap": "The overall reaction is the same; the half-equations depend on the electrolyte."
+        }
+       ],
+       "check": [
+        [
+         "Write the anode half-equation for a methane fuel cell with an acidic electrolyte.",
+         "CH₄(g) + 2H₂O(l) → CO₂(g) + 8H⁺(aq) + 8e⁻"
+        ]
+       ]
+      },
+      {
+       "h": "Advantages, challenges and innovation",
+       "p": [
+        "Advantages over burning fuel in an engine: higher energy efficiency (about 40% to 60% versus 20% to 30%), because chemical energy goes directly to electricity rather than through heat; quiet; the hydrogen cell's only product is water. Challenges: platinum catalysts are expensive and scarce; hydrogen is hard to store and transport; most hydrogen today is made from fossil fuels, which releases CO₂.",
+        "Innovation responds to these with green chemistry: design for energy efficiency (better membranes and catalysts) and renewable feedstocks (hydrogen from electrolysis powered by solar or wind, or fuel cells that run on biogas or bioethanol). VCE questions ask you to link a specific innovation to a specific principle."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Fuel cell electrodes are porous to…",
+       "o": [
+        "make them lighter",
+        "increase the area where gas, electrolyte and electrode meet",
+        "store the fuel",
+        "stop the reaction"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write the cathode half-equation for a hydrogen fuel cell with an alkaline electrolyte.",
+       "a": "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two differences between a fuel cell and a primary galvanic cell.",
+       "a": "A fuel cell has reactants supplied continuously and products removed, so it does not run flat; a primary cell contains a fixed amount of reactants. Fuel cells use porous electrodes and often gaseous reactants.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one advantage and one disadvantage of a hydrogen fuel cell car compared with a petrol car.",
+       "a": "Advantage: higher efficiency and only water is emitted at the vehicle. Disadvantage: hydrogen is hard to store and refuel, and is often produced from fossil fuels; catalysts are expensive.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which green chemistry principle is addressed by making hydrogen with wind-powered electrolysis?",
+       "o": [
+        "Designing safer chemicals",
+        "Use of renewable feedstocks",
+        "Catalysis",
+        "Prevention of waste"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write the anode half-equation for an ethanol fuel cell with an acidic electrolyte.",
+       "a": "C₂H₅OH(l) + 3H₂O(l) → 2CO₂(g) + 12H⁺(aq) + 12e⁻",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-faraday-cells",
+     "title": "Faraday's laws for galvanic and fuel cells",
+     "points": [
+      "Charge Q (coulombs) = current I (amps) × time t (seconds).",
+      "Amount of electrons n(e⁻) = Q/F, with F = 96 500 C mol⁻¹.",
+      "Use the half-equation's electron ratio to find the amount of reactant used or product formed.",
+      "Then convert to mass (n × M) or gas volume at SLC (n × 24.8).",
+      "Work backwards to find the time or current needed for a given amount."
+     ],
+     "explain": "Explain why more electrons are needed to deposit one mole of copper than one mole of silver.",
+     "map": [
+      [
+       "Charge",
+       [
+        "Q = It",
+        "t in seconds"
+       ]
+      ],
+      [
+       "Electrons",
+       [
+        "n(e⁻) = Q/F",
+        "F = 96 500"
+       ]
+      ],
+      [
+       "Ratio",
+       [
+        "from half-equation"
+       ]
+      ],
+      [
+       "Convert",
+       [
+        "mass",
+        "volume at SLC",
+        "time or current"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The chain of calculation",
+       "p": [
+        "Q = It (with t in seconds) → n(e⁻) = Q/F → mole ratio from the half-equation → n(substance) → mass or volume. The Data Book gives F = 96 500 C mol⁻¹. VCAA reports note that each step can earn a mark, so write each one down."
+       ]
+      },
+      {
+       "h": "Worked examples",
+       "p": [
+        "A hydrogen fuel cell delivers 2.00 A for 1.00 hour. Q = 2.00 × 3600 = 7200 C. n(e⁻) = 7200 ÷ 96 500 = 0.07461 mol. Anode: H₂ → 2H⁺ + 2e⁻, so n(H₂) = 0.07461 ÷ 2 = 0.03731 mol. Volume at SLC = 0.03731 × 24.8 = 0.925 L.",
+        "A zinc-based cell supplies 0.150 A for 5.00 hours. Q = 0.150 × 18 000 = 2700 C. n(e⁻) = 0.02798 mol. Zn → Zn²⁺ + 2e⁻, so n(Zn) = 0.01399 mol; mass of zinc used = 0.01399 × 65.4 = 0.915 g.",
+        "Backwards: how long can a cell run at 0.500 A using 1.30 g of zinc? n(Zn) = 1.30 ÷ 65.4 = 0.01988 mol; n(e⁻) = 0.03976 mol; Q = 0.03976 × 96 500 = 3837 C; t = 3837 ÷ 0.500 = 7674 s = 2.13 hours."
+       ],
+       "check": [
+        [
+         "How many moles of electrons are needed to produce 1.00 mol of water in a hydrogen fuel cell?",
+         "2 mol: each H₂ gives 2e⁻, and 2H₂ + O₂ → 2H₂O, so 4e⁻ per 2H₂O."
+        ]
+       ]
+      },
+      {
+       "h": "Practice",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Faraday calculations",
+         "head": [
+          "Question",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Charge (C): 3.00 A for 10.0 min",
+           {
+            "a": 1800
+           }
+          ],
+          [
+           "n(e⁻) for that charge (mol, 4 d.p.)",
+           {
+            "a": 0.0187,
+            "dp": 4
+           }
+          ],
+          [
+           "Volume of O₂ (L at SLC) consumed by a fuel cell when 0.0500 mol e⁻ flow",
+           {
+            "a": 0.31,
+            "dp": 2
+           }
+          ],
+          [
+           "Time (s) to use 0.0100 mol H₂ at 1.50 A",
+           {
+            "a": 1287
+           }
+          ]
+         ],
+         "cap": "O₂ + 4H⁺ + 4e⁻ → 2H₂O, so n(O₂) = n(e⁻)/4."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A cell delivers [[I]] A for [[m]] minutes. Charge (C)?",
+       "vars": {
+        "I": [
+         0.5,
+         5,
+         0.5
+        ],
+        "m": [
+         5,
+         120,
+         5
+        ]
+       },
+       "ans": "I*m*60",
+       "dp": 0,
+       "s": [
+        "t = [[m]] × 60 = [[=m*60]] s",
+        "Q = [[I]] × [[=m*60]] = [[=I*m*60]] C"
+       ],
+       "unit": "C"
+      },
+      {
+       "t": "n",
+       "q": "A hydrogen fuel cell delivers [[I]] A for [[h]] h. Volume of H₂ used (L at SLC, 2 d.p.)?",
+       "vars": {
+        "I": [
+         0.5,
+         5,
+         0.5
+        ],
+        "h": [
+         0.5,
+         4,
+         0.5
+        ]
+       },
+       "ans": "I*h*3600/96500/2*24.8",
+       "dp": 2,
+       "s": [
+        "Q = [[I]] × [[=h*3600]] = [[=I*h*3600]] C",
+        "n(e⁻) = [[=I*h*3600/96500|5]] mol; n(H₂) = ÷ 2 = [[=I*h*3600/96500/2|5]] mol",
+        "V = × 24.8 = [[=I*h*3600/96500/2*24.8|2]] L"
+       ],
+       "unit": "L"
+      },
+      {
+       "t": "n",
+       "q": "What mass of zinc (g, 3 d.p.) is oxidised in a cell delivering [[I]] A for [[m]] min? (Zn → Zn²⁺ + 2e⁻, M = 65.4)",
+       "vars": {
+        "I": [
+         0.1,
+         1,
+         0.05
+        ],
+        "m": [
+         10,
+         120,
+         10
+        ]
+       },
+       "ans": "I*m*60/96500/2*65.4",
+       "dp": 3,
+       "s": [
+        "n(e⁻) = [[I]] × [[=m*60]] ÷ 96 500 = [[=I*m*60/96500|5]] mol",
+        "n(Zn) = [[=I*m*60/96500/2|5]] mol; m = × 65.4 = [[=I*m*60/96500/2*65.4|3]] g"
+       ],
+       "unit": "g"
+      },
+      {
+       "t": "m",
+       "q": "In Faraday calculations, time must be in…",
+       "o": [
+        "minutes",
+        "hours",
+        "seconds",
+        "any unit"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A fuel cell must produce 0.100 mol of electrons per minute. What current is needed?",
+       "a": "Q per minute = 0.100 × 96 500 = 9650 C; I = Q/t = 9650 ÷ 60 = 161 A.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 3 · Optimising rate and yield",
+   "topics": [
+    {
+     "id": "c-rates",
+     "title": "Collision theory and the rate of reaction",
+     "points": [
+      "Particles must collide, with at least the activation energy and the correct orientation, to react.",
+      "Rate increases with temperature, concentration, gas pressure, surface area and a catalyst.",
+      "Temperature increases rate mostly by increasing the proportion of collisions with energy ≥ Ea (Maxwell–Boltzmann).",
+      "Concentration, pressure and surface area increase the frequency of collisions.",
+      "Measure rate by the change in an amount over time (gas volume, mass loss, colour, pH)."
+     ],
+     "explain": "Explain, using collision theory, why a 10 °C rise can double the rate of a reaction.",
+     "map": [
+      [
+       "Successful collision",
+       [
+        "energy ≥ Ea",
+        "orientation"
+       ]
+      ],
+      [
+       "Frequency",
+       [
+        "concentration",
+        "pressure",
+        "surface area"
+       ]
+      ],
+      [
+       "Energy",
+       [
+        "temperature",
+        "Maxwell–Boltzmann"
+       ]
+      ],
+      [
+       "Catalyst",
+       [
+        "lower Ea pathway"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Area of Study 2 asks how industry makes products quickly (rate) and in large amounts (yield). Rate is how fast; yield or extent is how far. This lesson and the next are about rate."
+       ]
+      },
+      {
+       "h": "Collision theory",
+       "p": [
+        "For particles to react they must collide; the collision must have at least the activation energy (to start breaking bonds); and they must be correctly oriented so the reacting parts meet. Only a small fraction of collisions are successful.",
+        "Factors that increase the frequency of collisions: higher concentration (more particles per volume), higher gas pressure (the same particles in less space), greater surface area of a solid (crushing a solid exposes more particles). Factors that increase the proportion of successful collisions: higher temperature and a catalyst."
+       ]
+      },
+      {
+       "h": "Temperature and the Maxwell–Boltzmann distribution",
+       "p": [
+        "Raising the temperature makes particles move faster, so collisions are a little more frequent, but the main effect is that a much larger fraction of collisions have energy at or above Ea. The shaded area beyond Ea grows a lot for a small temperature rise, which is why rates rise so steeply.",
+        "In an exam, refer to the graph: 'At the higher temperature the area under the curve beyond Ea is larger, so a greater proportion of collisions have sufficient energy to react.'"
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          10
+         ],
+         "y": [
+          0,
+          12
+         ],
+         "xstep": 10,
+         "ystep": 12,
+         "xl": "kinetic energy",
+         "yl": "number of particles",
+         "fns": [
+          {
+           "f": "60*x**2*exp(-x**2/4)/8",
+           "label": "lower T"
+          },
+          {
+           "f": "60*x**2*exp(-x**2/9)/27",
+           "label": "higher T"
+          }
+         ],
+         "shade": [
+          {
+           "f": 1,
+           "from": 6,
+           "to": 10
+          }
+         ],
+         "dash": [
+          {
+           "x": 6
+          }
+         ],
+         "pts": [
+          [
+           6,
+           9,
+           "Ea",
+           6,
+           0
+          ]
+         ],
+         "cap": "Maxwell–Boltzmann distribution. At the higher temperature the curve flattens and shifts right, and many more particles have energy above Ea (shaded), so more collisions are successful."
+        }
+       ]
+      },
+      {
+       "h": "Measuring rate",
+       "p": [
+        "Rate can be followed by measuring a gas produced (volume in a syringe, or mass lost from an open flask), a colour change, or a change in pH or conductivity over time. The steepest part of a graph of product against time is the fastest rate, at the start, when reactant concentrations are highest; the graph levels off when a reactant runs out. VCAA's 2025 report: when asked about rate from a graph, quote values or gradients from the graph."
+       ],
+       "check": [
+        [
+         "Marble chips react with hydrochloric acid. Give three changes that would increase the rate.",
+         "Use powdered marble (more surface area); use more concentrated acid; warm the acid. (Or add a catalyst, if one exists.)"
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Which change increases the frequency of collisions but not the proportion with energy ≥ Ea?",
+       "o": [
+        "Raising temperature",
+        "Adding a catalyst",
+        "Increasing concentration",
+        "None"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why powdered zinc reacts faster with acid than a lump of the same mass.",
+       "a": "More zinc particles are exposed at the surface, so collisions with acid particles are more frequent, and the rate increases.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Use the Maxwell–Boltzmann distribution to explain the effect of temperature on rate.",
+       "a": "At a higher temperature the distribution shifts to higher energies, so a greater proportion of particles have energy at or above Ea; more collisions are successful per second, so the rate increases.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Why does the rate of a reaction slow down over time?",
+       "o": [
+        "The catalyst is used up",
+        "Reactant concentrations fall, so collisions are less frequent",
+        "Ea increases",
+        "The temperature always falls"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Name the two conditions, apart from colliding, for a collision to be successful.",
+       "a": "Sufficient energy (at least Ea) and the correct orientation.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Increasing the pressure of a gaseous reaction (by reducing volume) increases rate because…",
+       "o": [
+        "Ea falls",
+        "particles have more energy",
+        "collisions are more frequent",
+        "the equilibrium shifts"
+       ],
+       "a": 2,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-catalysts",
+     "title": "Catalysts",
+     "points": [
+      "A catalyst increases rate by providing an alternative reaction pathway with a lower activation energy.",
+      "It is not used up, and it does not change ΔH or the products.",
+      "It speeds up the forward and reverse reactions equally, so it does not change the equilibrium yield.",
+      "Show it on an energy profile: a lower peak, with reactants and products unchanged.",
+      "Green chemistry: catalysts let reactions run at lower temperatures, saving energy and waste."
+     ],
+     "explain": "Explain why a catalyst does not change ΔH.",
+     "map": [
+      [
+       "How",
+       [
+        "alternative pathway",
+        "lower Ea"
+       ]
+      ],
+      [
+       "Does not change",
+       [
+        "ΔH",
+        "products",
+        "equilibrium position"
+       ]
+      ],
+      [
+       "Diagram",
+       [
+        "lower peak"
+       ]
+      ],
+      [
+       "Green chemistry",
+       [
+        "catalysis",
+        "energy efficiency"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "How catalysts work",
+       "p": [
+        "A catalyst provides a different route from reactants to products, with a lower activation energy. At the same temperature, a much larger proportion of collisions now have enough energy, so the rate increases. The catalyst takes part in the reaction but is regenerated, so it is not used up.",
+        "Heterogeneous catalysts are in a different state from the reactants (solid iron in the Haber process, platinum in a fuel cell). Reactant particles adsorb onto the surface, where bonds weaken. Enzymes are biological catalysts (Unit 4)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          10
+         ],
+         "y": [
+          0,
+          100
+         ],
+         "xstep": 10,
+         "ystep": 50,
+         "fns": [
+          {
+           "f": "70 - 40/(1+exp(-2*(x-5))) + 45*exp(-((x-5)**2)/1.2)",
+           "label": "uncatalysed"
+          },
+          {
+           "f": "70 - 40/(1+exp(-2*(x-5))) + 22*exp(-((x-5)**2)/1.2)",
+           "label": "catalysed"
+          }
+         ],
+         "dash": [
+          {
+           "y": 70
+          },
+          {
+           "y": 30
+          }
+         ],
+         "pts": [
+          [
+           1,
+           70,
+           "reactants"
+          ],
+          [
+           9,
+           30,
+           "products",
+           -8,
+           -8
+          ]
+         ],
+         "xl": "reaction progress",
+         "yl": "energy",
+         "cap": "With a catalyst, the peak is lower (smaller Ea) but the reactants, products and ΔH are unchanged."
+        }
+       ]
+      },
+      {
+       "h": "What a catalyst does not do",
+       "p": [
+        "It does not change ΔH: the reactants and products are the same, so the energy difference between them is the same. It does not change the products. It speeds up both the forward and reverse reactions by the same factor, so an equilibrium is reached sooner but its position and yield are unchanged."
+       ],
+       "check": [
+        [
+         "Draw (or describe) the change to the Maxwell–Boltzmann diagram when a catalyst is added.",
+         "The curve is unchanged (same temperature), but the Ea line moves left, so a larger area lies beyond the new Ea: more particles have enough energy."
+        ]
+       ]
+      },
+      {
+       "h": "Catalysts and green chemistry",
+       "p": [
+        "Catalysis is one of the green chemistry principles in the Data Book: catalysts should be selected to give the same product with less waste and using less energy. Running a reaction at a lower temperature saves fuel and CO₂; a selective catalyst produces fewer unwanted by-products."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A catalyst increases the rate of a reaction by…",
+       "o": [
+        "increasing ΔH",
+        "providing a pathway with lower activation energy",
+        "increasing the temperature",
+        "increasing the concentration"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Adding a catalyst to a reaction at equilibrium…",
+       "o": [
+        "increases the yield",
+        "decreases the yield",
+        "does not change the yield",
+        "stops the reaction"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "On an energy profile, what changes and what stays the same when a catalyst is added?",
+       "a": "The peak (activation energy) is lower; the reactant and product levels, and so ΔH, stay the same.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain how using a catalyst supports the green chemistry principle of design for energy efficiency.",
+       "a": "The reaction can run at an acceptable rate at a lower temperature, so less energy (and fuel, and CO₂ emission) is needed.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which is true of a catalyst?",
+       "o": [
+        "It is used up in the reaction",
+        "It increases the forward rate only",
+        "It speeds up forward and reverse reactions equally",
+        "It changes the products"
+       ],
+       "a": 2,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-equilibrium",
+     "title": "Reversible reactions and dynamic equilibrium",
+     "points": [
+      "Irreversible reactions go essentially to completion; reversible reactions can go both ways.",
+      "In a closed system a reversible reaction reaches dynamic equilibrium: forward and reverse rates are equal.",
+      "At equilibrium, concentrations stay constant (not necessarily equal), and both reactions continue.",
+      "Rate is how fast equilibrium is reached; extent is how far the reaction goes (the equilibrium position).",
+      "Homogeneous equilibria: all species in the same phase (all gases or all aqueous)."
+     ],
+     "explain": "Explain why equilibrium is described as 'dynamic'.",
+     "map": [
+      [
+       "Types",
+       [
+        "irreversible",
+        "reversible"
+       ]
+      ],
+      [
+       "Equilibrium",
+       [
+        "closed system",
+        "rates equal",
+        "concentrations constant"
+       ]
+      ],
+      [
+       "Rate vs extent",
+       [
+        "how fast",
+        "how far"
+       ]
+      ],
+      [
+       "Graphs",
+       [
+        "flat lines at equilibrium"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Reversible and irreversible",
+       "p": [
+        "Combustion is irreversible: the products do not re-form the fuel. Many reactions are reversible: products can react to re-form reactants, shown with ⇌. Example: N₂O₄(g) ⇌ 2NO₂(g).",
+        "Rate and extent are different. Rate is how quickly the reaction proceeds; extent is how far it goes towards products, measured by the equilibrium constant or the yield. A catalyst changes the rate but not the extent; temperature changes both."
+       ]
+      },
+      {
+       "h": "Dynamic equilibrium",
+       "p": [
+        "In a closed system, the forward reaction starts fast and slows as reactants are used up, while the reverse reaction speeds up as products build. When the two rates become equal, the concentrations stop changing: dynamic equilibrium. Both reactions continue, which is why it is called dynamic. The concentrations are constant but usually not equal.",
+        "Reading concentration–time graphs: flat lines mean equilibrium. A sudden vertical jump means a species was added or removed (or the volume changed). Gradual changes for all species mean the system is moving to a new equilibrium. The changes in concentration are in the mole ratio of the equation: here NO₂ changes twice as much as N₂O₄."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          10
+         ],
+         "y": [
+          0,
+          1.4
+         ],
+         "xstep": 2,
+         "ystep": 0.2,
+         "xl": "time",
+         "yl": "concentration (M)",
+         "lines": [
+          {
+           "pts": [
+            [
+             0,
+             1.0
+            ],
+            [
+             1,
+             0.78
+            ],
+            [
+             2,
+             0.67
+            ],
+            [
+             3,
+             0.62
+            ],
+            [
+             4,
+             0.6
+            ],
+            [
+             6,
+             0.6
+            ],
+            [
+             7,
+             0.69
+            ],
+            [
+             8,
+             0.74
+            ],
+            [
+             10,
+             0.75
+            ]
+           ],
+           "label": "N₂O₄"
+          },
+          {
+           "pts": [
+            [
+             0,
+             0
+            ],
+            [
+             1,
+             0.44
+            ],
+            [
+             2,
+             0.66
+            ],
+            [
+             3,
+             0.76
+            ],
+            [
+             4,
+             0.8
+            ],
+            [
+             6,
+             0.8
+            ],
+            [
+             6.01,
+             1.2
+            ],
+            [
+             7,
+             1.02
+            ],
+            [
+             8,
+             0.92
+            ],
+            [
+             10,
+             0.9
+            ]
+           ],
+           "label": "NO₂"
+          }
+         ],
+         "cap": "N₂O₄(g) ⇌ 2NO₂(g). Equilibrium is reached at time 4 (flat lines). At time 6 extra NO₂ is added (a sudden jump); the system then partly opposes the change and settles at a new equilibrium."
+        }
+       ],
+       "check": [
+        [
+         "Describe what is happening between time 0 and time 4 in the graph.",
+         "N₂O₄ decomposes to NO₂: [N₂O₄] falls and [NO₂] rises (twice as fast, 1 : 2 ratio), more slowly over time, until both become constant at equilibrium."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "At dynamic equilibrium…",
+       "o": [
+        "the reactions have stopped",
+        "the forward and reverse rates are equal",
+        "the concentrations of reactants and products are equal",
+        "only the forward reaction occurs"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Equilibrium can only be established in…",
+       "o": [
+        "an open system",
+        "a closed system",
+        "a system with a catalyst",
+        "an aqueous solution"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Distinguish between the rate and the extent of a reaction.",
+       "a": "Rate: how fast reactants are converted (or equilibrium is reached). Extent: how far the reaction proceeds towards products, i.e. the position of equilibrium or yield.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "On a concentration–time graph, how do you recognise when equilibrium has been reached?",
+       "a": "All concentration lines become horizontal (constant).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A homogeneous equilibrium is one in which…",
+       "o": [
+        "all species are in the same phase",
+        "there is a catalyst",
+        "the rates are equal",
+        "the temperature is constant"
+       ],
+       "a": 0,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-kc",
+     "title": "The equilibrium constant Kc and the reaction quotient Q",
+     "points": [
+      "For wA + xB ⇌ yC + zD: Kc = [C]ʸ[D]ᶻ / ([A]ʷ[B]ˣ), using equilibrium concentrations in M.",
+      "Kc has units: M raised to (product coefficients − reactant coefficients).",
+      "Kc depends on temperature and on the equation used: reverse the equation → 1/Kc; double the coefficients → Kc².",
+      "Large Kc (> 10⁴): mostly products; small Kc (< 10⁻⁴): mostly reactants.",
+      "Q uses the current concentrations: Q < Kc → net forward; Q > Kc → net reverse; Q = Kc → at equilibrium."
+     ],
+     "explain": "Explain how comparing Q with Kc tells you which way a reaction will shift.",
+     "map": [
+      [
+       "Expression",
+       [
+        "products over reactants",
+        "powers = coefficients",
+        "units"
+       ]
+      ],
+      [
+       "Depends on",
+       [
+        "temperature",
+        "equation as written"
+       ]
+      ],
+      [
+       "Size",
+       [
+        "large: products",
+        "small: reactants"
+       ]
+      ],
+      [
+       "Q",
+       [
+        "Q < K forward",
+        "Q > K reverse"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Writing the expression",
+       "p": [
+        "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g): Kc = [NH₃]² / ([N₂][H₂]³). Units: M² ÷ (M × M³) = M⁻².",
+        "For the reverse, 2NH₃(g) ⇌ N₂(g) + 3H₂(g): K' = 1/Kc, units M². For ½N₂(g) + 3/2H₂(g) ⇌ NH₃(g): K'' = √Kc, units M⁻¹. So always state the equation a Kc value belongs to."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Equation",
+          "Kc expression",
+          "Units"
+         ],
+         "rows": [
+          [
+           "H₂(g) + I₂(g) ⇌ 2HI(g)",
+           "[HI]² / ([H₂][I₂])",
+           "none"
+          ],
+          [
+           "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)",
+           "[SO₃]² / ([SO₂]²[O₂])",
+           "M⁻¹"
+          ],
+          [
+           "N₂O₄(g) ⇌ 2NO₂(g)",
+           "[NO₂]² / [N₂O₄]",
+           "M"
+          ],
+          [
+           "Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)",
+           "[FeSCN²⁺] / ([Fe³⁺][SCN⁻])",
+           "M⁻¹"
+          ]
+         ],
+         "cap": "Expressions and units."
+        }
+       ]
+      },
+      {
+       "h": "What changes Kc",
+       "p": [
+        "Only temperature changes Kc for a given equation. Changing concentrations, pressure or volume, or adding a catalyst, does not change Kc: the system moves until the concentration ratio again equals Kc. For an exothermic forward reaction, raising the temperature decreases Kc; for an endothermic one, raising the temperature increases Kc."
+       ]
+      },
+      {
+       "h": "The reaction quotient Q",
+       "p": [
+        "Q has the same expression as Kc, but uses the concentrations at any moment. It measures how far the reaction has progressed. If Q < Kc there are relatively too few products, so the net reaction is forward until Q = Kc. If Q > Kc, the net reaction is in reverse.",
+        "Example: for H₂(g) + I₂(g) ⇌ 2HI(g), Kc = 50 at 450 °C. A mixture has [H₂] = 0.10 M, [I₂] = 0.10 M and [HI] = 0.50 M. Q = 0.25 ÷ 0.010 = 25 < 50, so the net reaction goes forward: more HI forms."
+       ],
+       "check": [
+        [
+         "Kc for A ⇌ 2B is 4.0 M. What is Kc for 2B ⇌ A?",
+         "1/4.0 = 0.25 M⁻¹."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Write the Kc expression and units for 2NO(g) + O₂(g) ⇌ 2NO₂(g).",
+       "a": "Kc = [NO₂]² / ([NO]²[O₂]); units M⁻¹.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Kc for a reaction is [[k]]. What is Kc for the reverse reaction? (3 d.p.)",
+       "vars": {
+        "k": {
+         "pick": [
+          0.5,
+          2.0,
+          4.0,
+          8.0,
+          12.5,
+          25.0,
+          50.0
+         ]
+        }
+       },
+       "ans": "1/k",
+       "dp": 3,
+       "s": [
+        "Reverse: K = 1/Kc = 1/[[k]] = [[=1/k|3]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "Kc for A + B ⇌ C is [[k]] M⁻¹. What is Kc for 2A + 2B ⇌ 2C?",
+       "vars": {
+        "k": [
+         2,
+         12,
+         1
+        ]
+       },
+       "ans": "k*k",
+       "dp": 0,
+       "s": [
+        "Doubling the coefficients squares Kc: [[k]]² = [[=k*k]] M⁻²"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Which change alters the value of Kc?",
+       "o": [
+        "Adding more reactant",
+        "Increasing pressure",
+        "Adding a catalyst",
+        "Changing the temperature"
+       ],
+       "a": 3,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "For H₂ + I₂ ⇌ 2HI, Kc = 50. A mixture has [H₂] = [I₂] = [[a]] M and [HI] = [[b]] M. What is Q? (1 d.p.)",
+       "vars": {
+        "a": {
+         "pick": [
+          0.1,
+          0.2,
+          0.25
+         ]
+        },
+        "b": [
+         0.2,
+         2,
+         0.1
+        ]
+       },
+       "ans": "b*b/(a*a)",
+       "dp": 1,
+       "s": [
+        "Q = [HI]² / ([H₂][I₂]) = [[b]]² ÷ [[=a*a|4]] = [[=b*b/(a*a)|1]]",
+        "Compare with 50: if Q < 50 the reaction goes forward"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Q is greater than Kc. What happens and why?",
+       "a": "The net reaction proceeds in reverse: there are relatively too many products, so products convert back to reactants until Q = Kc.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Kc = 2 × 10⁻⁸ at a given temperature. At equilibrium the mixture is…",
+       "o": [
+        "mostly products",
+        "mostly reactants",
+        "equal amounts",
+        "impossible to say"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-ice",
+     "title": "Equilibrium calculations (ICE tables)",
+     "points": [
+      "Use an ICE table: Initial, Change (in the mole ratio), Equilibrium amounts.",
+      "Convert equilibrium amounts (mol) to concentrations (M) by dividing by the volume, then use the Kc expression.",
+      "Work backwards from Kc to find an unknown equilibrium concentration.",
+      "Give the answer in the quantity asked: concentration (M) or amount (mol).",
+      "Include units of Kc when the coefficients do not cancel."
+     ],
+     "explain": "Explain why the 'change' row of an ICE table must follow the mole ratio.",
+     "map": [
+      [
+       "ICE",
+       [
+        "initial",
+        "change (mole ratio)",
+        "equilibrium"
+       ]
+      ],
+      [
+       "Then",
+       [
+        "÷ volume",
+        "Kc expression"
+       ]
+      ],
+      [
+       "Backwards",
+       [
+        "solve for unknown"
+       ]
+      ],
+      [
+       "Check",
+       [
+        "mol vs M",
+        "units"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example 1: finding Kc",
+       "p": [
+        "1.00 mol of H₂ and 1.00 mol of I₂ are placed in a 2.00 L vessel at 450 °C. At equilibrium there are 1.56 mol of HI. Find Kc for H₂(g) + I₂(g) ⇌ 2HI(g).",
+        "Kc = [HI]² / ([H₂][I₂]) = 0.78² ÷ (0.11 × 0.11) = 0.6084 ÷ 0.0121 = 50 (no units)."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "",
+          "H₂",
+          "I₂",
+          "HI"
+         ],
+         "rows": [
+          [
+           "Initial (mol)",
+           "1.00",
+           "1.00",
+           "0"
+          ],
+          [
+           "Change (mol)",
+           "−0.78",
+           "−0.78",
+           "+1.56"
+          ],
+          [
+           "Equilibrium (mol)",
+           "0.22",
+           "0.22",
+           "1.56"
+          ],
+          [
+           "Equilibrium (M) ÷ 2.00 L",
+           "0.11",
+           "0.11",
+           "0.78"
+          ]
+         ],
+         "cap": "The change row follows the 1 : 1 : 2 ratio."
+        }
+       ]
+      },
+      {
+       "h": "Worked example 2: finding an equilibrium amount",
+       "p": [
+        "For H₂(g) + I₂(g) ⇌ 2HI(g), Kc = 64 at a certain temperature. 0.50 mol of each of H₂ and I₂ is placed in a 1.00 L flask. Find the equilibrium amount of HI.",
+        "Let x mol of H₂ react. At equilibrium: [H₂] = [I₂] = 0.50 − x and [HI] = 2x. So (2x)² ÷ (0.50 − x)² = 64. Taking the square root: 2x ÷ (0.50 − x) = 8, so 2x = 4.0 − 8x, x = 0.40. n(HI) = 0.80 mol (and H₂ = I₂ = 0.10 mol). Check: 0.80² ÷ (0.10 × 0.10) = 64 ✓.",
+        "VCAA's 2025 report: many students did not realise both an ICE table and the equilibrium expression were needed, and those who did often gave a concentration when the question asked for the amount in mol. Read the last line of the question again before you finish."
+       ],
+       "check": [
+        [
+         "0.40 mol of N₂O₄ is placed in a 2.0 L flask; at equilibrium 0.10 mol has decomposed (N₂O₄ ⇌ 2NO₂). Find Kc.",
+         "Equilibrium: N₂O₄ 0.30 mol (0.15 M), NO₂ 0.20 mol (0.10 M). Kc = 0.10² ÷ 0.15 = 0.067 M."
+        ]
+       ]
+      },
+      {
+       "h": "Practice",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "ICE table: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) in a 5.00 L vessel. Initially 2.00 mol SO₂ and 1.50 mol O₂; at equilibrium 1.60 mol SO₃.",
+         "head": [
+          "Quantity",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Equilibrium amount of SO₂ (mol)",
+           {
+            "a": 0.4,
+            "dp": 2
+           }
+          ],
+          [
+           "Equilibrium amount of O₂ (mol)",
+           {
+            "a": 0.7,
+            "dp": 2
+           }
+          ],
+          [
+           "[SO₃] (M)",
+           {
+            "a": 0.32,
+            "dp": 2
+           }
+          ],
+          [
+           "[SO₂] (M)",
+           {
+            "a": 0.08,
+            "dp": 2
+           }
+          ],
+          [
+           "[O₂] (M)",
+           {
+            "a": 0.14,
+            "dp": 2
+           }
+          ],
+          [
+           "Kc (M⁻¹, nearest whole)",
+           {
+            "a": 114
+           }
+          ]
+         ],
+         "cap": "Change: SO₂ −1.60, O₂ −0.80, SO₃ +1.60. Kc = 0.32² ÷ (0.08² × 0.14)."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "For A(g) ⇌ 2B(g) in a [[v]] L vessel: at equilibrium there are [[a]] mol A and [[b]] mol B. Kc (M, 3 d.p.)?",
+       "vars": {
+        "v": {
+         "pick": [
+          1,
+          2,
+          4,
+          5
+         ]
+        },
+        "a": [
+         0.1,
+         1,
+         0.05
+        ],
+        "b": [
+         0.1,
+         1,
+         0.05
+        ]
+       },
+       "ans": "(b/v)**2/(a/v)",
+       "dp": 3,
+       "s": [
+        "[A] = [[a]] ÷ [[v]] = [[=a/v|4]] M; [B] = [[b]] ÷ [[v]] = [[=b/v|4]] M",
+        "Kc = [B]² ÷ [A] = [[=(b/v)**2|5]] ÷ [[=a/v|4]] = [[=(b/v)**2/(a/v)|3]] M"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "H₂ + I₂ ⇌ 2HI starts with [[c]] M each of H₂ and I₂. At equilibrium [HI] = [[h]] M. Kc? (1 d.p.)",
+       "vars": {
+        "c": {
+         "pick": [
+          0.5,
+          1.0,
+          1.5
+         ]
+        },
+        "h": [
+         0.2,
+         0.8,
+         0.1
+        ]
+       },
+       "ans": "h*h/((c-h/2)**2)",
+       "dp": 1,
+       "s": [
+        "Change: H₂ and I₂ each fall by [[h]]/2 = [[=h/2|2]] M",
+        "[H₂] = [I₂] = [[=c-h/2|2]] M",
+        "Kc = [[h]]² ÷ [[=c-h/2|2]]² = [[=h*h/((c-h/2)**2)|1]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "In an ICE table, why can't you use the initial amounts directly in the Kc expression?",
+       "a": "Kc uses equilibrium concentrations; the initial amounts change as the reaction proceeds, so you must subtract or add the changes (in the mole ratio) and divide by the volume.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A question asks for the equilibrium amount of a gas in a 2.0 L flask. You calculated 0.35 M. The answer is…",
+       "o": [
+        "0.35 M",
+        "0.175 mol",
+        "0.70 mol",
+        "0.35 mol"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "For H₂ + I₂ ⇌ 2HI with Kc = 49, starting with 1.0 M H₂ and 1.0 M I₂, find [HI] at equilibrium.",
+       "a": "(2x)² / (1.0 − x)² = 49 → 2x/(1.0 − x) = 7 → 2x = 7 − 7x → x = 0.78; [HI] = 2x = 1.56 M.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-le-chatelier",
+     "title": "Le Chatelier's principle",
+     "points": [
+      "If a system at equilibrium is disturbed, it partially opposes the change.",
+      "Adding a species: shifts away from it; removing a species: shifts towards it.",
+      "Decreasing volume (increasing pressure) of gases: shifts towards the side with fewer gas particles.",
+      "Increasing temperature: shifts in the endothermic direction, and Kc changes.",
+      "A catalyst or an inert gas at constant volume: no shift."
+     ],
+     "explain": "Explain the effect of increasing temperature on the yield of an exothermic reaction.",
+     "map": [
+      [
+       "Concentration",
+       [
+        "add: shift away",
+        "remove: shift towards"
+       ]
+      ],
+      [
+       "Volume/pressure",
+       [
+        "fewer gas particles",
+        "dilution: more aqueous particles"
+       ]
+      ],
+      [
+       "Temperature",
+       [
+        "endothermic direction",
+        "Kc changes"
+       ]
+      ],
+      [
+       "No shift",
+       [
+        "catalyst",
+        "inert gas (const V)"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The principle",
+       "p": [
+        "Le Chatelier's principle: when a change is made to a system at equilibrium, the system adjusts to partially oppose the change. 'Partially' matters: the system never fully undoes the change.",
+        "Example: N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Change",
+          "Shift",
+          "Reason",
+          "Kc"
+         ],
+         "rows": [
+          [
+           "Add N₂",
+           "right",
+           "uses up some of the added N₂",
+           "unchanged"
+          ],
+          [
+           "Remove NH₃",
+           "right",
+           "replaces some NH₃",
+           "unchanged"
+          ],
+          [
+           "Halve the volume",
+           "right",
+           "4 gas particles → 2: fewer particles lowers the pressure",
+           "unchanged"
+          ],
+          [
+           "Raise the temperature",
+           "left",
+           "the reverse (endothermic) reaction absorbs heat",
+           "decreases"
+          ],
+          [
+           "Add a catalyst",
+           "none",
+           "speeds both directions equally",
+           "unchanged"
+          ],
+          [
+           "Add argon at constant volume",
+           "none",
+           "partial pressures of reacting gases unchanged",
+           "unchanged"
+          ]
+         ],
+         "cap": "Applying Le Chatelier's principle to ammonia synthesis."
+        }
+       ]
+      },
+      {
+       "h": "On concentration–time graphs",
+       "p": [
+        "Adding a reactant: a vertical jump in that species, then it falls gradually while products rise gradually. Halving the volume: all gas concentrations double instantly (vertical jumps), then they shift gradually towards the side with fewer particles. Temperature change: no jumps; all concentrations change gradually.",
+        "Aqueous equilibria: adding water (dilution) lowers all concentrations, and the system shifts towards the side with more dissolved particles. Example: Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) (blood red). Adding Fe³⁺ shifts right and deepens the red colour; diluting shifts left and the colour fades by more than dilution alone.",
+        "VCAA's 2024 report: answers must link to the specific stress chosen: state the change, the direction of the shift, and why that direction opposes the change."
+       ],
+       "check": [
+        [
+         "For 2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ, the brown NO₂ colour deepens when the mixture is heated. Explain.",
+         "Heating favours the endothermic reverse reaction, so equilibrium shifts left, forming more brown NO₂."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH < 0, which change increases the yield of SO₃?",
+       "o": [
+        "Raising temperature",
+        "Increasing volume",
+        "Decreasing volume",
+        "Adding a catalyst"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "For H₂(g) + I₂(g) ⇌ 2HI(g), halving the volume…",
+       "o": [
+        "shifts right",
+        "shifts left",
+        "causes no shift",
+        "changes Kc"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "For N₂O₄(g) ⇌ 2NO₂(g), ΔH = +58 kJ, predict and explain the effect of increasing temperature on Kc.",
+       "a": "The forward reaction is endothermic, so heating shifts equilibrium right, increasing [NO₂] and decreasing [N₂O₄]; Kc increases.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why adding a catalyst does not change the equilibrium yield.",
+       "a": "It increases the forward and reverse rates equally, so equilibrium is reached faster but its position is unchanged.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Adding water to Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) shifts the equilibrium…",
+       "o": [
+        "right (towards fewer particles)",
+        "left (towards more particles)",
+        "not at all",
+        "right, because water is a product"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Describe the shape of the concentration–time graph when a reactant gas is added to an equilibrium mixture.",
+       "a": "A vertical jump in that reactant's concentration, then a gradual decrease in it and in the other reactant(s), and a gradual increase in the product(s), until new flat lines (new equilibrium).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-industrial",
+     "title": "Optimising rate and yield in industry",
+     "points": [
+      "Industry wants a high yield (extent) and a fast rate, at low cost.",
+      "For exothermic reactions, low temperature gives a higher yield but a slow rate: a compromise temperature is chosen.",
+      "A catalyst allows a reasonable rate at a lower temperature.",
+      "High pressure can raise both rate and yield (for fewer gas particles on the product side) but is costly and hazardous.",
+      "Removing product and recycling unreacted reactants raise the overall yield; green chemistry favours catalysis and energy efficiency."
+     ],
+     "explain": "Explain why ammonia is made at about 400–450 °C rather than at a low temperature that would give a higher yield.",
+     "map": [
+      [
+       "Conflict",
+       [
+        "low T: high yield, slow",
+        "high T: fast, low yield"
+       ]
+      ],
+      [
+       "Compromise",
+       [
+        "moderate T",
+        "catalyst",
+        "pressure"
+       ]
+      ],
+      [
+       "Other tricks",
+       [
+        "remove product",
+        "recycle reactants"
+       ]
+      ],
+      [
+       "Green chemistry",
+       [
+        "catalysis",
+        "energy efficiency"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The conflict",
+       "p": [
+        "For an exothermic reaction such as N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ, a low temperature gives a higher equilibrium yield, but the rate is very slow. A high temperature gives a fast rate but a lower yield. Industry chooses a compromise temperature with an iron catalyst: about 400 to 450 °C.",
+        "Pressure: there are 4 mol of gas on the left and 2 on the right, so high pressure increases the yield and also the rate (more frequent collisions). About 20 000 kPa (200 atm) is used; higher pressures would need more expensive, stronger equipment and more energy to compress the gases.",
+        "Ammonia is removed by cooling and liquefying it, which shifts the equilibrium right, and unreacted nitrogen and hydrogen are recycled through the reactor, so the overall conversion is high even though each pass converts only about 15%."
+       ]
+      },
+      {
+       "h": "Applying it to any process",
+       "p": [
+        "Green chemistry: a catalyst (catalysis principle) lets the reaction run at an acceptable rate at a lower temperature (design for energy efficiency), saving fuel and CO₂. VCAA's 2024 report: when asked about a 'conflict', state it explicitly: the condition that favours rate is the opposite of the one that favours yield."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Factor",
+          "Effect on rate",
+          "Effect on yield (exothermic, fewer gas particles on product side)",
+          "Cost or issue"
+         ],
+         "rows": [
+          [
+           "Higher temperature",
+           "increases",
+           "decreases",
+           "more energy"
+          ],
+          [
+           "Higher pressure",
+           "increases",
+           "increases",
+           "equipment, energy, safety"
+          ],
+          [
+           "Catalyst",
+           "increases",
+           "no change",
+           "catalyst cost, but saves energy"
+          ],
+          [
+           "Remove product",
+           "—",
+           "increases",
+           "separation step"
+          ],
+          [
+           "Recycle reactants",
+           "—",
+           "increases overall conversion",
+           "pumping"
+          ]
+         ],
+         "cap": "A summary for exam answers."
+        }
+       ],
+       "check": [
+        [
+         "2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −197 kJ, uses a V₂O₅ catalyst at about 450 °C and only slightly above atmospheric pressure. Why not a higher pressure?",
+         "The yield is already high (above 95%) at moderate pressure, so the extra cost and energy of high pressure are not worth the small gain."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Explain the conflict between rate and yield for an exothermic reaction.",
+       "a": "A higher temperature increases the rate but shifts equilibrium in the endothermic (reverse) direction, lowering the yield; a lower temperature gives a higher yield but a slow rate.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In the Haber process, liquefying and removing ammonia…",
+       "o": [
+        "lowers the yield",
+        "shifts equilibrium to the right",
+        "changes Kc",
+        "slows the reaction"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one reason why industrial plants do not use extremely high pressures even when they increase yield.",
+       "a": "Strong equipment is expensive; compressing gases uses a lot of energy; high pressure is a safety hazard.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain how a catalyst supports the green chemistry principle of designing for energy efficiency in an industrial process.",
+       "a": "It gives a fast enough rate at a lower temperature, so less energy (fuel) is needed to heat the reactor, reducing cost and CO₂ emissions.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Recycling unreacted gases mainly increases…",
+       "o": [
+        "the equilibrium constant",
+        "the overall conversion of reactants to product",
+        "the activation energy",
+        "the temperature"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-electrolysis",
+     "title": "Electrolysis: predicting the products",
+     "points": [
+      "Electrolysis uses electrical energy to drive a non-spontaneous redox reaction.",
+      "Anode: oxidation, connected to the positive terminal. Cathode: reduction, connected to the negative terminal.",
+      "At the cathode, the strongest oxidant present is reduced; at the anode, the strongest reductant present is oxidised (including a reactive anode).",
+      "Molten salts: only the ions are present. Aqueous solutions: water can be reduced (to H₂) or oxidised (to O₂).",
+      "Limitation: concentration matters; concentrated Cl⁻ gives Cl₂ even though the series predicts O₂."
+     ],
+     "explain": "Explain why electrolysis of aqueous sodium chloride does not produce sodium metal.",
+     "map": [
+      [
+       "Electrodes",
+       [
+        "anode: +, oxidation",
+        "cathode: −, reduction"
+       ]
+      ],
+      [
+       "Predict",
+       [
+        "strongest oxidant at cathode",
+        "strongest reductant at anode",
+        "include water",
+        "include electrode"
+       ]
+      ],
+      [
+       "Molten vs aqueous",
+       [
+        "Na from molten",
+        "H₂ from aqueous"
+       ]
+      ],
+      [
+       "Limits",
+       [
+        "concentration",
+        "overpotential"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Electrolytic versus galvanic",
+       "p": [
+        "A galvanic cell uses a spontaneous reaction to produce electricity. An electrolytic cell uses electricity from a power supply to force a non-spontaneous reaction. Oxidation is still at the anode and reduction at the cathode, but the polarities are reversed: in electrolysis the anode is positive (connected to the + terminal) and the cathode negative."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "",
+          "Galvanic cell",
+          "Electrolytic cell"
+         ],
+         "rows": [
+          [
+           "Energy",
+           "chemical → electrical",
+           "electrical → chemical"
+          ],
+          [
+           "Reaction",
+           "spontaneous",
+           "non-spontaneous"
+          ],
+          [
+           "Anode",
+           "oxidation, negative",
+           "oxidation, positive"
+          ],
+          [
+           "Cathode",
+           "reduction, positive",
+           "reduction, negative"
+          ]
+         ],
+         "cap": "Same reactions at each electrode name; opposite polarities."
+        }
+       ]
+      },
+      {
+       "h": "Predicting products",
+       "p": [
+        "List every species present: the ions, water (if aqueous) and the electrode material. At the cathode, the strongest oxidant (highest on the left of the series) is reduced. At the anode, the strongest reductant (lowest on the right) is oxidised.",
+        "Molten NaCl with inert electrodes: cathode Na⁺(l) + e⁻ → Na(l); anode 2Cl⁻(l) → Cl₂(g) + 2e⁻. Overall: 2NaCl(l) → 2Na(l) + Cl₂(g).",
+        "Aqueous NaCl (dilute), inert electrodes: at the cathode, water (−0.83 V) is a stronger oxidant than Na⁺ (−2.71 V): 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq). At the anode, water (+1.23 V) is a slightly stronger reductant than Cl⁻ (+1.36 V): 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻. In practice, concentrated NaCl gives chlorine at the anode: a limitation of the series, which assumes 1.00 M and ignores the rate of electrode reactions.",
+        "Aqueous CuSO₄: with inert electrodes, copper is deposited at the cathode (Cu²⁺ is a stronger oxidant than water) and oxygen forms at the anode. With a copper anode, the copper itself is the strongest reductant (+0.34 V), so the anode dissolves: Cu(s) → Cu²⁺(aq) + 2e⁻. This is used in electroplating and refining."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Predict the products: type 1 = metal, 2 = H₂, 3 = halogen, 4 = O₂, 5 = anode dissolves",
+         "head": [
+          "Electrolysis (inert electrodes unless stated)",
+          "Cathode product",
+          "Anode product"
+         ],
+         "rows": [
+          [
+           "Molten KBr",
+           {
+            "a": 1
+           },
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Aqueous KI (1 M)",
+           {
+            "a": 2
+           },
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Aqueous CuSO₄",
+           {
+            "a": 1
+           },
+           {
+            "a": 4
+           }
+          ],
+          [
+           "Aqueous CuSO₄ with copper electrodes",
+           {
+            "a": 1
+           },
+           {
+            "a": 5
+           }
+          ],
+          [
+           "Aqueous Na₂SO₄",
+           {
+            "a": 2
+           },
+           {
+            "a": 4
+           }
+          ]
+         ],
+         "cap": "Use the series: include water and the electrode material."
+        }
+       ],
+       "check": [
+        [
+         "Write the overall equation for the electrolysis of aqueous CuSO₄ with inert electrodes.",
+         "2Cu²⁺(aq) + 2H₂O(l) → 2Cu(s) + O₂(g) + 4H⁺(aq)"
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "In an electrolytic cell, the anode is…",
+       "o": [
+        "negative, where reduction occurs",
+        "positive, where oxidation occurs",
+        "negative, where oxidation occurs",
+        "positive, where reduction occurs"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Electrolysis of aqueous potassium nitrate with inert electrodes gives, at the cathode…",
+       "o": [
+        "potassium",
+        "hydrogen",
+        "oxygen",
+        "nitrogen"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write the cathode and anode half-equations for molten MgCl₂.",
+       "a": "Cathode: Mg²⁺(l) + 2e⁻ → Mg(l). Anode: 2Cl⁻(l) → Cl₂(g) + 2e⁻.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why can reactive metals such as sodium and aluminium only be produced by electrolysis of molten compounds?",
+       "a": "In aqueous solution, water is a stronger oxidant than the metal ions, so water would be reduced to H₂ instead of the metal.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Using a copper anode in CuSO₄(aq) electrolysis, the anode reaction is…",
+       "o": [
+        "2H₂O → O₂ + 4H⁺ + 4e⁻",
+        "Cu → Cu²⁺ + 2e⁻",
+        "Cu²⁺ + 2e⁻ → Cu",
+        "2SO₄²⁻ → S₂O₈²⁻ + 2e⁻"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "State one limitation of using the electrochemical series to predict electrolysis products.",
+       "a": "It assumes standard conditions (1.00 M); at high concentration, for example, Cl⁻ is oxidised to Cl₂ instead of water to O₂. It also ignores the rates of the electrode reactions.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-commercial-cells",
+     "title": "Commercial electrolytic cells and rechargeable cells",
+     "points": [
+      "Commercial cells choose the electrolyte state, electrode materials and additives to get the desired product.",
+      "Products are often removed as they form, and kept apart (membranes or diaphragms) so they cannot react.",
+      "Additives can lower the melting point (saving energy) or prevent side reactions.",
+      "Secondary (rechargeable) cells act as galvanic cells when discharging and electrolytic cells when recharging.",
+      "Recharging needs products that stay in contact with the electrodes and reactions that can be reversed; the positive terminal stays positive in both modes."
+     ],
+     "explain": "Explain why the positive electrode of a rechargeable battery is the cathode while discharging but the anode while recharging.",
+     "map": [
+      [
+       "Commercial design",
+       [
+        "electrolyte state",
+        "electrode choice",
+        "additives",
+        "separate products",
+        "remove products"
+       ]
+      ],
+      [
+       "Secondary cells",
+       [
+        "discharge: galvanic",
+        "recharge: electrolytic",
+        "+ to +"
+       ]
+      ],
+      [
+       "Conditions",
+       [
+        "products stay at electrodes",
+        "reversible",
+        "no side reactions"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Designing an electrolytic cell for industry",
+       "p": [
+        "Details of specific cells are not required, but you need the general principles. Electrolyte: molten to produce reactive metals, aqueous where water's reaction is acceptable or useful. Electrodes: inert (graphite, titanium) where gases such as Cl₂ or O₂ form; a reactive anode of the plating metal in electroplating, which also keeps the electrolyte's concentration constant (VCAA 2025). Additives: a second salt to lower the melting point of a molten electrolyte, saving energy (for example, cryolite allows aluminium oxide to be electrolysed at about 960 °C instead of over 2000 °C).",
+        "Products are separated and removed as they form: a membrane or diaphragm stops chlorine mixing with sodium hydroxide or hydrogen; molten metal is tapped off; gases are collected. This prevents unwanted reactions between products and with the electrodes."
+       ]
+      },
+      {
+       "h": "Rechargeable (secondary) cells",
+       "p": [
+        "Discharging: the cell is galvanic. A spontaneous reaction produces electricity; the negative electrode is the anode (oxidation) and the positive electrode the cathode (reduction).",
+        "Recharging: an external power supply forces the reverse reaction, so the cell is electrolytic. The positive terminal of the charger is connected to the positive electrode, which is now the anode (oxidation, positive); the negative electrode is now the cathode (reduction, negative). So the polarity of each electrode stays the same; its name changes.",
+        "Conditions for recharging: the products of discharge must stay in contact with the electrodes (for example, as solids stuck to the electrode) and the reactions must be reversible without side reactions. Over many cycles, side reactions and changes in the electrodes reduce capacity."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Mode",
+          "Negative electrode",
+          "Positive electrode",
+          "Cell type"
+         ],
+         "rows": [
+          [
+           "Discharging",
+           "anode (oxidation)",
+           "cathode (reduction)",
+           "galvanic"
+          ],
+          [
+           "Recharging",
+           "cathode (reduction)",
+           "anode (oxidation)",
+           "electrolytic"
+          ]
+         ],
+         "cap": "Lead–acid example: discharging, Pb(s) + SO₄²⁻(aq) → PbSO₄(s) + 2e⁻ at the negative; PbO₂(s) + SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻ → PbSO₄(s) + 2H₂O(l) at the positive. Recharging reverses both."
+        }
+       ],
+       "check": [
+        [
+         "Why does the PbSO₄ formed in a lead–acid battery allow it to be recharged?",
+         "It is a solid that stays on the electrodes, so it is available to be converted back to Pb and PbO₂ when the reaction is reversed."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "When a rechargeable cell is recharging, it acts as…",
+       "o": [
+        "a galvanic cell",
+        "an electrolytic cell",
+        "a fuel cell",
+        "a primary cell"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "During recharging, the positive electrode is the…",
+       "o": [
+        "cathode",
+        "anode",
+        "salt bridge",
+        "electrolyte"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two conditions needed for a cell to be rechargeable.",
+       "a": "The discharge products must remain in contact with the electrodes; the reactions must be reversible without significant side reactions.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why an additive that lowers the melting point of an electrolyte is used in some commercial cells.",
+       "a": "The electrolyte must be molten; a lower melting point means less energy (and cost) is needed to keep it molten.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why are the products of a commercial electrolytic cell often kept separated?",
+       "a": "So they cannot react with each other (or the electrolyte), which would reduce the yield of the desired product and could be dangerous.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In electroplating with an anode made of the plating metal, the electrolyte concentration…",
+       "o": [
+        "falls steadily",
+        "stays roughly constant",
+        "rises steadily",
+        "becomes zero"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-green-hydrogen",
+     "title": "Producing green hydrogen",
+     "points": [
+      "'Green' hydrogen is made using renewable energy, with no CO₂ released.",
+      "PEM electrolysis: anode 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻; cathode 2H⁺(aq) + 2e⁻ → H₂(g); H⁺ crosses the membrane.",
+      "The electricity comes from photovoltaic (solar) or wind energy.",
+      "Artificial photosynthesis: light absorbed by a system with a water-oxidation catalyst and a proton-reduction catalyst produces O₂ and H₂.",
+      "Challenges: cost, catalyst scarcity, intermittent supply, hydrogen storage."
+     ],
+     "explain": "Compare PEM electrolysis and artificial photosynthesis as ways of making green hydrogen.",
+     "map": [
+      [
+       "PEM electrolysis",
+       [
+        "acidic membrane",
+        "solar or wind power",
+        "anode O₂",
+        "cathode H₂"
+       ]
+      ],
+      [
+       "Artificial photosynthesis",
+       [
+        "light",
+        "water oxidation catalyst",
+        "proton reduction catalyst"
+       ]
+      ],
+      [
+       "Issues",
+       [
+        "cost",
+        "catalysts",
+        "storage",
+        "intermittency"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Why green hydrogen?",
+       "p": [
+        "Most hydrogen today is made from natural gas (steam reforming of methane), which releases CO₂ ('grey' hydrogen). Green hydrogen is made from water using renewable energy, so the only by-product is oxygen. It can then be used in fuel cells or as an industrial feedstock, for example to make green ammonia or green steel."
+       ]
+      },
+      {
+       "h": "Polymer electrolyte membrane (PEM) electrolysis",
+       "p": [
+        "A thin polymer membrane conducts H⁺ ions between the electrodes, so the half-equations are written for acidic conditions.",
+        "Anode (+): 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻. Cathode (−): 4H⁺(aq) + 4e⁻ → 2H₂(g). Overall: 2H₂O(l) → 2H₂(g) + O₂(g).",
+        "The H⁺ ions formed at the anode cross the membrane to the cathode. The membrane also keeps the H₂ and O₂ apart. Powered by solar panels or wind turbines, no fossil fuel is used. PEM electrolysers start and stop quickly, which suits variable solar and wind power."
+       ]
+      },
+      {
+       "h": "Artificial photosynthesis",
+       "p": [
+        "This mimics plants: a light-absorbing material (a semiconductor or dye) captures sunlight and drives two catalysts. A water-oxidation catalyst: 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻. A proton-reduction catalyst: 2H⁺(aq) + 2e⁻ → H₂(g). The overall reaction is the same as electrolysis, but light energy is used directly, without first generating electricity.",
+        "Green chemistry links: renewable feedstock (water) and renewable energy; design for energy efficiency (better catalysts that lower the energy needed). Challenges: many catalysts use rare metals (platinum, iridium); efficiency and durability are still low for artificial photosynthesis; hydrogen is hard to store (high pressure or very low temperature)."
+       ],
+       "check": [
+        [
+         "How many moles of electrons are needed to make 1 mol of H₂ by PEM electrolysis?",
+         "2 mol (2H⁺ + 2e⁻ → H₂)."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Write the anode and cathode half-equations for PEM electrolysis of water.",
+       "a": "Anode: 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻. Cathode: 4H⁺(aq) + 4e⁻ → 2H₂(g).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In a PEM electrolyser, the ions that cross the membrane are…",
+       "o": [
+        "OH⁻",
+        "H⁺",
+        "O²⁻",
+        "Na⁺"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What makes hydrogen 'green'?",
+       "a": "It is produced from water using renewable energy (such as solar or wind), so no CO₂ is released in its production.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one advantage of artificial photosynthesis over solar-powered electrolysis.",
+       "a": "It uses light energy directly to drive the reactions, avoiding the losses of first converting sunlight to electricity.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two challenges in scaling up green hydrogen.",
+       "a": "High cost of electrolysers and rare-metal catalysts; intermittent solar and wind supply; storing and transporting hydrogen safely.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-faraday-electrolysis",
+     "title": "Faraday's laws in electrolysis",
+     "points": [
+      "The amount of product is proportional to the charge passed: n(e⁻) = It/F.",
+      "The half-equation gives the electrons needed per mole of product (e.g. Cu²⁺ + 2e⁻ → Cu: 2).",
+      "The same charge produces fewer moles of a product that needs more electrons per particle.",
+      "Convert to mass (× M) or volume at SLC (× 24.8).",
+      "Rearrange to find the time or current needed for a target amount."
+     ],
+     "explain": "Explain why passing the same charge through Ag⁺(aq) and Cu²⁺(aq) cells deposits twice as many moles of silver.",
+     "map": [
+      [
+       "Steps",
+       [
+        "Q = It",
+        "n(e⁻) = Q/F",
+        "ratio",
+        "mass or volume"
+       ]
+      ],
+      [
+       "Second law",
+       [
+        "charge on ion",
+        "Ag⁺ 1, Cu²⁺ 2, Al³⁺ 3"
+       ]
+      ],
+      [
+       "Reverse",
+       [
+        "time",
+        "current"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked examples",
+       "p": [
+        "Electroplating nickel: 1.50 A for 30.0 min through Ni²⁺(aq). Q = 1.50 × 1800 = 2700 C. n(e⁻) = 2700 ÷ 96 500 = 0.02798 mol. Ni²⁺ + 2e⁻ → Ni, so n(Ni) = 0.01399 mol, mass = 0.01399 × 58.7 = 0.821 g.",
+        "Aluminium production: a cell runs at 150 000 A for 24.0 hours. Q = 150 000 × 86 400 = 1.296 × 10¹⁰ C. n(e⁻) = 1.343 × 10⁵ mol. Al³⁺ + 3e⁻ → Al, so n(Al) = 4.477 × 10⁴ mol, mass = 1.21 × 10⁶ g = 1.21 tonnes per cell per day.",
+        "Gas volume: electrolysis of water at 2.00 A for 965 s: n(e⁻) = 1930 ÷ 96 500 = 0.0200 mol. Cathode H₂: 0.0100 mol = 0.248 L at SLC. Anode O₂ (4e⁻ per O₂): 0.00500 mol = 0.124 L. Twice the volume of hydrogen as oxygen, as the overall equation predicts."
+       ]
+      },
+      {
+       "h": "Cells in series (Faraday's second law)",
+       "p": [
+        "When the same current flows through several cells in series, each receives the same charge, so the same number of moles of electrons. The moles of product depend on the electrons needed per particle: 0.0600 mol e⁻ deposits 0.0600 mol Ag (1e⁻), 0.0300 mol Cu (2e⁻) or 0.0200 mol Al (3e⁻)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Practice",
+         "head": [
+          "Question",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Mass of copper (g) from 2.50 A for 20.0 min (Cu²⁺ + 2e⁻ → Cu; M 63.5)",
+           {
+            "a": 0.987,
+            "dp": 3
+           }
+          ],
+          [
+           "Time (s) to deposit 1.08 g of silver at 0.400 A (M 107.9)",
+           {
+            "a": 2415
+           }
+          ],
+          [
+           "Volume of Cl₂ (L, SLC) from 5.00 A for 1.00 h",
+           {
+            "a": 2.31,
+            "dp": 2
+           }
+          ],
+          [
+           "Current (A) to deposit 0.500 g Zn in 10.0 min (Zn²⁺ + 2e⁻; M 65.4)",
+           {
+            "a": 2.46,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Q = It; n(e⁻) = Q/F; use the half-equation ratio."
+        }
+       ],
+       "check": [
+        [
+         "Which is deposited in greater mass by the same charge: 1 mol e⁻ worth of silver or of copper?",
+         "Silver: 1 mol e⁻ gives 1 mol Ag (107.9 g) but only 0.5 mol Cu (31.8 g)."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A current of [[I]] A flows for [[m]] min through Cu²⁺(aq). Mass of copper deposited (g, 3 d.p.)?",
+       "vars": {
+        "I": [
+         0.5,
+         5,
+         0.5
+        ],
+        "m": [
+         5,
+         60,
+         5
+        ]
+       },
+       "ans": "I*m*60/96500/2*63.5",
+       "dp": 3,
+       "s": [
+        "Q = [[I]] × [[=m*60]] = [[=I*m*60]] C",
+        "n(e⁻) = [[=I*m*60/96500|5]] mol; n(Cu) = ÷ 2 = [[=I*m*60/96500/2|5]] mol",
+        "m = × 63.5 = [[=I*m*60/96500/2*63.5|3]] g"
+       ],
+       "unit": "g"
+      },
+      {
+       "t": "n",
+       "q": "How long (s) at [[I]] A is needed to deposit [[g]] g of silver (M 107.9)? Nearest second.",
+       "vars": {
+        "I": [
+         0.2,
+         2,
+         0.1
+        ],
+        "g": [
+         0.5,
+         5,
+         0.5
+        ]
+       },
+       "ans": "g/107.9*96500/I",
+       "dp": 0,
+       "s": [
+        "n(Ag) = n(e⁻) = [[g]] ÷ 107.9 = [[=g/107.9|5]] mol",
+        "Q = × 96 500 = [[=g/107.9*96500|0]] C",
+        "t = Q ÷ I = [[=g/107.9*96500/I|0]] s"
+       ],
+       "unit": "s"
+      },
+      {
+       "t": "n",
+       "q": "The same charge deposits [[a]] mol of silver in one cell. How many moles of aluminium (Al³⁺ + 3e⁻ → Al) are deposited in a second cell in series? (4 d.p.)",
+       "vars": {
+        "a": [
+         0.01,
+         0.3,
+         0.01
+        ]
+       },
+       "ans": "a/3",
+       "dp": 4,
+       "s": [
+        "n(e⁻) = n(Ag) = [[a]] mol",
+        "n(Al) = [[a]] ÷ 3 = [[=a/3|4]] mol"
+       ],
+       "unit": "mol"
+      },
+      {
+       "t": "m",
+       "q": "For the same charge, which needs the most electrons per mole of product?",
+       "o": [
+        "Ag⁺ → Ag",
+        "Cu²⁺ → Cu",
+        "Al³⁺ → Al",
+        "2H⁺ → H₂ (per mole H₂)"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "In the electrolysis of water, why is the volume of hydrogen twice the volume of oxygen?",
+       "a": "Each H₂ needs 2 electrons while each O₂ releases 4, so the same charge gives twice as many moles of H₂ as O₂; at the same T and P, volume is proportional to moles.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
