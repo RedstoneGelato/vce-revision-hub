@@ -6929,6 +6929,3041 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Data analysis, probability and statistics",
+   "topics": [
+    {
+     "id": "c-probability",
+     "title": "Conditional probability and independence",
+     "points": [
+      "\\(\\Pr(A \\mid B) = \\dfrac{\\Pr(A \\cap B)}{\\Pr(B)}\\): the probability of \\(A\\) given that \\(B\\) has occurred.",
+      "Multiplication rule: \\(\\Pr(A \\cap B) = \\Pr(A \\mid B)\\Pr(B)\\).",
+      "\\(A\\) and \\(B\\) are independent if \\(\\Pr(A \\cap B) = \\Pr(A)\\Pr(B)\\), equivalently \\(\\Pr(A \\mid B) = \\Pr(A)\\).",
+      "Law of total probability: \\(\\Pr(A) = \\Pr(A \\mid B)\\Pr(B) + \\Pr(A \\mid B')\\Pr(B')\\).",
+      "Addition rule: \\(\\Pr(A \\cup B) = \\Pr(A) + \\Pr(B) - \\Pr(A \\cap B)\\).",
+      "Mutually exclusive (cannot both happen) is not the same as independent (one does not affect the other)."
+     ],
+     "explain": "Explain how to decide whether two events are independent from a two-way table.",
+     "map": [
+      [
+       "Conditional",
+       [
+        "Pr(A ∩ B) ÷ Pr(B)",
+        "restrict to B"
+       ]
+      ],
+      [
+       "Independence",
+       [
+        "Pr(A ∩ B) = Pr(A)Pr(B)",
+        "≠ mutually exclusive"
+       ]
+      ],
+      [
+       "Tools",
+       [
+        "two-way table",
+        "tree diagram",
+        "Venn diagram"
+       ]
+      ],
+      [
+       "Total probability",
+       [
+        "add the branches"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Before this lesson you should know the basic rules of probability from Units 1 and 2.",
+        "The big idea: 'given' changes the sample space. Once you know \\(B\\) has happened, only outcomes in \\(B\\) are possible, so you divide by \\(\\Pr(B)\\)."
+       ]
+      },
+      {
+       "h": "Two-way tables",
+       "p": [
+        "\\(\\Pr(A) = 0.6\\), \\(\\Pr(B) = 0.5\\) and \\(\\Pr(A \\cap B) = 0.35\\). Fill in the table so each row and column adds up.",
+        "\\(\\Pr(A \\mid B) = \\dfrac{0.35}{0.5} = 0.7\\). Independent? \\(\\Pr(A)\\Pr(B) = 0.3 \\ne 0.35\\), so no. \\(\\Pr(A \\cup B) = 0.6 + 0.5 - 0.35 = 0.75\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Probability table",
+         "head": [
+          "",
+          "B",
+          "B′",
+          "Total"
+         ],
+         "rows": [
+          [
+           "A",
+           {
+            "a": 0.35,
+            "dp": 2
+           },
+           {
+            "a": 0.25,
+            "dp": 2
+           },
+           {
+            "a": 0.6,
+            "dp": 1
+           }
+          ],
+          [
+           "A′",
+           {
+            "a": 0.15,
+            "dp": 2
+           },
+           {
+            "a": 0.25,
+            "dp": 2
+           },
+           {
+            "a": 0.4,
+            "dp": 1
+           }
+          ],
+          [
+           "Total",
+           {
+            "a": 0.5,
+            "dp": 1
+           },
+           {
+            "a": 0.5,
+            "dp": 1
+           },
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "Rows and columns add to their totals."
+        }
+       ]
+      },
+      {
+       "h": "Tree diagrams: a surprising result",
+       "p": [
+        "2% of people have a condition. A test is positive for 95% of people with it and for 10% of people without it.",
+        "\\(\\Pr(\\text{positive}) = 0.02 \\times 0.95 + 0.98 \\times 0.10 = 0.019 + 0.098 = 0.117\\).",
+        "\\(\\Pr(\\text{condition} \\mid \\text{positive}) = \\dfrac{0.019}{0.117} \\approx 0.162\\). Only about 16% of positive results are correct, because the condition is rare and false positives come from the large group without it."
+       ]
+      },
+      {
+       "h": "Exam-style: independent versus mutually exclusive",
+       "p": [
+        "\\(\\Pr(A) = 0.4\\) and \\(\\Pr(B) = 0.3\\). If \\(A\\) and \\(B\\) are independent: \\(\\Pr(A \\cap B) = 0.12\\) and \\(\\Pr(A \\cup B) = 0.58\\). If they are mutually exclusive: \\(\\Pr(A \\cap B) = 0\\) and \\(\\Pr(A \\cup B) = 0.7\\).",
+        "Reversing a condition: \\(\\Pr(A \\mid B) = 0.5\\), \\(\\Pr(B) = 0.4\\), \\(\\Pr(A) = 0.35\\). Then \\(\\Pr(A \\cap B) = 0.2\\) and \\(\\Pr(B \\mid A) = \\dfrac{0.2}{0.35} = \\dfrac{4}{7}\\)."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Write the conditional probability formula as your first line of working. VCAA examiners noted many students skipped it and lost the method mark.",
+        "A probability can never be greater than 1. Check every answer."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(\\Pr(A \\cap B) = [[a]]\\) and \\(\\Pr(B) = [[b]]\\). Find \\(\\Pr(A \\mid B)\\), correct to 3 decimal places.",
+       "vars": {
+        "a": [
+         0.05,
+         0.3,
+         0.05
+        ],
+        "b": [
+         0.4,
+         0.8,
+         0.1
+        ]
+       },
+       "ans": "a/b",
+       "dp": 3,
+       "s": [
+        "\\(\\Pr(A \\mid B) = \\dfrac{[[a]]}{[[b]]} = [[=a/b|3]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "[[=p*100|0]]% of people have a condition. A test is positive for 95% of those with it and 10% of those without. Find \\(\\Pr(\\text{condition} \\mid \\text{positive})\\), correct to 4 decimal places.",
+       "vars": {
+        "p": [
+         0.01,
+         0.05,
+         0.01
+        ]
+       },
+       "ans": "0.95*p/(0.95*p+0.1*(1-p))",
+       "dp": 4,
+       "s": [
+        "\\(\\Pr(\\text{positive}) = [[p]] \\times 0.95 + [[=1-p|2]] \\times 0.1 = [[=0.95*p+0.1*(1-p)|4]]\\)",
+        "\\(\\Pr(\\text{condition} \\mid \\text{positive}) = \\dfrac{[[=0.95*p|4]]}{[[=0.95*p+0.1*(1-p)|4]]} = [[=0.95*p/(0.95*p+0.1*(1-p))|4]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Events \\(A\\) and \\(B\\) are independent if",
+       "o": [
+        "\\(\\Pr(A \\cap B) = 0\\)",
+        "\\(\\Pr(A \\cap B) = \\Pr(A)\\Pr(B)\\)",
+        "\\(\\Pr(A \\cup B) = \\Pr(A) + \\Pr(B)\\)",
+        "\\(\\Pr(A \\mid B) = \\Pr(B)\\)"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "\\(\\Pr(A) = 0.4\\), \\(\\Pr(B) = 0.3\\), \\(A\\) and \\(B\\) independent. Find \\(\\Pr(A \\cup B)\\).",
+       "a": "\\(0.4 + 0.3 - 0.12 = 0.58\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Can two events with non-zero probabilities be both mutually exclusive and independent?",
+       "a": "No. Mutually exclusive means \\(\\Pr(A \\cap B) = 0\\), but independence needs \\(\\Pr(A \\cap B) = \\Pr(A)\\Pr(B) > 0\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(\\Pr(A \\mid B) = [[x]]\\), \\(\\Pr(B) = [[y]]\\) and \\(\\Pr(A) = [[z]]\\). Find \\(\\Pr(B \\mid A)\\), correct to 3 decimal places.",
+       "vars": {
+        "x": [
+         0.2,
+         0.6,
+         0.1
+        ],
+        "y": [
+         0.2,
+         0.5,
+         0.1
+        ],
+        "z": [
+         0.35,
+         0.6,
+         0.05
+        ]
+       },
+       "ans": "x*y/z",
+       "dp": 3,
+       "s": [
+        "\\(\\Pr(A \\cap B) = [[x]] \\times [[y]] = [[=x*y|2]]\\)",
+        "\\(\\Pr(B \\mid A) = \\dfrac{[[=x*y|2]]}{[[z]]} = [[=x*y/z|3]]\\)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c-drv",
+     "title": "Discrete random variables",
+     "points": [
+      "A discrete random variable takes separate (countable) values. Its distribution gives \\(\\Pr(X = x)\\) for each value: each is between 0 and 1, and they add to 1.",
+      "Mean: \\(\\mu = E(X) = \\sum x\\Pr(X = x)\\).",
+      "Variance: \\(\\operatorname{Var}(X) = E(X^2) - [E(X)]^2\\), where \\(E(X^2) = \\sum x^2\\Pr(X = x)\\). Standard deviation \\(\\sigma = \\sqrt{\\operatorname{Var}(X)}\\).",
+      "\\(E(aX + b) = aE(X) + b\\) and \\(\\operatorname{Var}(aX + b) = a^2\\operatorname{Var}(X)\\): adding a constant does not change the spread.",
+      "Roughly 95% of values lie within \\(\\mu \\pm 2\\sigma\\)."
+     ],
+     "explain": "Explain why \\(\\operatorname{Var}(3X - 2) = 9\\operatorname{Var}(X)\\).",
+     "map": [
+      [
+       "Distribution",
+       [
+        "probabilities sum to 1",
+        "find k"
+       ]
+      ],
+      [
+       "Mean",
+       [
+        "Σ x p(x)"
+       ]
+      ],
+      [
+       "Variance",
+       [
+        "E(X²) − μ²",
+        "sd = √Var"
+       ]
+      ],
+      [
+       "Linear change",
+       [
+        "E(aX + b) = aE(X) + b",
+        "Var(aX + b) = a²Var(X)"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "\\(E(X) = 0(0.1) + 1(0.3) + 2(0.4) + 3(0.2) = 1.7\\). \\(E(X^2) = 0 + 0.3 + 1.6 + 1.8 = 3.7\\). \\(\\operatorname{Var}(X) = 3.7 - 1.7^2 = 0.81\\), so \\(\\sigma = 0.9\\).",
+        "\\(\\Pr(X \\ge 2) = 0.6\\). \\(\\Pr(X \\le 1 \\mid X \\le 2) = \\dfrac{0.4}{0.8} = 0.5\\)."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "x",
+          "0",
+          "1",
+          "2",
+          "3"
+         ],
+         "rows": [
+          [
+           "Pr(X = x)",
+           "0.1",
+           "0.3",
+           "k",
+           "0.2"
+          ]
+         ],
+         "cap": "The probabilities add to 1, so k = 0.4."
+        },
+        {
+         "t": "plot",
+         "x": [
+          -0.5,
+          3.5
+         ],
+         "y": [
+          0,
+          0.5
+         ],
+         "fns": [],
+         "cap": "The distribution of X as a column graph.",
+         "bars": [
+          [
+           0,
+           0.1
+          ],
+          [
+           1,
+           0.3
+          ],
+          [
+           2,
+           0.4
+          ],
+          [
+           3,
+           0.2
+          ]
+         ],
+         "xstep": 1,
+         "ystep": 0.1
+        },
+        {
+         "t": "sheet",
+         "title": "For the distribution above",
+         "head": [
+          "Quantity",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "k",
+           {
+            "a": 0.4,
+            "dp": 1
+           }
+          ],
+          [
+           "E(X)",
+           {
+            "a": 1.7,
+            "dp": 1
+           }
+          ],
+          [
+           "E(X²)",
+           {
+            "a": 3.7,
+            "dp": 1
+           }
+          ],
+          [
+           "Var(X)",
+           {
+            "a": 0.81,
+            "dp": 2
+           }
+          ],
+          [
+           "sd(X)",
+           {
+            "a": 0.9,
+            "dp": 1
+           }
+          ],
+          [
+           "Pr(X ≥ 2)",
+           {
+            "a": 0.6,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "Var(X) = E(X²) − [E(X)]²."
+        }
+       ]
+      },
+      {
+       "h": "Linear transformations",
+       "p": [
+        "\\(Y = 3X - 2\\): \\(E(Y) = 3(1.7) - 2 = 3.1\\) and \\(\\operatorname{Var}(Y) = 9 \\times 0.81 = 7.29\\), so \\(\\operatorname{sd}(Y) = 2.7\\). The \\(-2\\) shifts every value but does not change the spread."
+       ]
+      },
+      {
+       "h": "Exam-style: a game",
+       "p": [
+        "Question: roll a fair die. Win 10 points for a 6, 2 points for a 4 or 5, and lose 3 points otherwise. Find the expected score and its standard deviation.",
+        "\\(W\\) takes values \\(10, 2, -3\\) with probabilities \\(\\tfrac{1}{6}, \\tfrac{2}{6}, \\tfrac{3}{6}\\). \\(E(W) = \\dfrac{10 + 4 - 9}{6} = \\dfrac{5}{6}\\). \\(E(W^2) = \\dfrac{100 + 8 + 27}{6} = 22.5\\). \\(\\operatorname{Var}(W) = 22.5 - \\left(\\tfrac{5}{6}\\right)^2 \\approx 21.81\\), so \\(\\operatorname{sd}(W) \\approx 4.67\\).",
+        "A rule-based distribution: \\(\\Pr(X = x) = kx\\) for \\(x = 1, 2, 3, 4\\). Then \\(k(1 + 2 + 3 + 4) = 1\\), so \\(k = 0.1\\), and \\(E(X) = 0.1(1 + 4 + 9 + 16) = 3\\)."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Read whether the question wants the variance or the standard deviation. Both mix-ups lost marks in recent exams.",
+        "Square the coefficient for variance: \\(\\operatorname{Var}(-2X) = 4\\operatorname{Var}(X)\\), never negative."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(E(X) = [[m]]\\). Find \\(E([[a]]X + [[b]])\\).",
+       "vars": {
+        "m": [
+         1,
+         9,
+         0.5
+        ],
+        "a": [
+         2,
+         5,
+         1
+        ],
+        "b": [
+         -5,
+         5,
+         1
+        ]
+       },
+       "ans": "a*m+b",
+       "dp": 1,
+       "s": [
+        "\\(E([[a]]X + [[b]]) = [[a]] \\times [[m]] + ([[b]]) = [[=a*m+b|1]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(\\operatorname{Var}(X) = [[v]]\\). Find \\(\\operatorname{Var}([[a]]X + [[b]])\\).",
+       "vars": {
+        "v": [
+         0.5,
+         4,
+         0.5
+        ],
+        "a": [
+         -4,
+         4,
+         1
+        ],
+        "b": [
+         1,
+         9,
+         1
+        ]
+       },
+       "ans": "a**2*v",
+       "dp": 2,
+       "s": [
+        "\\(\\operatorname{Var}(aX + b) = a^2\\operatorname{Var}(X)\\)",
+        "\\(= ([[a]])^2 \\times [[v]] = [[=a**2*v|2]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "The probabilities in a discrete distribution must add to",
+       "o": [
+        "0",
+        "1",
+        "the mean",
+        "100"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "\\(\\Pr(X = x) = kx\\) for \\(x = 1, 2, 3, 4\\). Find \\(k\\) and \\(E(X)\\).",
+       "a": "\\(k = 0.1\\); \\(E(X) = 3\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(X\\) takes values \\(0, 1, 2\\) with probabilities \\([[p]]\\), \\([[q]]\\) and \\(1 - [[p]] - [[q]]\\). Find \\(E(X)\\), correct to 2 decimal places.",
+       "vars": {
+        "p": [
+         0.1,
+         0.4,
+         0.1
+        ],
+        "q": [
+         0.1,
+         0.4,
+         0.1
+        ]
+       },
+       "ans": "q+2*(1-p-q)",
+       "dp": 2,
+       "s": [
+        "\\(\\Pr(X = 2) = [[=1-p-q|1]]\\)",
+        "\\(E(X) = 0 + [[q]] + 2 \\times [[=1-p-q|1]] = [[=q+2*(1-p-q)|2]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "For the worked example, find \\(\\Pr(X \\le 1 \\mid X \\le 2)\\).",
+       "a": "\\(\\dfrac{0.4}{0.8} = 0.5\\).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-binomial",
+     "title": "The binomial distribution",
+     "points": [
+      "A binomial experiment has \\(n\\) independent trials, each a success with the same probability \\(p\\). \\(X\\), the number of successes, follows \\(X \\sim \\operatorname{Bi}(n, p)\\).",
+      "\\(\\Pr(X = x) = \\dbinom{n}{x}p^x(1 - p)^{n - x}\\) for \\(x = 0, 1, \\ldots, n\\).",
+      "\\(E(X) = np\\) and \\(\\operatorname{Var}(X) = np(1 - p)\\).",
+      "'At least one': \\(\\Pr(X \\ge 1) = 1 - \\Pr(X = 0) = 1 - (1 - p)^n\\).",
+      "To find \\(n\\), solve an inequality such as \\(1 - (1 - p)^n > 0.95\\), and give the smallest whole number that works."
+     ],
+     "explain": "Explain the conditions needed to model a situation with a binomial distribution.",
+     "map": [
+      [
+       "Conditions",
+       [
+        "fixed n",
+        "independent trials",
+        "same p"
+       ]
+      ],
+      [
+       "Probabilities",
+       [
+        "nCx pˣ(1 − p)ⁿ⁻ˣ",
+        "CAS binomPdf and binomCdf"
+       ]
+      ],
+      [
+       "Summary",
+       [
+        "E = np",
+        "Var = np(1 − p)"
+       ]
+      ],
+      [
+       "Problems",
+       [
+        "at least one",
+        "find n",
+        "conditional"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The formula in use",
+       "p": [
+        "\\(X \\sim \\operatorname{Bi}(5, 0.3)\\): \\(\\Pr(X = 2) = \\dbinom{5}{2}(0.3)^2(0.7)^3 = 10 \\times 0.09 \\times 0.343 = 0.3087\\).",
+        "\\(\\Pr(X \\ge 1) = 1 - 0.7^5 \\approx 0.8319\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -0.5,
+          10.5
+         ],
+         "y": [
+          0,
+          0.3
+         ],
+         "fns": [],
+         "cap": "Bi(10, 0.3): the distribution peaks near the mean, np = 3.",
+         "bars": [
+          [
+           0,
+           0.0282
+          ],
+          [
+           1,
+           0.1211
+          ],
+          [
+           2,
+           0.2335
+          ],
+          [
+           3,
+           0.2668
+          ],
+          [
+           4,
+           0.2001
+          ],
+          [
+           5,
+           0.1029
+          ],
+          [
+           6,
+           0.0368
+          ],
+          [
+           7,
+           0.009
+          ],
+          [
+           8,
+           0.0014
+          ],
+          [
+           9,
+           0.0001
+          ],
+          [
+           10,
+           0.0
+          ]
+         ],
+         "xstep": 1,
+         "ystep": 0.05
+        },
+        {
+         "t": "sheet",
+         "title": "\\(X \\sim \\operatorname{Bi}(5, 0.3)\\)",
+         "head": [
+          "Quantity",
+          "Answer (3 d.p.)"
+         ],
+         "rows": [
+          [
+           "Pr(X = 0)",
+           {
+            "a": 0.168,
+            "dp": 3
+           }
+          ],
+          [
+           "Pr(X = 1)",
+           {
+            "a": 0.36,
+            "dp": 3
+           }
+          ],
+          [
+           "Pr(X = 2)",
+           {
+            "a": 0.309,
+            "dp": 3
+           }
+          ],
+          [
+           "E(X)",
+           {
+            "a": 1.5,
+            "dp": 1
+           }
+          ],
+          [
+           "Var(X)",
+           {
+            "a": 1.05,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Var(X) = np(1 − p) = 5 × 0.3 × 0.7."
+        }
+       ]
+      },
+      {
+       "h": "Mean and variance",
+       "p": [
+        "\\(X \\sim \\operatorname{Bi}(20, 0.25)\\): \\(E(X) = 5\\), \\(\\operatorname{Var}(X) = 3.75\\), \\(\\operatorname{sd}(X) \\approx 1.94\\).",
+        "Working backwards: \\(E(X) = 6\\) and \\(\\operatorname{Var}(X) = 4.2\\). Dividing, \\(1 - p = 0.7\\), so \\(p = 0.3\\) and \\(n = \\dfrac{6}{0.3} = 20\\)."
+       ]
+      },
+      {
+       "h": "Exam-style: finding n and conditional binomial",
+       "p": [
+        "(a) Each attempt succeeds with probability 0.1. Find the smallest number of attempts for the probability of at least one success to exceed 0.95. Solve \\(1 - 0.9^n > 0.95\\): \\(0.9^n < 0.05\\), so \\(n > \\dfrac{\\log_e 0.05}{\\log_e 0.9} \\approx 28.4\\). Check: \\(0.9^{28} \\approx 0.052\\) (too big) and \\(0.9^{29} \\approx 0.047\\). So \\(n = 29\\).",
+        "(b) \\(X \\sim \\operatorname{Bi}(4, 0.5)\\). Find \\(\\Pr(X \\ge 2 \\mid X \\ge 1)\\). \\(\\Pr(X \\ge 1) = \\tfrac{15}{16}\\) and \\(\\Pr(X \\ge 2) = 1 - \\tfrac{1}{16} - \\tfrac{4}{16} = \\tfrac{11}{16}\\). Since \\(X \\ge 2\\) is inside \\(X \\ge 1\\), the answer is \\(\\dfrac{11/16}{15/16} = \\dfrac{11}{15}\\)."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Use binomial methods for binomial questions; the normal distribution is not a substitute here.",
+        "When finding \\(n\\) by trial, show the values you tested and give a whole number, rounding up.",
+        "'At least 2' is \\(\\Pr(X \\ge 2)\\), not \\(\\Pr(X > 2)\\)."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(X \\sim \\operatorname{Bi}([[n]], [[p]])\\). Find \\(\\Pr(X = [[k]])\\), correct to 4 decimal places.",
+       "vars": {
+        "n": [
+         4,
+         12,
+         1
+        ],
+        "k": [
+         0,
+         4,
+         1
+        ],
+        "p": {
+         "pick": [
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6
+         ]
+        }
+       },
+       "ans": "((n,k,p)=>{let c=1;for(let i=0;i<k;i++)c=c*(n-i)/(i+1);return c*p**k*(1-p)**(n-k);})(n,k,p)",
+       "dp": 4,
+       "s": [
+        "\\(\\Pr(X = [[k]]) = \\dbinom{[[n]]}{[[k]]}([[p]])^{[[k]]}([[=1-p|1]])^{[[=n-k|0]]}\\)",
+        "\\(= [[=((n,k)=>{let c=1;for(let i=0;i<k;i++)c=c*(n-i)/(i+1);return c;})(n,k)|0]] \\times [[=p**k|5]] \\times [[=(1-p)**(n-k)|5]] = [[=((n,k,p)=>{let c=1;for(let i=0;i<k;i++)c=c*(n-i)/(i+1);return c*p**k*(1-p)**(n-k);})(n,k,p)|4]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(X \\sim \\operatorname{Bi}([[n]], [[p]])\\). Find \\(\\Pr(X \\ge 1)\\), correct to 4 decimal places.",
+       "vars": {
+        "n": [
+         2,
+         15,
+         1
+        ],
+        "p": {
+         "pick": [
+          0.05,
+          0.1,
+          0.2,
+          0.3
+         ]
+        }
+       },
+       "ans": "1-(1-p)**n",
+       "dp": 4,
+       "s": [
+        "\\(1 - \\Pr(X = 0) = 1 - [[=1-p|2]]^{[[n]]}\\)",
+        "\\(= [[=1-(1-p)**n|4]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "Each trial succeeds with probability \\([[p]]\\). Find the smallest number of trials for \\(\\Pr(\\text{at least one success}) > 0.95\\).",
+       "vars": {
+        "p": {
+         "pick": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3
+         ]
+        }
+       },
+       "ans": "Math.floor(Math.log(0.05)/Math.log(1-p))+1",
+       "dp": 0,
+       "s": [
+        "\\([[=1-p|2]]^n < 0.05\\), so \\(n > \\dfrac{\\log_e 0.05}{\\log_e [[=1-p|2]]} = [[=Math.log(0.05)/Math.log(1-p)|2]]\\)",
+        "Smallest whole number: \\(n = [[=Math.floor(Math.log(0.05)/Math.log(1-p))+1|0]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(X \\sim \\operatorname{Bi}([[n]], [[p]])\\). Find \\(\\operatorname{sd}(X)\\), correct to 3 decimal places.",
+       "vars": {
+        "n": [
+         10,
+         100,
+         10
+        ],
+        "p": {
+         "pick": [
+          0.1,
+          0.2,
+          0.25,
+          0.4,
+          0.5
+         ]
+        }
+       },
+       "ans": "Math.sqrt(n*p*(1-p))",
+       "dp": 3,
+       "s": [
+        "\\(\\operatorname{Var}(X) = [[n]] \\times [[p]] \\times [[=1-p|2]] = [[=n*p*(1-p)|2]]\\)",
+        "\\(\\operatorname{sd}(X) = [[=Math.sqrt(n*p*(1-p))|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "\\(X\\) is binomial with \\(E(X) = 6\\) and \\(\\operatorname{Var}(X) = 4.2\\). Find \\(n\\) and \\(p\\).",
+       "a": "\\(1 - p = 0.7\\), so \\(p = 0.3\\) and \\(n = 20\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "\\(X \\sim \\operatorname{Bi}(4, 0.5)\\). Find \\(\\Pr(X \\ge 2 \\mid X \\ge 1)\\).",
+       "a": "\\(\\dfrac{11}{15}\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(X \\sim \\operatorname{Bi}([[n]], [[p]])\\). Find \\(\\Pr(X \\le [[k]])\\), correct to 4 decimal places.",
+       "vars": {
+        "n": [
+         5,
+         15,
+         1
+        ],
+        "k": [
+         1,
+         4,
+         1
+        ],
+        "p": {
+         "pick": [
+          0.2,
+          0.3,
+          0.4,
+          0.5
+         ]
+        }
+       },
+       "ans": "((n,k,p)=>{let s=0,c=1;for(let i=0;i<=k;i++){s+=c*p**i*(1-p)**(n-i);c=c*(n-i)/(i+1);}return s;})(n,k,p)",
+       "dp": 4,
+       "s": [
+        "Add \\(\\Pr(X = 0)\\) to \\(\\Pr(X = [[k]])\\), or use binomCdf",
+        "\\(\\Pr(X \\le [[k]]) = [[=((n,k,p)=>{let s=0,c=1;for(let i=0;i<=k;i++){s+=c*p**i*(1-p)**(n-i);c=c*(n-i)/(i+1);}return s;})(n,k,p)|4]]\\)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c-crv",
+     "title": "Continuous random variables",
+     "points": [
+      "A continuous random variable takes any value in an interval. It has a probability density function (pdf) \\(f\\) with \\(f(x) \\ge 0\\) and total area \\(\\int f(x)\\,dx = 1\\).",
+      "\\(\\Pr(a < X < b) = \\int_a^b f(x)\\,dx\\): probability is area under the pdf.",
+      "\\(\\Pr(X = a) = 0\\), so \\(\\Pr(X < a) = \\Pr(X \\le a)\\).",
+      "\\(f(x)\\) itself is not a probability, and can be greater than 1.",
+      "Find unknown constants from the total area being 1.",
+      "Conditional: for \\(a < b\\), \\(\\Pr(X < a \\mid X < b) = \\dfrac{\\Pr(X < a)}{\\Pr(X < b)}\\)."
+     ],
+     "explain": "Explain why \\(\\Pr(X = 2) = 0\\) for a continuous random variable.",
+     "map": [
+      [
+       "pdf rules",
+       [
+        "f(x) ≥ 0",
+        "total area 1"
+       ]
+      ],
+      [
+       "Probabilities",
+       [
+        "area = ∫",
+        "Pr(X = a) = 0"
+       ]
+      ],
+      [
+       "Unknowns",
+       [
+        "solve ∫ f = 1"
+       ]
+      ],
+      [
+       "Conditional",
+       [
+        "divide areas"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Before this lesson you should be confident with definite integrals and with the discrete distributions earlier in this area of study.",
+        "The big idea: for a quantity that can take any value (a time, a mass, a length), probability becomes area under a curve, so every probability question becomes an integral."
+       ]
+      },
+      {
+       "h": "Worked example: finding k and a probability",
+       "p": [
+        "\\(f(x) = kx(2 - x)\\) for \\(0 \\le x \\le 2\\), and \\(0\\) elsewhere. Total area: \\(k\\int_0^2 (2x - x^2)\\,dx = k\\left[x^2 - \\tfrac{x^3}{3}\\right]_0^2 = \\tfrac{4k}{3} = 1\\), so \\(k = \\tfrac{3}{4}\\).",
+        "\\(\\Pr\\left(X < \\tfrac{1}{2}\\right) = \\tfrac{3}{4}\\left[x^2 - \\tfrac{x^3}{3}\\right]_0^{1/2} = \\tfrac{3}{4}\\left(\\tfrac{1}{4} - \\tfrac{1}{24}\\right) = \\tfrac{5}{32}\\).",
+        "Conditional: \\(\\Pr\\left(X < \\tfrac{1}{2} \\mid X < 1\\right) = \\dfrac{5/32}{1/2} = \\dfrac{5}{16}\\); \\(\\Pr(X < 1) = \\tfrac{1}{2}\\) by symmetry."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -0.3,
+          2.3
+         ],
+         "y": [
+          0,
+          1
+         ],
+         "fns": [
+          {
+           "f": "0.75*x*(2-x)",
+           "dom": [
+            0,
+            2
+           ]
+          }
+         ],
+         "cap": "f(x) = ¾x(2 − x): the shaded area is Pr(X < ½) = 5/32.",
+         "shade": [
+          {
+           "f": 0,
+           "from": 0,
+           "to": 0.5
+          }
+         ],
+         "xstep": 0.5,
+         "ystep": 0.25
+        }
+       ]
+      },
+      {
+       "h": "Exponential and circular pdfs",
+       "p": [
+        "\\(f(x) = 2e^{-2x}\\) for \\(x \\ge 0\\): \\(\\int_0^\\infty 2e^{-2x}\\,dx = 1\\). \\(\\Pr(X > 1) = \\left[-e^{-2x}\\right]_1^\\infty = e^{-2} \\approx 0.135\\).",
+        "\\(f(x) = \\tfrac{1}{2}\\sin x\\) for \\(0 \\le x \\le \\pi\\): \\(\\Pr\\left(X < \\tfrac{\\pi}{3}\\right) = \\tfrac{1}{2}\\left[-\\cos x\\right]_0^{\\pi/3} = \\tfrac{1}{2}\\left(1 - \\tfrac{1}{2}\\right) = \\tfrac{1}{4}\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "\\(f(x) = 2e^{-2x}\\), \\(x \\ge 0\\)",
+         "head": [
+          "Probability",
+          "Answer (3 d.p.)"
+         ],
+         "rows": [
+          [
+           "Pr(X < 0.5)",
+           {
+            "a": 0.632,
+            "dp": 3
+           }
+          ],
+          [
+           "Pr(X > 1)",
+           {
+            "a": 0.135,
+            "dp": 3
+           }
+          ],
+          [
+           "Pr(0.5 < X < 1)",
+           {
+            "a": 0.233,
+            "dp": 3
+           }
+          ],
+          [
+           "Pr(X = 1)",
+           {
+            "a": 0
+           }
+          ]
+         ],
+         "cap": "Pr(X < a) = 1 − e^(−2a)."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Total probability is 1: \\(\\int f(x)\\,dx\\) over the whole domain equals 1. Take care when moving constants outside the integral.",
+        "Keep the same variable throughout an integral; don't mix \\(x\\) and \\(t\\)."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(f(x) = kx^2\\) for \\(0 \\le x \\le [[b]]\\) is a pdf. Find \\(k\\), correct to 4 decimal places.",
+       "vars": {
+        "b": [
+         1,
+         4,
+         0.5
+        ]
+       },
+       "ans": "3/b**3",
+       "dp": 4,
+       "s": [
+        "\\(k\\int_0^{[[b]]} x^2\\,dx = \\dfrac{k \\times [[b]]^3}{3} = 1\\)",
+        "\\(k = \\dfrac{3}{[[=b**3|3]]} = [[=3/b**3|4]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = [[l]]e^{-[[l]]x}\\) for \\(x \\ge 0\\). Find \\(\\Pr(X > [[a]])\\), correct to 4 decimal places.",
+       "vars": {
+        "l": [
+         0.5,
+         3,
+         0.5
+        ],
+        "a": [
+         0.5,
+         3,
+         0.5
+        ]
+       },
+       "ans": "Math.exp(-l*a)",
+       "dp": 4,
+       "s": [
+        "\\(\\Pr(X > [[a]]) = \\left[-e^{-[[l]]x}\\right]_{[[a]]}^{\\infty} = e^{-[[=l*a|2]]}\\)",
+        "\\(= [[=Math.exp(-l*a)|4]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "For a continuous random variable, \\(\\Pr(X = 2) =\\)",
+       "o": [
+        "\\(f(2)\\)",
+        "\\(0\\)",
+        "\\(\\int_0^2 f(x)\\,dx\\)",
+        "\\(1\\)"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "\\(f(x) = kx(2 - x)\\) for \\(0 \\le x \\le 2\\) is a pdf. Find \\(k\\).",
+       "a": "\\(\\tfrac{4k}{3} = 1\\), so \\(k = \\tfrac{3}{4}\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "For that pdf, find \\(\\Pr\\left(X < \\tfrac{1}{2} \\mid X < 1\\right)\\).",
+       "a": "\\(\\dfrac{5/32}{1/2} = \\dfrac{5}{16}\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = \\tfrac{1}{2}\\sin x\\) for \\(0 \\le x \\le \\pi\\). Find \\(\\Pr(X < [[t]])\\), correct to 4 decimal places.",
+       "vars": {
+        "t": [
+         0.2,
+         3,
+         0.2
+        ]
+       },
+       "ans": "(1-Math.cos(t))/2",
+       "dp": 4,
+       "s": [
+        "\\(\\tfrac{1}{2}\\left[-\\cos x\\right]_0^{[[t]]} = \\dfrac{1 - \\cos [[t]]}{2}\\)",
+        "\\(= [[=(1-Math.cos(t))/2|4]]\\)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c-crv-stats",
+     "title": "Mean, median and variance of continuous random variables",
+     "points": [
+      "\\(E(X) = \\int x f(x)\\,dx\\), and in general \\(E(g(X)) = \\int g(x)f(x)\\,dx\\).",
+      "\\(\\operatorname{Var}(X) = E(X^2) - [E(X)]^2\\) and \\(\\operatorname{sd}(X) = \\sqrt{\\operatorname{Var}(X)}\\).",
+      "The median \\(m\\) satisfies \\(\\int_{-\\infty}^{m} f(x)\\,dx = 0.5\\); the \\(p\\)th percentile is found the same way with \\(0.5\\) replaced by \\(p\\).",
+      "\\(E(aX + b) = aE(X) + b\\) and \\(\\operatorname{Var}(aX + b) = a^2\\operatorname{Var}(X)\\), as for discrete variables.",
+      "For a symmetric pdf, the mean and median are both at the centre of symmetry."
+     ],
+     "explain": "Explain how you would find the median of a continuous random variable.",
+     "map": [
+      [
+       "Mean",
+       [
+        "∫ x f(x) dx",
+        "balance point"
+       ]
+      ],
+      [
+       "Variance",
+       [
+        "E(X²) − μ²"
+       ]
+      ],
+      [
+       "Median and percentiles",
+       [
+        "solve ∫ to m = 0.5"
+       ]
+      ],
+      [
+       "Shape",
+       [
+        "symmetric: mean = median",
+        "skew moves the mean"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "A symmetric example",
+       "p": [
+        "For \\(f(x) = \\tfrac{3}{4}x(2 - x)\\) on \\([0, 2]\\), the graph is symmetric about \\(x = 1\\), so \\(E(X) = 1\\) and the median is 1.",
+        "\\(E(X^2) = \\tfrac{3}{4}\\int_0^2 (2x^3 - x^4)\\,dx = \\tfrac{3}{4}\\left[\\tfrac{x^4}{2} - \\tfrac{x^5}{5}\\right]_0^2 = \\tfrac{3}{4} \\times \\tfrac{8}{5} = \\tfrac{6}{5}\\). \\(\\operatorname{Var}(X) = \\tfrac{6}{5} - 1 = \\tfrac{1}{5}\\), \\(\\operatorname{sd}(X) \\approx 0.447\\)."
+       ]
+      },
+      {
+       "h": "A skewed example",
+       "p": [
+        "\\(f(x) = 2x\\) on \\([0, 1]\\): \\(E(X) = \\int_0^1 2x^2\\,dx = \\tfrac{2}{3}\\). Median: \\(\\int_0^m 2x\\,dx = m^2 = \\tfrac{1}{2}\\), so \\(m = \\tfrac{1}{\\sqrt{2}} \\approx 0.707\\). The 90th percentile: \\(p^2 = 0.9\\), so \\(p \\approx 0.949\\).",
+        "\\(E(X^2) = \\int_0^1 2x^3\\,dx = \\tfrac{1}{2}\\), so \\(\\operatorname{Var}(X) = \\tfrac{1}{2} - \\tfrac{4}{9} = \\tfrac{1}{18}\\). Here the mean is below the median, because the long tail is on the left."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "\\(f(x) = 2x\\) on \\([0, 1]\\)",
+         "head": [
+          "Quantity",
+          "Answer (3 d.p.)"
+         ],
+         "rows": [
+          [
+           "E(X)",
+           {
+            "a": 0.667,
+            "dp": 3
+           }
+          ],
+          [
+           "E(X²)",
+           {
+            "a": 0.5,
+            "dp": 3
+           }
+          ],
+          [
+           "Var(X)",
+           {
+            "a": 0.056,
+            "dp": 3
+           }
+          ],
+          [
+           "Median",
+           {
+            "a": 0.707,
+            "dp": 3
+           }
+          ],
+          [
+           "90th percentile",
+           {
+            "a": 0.949,
+            "dp": 3
+           }
+          ]
+         ],
+         "cap": "Var(X) = 1/18."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: an exponential pdf",
+       "p": [
+        "Question: \\(f(x) = 2e^{-2x}\\) for \\(x \\ge 0\\). Find the median and the mean.",
+        "Median: \\(\\int_0^m 2e^{-2x}\\,dx = 1 - e^{-2m} = \\tfrac{1}{2}\\), so \\(e^{-2m} = \\tfrac{1}{2}\\) and \\(m = \\tfrac{1}{2}\\log_e 2 \\approx 0.347\\).",
+        "Mean: \\(E(X) = \\int_0^\\infty 2xe^{-2x}\\,dx = \\tfrac{1}{2}\\) (by CAS). The mean is larger than the median because the long tail is on the right."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Check whether the question asks for the variance or the standard deviation.",
+        "Write the integral you are evaluating, with its terminals, before using CAS."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(f(x) = \\dfrac{2x}{[[b]]^2}\\) on \\([0, [[b]]]\\). Find the median, correct to 3 decimal places.",
+       "vars": {
+        "b": [
+         1,
+         5,
+         1
+        ]
+       },
+       "ans": "b/Math.sqrt(2)",
+       "dp": 3,
+       "s": [
+        "\\(\\int_0^m \\dfrac{2x}{[[=b**2|0]]}\\,dx = \\dfrac{m^2}{[[=b**2|0]]} = \\tfrac{1}{2}\\)",
+        "\\(m = \\dfrac{[[b]]}{\\sqrt{2}} = [[=b/Math.sqrt(2)|3]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = \\dfrac{2x}{[[b]]^2}\\) on \\([0, [[b]]]\\). Find \\(E(X)\\), correct to 3 decimal places.",
+       "vars": {
+        "b": [
+         1,
+         5,
+         1
+        ]
+       },
+       "ans": "2*b/3",
+       "dp": 3,
+       "s": [
+        "\\(E(X) = \\int_0^{[[b]]} \\dfrac{2x^2}{[[=b**2|0]]}\\,dx = \\dfrac{2 \\times [[b]]^3}{3 \\times [[=b**2|0]]}\\)",
+        "\\(= \\dfrac{2 \\times [[b]]}{3} = [[=2*b/3|3]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(\\operatorname{Var}(X) = [[v]]\\). Find \\(\\operatorname{sd}([[a]]X - 1)\\), correct to 3 decimal places.",
+       "vars": {
+        "v": [
+         0.1,
+         2,
+         0.1
+        ],
+        "a": [
+         2,
+         5,
+         1
+        ]
+       },
+       "ans": "a*Math.sqrt(v)",
+       "dp": 3,
+       "s": [
+        "\\(\\operatorname{Var}([[a]]X - 1) = [[=a**2|0]] \\times [[v]] = [[=a**2*v|2]]\\)",
+        "\\(\\operatorname{sd} = [[=a*Math.sqrt(v)|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the mean and variance of \\(f(x) = \\tfrac{3}{4}x(2 - x)\\) on \\([0, 2]\\).",
+       "a": "\\(E(X) = 1\\), \\(\\operatorname{Var}(X) = \\tfrac{1}{5}\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Find the median of \\(f(x) = 2e^{-2x}\\), \\(x \\ge 0\\).",
+       "a": "\\(\\tfrac{1}{2}\\log_e 2 \\approx 0.347\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "For a symmetric pdf, the mean",
+       "o": [
+        "is greater than the median",
+        "equals the median",
+        "is less than the median",
+        "is always 0"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-normal",
+     "title": "The normal distribution",
+     "points": [
+      "\\(X \\sim N(\\mu, \\sigma^2)\\): bell-shaped and symmetric about the mean \\(\\mu\\); \\(\\sigma\\) is the standard deviation, and \\(\\sigma^2\\) (in the notation) is the variance.",
+      "Standardise with \\(Z = \\dfrac{X - \\mu}{\\sigma}\\), where \\(Z \\sim N(0, 1)\\). A \\(z\\)-score counts standard deviations from the mean.",
+      "About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.",
+      "Use CAS (normCdf) for probabilities; \\(\\Pr(X = a) = 0\\).",
+      "Symmetry: \\(\\Pr(Z < -a) = \\Pr(Z > a) = 1 - \\Pr(Z < a)\\)."
+     ],
+     "explain": "Explain how a \\(z\\)-score lets you compare results from two different normal distributions.",
+     "map": [
+      [
+       "Shape",
+       [
+        "symmetric about μ",
+        "spread σ"
+       ]
+      ],
+      [
+       "Standardising",
+       [
+        "z = (x − μ) ÷ σ",
+        "N(0, 1)"
+       ]
+      ],
+      [
+       "68–95–99.7",
+       [
+        "within 1, 2, 3 sd"
+       ]
+      ],
+      [
+       "Symmetry",
+       [
+        "Pr(Z < −a) = Pr(Z > a)"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Before this lesson you should be confident with continuous random variables and with mean and standard deviation.",
+        "The big idea: many measurements (heights, masses, errors) are close to normally distributed. Every normal distribution is the same shape once you measure in standard deviations from the mean, so one table (or one CAS function) answers every question."
+       ]
+      },
+      {
+       "h": "The 68–95–99.7% rule",
+       "p": [
+        "Heights \\(X \\sim N(170, 7^2)\\) cm: about 68% lie in \\((163, 177)\\) and about 95% in \\((156, 184)\\). So \\(\\Pr(X > 184) \\approx 0.025\\) (half of the 5% outside)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -4,
+          4
+         ],
+         "y": [
+          0,
+          0.45
+         ],
+         "fns": [
+          {
+           "f": "exp(-(x**2)/2)/sqrt(2*PI)"
+          }
+         ],
+         "cap": "The standard normal curve. The shaded region, within one standard deviation of the mean, holds about 68% of the area.",
+         "shade": [
+          {
+           "f": 0,
+           "from": -1,
+           "to": 1
+          }
+         ],
+         "xstep": 1,
+         "ystep": 0.1
+        },
+        {
+         "t": "sheet",
+         "title": "\\(z\\)-scores for \\(X \\sim N(170, 7^2)\\)",
+         "head": [
+          "x",
+          "z"
+         ],
+         "rows": [
+          [
+           "177",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "156",
+           {
+            "a": -2
+           }
+          ],
+          [
+           "180.5",
+           {
+            "a": 1.5,
+            "dp": 1
+           }
+          ],
+          [
+           "170",
+           {
+            "a": 0
+           }
+          ]
+         ],
+         "cap": "z = (x − 170) ÷ 7."
+        }
+       ]
+      },
+      {
+       "h": "Probabilities with CAS",
+       "p": [
+        "\\(\\Pr(X < 180) = \\Pr\\left(Z < \\tfrac{10}{7}\\right) \\approx 0.9234\\). On CAS: normCdf with lower bound \\(-\\infty\\), upper bound 180, \\(\\mu = 170\\), \\(\\sigma = 7\\).",
+        "Enter \\(\\sigma\\), not \\(\\sigma^2\\). For \\(X \\sim N(50, 16)\\), \\(\\sigma = 4\\)."
+       ]
+      },
+      {
+       "h": "Exam-style: without a calculator",
+       "p": [
+        "Question (Exam 1 style): \\(X \\sim N(50, 4^2)\\). Use the 68–95–99.7% rule to estimate \\(\\Pr(X > 58)\\) and \\(\\Pr(42 < X < 54)\\).",
+        "\\(58\\) is \\(2\\sigma\\) above the mean: \\(\\Pr(X > 58) \\approx \\tfrac{1 - 0.95}{2} = 0.025\\). \\(\\Pr(42 < X < 54) = \\Pr(-2 < Z < 1) \\approx 0.475 + 0.34 = 0.815\\).",
+        "Comparing results: 75 in a test with \\(\\mu = 65\\), \\(\\sigma = 8\\) gives \\(z = 1.25\\); 80 in a test with \\(\\mu = 72\\), \\(\\sigma = 10\\) gives \\(z = 0.8\\). The first is the better result relative to its group."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "In \\(N(\\mu, \\sigma^2)\\), the second number is the variance. Many students used it as the standard deviation.",
+        "Set your calculator to enough decimal places and round only at the end."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(X \\sim N([[m]], [[s]]^2)\\). Find the \\(z\\)-score of \\(x = [[x]]\\), correct to 2 decimal places.",
+       "vars": {
+        "m": [
+         40,
+         80,
+         5
+        ],
+        "s": [
+         2,
+         10,
+         1
+        ],
+        "x": [
+         30,
+         95,
+         1
+        ]
+       },
+       "ans": "(x-m)/s",
+       "dp": 2,
+       "s": [
+        "\\(z = \\dfrac{[[x]] - [[m]]}{[[s]]} = [[=(x-m)/s|2]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(X \\sim N([[m]], [[s]]^2)\\). Find \\(\\Pr(X < [[x]])\\), correct to 4 decimal places.",
+       "vars": {
+        "m": [
+         40,
+         80,
+         5
+        ],
+        "s": [
+         2,
+         10,
+         1
+        ],
+        "x": [
+         35,
+         90,
+         1
+        ]
+       },
+       "ans": "((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})((x-m)/s)",
+       "dp": 4,
+       "s": [
+        "\\(z = \\dfrac{[[x]] - [[m]]}{[[s]]} = [[=(x-m)/s|4]]\\)",
+        "\\(\\Pr(Z < [[=(x-m)/s|4]]) = [[=((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})((x-m)/s)|4]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(X \\sim N([[m]], [[s]]^2)\\). Find \\(\\Pr([[m]] - [[a]] < X < [[m]] + [[b]])\\), correct to 4 decimal places.",
+       "vars": {
+        "m": [
+         40,
+         80,
+         5
+        ],
+        "s": [
+         2,
+         10,
+         1
+        ],
+        "a": [
+         1,
+         10,
+         1
+        ],
+        "b": [
+         1,
+         10,
+         1
+        ]
+       },
+       "ans": "((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})(b/s)-((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})(-a/s)",
+       "dp": 4,
+       "s": [
+        "\\(\\Pr\\left(-\\dfrac{[[a]]}{[[s]]} < Z < \\dfrac{[[b]]}{[[s]]}\\right)\\)",
+        "\\(= [[=((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})(b/s)|4]] - [[=((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})(-a/s)|4]] = [[=((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})(b/s)-((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})(-a/s)|4]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "For \\(X \\sim N(\\mu, \\sigma^2)\\), \\(\\Pr(\\mu - 2\\sigma < X < \\mu + 2\\sigma) \\approx\\)",
+       "o": [
+        "0.68",
+        "0.95",
+        "0.997",
+        "0.5"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "75 on a test with mean 65, sd 8; or 80 on a test with mean 72, sd 10. Which is the better relative result?",
+       "a": "The first: \\(z = 1.25\\) compared with \\(z = 0.8\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In \\(X \\sim N(50, 16)\\), the standard deviation is",
+       "o": [
+        "16",
+        "4",
+        "50",
+        "256"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-normal-problems",
+     "title": "Inverse normal and unknown parameters",
+     "points": [
+      "Inverse normal: to find \\(k\\) with \\(\\Pr(X < k) = p\\), find \\(z\\) with \\(\\Pr(Z < z) = p\\), then \\(k = \\mu + z\\sigma\\).",
+      "To find an unknown \\(\\mu\\) or \\(\\sigma\\), standardise and solve \\(\\dfrac{k - \\mu}{\\sigma} = z\\).",
+      "Two conditions give two equations: solve them simultaneously for \\(\\mu\\) and \\(\\sigma\\).",
+      "Conditional: for \\(a > b\\), \\(\\Pr(X > a \\mid X > b) = \\dfrac{\\Pr(X > a)}{\\Pr(X > b)}\\).",
+      "Combined problems: find a probability from a normal distribution, then use it as \\(p\\) in a binomial distribution."
+     ],
+     "explain": "Explain how you would find the standard deviation of a normal distribution if you know its mean and one probability.",
+     "map": [
+      [
+       "Inverse normal",
+       [
+        "z from p",
+        "k = μ + zσ"
+       ]
+      ],
+      [
+       "Unknowns",
+       [
+        "standardise",
+        "simultaneous equations"
+       ]
+      ],
+      [
+       "Conditional",
+       [
+        "divide probabilities"
+       ]
+      ],
+      [
+       "Normal then binomial",
+       [
+        "p from normal",
+        "Bi(n, p)"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Inverse normal",
+       "p": [
+        "Heights \\(X \\sim N(170, 7^2)\\). Find the height exceeded by the tallest 10%. \\(\\Pr(X < k) = 0.9\\), so \\(z = 1.2816\\) and \\(k = 170 + 1.2816 \\times 7 \\approx 179.0\\) cm. On CAS, invNorm gives \\(k\\) directly."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "z-values from Pr(Z < z) = p (4 d.p.)",
+         "head": [
+          "p",
+          "z"
+         ],
+         "rows": [
+          [
+           "0.9",
+           {
+            "a": 1.2816,
+            "dp": 4
+           }
+          ],
+          [
+           "0.95",
+           {
+            "a": 1.6449,
+            "dp": 4
+           }
+          ],
+          [
+           "0.975",
+           {
+            "a": 1.96,
+            "dp": 4
+           }
+          ],
+          [
+           "0.1",
+           {
+            "a": -1.2816,
+            "dp": 4
+           }
+          ]
+         ],
+         "cap": "By symmetry, the z for 0.1 is the negative of the z for 0.9."
+        }
+       ]
+      },
+      {
+       "h": "Finding unknown parameters",
+       "p": [
+        "One unknown: \\(X \\sim N(500, \\sigma^2)\\) with \\(\\Pr(X < 490) = 0.1\\). Then \\(\\dfrac{490 - 500}{\\sigma} = -1.2816\\), so \\(\\sigma \\approx 7.80\\).",
+        "Two unknowns: \\(\\Pr(X < 30) = 0.2\\) and \\(\\Pr(X > 60) = 0.1\\). The \\(z\\)-values are \\(-0.8416\\) and \\(1.2816\\), so \\(30 = \\mu - 0.8416\\sigma\\) and \\(60 = \\mu + 1.2816\\sigma\\). Subtracting: \\(30 = 2.1232\\sigma\\), so \\(\\sigma \\approx 14.13\\) and \\(\\mu \\approx 41.89\\)."
+       ]
+      },
+      {
+       "h": "Exam-style: normal, then binomial",
+       "p": [
+        "Bags of rice have masses \\(X \\sim N(1010, 6^2)\\) g. A bag is underweight if it is under 1000 g.",
+        "(a) \\(\\Pr(X < 1000) = \\Pr(Z < -1.667) \\approx 0.0478\\).",
+        "(b) In a carton of 10 bags, find the probability that at least one is underweight. The number underweight is \\(\\operatorname{Bi}(10, 0.0478)\\): \\(1 - (1 - 0.0478)^{10} \\approx 0.387\\).",
+        "(c) Given that a bag is below the mean, find the probability it is underweight: \\(\\dfrac{\\Pr(X < 1000)}{\\Pr(X < 1010)} = \\dfrac{0.0478}{0.5} \\approx 0.0956\\)."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Keep the unrounded probability from part (a) in your calculator for part (b). Rounding early causes errors.",
+        "Draw a quick bell curve and shade the region: it shows which tail you need."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(X \\sim N([[m]], [[s]]^2)\\). Find \\(k\\) such that \\(\\Pr(X < k) = 0.95\\) (use \\(z = 1.6449\\)), correct to 2 decimal places.",
+       "vars": {
+        "m": [
+         40,
+         200,
+         10
+        ],
+        "s": [
+         2,
+         20,
+         1
+        ]
+       },
+       "ans": "m+1.6449*s",
+       "dp": 2,
+       "s": [
+        "\\(k = [[m]] + 1.6449 \\times [[s]]\\)",
+        "\\(= [[=m+1.6449*s|2]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(X \\sim N([[m]], \\sigma^2)\\) and \\(\\Pr(X < [[=m-d|0]]) = 0.1\\). Find \\(\\sigma\\) (use \\(z = -1.2816\\)), correct to 2 decimal places.",
+       "vars": {
+        "m": [
+         400,
+         600,
+         10
+        ],
+        "d": [
+         5,
+         30,
+         1
+        ]
+       },
+       "ans": "d/1.2816",
+       "dp": 2,
+       "s": [
+        "\\(\\dfrac{[[=m-d|0]] - [[m]]}{\\sigma} = -1.2816\\)",
+        "\\(\\sigma = \\dfrac{[[d]]}{1.2816} = [[=d/1.2816|2]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "Masses are \\(N([[m]], [[s]]^2)\\) g; a bag is underweight below 1000 g. Find the probability that at least one of 10 bags is underweight, correct to 4 decimal places.",
+       "vars": {
+        "m": [
+         1005,
+         1015,
+         1
+        ],
+        "s": [
+         3,
+         8,
+         1
+        ]
+       },
+       "ans": "1-(1-((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})((1000-m)/s))**10",
+       "dp": 4,
+       "s": [
+        "\\(p = \\Pr(X < 1000) = \\Pr\\left(Z < [[=(1000-m)/s|4]]\\right) = [[=((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})((1000-m)/s)|5]]\\)",
+        "\\(1 - (1 - p)^{10} = [[=1-(1-((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})((1000-m)/s))**10|4]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "\\(\\Pr(X < 30) = 0.2\\) and \\(\\Pr(X > 60) = 0.1\\) for a normal \\(X\\). Find \\(\\mu\\) and \\(\\sigma\\).",
+       "a": "\\(\\sigma \\approx 14.13\\) and \\(\\mu \\approx 41.89\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "For \\(a > b\\), \\(\\Pr(X > a \\mid X > b) =\\)",
+       "o": [
+        "\\(\\Pr(X > a)\\Pr(X > b)\\)",
+        "\\(\\dfrac{\\Pr(X > a)}{\\Pr(X > b)}\\)",
+        "\\(\\dfrac{\\Pr(X > b)}{\\Pr(X > a)}\\)",
+        "\\(\\Pr(X > a - b)\\)"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-sample-proportion",
+     "title": "The sample proportion",
+     "points": [
+      "The population proportion \\(p\\) is fixed (usually unknown). The sample proportion \\(\\hat{P} = \\dfrac{X}{n}\\) varies from sample to sample, so it is a random variable.",
+      "For a random sample, \\(X \\sim \\operatorname{Bi}(n, p)\\) (approximately, when the population is large), so \\(E(\\hat{P}) = p\\) and \\(\\operatorname{sd}(\\hat{P}) = \\sqrt{\\dfrac{p(1 - p)}{n}}\\).",
+      "Exact distribution: \\(\\Pr\\left(\\hat{P} = \\tfrac{x}{n}\\right) = \\Pr(X = x)\\).",
+      "For large \\(n\\), \\(\\hat{P}\\) is approximately normal: \\(N\\left(p, \\dfrac{p(1 - p)}{n}\\right)\\).",
+      "Larger samples vary less: to halve the standard deviation, use four times the sample size.",
+      "A sample must be random to avoid bias: convenience samples and self-selected samples rarely represent the population."
+     ],
+     "explain": "Explain why the sample proportion is a random variable but the population proportion is not.",
+     "map": [
+      [
+       "Population and sample",
+       [
+        "p fixed",
+        "p̂ varies",
+        "random sampling"
+       ]
+      ],
+      [
+       "Exact",
+       [
+        "binomial X",
+        "Pr(p̂ = x/n)"
+       ]
+      ],
+      [
+       "Approximate",
+       [
+        "normal for large n",
+        "sd = √(p(1 − p)/n)"
+       ]
+      ],
+      [
+       "Sample size",
+       [
+        "4× n halves the sd"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Populations and samples",
+       "p": [
+        "A population is the whole group of interest; a sample is the part we observe. A statistic, such as \\(\\hat{p}\\), is calculated from a sample and changes from sample to sample. A parameter, such as \\(p\\), describes the population and stays fixed.",
+        "Simple random sampling gives every member an equal chance of selection. Surveying people at a gym about exercise habits would bias the results."
+       ]
+      },
+      {
+       "h": "The exact distribution",
+       "p": [
+        "\\(p = 0.4\\) and \\(n = 5\\): \\(\\hat{P}\\) takes the values \\(0, 0.2, 0.4, 0.6, 0.8, 1\\).",
+        "\\(\\Pr(\\hat{P} \\ge 0.6) = \\Pr(X \\ge 3) = 0.2304 + 0.0768 + 0.01024 = 0.31744\\). \\(E(\\hat{P}) = 0.4\\) and \\(\\operatorname{sd}(\\hat{P}) = \\sqrt{\\tfrac{0.24}{5}} \\approx 0.219\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -0.05,
+          1.05
+         ],
+         "y": [
+          0,
+          0.22
+         ],
+         "fns": [],
+         "cap": "The distribution of p̂ for n = 20, p = 0.3. Its shape is close to a normal curve centred at 0.3.",
+         "bars": [
+          [
+           0.0,
+           0.0008
+          ],
+          [
+           0.05,
+           0.0068
+          ],
+          [
+           0.1,
+           0.0278
+          ],
+          [
+           0.15,
+           0.0716
+          ],
+          [
+           0.2,
+           0.1304
+          ],
+          [
+           0.25,
+           0.1789
+          ],
+          [
+           0.3,
+           0.1916
+          ],
+          [
+           0.35,
+           0.1643
+          ],
+          [
+           0.4,
+           0.1144
+          ],
+          [
+           0.45,
+           0.0654
+          ],
+          [
+           0.5,
+           0.0308
+          ],
+          [
+           0.55,
+           0.012
+          ],
+          [
+           0.6,
+           0.0039
+          ],
+          [
+           0.65,
+           0.001
+          ],
+          [
+           0.7,
+           0.0002
+          ],
+          [
+           0.75,
+           0.0
+          ],
+          [
+           0.8,
+           0.0
+          ],
+          [
+           0.85,
+           0.0
+          ],
+          [
+           0.9,
+           0.0
+          ],
+          [
+           0.95,
+           0.0
+          ],
+          [
+           1.0,
+           0.0
+          ]
+         ],
+         "bw": 0.035,
+         "xstep": 0.1,
+         "ystep": 0.05
+        }
+       ]
+      },
+      {
+       "h": "The normal approximation",
+       "p": [
+        "\\(p = 0.3\\) and \\(n = 100\\): \\(\\operatorname{sd}(\\hat{P}) = \\sqrt{\\tfrac{0.3 \\times 0.7}{100}} \\approx 0.0458\\). \\(\\Pr(\\hat{P} > 0.35) \\approx \\Pr(Z > 1.091) \\approx 0.138\\).",
+        "The exact binomial answer differs a little from the normal approximation; use whichever method the question asks for."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "\\(\\operatorname{sd}(\\hat{P})\\)",
+         "head": [
+          "p",
+          "n",
+          "sd (4 d.p.)"
+         ],
+         "rows": [
+          [
+           "0.5",
+           "25",
+           {
+            "a": 0.1,
+            "dp": 4
+           }
+          ],
+          [
+           "0.5",
+           "100",
+           {
+            "a": 0.05,
+            "dp": 4
+           }
+          ],
+          [
+           "0.5",
+           "400",
+           {
+            "a": 0.025,
+            "dp": 4
+           }
+          ],
+          [
+           "0.2",
+           "100",
+           {
+            "a": 0.04,
+            "dp": 4
+           }
+          ]
+         ],
+         "cap": "Each fourfold increase in n halves the sd."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "\\(\\hat{p}\\) is always between 0 and 1, and it takes only the values \\(\\tfrac{0}{n}, \\tfrac{1}{n}, \\ldots, \\tfrac{n}{n}\\).",
+        "For a small sample, use the binomial distribution (exact), not the normal approximation."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(p = [[p]]\\) and \\(n = [[n]]\\). Find \\(\\operatorname{sd}(\\hat{P})\\), correct to 4 decimal places.",
+       "vars": {
+        "p": [
+         0.1,
+         0.9,
+         0.1
+        ],
+        "n": [
+         25,
+         400,
+         25
+        ]
+       },
+       "ans": "Math.sqrt(p*(1-p)/n)",
+       "dp": 4,
+       "s": [
+        "\\(\\sqrt{\\dfrac{[[p]] \\times [[=1-p|1]]}{[[n]]}} = [[=Math.sqrt(p*(1-p)/n)|4]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(p = [[p]]\\), \\(n = [[n]]\\). Find \\(\\Pr\\left(\\hat{P} = \\tfrac{[[k]]}{[[n]]}\\right)\\) exactly, correct to 4 decimal places.",
+       "vars": {
+        "p": {
+         "pick": [
+          0.2,
+          0.3,
+          0.4,
+          0.5
+         ]
+        },
+        "n": [
+         5,
+         10,
+         1
+        ],
+        "k": [
+         1,
+         4,
+         1
+        ]
+       },
+       "ans": "((n,k,p)=>{let c=1;for(let i=0;i<k;i++)c=c*(n-i)/(i+1);return c*p**k*(1-p)**(n-k);})(n,k,p)",
+       "dp": 4,
+       "s": [
+        "\\(= \\Pr(X = [[k]])\\) where \\(X \\sim \\operatorname{Bi}([[n]], [[p]])\\)",
+        "\\(= [[=((n,k,p)=>{let c=1;for(let i=0;i<k;i++)c=c*(n-i)/(i+1);return c*p**k*(1-p)**(n-k);})(n,k,p)|4]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(p = [[p]]\\) and \\(n = [[n]]\\). Use the normal approximation to find \\(\\Pr(\\hat{P} > [[c]])\\), correct to 4 decimal places.",
+       "vars": {
+        "p": {
+         "pick": [
+          0.2,
+          0.3,
+          0.4,
+          0.5
+         ]
+        },
+        "n": [
+         100,
+         500,
+         100
+        ],
+        "c": {
+         "pick": [
+          0.25,
+          0.35,
+          0.45,
+          0.55
+         ]
+        }
+       },
+       "ans": "1-((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})((c-p)/Math.sqrt(p*(1-p)/n))",
+       "dp": 4,
+       "s": [
+        "\\(\\operatorname{sd} = \\sqrt{\\dfrac{[[p]] \\times [[=1-p|1]]}{[[n]]}} = [[=Math.sqrt(p*(1-p)/n)|4]]\\)",
+        "\\(z = \\dfrac{[[c]] - [[p]]}{[[=Math.sqrt(p*(1-p)/n)|4]]} = [[=(c-p)/Math.sqrt(p*(1-p)/n)|3]]\\)",
+        "\\(\\Pr(Z > z) = [[=1-((z)=>{const t=1/(1+0.2316419*Math.abs(z)),d=0.3989422804014327*Math.exp(-z*z/2),p=d*t*(0.31938153+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p;})((c-p)/Math.sqrt(p*(1-p)/n))|4]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "\\(E(\\hat{P}) =\\)",
+       "o": [
+        "\\(np\\)",
+        "\\(p\\)",
+        "\\(\\dfrac{p}{n}\\)",
+        "\\(p(1 - p)\\)"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What happens to \\(\\operatorname{sd}(\\hat{P})\\) when the sample size is multiplied by 4?",
+       "a": "It halves, because \\(n\\) is under a square root.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is \\(\\hat{p}\\) a random variable but \\(p\\) is not?",
+       "a": "\\(\\hat{p}\\) depends on which sample is chosen, so it varies from sample to sample; \\(p\\) is a fixed property of the population.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-confidence",
+     "title": "Confidence intervals",
+     "points": [
+      "Approximate \\(C\\%\\) confidence interval for \\(p\\): \\(\\left(\\hat{p} - z\\sqrt{\\dfrac{\\hat{p}(1 - \\hat{p})}{n}},\\ \\hat{p} + z\\sqrt{\\dfrac{\\hat{p}(1 - \\hat{p})}{n}}\\right)\\), with \\(z \\approx 1.96\\) for 95%.",
+      "The margin of error \\(M = z\\sqrt{\\dfrac{\\hat{p}(1 - \\hat{p})}{n}}\\) is half the width; the interval is symmetric about \\(\\hat{p}\\).",
+      "Meaning: if many samples were taken, about 95% of the intervals built this way would contain \\(p\\). A particular interval either contains \\(p\\) or it does not.",
+      "The interval is wider for a higher confidence level, and narrower for a larger sample.",
+      "Sample size for margin \\(M\\): \\(n = \\left(\\dfrac{z}{M}\\right)^2\\hat{p}(1 - \\hat{p})\\), rounded up. With no estimate of \\(p\\), use \\(\\hat{p} = 0.5\\)."
+     ],
+     "explain": "Explain what it means to say that \\((0.501, 0.599)\\) is a 95% confidence interval for \\(p\\).",
+     "map": [
+      [
+       "Interval",
+       [
+        "p̂ ± z × se",
+        "z = 1.96 for 95%"
+       ]
+      ],
+      [
+       "Margin of error",
+       [
+        "half the width"
+       ]
+      ],
+      [
+       "Meaning",
+       [
+        "95% of intervals contain p",
+        "not a probability about p"
+       ]
+      ],
+      [
+       "Sample size",
+       [
+        "n = (z/M)² p̂(1 − p̂)",
+        "round up"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "In a random sample of 400 voters, 220 support a proposal. \\(\\hat{p} = 0.55\\), standard error \\(\\sqrt{\\tfrac{0.55 \\times 0.45}{400}} \\approx 0.02487\\), margin of error \\(1.96 \\times 0.02487 \\approx 0.0488\\).",
+        "The approximate 95% confidence interval is \\((0.501, 0.599)\\). It lies just above 0.5, so the sample supports a claim that a majority support the proposal, though only narrowly."
+       ]
+      },
+      {
+       "h": "What 95% confidence means",
+       "p": [
+        "The 95% describes the method: about 19 in every 20 intervals contain \\(p\\). It is wrong to say 'there is a 95% probability that \\(p\\) is in \\((0.501, 0.599)\\)', because \\(p\\) is fixed and that interval either contains it or not."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0.2,
+          0.6
+         ],
+         "y": [
+          0,
+          21
+         ],
+         "fns": [],
+         "cap": "Twenty samples of size 100 from a population with p = 0.4 (dashed). Each line is one 95% interval; one misses p.",
+         "segs": [
+          [
+           0.238,
+           1,
+           0.422,
+           1
+          ],
+          [
+           0.372,
+           2,
+           0.568,
+           2
+          ],
+          [
+           0.275,
+           3,
+           0.465,
+           3
+          ],
+          [
+           0.229,
+           4,
+           0.411,
+           4
+          ],
+          [
+           0.382,
+           5,
+           0.578,
+           5
+          ],
+          [
+           0.304,
+           6,
+           0.496,
+           6
+          ],
+          [
+           0.304,
+           7,
+           0.496,
+           7
+          ],
+          [
+           0.275,
+           8,
+           0.465,
+           8
+          ],
+          [
+           0.165,
+           9,
+           0.335,
+           9
+          ],
+          [
+           0.323,
+           10,
+           0.517,
+           10
+          ],
+          [
+           0.323,
+           11,
+           0.517,
+           11
+          ],
+          [
+           0.304,
+           12,
+           0.496,
+           12
+          ],
+          [
+           0.323,
+           13,
+           0.517,
+           13
+          ],
+          [
+           0.219,
+           14,
+           0.401,
+           14
+          ],
+          [
+           0.294,
+           15,
+           0.486,
+           15
+          ],
+          [
+           0.285,
+           16,
+           0.475,
+           16
+          ],
+          [
+           0.304,
+           17,
+           0.496,
+           17
+          ],
+          [
+           0.304,
+           18,
+           0.496,
+           18
+          ],
+          [
+           0.343,
+           19,
+           0.537,
+           19
+          ],
+          [
+           0.219,
+           20,
+           0.401,
+           20
+          ]
+         ],
+         "dash": [
+          {
+           "x": 0.4
+          }
+         ],
+         "xstep": 0.1,
+         "ystep": 5
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: working backwards",
+       "p": [
+        "Question: an approximate 95% confidence interval is \\((0.32, 0.48)\\). Find \\(\\hat{p}\\), the margin of error and the sample size.",
+        "\\(\\hat{p}\\) is the midpoint: \\(0.40\\). \\(M = 0.08\\). Then \\(0.08 = 1.96\\sqrt{\\tfrac{0.4 \\times 0.6}{n}}\\), so \\(n = 0.24 \\times \\left(\\tfrac{1.96}{0.08}\\right)^2 \\approx 144\\).",
+        "Planning a survey: for a margin of error of 0.03 at 95% with no prior estimate, \\(n = \\left(\\tfrac{1.96}{0.03}\\right)^2 \\times 0.25 \\approx 1067.1\\), so survey 1068 people."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "From the interval (0.32, 0.48)",
+         "head": [
+          "Quantity",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "p̂",
+           {
+            "a": 0.4,
+            "dp": 2
+           }
+          ],
+          [
+           "Margin of error",
+           {
+            "a": 0.08,
+            "dp": 2
+           }
+          ],
+          [
+           "n",
+           {
+            "a": 144
+           }
+          ]
+         ],
+         "cap": "The interval is p̂ ± M."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Use \\(\\hat{p}\\), not \\(p\\), in the standard error. Use \\(z \\approx 1.96\\) for 95% (not 2, unless told).",
+        "A wider interval is less precise, not more."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "In a sample of \\([[n]]\\), \\(\\hat{p} = [[q]]\\). Find the lower end of an approximate 95% confidence interval, correct to 3 decimal places.",
+       "vars": {
+        "n": {
+         "pick": [
+          100,
+          200,
+          400,
+          500
+         ]
+        },
+        "q": [
+         0.2,
+         0.7,
+         0.05
+        ]
+       },
+       "ans": "q-1.96*Math.sqrt(q*(1-q)/n)",
+       "dp": 3,
+       "s": [
+        "\\(\\text{se} = \\sqrt{\\dfrac{[[q]] \\times [[=1-q|2]]}{[[n]]}} = [[=Math.sqrt(q*(1-q)/n)|5]]\\)",
+        "\\([[q]] - 1.96 \\times [[=Math.sqrt(q*(1-q)/n)|5]] = [[=q-1.96*Math.sqrt(q*(1-q)/n)|3]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "In a sample of \\([[n]]\\), \\(\\hat{p} = [[q]]\\). Find the margin of error for an approximate 95% confidence interval, correct to 4 decimal places.",
+       "vars": {
+        "n": {
+         "pick": [
+          100,
+          200,
+          400,
+          500
+         ]
+        },
+        "q": [
+         0.2,
+         0.7,
+         0.05
+        ]
+       },
+       "ans": "1.96*Math.sqrt(q*(1-q)/n)",
+       "dp": 4,
+       "s": [
+        "\\(M = 1.96\\sqrt{\\dfrac{[[q]] \\times [[=1-q|2]]}{[[n]]}} = [[=1.96*Math.sqrt(q*(1-q)/n)|4]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "How large a sample is needed for a margin of error of \\([[M]]\\) at 95% confidence, with no prior estimate of \\(p\\)?",
+       "vars": {
+        "M": {
+         "pick": [
+          0.02,
+          0.03,
+          0.04,
+          0.05
+         ]
+        }
+       },
+       "ans": "Math.ceil((1.96/M)**2*0.25-1e-9)",
+       "dp": 0,
+       "s": [
+        "\\(n = \\left(\\dfrac{1.96}{[[M]]}\\right)^2 \\times 0.25 = [[=(1.96/M)**2*0.25|2]]\\)",
+        "Round up: \\(n = [[=Math.ceil((1.96/M)**2*0.25-1e-9)|0]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Interpret a 95% confidence interval of \\((0.501, 0.599)\\) for \\(p\\).",
+       "a": "If many random samples were taken and an interval built from each, about 95% of the intervals would contain \\(p\\). This interval may or may not contain \\(p\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "With the same sample, an approximate 99% interval compared with a 95% interval is",
+       "o": [
+        "narrower",
+        "wider",
+        "the same",
+        "centred elsewhere"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A 95% interval is \\((0.32, 0.48)\\). Find \\(n\\).",
+       "a": "\\(\\hat{p} = 0.4\\), \\(M = 0.08\\): \\(n \\approx 144\\).",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Coursework and exam practice",
+   "topics": [
+    {
+     "id": "c-sac",
+     "title": "Application and modelling tasks",
+     "points": [
+      "School-assessed coursework in Units 3 and 4 is done in class over several lessons, with CAS. Check your school's task sheet and the current study design for the exact requirements and weightings.",
+      "A typical task moves from a specific case, to a general case with a parameter, to an interpretation in context.",
+      "Marks reward three things: correct mathematics, sound reasoning about the model (including its limitations), and clear communication.",
+      "Record what you did with CAS: the function you defined, the equation you solved and the result, not just the final number.",
+      "Check answers for reasonableness: units, sizes and whether the domain makes sense in context."
+     ],
+     "explain": "Explain why a CAS result written without its command or equation may not earn full marks.",
+     "map": [
+      [
+       "Structure",
+       [
+        "specific case",
+        "general case",
+        "interpretation"
+       ]
+      ],
+      [
+       "Mathematics",
+       [
+        "functions",
+        "calculus",
+        "probability"
+       ]
+      ],
+      [
+       "Communication",
+       [
+        "define variables",
+        "show CAS steps",
+        "sentences"
+       ]
+      ],
+      [
+       "Evaluation",
+       [
+        "assumptions",
+        "limitations"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "This lesson is about the extended tasks you complete in class. They use the same mathematics as the exams but reward a different skill: carrying one problem through several stages and explaining your thinking.",
+        "The big idea: a good report reads like a worked solution that someone else could follow and check, line by line."
+       ]
+      },
+      {
+       "h": "A mini example: a family of models",
+       "p": [
+        "A drug's concentration is modelled by \\(C(t) = te^{-kt}\\) (in suitable units), \\(t\\) hours after a dose, for a constant \\(k > 0\\).",
+        "Specific case, \\(k = 1\\): \\(C'(t) = e^{-t}(1 - t)\\), so the maximum is at \\(t = 1\\), with \\(C(1) = \\tfrac{1}{e} \\approx 0.37\\).",
+        "General case: \\(C'(t) = e^{-kt}(1 - kt) = 0\\) at \\(t = \\tfrac{1}{k}\\), giving a maximum of \\(\\tfrac{1}{ke}\\). So a larger \\(k\\) (faster elimination) gives an earlier and lower peak.",
+        "Interpretation and limitations: the model predicts the concentration never quite reaches zero, and it ignores repeat doses. A good report says so."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          6
+         ],
+         "y": [
+          0,
+          0.8
+         ],
+         "fns": [
+          {
+           "f": "x*exp(-0.5*x)",
+           "label": "k = 0.5"
+          },
+          {
+           "f": "x*exp(-x)",
+           "label": "k = 1"
+          },
+          {
+           "f": "x*exp(-2*x)",
+           "label": "k = 2"
+          }
+         ],
+         "cap": "C(t) = te^(−kt) for three values of k: larger k peaks earlier and lower.",
+         "xl": "t",
+         "yl": "C",
+         "ystep": 0.2
+        }
+       ]
+      },
+      {
+       "h": "Communicating with CAS",
+       "p": [
+        "Write, for example: 'Define \\(C(t) = te^{-0.5t}\\). Solving \\(C'(t) = 0\\) for \\(t > 0\\) gives \\(t = 2\\).' This shows the method even if you mistype a number later.",
+        "Label every graph you include: axes, scale, key points with coordinates, and the domain you used."
+       ]
+      },
+      {
+       "h": "Checklist before you submit",
+       "p": [],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Check",
+          "Why"
+         ],
+         "rows": [
+          [
+           "Variables defined with units",
+           "Readers must know what t and C measure"
+          ],
+          [
+           "Domains stated",
+           "Models only make sense on part of the real line"
+          ],
+          [
+           "Every answer in a sentence",
+           "Answers the question asked, in context"
+          ],
+          [
+           "Assumptions and limitations",
+           "Shows understanding of the model, not just the algebra"
+          ]
+         ],
+         "cap": "A clear, checkable report is the goal."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "For \\(C(t) = te^{-[[k]]t}\\), find the time of the maximum concentration, correct to 2 decimal places.",
+       "vars": {
+        "k": [
+         0.2,
+         3,
+         0.1
+        ]
+       },
+       "ans": "1/k",
+       "dp": 2,
+       "s": [
+        "\\(C'(t) = e^{-[[k]]t}(1 - [[k]]t) = 0\\)",
+        "\\(t = \\dfrac{1}{[[k]]} = [[=1/k|2]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "For \\(C(t) = te^{-[[k]]t}\\), find the maximum concentration, correct to 3 decimal places.",
+       "vars": {
+        "k": [
+         0.2,
+         3,
+         0.1
+        ]
+       },
+       "ans": "1/(k*Math.E)",
+       "dp": 3,
+       "s": [
+        "\\(C\\left(\\dfrac{1}{[[k]]}\\right) = \\dfrac{1}{[[k]]e}\\)",
+        "\\(= [[=1/(k*Math.E)|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Name two things a good modelling report does besides getting the mathematics right.",
+       "a": "States assumptions and limitations of the model; answers each question in context with units; shows the CAS steps used; labels graphs fully.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Why record the equation you solved with CAS?",
+       "o": [
+        "It is required to use CAS",
+        "It shows your method, so you can earn marks even if a later number is wrong",
+        "It makes the report longer",
+        "It avoids the need for a conclusion"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-exam1",
+     "title": "Exam 1 practice: technology-free",
+     "points": [
+      "Examination 1 is completed without a calculator: exact values, algebra and calculus rules must be fluent.",
+      "Simplify fully and give exact answers: surds, \\(\\pi\\), \\(e\\) and logarithms.",
+      "Show working for every question worth more than one mark.",
+      "Check each answer quickly: substitute back, or estimate."
+     ],
+     "explain": "Explain how you would check an answer to an equation without a calculator.",
+     "map": [
+      [
+       "Algebra",
+       [
+        "log laws",
+        "inverses",
+        "exact values"
+       ]
+      ],
+      [
+       "Calculus",
+       [
+        "derivative rules",
+        "tangents",
+        "definite integrals"
+       ]
+      ],
+      [
+       "Probability",
+       [
+        "independence",
+        "conditional"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The questions",
+       "p": [
+        "Work through these before reading the solutions. They match the style of Examination 1: short, exact and technology-free.",
+        "(a) Let \\(f(x) = x^2\\log_e x\\). Find \\(f'(e)\\).",
+        "(b) Solve \\(\\log_2 x + \\log_2(x - 2) = 3\\).",
+        "(c) Evaluate \\(\\int_0^{\\pi/6} \\cos(2x)\\,dx\\).",
+        "(d) \\(\\Pr(A) = \\tfrac{1}{3}\\) and \\(\\Pr(B) = \\tfrac{1}{4}\\), with \\(A\\) and \\(B\\) independent. Find \\(\\Pr(A' \\cap B)\\).",
+        "(e) \\(f: \\mathbb{R} \\to \\mathbb{R},\\ f(x) = 2 - e^{-x}\\). Find the rule and domain of \\(f^{-1}\\).",
+        "(f) Find the equation of the tangent to \\(y = \\sqrt{2x + 1}\\) at \\(x = 4\\)."
+       ]
+      },
+      {
+       "h": "Solutions (a)–(c)",
+       "p": [
+        "(a) Product rule: \\(f'(x) = 2x\\log_e x + x^2 \\cdot \\tfrac{1}{x} = 2x\\log_e x + x\\). \\(f'(e) = 2e + e = 3e\\).",
+        "(b) \\(\\log_2(x(x - 2)) = 3\\), so \\(x^2 - 2x = 8\\) and \\((x - 4)(x + 2) = 0\\). The logs need \\(x > 2\\), so \\(x = 4\\).",
+        "(c) \\(\\left[\\tfrac{1}{2}\\sin(2x)\\right]_0^{\\pi/6} = \\tfrac{1}{2}\\sin\\tfrac{\\pi}{3} = \\tfrac{\\sqrt{3}}{4}\\)."
+       ]
+      },
+      {
+       "h": "Solutions (d)–(f)",
+       "p": [
+        "(d) Independent events have independent complements: \\(\\Pr(A' \\cap B) = \\tfrac{2}{3} \\times \\tfrac{1}{4} = \\tfrac{1}{6}\\).",
+        "(e) The range of \\(f\\) is \\((-\\infty, 2)\\). Swap: \\(x = 2 - e^{-y}\\), so \\(e^{-y} = 2 - x\\) and \\(y = -\\log_e(2 - x)\\). \\(f^{-1}: (-\\infty, 2) \\to \\mathbb{R},\\ f^{-1}(x) = -\\log_e(2 - x)\\).",
+        "(f) At \\(x = 4\\), \\(y = 3\\). \\(\\dfrac{dy}{dx} = \\dfrac{1}{\\sqrt{2x + 1}} = \\tfrac{1}{3}\\). Tangent: \\(y - 3 = \\tfrac{1}{3}(x - 4)\\), so \\(y = \\tfrac{x}{3} + \\tfrac{5}{3}\\)."
+       ],
+       "check": [
+        [
+         "What mark-losing errors are most likely in (b) and (e)?",
+         "(b) keeping \\(x = -2\\), which makes the logs undefined; (e) leaving out the domain of the inverse."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Find \\(f'(e)\\) for \\(f(x) = x^2\\log_e x\\).",
+       "a": "\\(3e\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Solve \\(\\log_2 x + \\log_2(x - 2) = 3\\).",
+       "a": "\\(x = 4\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Find the inverse of \\(f(x) = 2 - e^{-x}\\), with its domain.",
+       "a": "\\(f^{-1}(x) = -\\log_e(2 - x)\\), domain \\((-\\infty, 2)\\).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-exam-calculus",
+     "title": "Exam 2 practice: functions and calculus",
+     "points": [
+      "Extended-response questions follow one context through many parts; later parts often use earlier answers.",
+      "Write the equation or integral you solve with CAS, then the result.",
+      "Give answers to the accuracy asked, rounding only at the end.",
+      "If you cannot do one part, use the given or stated result in the next part."
+     ],
+     "explain": "Explain how you would find where a curve is steepest on an interval.",
+     "map": [
+      [
+       "Features",
+       [
+        "stationary points",
+        "gradients"
+       ]
+      ],
+      [
+       "Steepest",
+       [
+        "f″ = 0",
+        "check endpoints"
+       ]
+      ],
+      [
+       "Integrals",
+       [
+        "area",
+        "average value"
+       ]
+      ],
+      [
+       "Transformations",
+       [
+        "dilations to rescale"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "The side profile of a playground slide is modelled by \\(f(x) = \\dfrac{x(x - 6)^2}{8}\\), \\(0 \\le x \\le 6\\), where \\(x\\) and \\(y\\) are in metres. The slide starts at ground level at \\(x = 6\\); children climb a ladder near \\(x = 2\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          6.5
+         ],
+         "y": [
+          0,
+          5
+         ],
+         "fns": [
+          {
+           "f": "x*(x-6)**2/8",
+           "dom": [
+            0,
+            6
+           ]
+          }
+         ],
+         "cap": "The slide profile y = x(x − 6)²/8.",
+         "pts": [
+          [
+           2,
+           4,
+           "(2, 4)"
+          ],
+          [
+           4,
+           2,
+           "(4, 2)"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "h": "Parts (a)–(c)",
+       "p": [
+        "(a) Find the coordinates of the highest point. \\(f'(x) = \\dfrac{(x - 6)^2 + 2x(x - 6)}{8} = \\dfrac{(x - 6)(3x - 6)}{8}\\), zero at \\(x = 2\\) (and at \\(x = 6\\), the end). \\(f(2) = \\dfrac{2 \\times 16}{8} = 4\\): the highest point is \\((2, 4)\\).",
+        "(b) Find the gradient at \\(x = 4\\). \\(f'(4) = \\dfrac{(-2)(6)}{8} = -1.5\\).",
+        "(c) Find where the slide is steepest for \\(2 \\le x \\le 6\\). \\(f''(x) = \\dfrac{6x - 24}{8} = 0\\) at \\(x = 4\\). The gradient is \\(0\\) at both endpoints and \\(-1.5\\) at \\(x = 4\\), so the slide is steepest at \\(x = 4\\), where it falls 1.5 m per metre."
+       ]
+      },
+      {
+       "h": "Parts (d)–(g)",
+       "p": [
+        "(d) The side panel fills the region under the slide. Find its area. \\(\\int_0^6 \\dfrac{x(x - 6)^2}{8}\\,dx = 13.5\\) m².",
+        "(e) Find the average height of the slide. \\(\\dfrac{13.5}{6} = 2.25\\) m.",
+        "(f) The tangent at \\(x = 4\\) reaches the ground where? \\(f(4) = 2\\), so the tangent is \\(y - 2 = -1.5(x - 4)\\), which meets \\(y = 0\\) at \\(x = \\tfrac{16}{3}\\).",
+        "(g) A larger slide is twice as long and 1.5 times as tall. Give its rule. \\(g(x) = 1.5f\\left(\\tfrac{x}{2}\\right)\\) for \\(0 \\le x \\le 12\\); its highest point is \\((4, 6)\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Check your answers",
+         "head": [
+          "Part",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "(a) highest point: y",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "(b) f′(4)",
+           {
+            "a": -1.5,
+            "dp": 1
+           }
+          ],
+          [
+           "(c) steepest at x =",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "(d) area (m²)",
+           {
+            "a": 13.5,
+            "dp": 1
+           }
+          ],
+          [
+           "(e) average height (m)",
+           {
+            "a": 2.25,
+            "dp": 2
+           }
+          ],
+          [
+           "(f) x where tangent meets ground",
+           {
+            "a": 5.333333333333333,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Exact values first, then decimals if asked."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Find the highest point of \\(f(x) = \\dfrac{x(x - 6)^2}{8}\\) on \\([0, 6]\\).",
+       "a": "\\((2, 4)\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Where is the slide steepest on \\([2, 6]\\), and how steep?",
+       "a": "At \\(x = 4\\), gradient \\(-1.5\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A slide \\(f(x) = \\dfrac{x(x - 6)^2}{8}\\) is rescaled to \\(g(x) = [[a]]f\\left(\\tfrac{x}{[[b]]}\\right)\\). Find the area under \\(g\\), correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         3,
+         0.5
+        ],
+        "b": [
+         1,
+         3,
+         0.5
+        ]
+       },
+       "ans": "13.5*a*b",
+       "dp": 2,
+       "s": [
+        "Dilations multiply area by both factors: \\(13.5 \\times [[a]] \\times [[b]]\\)",
+        "\\(= [[=13.5*a*b|2]]\\) m²"
+       ],
+       "unit": "m²"
+      }
+     ]
+    },
+    {
+     "id": "c-exam-probability",
+     "title": "Exam 2 practice: probability and statistics",
+     "points": [
+      "Name each distribution before you use it, e.g. '\\(X \\sim N(800, 12^2)\\)' or '\\(Y \\sim \\operatorname{Bi}(20, 0.0478)\\)'.",
+      "Keep unrounded values in CAS when one part feeds into the next.",
+      "For a confidence interval, use \\(\\hat{p}\\) from the sample and \\(z \\approx 1.96\\) for 95%.",
+      "For a pdf, check the total area is 1 and use symmetry when it helps."
+     ],
+     "explain": "Explain how a normal probability can become the \\(p\\) of a binomial distribution.",
+     "map": [
+      [
+       "Normal",
+       [
+        "probability",
+        "inverse normal",
+        "unknown σ"
+       ]
+      ],
+      [
+       "Binomial",
+       [
+        "p from normal",
+        "exactly k"
+       ]
+      ],
+      [
+       "Sampling",
+       [
+        "p̂",
+        "confidence interval"
+       ]
+      ],
+      [
+       "Continuous",
+       [
+        "pdf",
+        "mean by symmetry"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "A bakery's loaves have masses \\(X \\sim N(800, 12^2)\\) grams. Loaves under 780 g are sold at a discount. A customer survey and a model for dough-proving times are also used below."
+       ]
+      },
+      {
+       "h": "Parts (a)–(d)",
+       "p": [
+        "(a) Find the probability a loaf is under 780 g. \\(\\Pr(X < 780) = \\Pr(Z < -1.667) \\approx 0.0478\\).",
+        "(b) Find the probability that exactly 2 of 20 loaves are under 780 g. \\(Y \\sim \\operatorname{Bi}(20, 0.0478)\\): \\(\\Pr(Y = 2) = \\dbinom{20}{2}(0.0478)^2(0.9522)^{18} \\approx 0.180\\).",
+        "(c) Find the mass exceeded by only 5% of loaves. \\(800 + 1.6449 \\times 12 \\approx 819.7\\) g.",
+        "(d) The machine is adjusted (mean still 800 g) so that only 1% are under 780 g. Find the new standard deviation. \\(\\dfrac{780 - 800}{\\sigma} = -2.3263\\), so \\(\\sigma \\approx 8.60\\) g."
+       ]
+      },
+      {
+       "h": "Parts (e)–(f)",
+       "p": [
+        "(e) In a random sample of 150 customers, 96 prefer sourdough. Find an approximate 95% confidence interval for the proportion. \\(\\hat{p} = 0.64\\), standard error \\(\\sqrt{\\tfrac{0.64 \\times 0.36}{150}} \\approx 0.0392\\), margin \\(\\approx 0.0768\\): interval \\((0.563, 0.717)\\).",
+        "(f) Proving time \\(T\\) hours has pdf \\(f(t) = \\tfrac{3}{32}t(4 - t)\\) for \\(0 \\le t \\le 4\\). Find \\(E(T)\\) and \\(\\Pr(T > 3)\\). The pdf is symmetric about \\(t = 2\\), so \\(E(T) = 2\\). \\(\\Pr(T > 3) = \\tfrac{3}{32}\\left[2t^2 - \\tfrac{t^3}{3}\\right]_3^4 = \\tfrac{3}{32} \\times \\tfrac{5}{3} = \\tfrac{5}{32}\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Check your answers",
+         "head": [
+          "Part",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "(a) (4 d.p.)",
+           {
+            "a": 0.0478,
+            "dp": 4
+           }
+          ],
+          [
+           "(b) (3 d.p.)",
+           {
+            "a": 0.18,
+            "dp": 3
+           }
+          ],
+          [
+           "(c) mass in g (1 d.p.)",
+           {
+            "a": 819.7,
+            "dp": 1
+           }
+          ],
+          [
+           "(d) σ (2 d.p.)",
+           {
+            "a": 8.6,
+            "dp": 2
+           }
+          ],
+          [
+           "(e) lower end (3 d.p.)",
+           {
+            "a": 0.563,
+            "dp": 3
+           }
+          ],
+          [
+           "(f) Pr(T > 3) (5 d.p.)",
+           {
+            "a": 0.15625,
+            "dp": 5
+           }
+          ]
+         ],
+         "cap": "Keep full accuracy between parts."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "\\(X \\sim N(800, 12^2)\\). Find \\(\\Pr(X < 780)\\).",
+       "a": "\\(\\approx 0.0478\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "With \\(p = 0.0478\\), find the probability that exactly 2 of 20 loaves are under 780 g.",
+       "a": "\\(\\dbinom{20}{2}(0.0478)^2(0.9522)^{18} \\approx 0.180\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "In a sample of 150, \\([[x]]\\) customers prefer sourdough. Find the upper end of an approximate 95% confidence interval, correct to 3 decimal places.",
+       "vars": {
+        "x": [
+         60,
+         120,
+         3
+        ]
+       },
+       "ans": "x/150+1.96*Math.sqrt((x/150)*(1-x/150)/150)",
+       "dp": 3,
+       "s": [
+        "\\(\\hat{p} = \\dfrac{[[x]]}{150} = [[=x/150|4]]\\)",
+        "\\([[=x/150|4]] + 1.96\\sqrt{\\dfrac{[[=x/150|4]] \\times [[=1-x/150|4]]}{150}} = [[=x/150+1.96*Math.sqrt((x/150)*(1-x/150)/150)|3]]\\)"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
