@@ -5501,6 +5501,14 @@
         "State the domain of a derivative function. For \\(f(x) = |x - 2|\\), \\(f'(x) = -1\\) for \\(x < 2\\) and \\(1\\) for \\(x > 2\\); \\(\\operatorname{dom} f' = \\mathbb{R} \\setminus \\{2\\}\\).",
         "To show a hybrid function is differentiable at a join, check both continuity and equal one-sided derivatives. Equal derivatives alone are not enough."
        ]
+      },
+      {
+       "h": "Exam-style: a smooth join with an exponential",
+       "p": [
+        "Question: \\(f(x) = e^x\\) for \\(x < 0\\) and \\(f(x) = ax + b\\) for \\(x \\ge 0\\). Find \\(a\\) and \\(b\\) so that \\(f\\) is differentiable at \\(x = 0\\).",
+        "Continuity at \\(0\\): \\(e^0 = b\\), so \\(b = 1\\). Equal gradients: \\(\\dfrac{d}{dx}e^x = e^0 = 1\\) on the left, and \\(a\\) on the right, so \\(a = 1\\). The line \\(y = x + 1\\) is the tangent to \\(y = e^x\\) at \\(x = 0\\), which is why the join is smooth.",
+        "First principles for a cubic: \\(\\dfrac{(x + h)^3 - x^3}{h} = \\dfrac{3x^2h + 3xh^2 + h^3}{h} = 3x^2 + 3xh + h^2 \\to 3x^2\\) as \\(h \\to 0\\)."
+       ]
       }
      ],
      "qs": [
@@ -5568,6 +5576,48 @@
        "t": "c",
        "q": "State the derivative of \\(f(x) = |x - 2|\\) and its domain.",
        "a": "\\(f'(x) = -1\\) for \\(x < 2\\) and \\(1\\) for \\(x > 2\\); domain \\(\\mathbb{R} \\setminus \\{2\\}\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "For \\(f(x) = x^3\\), evaluate \\(\\dfrac{f([[a]] + h) - f([[a]])}{h}\\) with \\(h = [[h]]\\), correct to 3 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         4,
+         1
+        ],
+        "h": {
+         "pick": [
+          0.1,
+          0.01,
+          0.001
+         ]
+        }
+       },
+       "ans": "((a+h)**3-a**3)/h",
+       "dp": 3,
+       "s": [
+        "\\(= 3a^2 + 3ah + h^2\\)",
+        "\\(= [[=3*a**2|0]] + [[=3*a*h|3]] + [[=h**2|6]] = [[=((a+h)**3-a**3)/h|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "\\(f(x) = e^x\\) for \\(x < 0\\) and \\(ax + b\\) for \\(x \\ge 0\\) is differentiable at 0. Find \\(a\\) and \\(b\\).",
+       "a": "\\(a = 1\\), \\(b = 1\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "\\(\\lim_{x \\to \\infty} \\dfrac{3x - 1}{x + 2} =\\)",
+       "o": [
+        "\\(-\\tfrac{1}{2}\\)",
+        "\\(3\\)",
+        "\\(1\\)",
+        "\\(\\infty\\)"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -5694,6 +5744,51 @@
         "Never drop the derivative of the inside function. Examiners report this as the most common chain-rule error.",
         "Use the notation of the question: if it defines \\(f\\), write \\(f'(x)\\)."
        ]
+      },
+      {
+       "h": "More chain rule practice",
+       "p": [
+        "\\(y = (x^2 - 3)^{\\frac{1}{3}}\\): \\(\\dfrac{dy}{dx} = \\tfrac{1}{3}(x^2 - 3)^{-\\frac{2}{3}} \\times 2x = \\dfrac{2x}{3(x^2 - 3)^{\\frac{2}{3}}}\\). At \\(x = 2\\): \\(\\dfrac{4}{3 \\times 1} = \\tfrac{4}{3}\\).",
+        "Nested chains: \\(y = \\sqrt{1 + (2x + 1)^3}\\) needs the rule twice: \\(\\dfrac{1}{2\\sqrt{1 + (2x + 1)^3}} \\times 3(2x + 1)^2 \\times 2 = \\dfrac{3(2x + 1)^2}{\\sqrt{1 + (2x + 1)^3}}\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Derivatives at x = 0",
+         "head": [
+          "Function",
+          "Derivative at 0"
+         ],
+         "rows": [
+          [
+           "\\((3x + 1)^4\\)",
+           {
+            "a": 12
+           }
+          ],
+          [
+           "\\(\\sqrt{4x + 9}\\)",
+           {
+            "a": 0.667,
+            "dp": 3
+           }
+          ],
+          [
+           "\\((1 - x)^{-2}\\)",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "\\((x^2 + 1)^5\\)",
+           {
+            "a": 0
+           }
+          ]
+         ],
+         "cap": "The inner derivative of x² + 1 is 2x, which is 0 at x = 0."
+        }
+       ]
       }
      ],
      "qs": [
@@ -5795,6 +5890,51 @@
        "t": "c",
        "q": "Differentiate \\((3x^2 + 1)^5\\).",
        "a": "\\(30x(3x^2 + 1)^4\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = (x^2 + [[k]])^{[[n]]}\\). Find \\(f'([[a]])\\).",
+       "vars": {
+        "k": [
+         1,
+         5,
+         1
+        ],
+        "n": [
+         2,
+         4,
+         1
+        ],
+        "a": [
+         1,
+         3,
+         1
+        ]
+       },
+       "ans": "2*a*n*(a**2+k)**(n-1)",
+       "dp": 0,
+       "s": [
+        "\\(f'(x) = [[n]](x^2 + [[k]])^{[[=n-1|0]]} \\times 2x\\)",
+        "\\(f'([[a]]) = [[n]] \\times [[=a**2+k|0]]^{[[=n-1|0]]} \\times [[=2*a|0]] = [[=2*a*n*(a**2+k)**(n-1)|0]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the gradient of \\(y = (x^2 - 3)^{\\frac{1}{3}}\\) at \\(x = 2\\).",
+       "a": "\\(\\tfrac{4}{3}\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "\\(\\dfrac{d}{dx}\\sqrt{4x + 9}\\) at \\(x = 0\\) is",
+       "o": [
+        "\\(\\tfrac{1}{6}\\)",
+        "\\(\\tfrac{2}{3}\\)",
+        "\\(\\tfrac{4}{3}\\)",
+        "\\(2\\)"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -5912,6 +6052,14 @@
         "Keep your calculator in radians for circular derivatives.",
         "When differentiating \\(\\log_e f(x)\\), the answer is only valid where \\(f(x) > 0\\)."
        ]
+      },
+      {
+       "h": "Exam-style: a tangent to a circular function",
+       "p": [
+        "Question: find the equation of the tangent to \\(y = \\sin(2x)\\) at \\(x = \\tfrac{\\pi}{6}\\).",
+        "\\(y\\left(\\tfrac{\\pi}{6}\\right) = \\sin\\tfrac{\\pi}{3} = \\tfrac{\\sqrt{3}}{2}\\). \\(\\dfrac{dy}{dx} = 2\\cos(2x)\\), which is \\(2\\cos\\tfrac{\\pi}{3} = 1\\) there. Tangent: \\(y - \\tfrac{\\sqrt{3}}{2} = x - \\tfrac{\\pi}{6}\\), so \\(y = x - \\tfrac{\\pi}{6} + \\tfrac{\\sqrt{3}}{2}\\).",
+        "Two useful results: \\(\\dfrac{d}{dx}\\log_e(\\cos x) = \\dfrac{-\\sin x}{\\cos x} = -\\tan x\\) (where \\(\\cos x > 0\\)), and \\(\\dfrac{d}{dx}e^{\\sin x} = \\cos x\\,e^{\\sin x}\\), which equals 1 at \\(x = 0\\)."
+       ]
       }
      ],
      "qs": [
@@ -6021,6 +6169,41 @@
        ],
        "a": 1,
        "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Find the gradient of \\(y = \\log_e(\\cos x)\\) at \\(x = [[t]]\\), correct to 3 decimal places.",
+       "vars": {
+        "t": [
+         0.1,
+         1.4,
+         0.1
+        ]
+       },
+       "ans": "-Math.tan(t)",
+       "dp": 3,
+       "s": [
+        "\\(\\dfrac{dy}{dx} = -\\tan x\\)",
+        "\\(-\\tan [[t]] = [[=-Math.tan(t)|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the tangent to \\(y = \\sin(2x)\\) at \\(x = \\tfrac{\\pi}{6}\\).",
+       "a": "\\(y = x - \\tfrac{\\pi}{6} + \\tfrac{\\sqrt{3}}{2}\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "\\(\\dfrac{d}{dx}e^{\\sin x} =\\)",
+       "o": [
+        "\\(e^{\\cos x}\\)",
+        "\\(\\cos x\\,e^{\\sin x}\\)",
+        "\\(\\sin x\\,e^{\\sin x}\\)",
+        "\\(e^{\\sin x}\\)"
+       ],
+       "a": 1,
+       "e": ""
       }
      ]
     },
@@ -6089,6 +6272,63 @@
        "p": [
         "Use brackets in the numerator of the quotient rule: \\((2x + 1)(1)\\), not \\(2x + 1 \\cdot 1\\). Missing brackets made many answers wrong.",
         "'Hence' means use the result you have just found. Don't start again."
+       ]
+      },
+      {
+       "h": "Exam-style: rules with unknown functions",
+       "p": [
+        "Question: \\(f(x) = e^xg(x)\\), where \\(g(0) = 2\\) and \\(g'(0) = -3\\). Find \\(f'(0)\\). Product rule: \\(f'(x) = e^xg(x) + e^xg'(x)\\), so \\(f'(0) = 2 + (-3) = -1\\).",
+        "Deriving the derivative of tan: \\(\\dfrac{d}{dx}\\left(\\dfrac{\\sin x}{\\cos x}\\right) = \\dfrac{\\cos x\\cos x - \\sin x(-\\sin x)}{\\cos^2x} = \\dfrac{\\cos^2x + \\sin^2x}{\\cos^2x} = \\dfrac{1}{\\cos^2x}\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Derivatives at the given point",
+         "head": [
+          "Function",
+          "At",
+          "Value"
+         ],
+         "rows": [
+          [
+           "\\(xe^x\\)",
+           "x = 0",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "\\(x\\sin x\\)",
+           "x = 0",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "\\(\\dfrac{x}{x + 1}\\)",
+           "x = 1",
+           {
+            "a": 0.25,
+            "dp": 2
+           }
+          ],
+          [
+           "\\(\\dfrac{\\log_e x}{x}\\)",
+           "x = 1",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "\\(x^2\\log_e x\\)",
+           "x = 1",
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "Differentiate first, then substitute."
+        }
        ]
       }
      ],
@@ -6160,6 +6400,46 @@
        "t": "c",
        "q": "Find the stationary point of \\(f(x) = xe^{-2x}\\).",
        "a": "\\(f'(x) = e^{-2x}(1 - 2x)\\): \\(\\left(\\tfrac{1}{2}, \\tfrac{1}{2e}\\right)\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = e^xg(x)\\) with \\(g(0) = [[p]]\\) and \\(g'(0) = [[q]]\\). Find \\(f'(0)\\).",
+       "vars": {
+        "p": [
+         -5,
+         5,
+         1
+        ],
+        "q": [
+         -5,
+         5,
+         1
+        ]
+       },
+       "ans": "p+q",
+       "dp": 0,
+       "s": [
+        "\\(f'(0) = e^0g(0) + e^0g'(0)\\)",
+        "\\(= [[p]] + ([[q]]) = [[=p+q|0]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Use the quotient rule to show \\(\\dfrac{d}{dx}\\tan x = \\dfrac{1}{\\cos^2x}\\).",
+       "a": "\\(\\dfrac{\\cos^2x + \\sin^2x}{\\cos^2x} = \\dfrac{1}{\\cos^2x}\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "If \\(h(x) = f(x)g(x)\\), \\(f(1) = 2\\), \\(f'(1) = 3\\), \\(g(1) = 4\\) and \\(g'(1) = -1\\), then \\(h'(1) =\\)",
+       "o": [
+        "10",
+        "14",
+        "−3",
+        "11"
+       ],
+       "a": 0,
        "e": ""
       }
      ]
@@ -6302,6 +6582,14 @@
         "For intervals where a function is strictly increasing or decreasing, VCAA includes the endpoints: use square brackets.",
         "Line up key features vertically when sketching \\(f\\) and \\(f'\\) on the same axes."
        ]
+      },
+      {
+       "h": "Exam-style: increasing everywhere, and intervals",
+       "p": [
+        "(a) For which \\(b\\) is \\(f(x) = x^3 + bx + 2\\) strictly increasing on \\(\\mathbb{R}\\)? \\(f'(x) = 3x^2 + b\\). If \\(b \\ge 0\\), \\(f'(x) \\ge 0\\) with equality at most at \\(x = 0\\), so \\(f\\) is strictly increasing. If \\(b < 0\\), \\(f' < 0\\) near \\(x = 0\\). Answer: \\(b \\ge 0\\).",
+        "(b) \\(f(x) = xe^{-x}\\): \\(f'(x) = e^{-x}(1 - x)\\), so \\(f\\) is strictly increasing on \\((-\\infty, 1]\\) and strictly decreasing on \\([1, \\infty)\\).",
+        "(c) \\(f(x) = \\dfrac{1}{x - 1}\\): \\(f'(x) = -\\dfrac{1}{(x - 1)^2} < 0\\) for all \\(x \\ne 1\\). The derivative graph has the same vertical asymptote, \\(x = 1\\), and lies entirely below the \\(x\\)-axis."
+       ]
       }
      ],
      "qs": [
@@ -6366,6 +6654,41 @@
         "a local maximum",
         "a stationary point of inflection",
         "no stationary point"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = x^3 - [[a]]x^2\\). \\(f\\) is strictly decreasing on \\([0, c]\\). Find \\(c\\), correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         9,
+         1
+        ]
+       },
+       "ans": "2*a/3",
+       "dp": 2,
+       "s": [
+        "\\(f'(x) = 3x^2 - [[=2*a|0]]x = x(3x - [[=2*a|0]]) \\le 0\\) between the roots",
+        "\\(c = \\dfrac{[[=2*a|0]]}{3} = [[=2*a/3|2]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "For which \\(b\\) is \\(x^3 + bx + 2\\) strictly increasing on \\(\\mathbb{R}\\)?",
+       "a": "\\(b \\ge 0\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "On which interval is \\(f(x) = xe^{-x}\\) strictly increasing?",
+       "o": [
+        "\\([1, \\infty)\\)",
+        "\\((-\\infty, 1]\\)",
+        "\\([0, \\infty)\\)",
+        "\\(\\mathbb{R}\\)"
        ],
        "a": 1,
        "e": ""
@@ -6521,6 +6844,47 @@
         "Average rate of change is the gradient of a chord; it is not the average value of a function (an integral, later).",
         "Give a tangent equation in the form the question asks for, usually \\(y = mx + c\\)."
        ]
+      },
+      {
+       "h": "Exam-style: tangents with conditions",
+       "p": [
+        "(a) Find the points on \\(y = x^3 - 3x\\) where the tangent is parallel to \\(y = 9x + 1\\). \\(3x^2 - 3 = 9\\), so \\(x = \\pm 2\\): \\((2, 2)\\) and \\((-2, -2)\\).",
+        "(b) Find the tangents to \\(y = x^2\\) that pass through \\((0, -4)\\). The tangent at \\(x = a\\) is \\(y = 2ax - a^2\\). Through \\((0, -4)\\): \\(-a^2 = -4\\), so \\(a = \\pm 2\\): \\(y = 4x - 4\\) and \\(y = -4x - 4\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Rates of change at r = 3 (2 d.p.)",
+         "head": [
+          "Quantity",
+          "Rate"
+         ],
+         "rows": [
+          [
+           "\\(A = \\pi r^2\\): \\(\\frac{dA}{dr}\\)",
+           {
+            "a": 18.85,
+            "dp": 2
+           }
+          ],
+          [
+           "\\(V = \\frac{4}{3}\\pi r^3\\): \\(\\frac{dV}{dr}\\)",
+           {
+            "a": 113.1,
+            "dp": 2
+           }
+          ],
+          [
+           "\\(C = 2\\pi r\\): \\(\\frac{dC}{dr}\\)",
+           {
+            "a": 6.28,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "dA/dr = 2πr, dV/dr = 4πr², dC/dr = 2π."
+        }
+       ]
       }
      ],
      "qs": [
@@ -6621,6 +6985,41 @@
         "\\(-\\tfrac{1}{2}\\)"
        ],
        "a": 3,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Find the positive \\(x\\)-value where the tangent to \\(y = x^3 - 3x\\) has gradient \\([[m]]\\), correct to 3 decimal places.",
+       "vars": {
+        "m": [
+         0,
+         30,
+         3
+        ]
+       },
+       "ans": "Math.sqrt((m+3)/3)",
+       "dp": 3,
+       "s": [
+        "\\(3x^2 - 3 = [[m]]\\)",
+        "\\(x = \\sqrt{\\dfrac{[[m]] + 3}{3}} = [[=Math.sqrt((m+3)/3)|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the tangents to \\(y = x^2\\) through \\((0, -4)\\).",
+       "a": "\\(y = 4x - 4\\) and \\(y = -4x - 4\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The rate of change of the area of a circle with respect to its radius is",
+       "o": [
+        "\\(\\pi r^2\\)",
+        "\\(2\\pi r\\)",
+        "\\(\\pi r\\)",
+        "\\(2\\pi\\)"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -6779,6 +7178,14 @@
         "Justify the nature of every stationary point with a sign table or the second derivative. A correct answer without justification may lose the mark.",
         "Read carefully: 'point of inflection' and 'stationary point of inflection' are different requests."
        ]
+      },
+      {
+       "h": "Exam-style: a parameter in a cubic",
+       "p": [
+        "Question: \\(f(x) = x^3 - 3kx^2\\), \\(k > 0\\), has a local minimum with \\(y\\)-coordinate \\(-4\\). Find \\(k\\).",
+        "\\(f'(x) = 3x(x - 2k)\\): stationary at \\(x = 0\\) (local maximum) and \\(x = 2k\\) (local minimum). \\(f(2k) = 8k^3 - 12k^3 = -4k^3 = -4\\), so \\(k = 1\\).",
+        "Using the second derivative: \\(f(x) = e^x - 2x\\). \\(f'(x) = e^x - 2 = 0\\) at \\(x = \\log_e 2\\). \\(f''(x) = e^x > 0\\), so it is a local minimum, with value \\(2 - 2\\log_e 2 \\approx 0.614\\). Since this is positive, \\(e^x > 2x\\) for every \\(x\\)."
+       ]
       }
      ],
      "qs": [
@@ -6854,6 +7261,41 @@
         "\\(f''\\) changes sign",
         "\\(f\\) has a maximum",
         "\\(f'\\) is undefined"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Find the minimum value of \\(f(x) = e^x - [[k]]x\\), correct to 3 decimal places.",
+       "vars": {
+        "k": [
+         1,
+         9,
+         1
+        ]
+       },
+       "ans": "k-k*Math.log(k)",
+       "dp": 3,
+       "s": [
+        "\\(f'(x) = e^x - [[k]] = 0\\) at \\(x = \\log_e [[k]]\\)",
+        "\\(f(\\log_e [[k]]) = [[k]] - [[k]]\\log_e [[k]] = [[=k-k*Math.log(k)|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "\\(f(x) = x^3 - 3kx^2\\) (\\(k > 0\\)) has a local minimum value of \\(-4\\). Find \\(k\\).",
+       "a": "\\(k = 1\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "\\(f(x) = e^x - 2x\\) has",
+       "o": [
+        "a local maximum at x = log 2",
+        "a local minimum at x = log 2",
+        "no stationary points",
+        "a stationary point of inflection"
        ],
        "a": 1,
        "e": ""
@@ -7028,6 +7470,14 @@
         "State the domain of your function before differentiating; it decides which solutions to keep and which endpoints to test.",
         "Justify the maximum or minimum (sign of \\(f'\\) or \\(f''\\)), and answer in context with units."
        ]
+      },
+      {
+       "h": "Exam-style: the cheapest can",
+       "p": [
+        "A closed cylindrical can must hold 500 cm³. Find the radius that minimises its surface area.",
+        "\\(V = \\pi r^2h = 500\\), so \\(h = \\dfrac{500}{\\pi r^2}\\). \\(S = 2\\pi r^2 + 2\\pi rh = 2\\pi r^2 + \\dfrac{1000}{r}\\), \\(r > 0\\). \\(S'(r) = 4\\pi r - \\dfrac{1000}{r^2} = 0\\) gives \\(r^3 = \\dfrac{250}{\\pi}\\), so \\(r \\approx 4.30\\) cm. \\(S''(r) = 4\\pi + \\dfrac{2000}{r^3} > 0\\), so it is a minimum: \\(S \\approx 348.7\\) cm², with \\(h = 2r\\).",
+        "Fencing: with perimeter \\(P\\), the largest rectangle is a square, of area \\(\\tfrac{P^2}{16}\\). Against a wall (fencing on three sides only), \\(A = W(P - 2W)\\) is greatest at \\(W = \\tfrac{P}{4}\\), giving area \\(\\tfrac{P^2}{8}\\)."
+       ]
       }
      ],
      "qs": [
@@ -7099,6 +7549,48 @@
         "only where f″ > 0"
        ],
        "a": 2,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A closed cylinder must hold \\([[V]]\\) cm³. Find the radius that minimises its surface area, correct to 2 decimal places.",
+       "vars": {
+        "V": [
+         100,
+         2000,
+         100
+        ]
+       },
+       "ans": "(V/(2*Math.PI))**(1/3)",
+       "dp": 2,
+       "s": [
+        "\\(S = 2\\pi r^2 + \\dfrac{2V}{r}\\); \\(S' = 0\\) gives \\(r^3 = \\dfrac{V}{2\\pi}\\)",
+        "\\(r = \\sqrt[3]{\\dfrac{[[V]]}{2\\pi}} = [[=(V/(2*Math.PI))**(1/3)|2]]\\) cm"
+       ],
+       "unit": "cm"
+      },
+      {
+       "t": "n",
+       "q": "\\([[P]]\\) m of fencing makes three sides of a rectangle against a wall. Find the largest possible area.",
+       "vars": {
+        "P": [
+         20,
+         200,
+         4
+        ]
+       },
+       "ans": "P**2/8",
+       "dp": 0,
+       "s": [
+        "\\(A = W([[P]] - 2W)\\) is greatest at \\(W = \\dfrac{[[P]]}{4} = [[=P/4|0]]\\)",
+        "\\(A = [[=P/4|0]] \\times [[=P/2|0]] = [[=P**2/8|0]]\\) m²"
+       ],
+       "unit": "m²"
+      },
+      {
+       "t": "c",
+       "q": "For the cheapest closed can of fixed volume, how do \\(h\\) and \\(r\\) compare?",
+       "a": "\\(h = 2r\\): the height equals the diameter.",
        "e": ""
       }
      ]
@@ -7206,6 +7698,47 @@
         "Keep full calculator accuracy between steps and round only the final answer.",
         "In a trace table, record each \\(x_n\\) to more decimal places than the question asks for."
        ]
+      },
+      {
+       "h": "Exam-style: solving cos x = x, and a cycle",
+       "p": [
+        "(a) Solve \\(\\cos x = x\\) with \\(f(x) = \\cos x - x\\), \\(f'(x) = -\\sin x - 1\\) and \\(x_0 = 1\\): \\(x_1 = 1 - \\dfrac{\\cos 1 - 1}{-\\sin 1 - 1} \\approx 0.7504\\), \\(x_2 \\approx 0.7391\\), \\(x_3 \\approx 0.7391\\). The solution is \\(x \\approx 0.739\\).",
+        "(b) A failure: \\(f(x) = x^3 - 2x + 2\\) with \\(x_0 = 0\\). \\(f(0) = 2\\) and \\(f'(0) = -2\\), so \\(x_1 = 1\\). \\(f(1) = 1\\) and \\(f'(1) = 1\\), so \\(x_2 = 0\\). The estimates cycle 0, 1, 0, 1, … forever and never approach the real root (near \\(-1.77\\))."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Newton steps for cos x = x from x₀ = 1 (4 d.p.)",
+         "head": [
+          "Step",
+          "Estimate"
+         ],
+         "rows": [
+          [
+           "\\(x_1\\)",
+           {
+            "a": 0.7504,
+            "dp": 4
+           }
+          ],
+          [
+           "\\(x_2\\)",
+           {
+            "a": 0.7391,
+            "dp": 4
+           }
+          ],
+          [
+           "\\(x_3\\)",
+           {
+            "a": 0.7391,
+            "dp": 4
+           }
+          ]
+         ],
+         "cap": "Two estimates agreeing to 4 d.p. means you can stop."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7263,6 +7796,41 @@
         "converges much faster",
         "needs a sign change",
         "never fails"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Apply one step of Newton's method to \\(f(x) = e^x - [[k]]\\) from \\(x_0 = 1\\). Give \\(x_1\\) correct to 4 decimal places.",
+       "vars": {
+        "k": [
+         2,
+         10,
+         1
+        ]
+       },
+       "ans": "1-(Math.E-k)/Math.E",
+       "dp": 4,
+       "s": [
+        "\\(x_1 = 1 - \\dfrac{e - [[k]]}{e}\\)",
+        "\\(= [[=1-(Math.E-k)/Math.E|4]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Why does Newton's method fail for \\(x^3 - 2x + 2 = 0\\) from \\(x_0 = 0\\)?",
+       "a": "The estimates cycle between 0 and 1 and never approach the root.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "For \\(\\cos x = x\\), Newton's method uses \\(f'(x) =\\)",
+       "o": [
+        "\\(\\sin x - 1\\)",
+        "\\(-\\sin x - 1\\)",
+        "\\(\\cos x - 1\\)",
+        "\\(-\\sin x\\)"
        ],
        "a": 1,
        "e": ""
@@ -7425,6 +7993,14 @@
         "Write '\\(+ c\\)' on every indefinite integral, and include \\(dx\\). Then use the given condition to find \\(c\\).",
         "The standard antiderivatives are on the formula sheet; know how to read it, including the \\(a\\) and \\(k\\) coefficients."
        ]
+      },
+      {
+       "h": "More antiderivatives and recognition",
+       "p": [
+        "\\(f'(x) = \\dfrac{2}{2x - 1}\\) with \\(f(1) = 3\\): \\(f(x) = \\log_e(2x - 1) + c\\) for \\(x > \\tfrac{1}{2}\\), and \\(\\log_e 1 + c = 3\\) gives \\(f(x) = \\log_e(2x - 1) + 3\\).",
+        "\\(\\int (\\sin(3x) + \\cos\\tfrac{x}{2})\\,dx = -\\tfrac{1}{3}\\cos(3x) + 2\\sin\\tfrac{x}{2} + c\\). The coefficient \\(\\tfrac{1}{2}\\) inside means multiplying by 2.",
+        "Recognition: \\(\\dfrac{d}{dx}e^{x^2} = 2xe^{x^2}\\), so \\(\\int xe^{x^2}\\,dx = \\tfrac{1}{2}e^{x^2} + c\\)."
+       ]
       }
      ],
      "qs": [
@@ -7520,6 +8096,46 @@
         "\\(\\tfrac{1}{2}\\log_e(2x + 1) + c\\)",
         "\\(2\\log_e(2x + 1) + c\\)",
         "\\(-\\dfrac{1}{(2x + 1)^2} + c\\)"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(F'(x) = e^{[[k]]x}\\) and \\(F(0) = 0\\). Find \\(F([[t]])\\), correct to 3 decimal places.",
+       "vars": {
+        "k": [
+         1,
+         3,
+         1
+        ],
+        "t": [
+         0.5,
+         2,
+         0.5
+        ]
+       },
+       "ans": "(Math.exp(k*t)-1)/k",
+       "dp": 3,
+       "s": [
+        "\\(F(x) = \\dfrac{e^{[[k]]x}}{[[k]]} + c\\); \\(F(0) = 0\\) gives \\(c = -\\dfrac{1}{[[k]]}\\)",
+        "\\(F([[t]]) = \\dfrac{e^{[[=k*t|1]]} - 1}{[[k]]} = [[=(Math.exp(k*t)-1)/k|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Given \\(\\dfrac{d}{dx}e^{x^2} = 2xe^{x^2}\\), find \\(\\int xe^{x^2}\\,dx\\).",
+       "a": "\\(\\tfrac{1}{2}e^{x^2} + c\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "\\(\\int \\cos\\tfrac{x}{2}\\,dx =\\)",
+       "o": [
+        "\\(\\tfrac{1}{2}\\sin\\tfrac{x}{2} + c\\)",
+        "\\(2\\sin\\tfrac{x}{2} + c\\)",
+        "\\(-2\\sin\\tfrac{x}{2} + c\\)",
+        "\\(\\sin\\tfrac{x}{2} + c\\)"
        ],
        "a": 1,
        "e": ""
@@ -7643,6 +8259,52 @@
         "Give exact values unless told otherwise, e.g. \\(\\dfrac{e^2 - 1}{2}\\).",
         "If asked for a single definite integral, combine into one, e.g. \\(\\int_0^2 (g(x) - f(x))\\,dx\\), not a difference of two integrals."
        ]
+      },
+      {
+       "h": "Exam-style: unknown limits and odd functions",
+       "p": [
+        "(a) Find \\(a > 0\\) with \\(\\int_0^a (2x - 1)\\,dx = 6\\). \\(a^2 - a = 6\\), so \\((a - 3)(a + 2) = 0\\) and \\(a = 3\\).",
+        "(b) Find \\(k > 1\\) with \\(\\int_1^k \\dfrac{1}{x}\\,dx = 2\\). \\(\\log_e k = 2\\), so \\(k = e^2\\).",
+        "(c) For an odd function, the areas either side of the origin cancel: \\(\\int_{-a}^{a} f(x)\\,dx = 0\\). For an even function, \\(\\int_{-a}^{a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Evaluate",
+         "head": [
+          "Integral",
+          "Value (3 d.p.)"
+         ],
+         "rows": [
+          [
+           "\\(\\int_{-2}^{2} x^3\\,dx\\)",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "\\(\\int_{-1}^{1} \\sin x\\,dx\\)",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "\\(\\int_{-1}^{1} x^2\\,dx\\)",
+           {
+            "a": 0.667,
+            "dp": 3
+           }
+          ],
+          [
+           "\\(\\int_{-\\pi}^{\\pi} \\cos x\\,dx\\)",
+           {
+            "a": 0
+           }
+          ]
+         ],
+         "cap": "Check for symmetry before integrating."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7722,6 +8384,41 @@
         "\\(x^2 + 1\\)",
         "\\(2x\\)",
         "\\(0\\)"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Find \\(a > 0\\) with \\(\\int_0^a x\\,dx = [[c]]\\), correct to 3 decimal places.",
+       "vars": {
+        "c": [
+         1,
+         20,
+         1
+        ]
+       },
+       "ans": "Math.sqrt(2*c)",
+       "dp": 3,
+       "s": [
+        "\\(\\dfrac{a^2}{2} = [[c]]\\)",
+        "\\(a = \\sqrt{[[=2*c|0]]} = [[=Math.sqrt(2*c)|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find \\(a > 0\\) with \\(\\int_0^a (2x - 1)\\,dx = 6\\).",
+       "a": "\\(a = 3\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "If \\(f\\) is odd, \\(\\int_{-3}^{3} f(x)\\,dx =\\)",
+       "o": [
+        "\\(2\\int_0^3 f(x)\\,dx\\)",
+        "\\(0\\)",
+        "\\(f(3) - f(-3)\\)",
+        "cannot be found"
        ],
        "a": 1,
        "e": ""
@@ -7899,6 +8596,53 @@
         "Check the terminals and which curve is on top; sign errors were the most common error in area questions.",
         "An area is never negative. If your integral is negative, the region is below the axis (or you subtracted the wrong way round)."
        ]
+      },
+      {
+       "h": "Exam-style: three intersection points, and a log region",
+       "p": [
+        "(a) Find the total area enclosed by \\(y = x^3\\) and \\(y = x\\). They meet at \\(x = -1, 0, 1\\). On \\([-1, 0]\\) the cubic is above; on \\([0, 1]\\) the line is above. Area \\(= \\int_{-1}^{0} (x^3 - x)\\,dx + \\int_0^1 (x - x^3)\\,dx = \\tfrac{1}{4} + \\tfrac{1}{4} = \\tfrac{1}{2}\\).",
+        "(b) Find the area bounded by \\(y = \\log_e x\\), the \\(x\\)-axis and \\(x = e\\). The curve crosses the axis at \\(x = 1\\): \\(\\int_1^e \\log_e x\\,dx = \\left[x\\log_e x - x\\right]_1^e = 0 - (-1) = 1\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -1.5,
+          1.5
+         ],
+         "y": [
+          -1.5,
+          1.5
+         ],
+         "fns": [
+          {
+           "f": "x**3",
+           "label": "y = x³"
+          },
+          {
+           "f": "x",
+           "label": "y = x"
+          }
+         ],
+         "cap": "y = x³ and y = x enclose two regions of area ¼ each.",
+         "shade": [
+          {
+           "f": 0,
+           "g": 1,
+           "from": -1,
+           "to": 0
+          },
+          {
+           "f": 1,
+           "g": 0,
+           "from": 0,
+           "to": 1
+          }
+         ],
+         "xstep": 0.5,
+         "ystep": 0.5
+        }
+       ]
       }
      ],
      "qs": [
@@ -7964,6 +8708,41 @@
        "t": "c",
        "q": "Find the area enclosed by \\(y = e^x\\), \\(y = e\\) and the \\(y\\)-axis.",
        "a": "\\(\\int_0^1 (e - e^x)\\,dx = 1\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Find the total area enclosed by \\(y = x^3\\) and \\(y = [[k]]x\\), correct to 2 decimal places.",
+       "vars": {
+        "k": [
+         1,
+         9,
+         1
+        ]
+       },
+       "ans": "k**2/2",
+       "dp": 2,
+       "s": [
+        "They meet at \\(x = 0, \\pm\\sqrt{[[k]]}\\); the two regions have equal area",
+        "\\(2\\int_0^{\\sqrt{[[k]]}} ([[k]]x - x^3)\\,dx = 2\\left(\\dfrac{[[k]]^2}{2} - \\dfrac{[[k]]^2}{4}\\right) = [[=k**2/2|2]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the total area enclosed by \\(y = x^3\\) and \\(y = x\\).",
+       "a": "\\(\\tfrac{1}{2}\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Why is \\(\\int_{-1}^{1} (x - x^3)\\,dx = 0\\) not the enclosed area?",
+       "o": [
+        "The functions are not continuous",
+        "The regions above and below cancel",
+        "The integral needs + c",
+        "It is the area"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -8078,6 +8857,14 @@
         "Average value uses an integral; average rate of change uses two function values. Students mixed these up every year.",
         "If the question says 'use the trapezium rule', use trapeziums. An exact integral scores nothing."
        ]
+      },
+      {
+       "h": "Exam-style: a periodic flow rate",
+       "p": [
+        "Water flows into a pond at \\(R(t) = 50\\sin\\!\\left(\\tfrac{\\pi t}{12}\\right)\\) litres per hour, for \\(0 \\le t \\le 12\\).",
+        "Total: \\(\\int_0^{12} 50\\sin\\!\\left(\\tfrac{\\pi t}{12}\\right)dt = 50\\left[-\\tfrac{12}{\\pi}\\cos\\!\\left(\\tfrac{\\pi t}{12}\\right)\\right]_0^{12} = \\tfrac{1200}{\\pi} \\approx 382\\) L.",
+        "Average flow rate: \\(\\dfrac{1}{12} \\times \\dfrac{1200}{\\pi} = \\dfrac{100}{\\pi} \\approx 31.8\\) L/h. Compare the maximum rate of 50 L/h, at \\(t = 6\\)."
+       ]
       }
      ],
      "qs": [
@@ -8158,6 +8945,53 @@
         "an overestimate",
         "the exact value",
         "a negative value"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Water flows at \\(R(t) = [[A]]\\sin\\!\\left(\\tfrac{\\pi t}{12}\\right)\\) L/h for \\(0 \\le t \\le 12\\). Find the total volume, correct to 1 decimal place.",
+       "vars": {
+        "A": [
+         10,
+         100,
+         10
+        ]
+       },
+       "ans": "24*A/Math.PI",
+       "dp": 1,
+       "s": [
+        "\\([[A]] \\times \\dfrac{24}{\\pi}\\)",
+        "\\(= [[=24*A/Math.PI|1]]\\) L"
+       ],
+       "unit": "L"
+      },
+      {
+       "t": "n",
+       "q": "Find the average value of \\([[A]]\\sin\\!\\left(\\tfrac{\\pi t}{12}\\right)\\) over \\([0, 12]\\), correct to 2 decimal places.",
+       "vars": {
+        "A": [
+         10,
+         100,
+         10
+        ]
+       },
+       "ans": "2*A/Math.PI",
+       "dp": 2,
+       "s": [
+        "\\(\\dfrac{1}{12} \\times \\dfrac{24 \\times [[A]]}{\\pi} = \\dfrac{2 \\times [[A]]}{\\pi}\\)",
+        "\\(= [[=2*A/Math.PI|2]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "For an increasing function, the right-endpoint rectangle estimate of an integral is",
+       "o": [
+        "an underestimate",
+        "an overestimate",
+        "exact",
+        "negative"
        ],
        "a": 1,
        "e": ""
