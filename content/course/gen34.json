@@ -6481,6 +6481,2167 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Unit 4 · Networks and decision mathematics",
+   "topics": [
+    {
+     "id": "c-graphs",
+     "title": "Graphs, networks and their matrices",
+     "points": [
+      "A graph has vertices joined by edges. The degree of a vertex is the number of edges at it; a loop adds 2 to the degree.",
+      "The sum of the degrees equals twice the number of edges.",
+      "Simple graph: no loops or multiple edges. Connected: there is a route between every pair of vertices. Complete graph \\(K_n\\): every pair joined, with \\(\\tfrac{n(n-1)}{2}\\) edges.",
+      "Bipartite graph: two groups of vertices, with edges only between the groups. A directed graph (digraph) has arrows; a network has weighted edges (distances, times, costs).",
+      "Adjacency matrix: the element in row i, column j is the number of edges joining i and j (a loop is entered as 1)."
+     ],
+     "explain": "Explain why the sum of the degrees of a graph is always even.",
+     "map": [
+      [
+       "Parts",
+       [
+        "vertex, edge, degree",
+        "loop counts 2"
+       ]
+      ],
+      [
+       "Types",
+       [
+        "simple, connected",
+        "complete Kₙ",
+        "bipartite",
+        "directed, weighted"
+       ]
+      ],
+      [
+       "Matrices",
+       [
+        "adjacency matrix",
+        "loop = 1"
+       ]
+      ],
+      [
+       "Degree sum",
+       [
+        "= 2 × edges"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "This area of study uses graphs (vertices and edges) to model roads, pipes, friendships, tasks and projects.",
+        "The big idea: once a situation is drawn as a network, questions like 'shortest route', 'cheapest connection' or 'fastest finish' have reliable step-by-step answers."
+       ]
+      },
+      {
+       "h": "Worked example",
+       "p": [
+        "Degrees: A 2, B 3, C 4, D 3, E 2. Sum = 14 = 2 × 7 edges.",
+        "Adjacency matrix (order A to E): \\(\\begin{bmatrix} 0 & 1 & 1 & 0 & 0 \\\\ 1 & 0 & 1 & 1 & 0 \\\\ 1 & 1 & 0 & 1 & 1 \\\\ 0 & 1 & 1 & 0 & 1 \\\\ 0 & 0 & 1 & 1 & 0 \\end{bmatrix}\\). It is symmetric because the edges have no direction."
+       ],
+       "fig": [
+        {
+         "t": "graph",
+         "nodes": {
+          "A": [
+           5,
+           50
+          ],
+          "B": [
+           35,
+           10
+          ],
+          "C": [
+           35,
+           90
+          ],
+          "D": [
+           70,
+           10
+          ],
+          "E": [
+           70,
+           90
+          ]
+         },
+         "edges": [
+          [
+           "A",
+           "B"
+          ],
+          [
+           "A",
+           "C"
+          ],
+          [
+           "B",
+           "C"
+          ],
+          [
+           "B",
+           "D"
+          ],
+          [
+           "C",
+           "D"
+          ],
+          [
+           "D",
+           "E"
+          ],
+          [
+           "C",
+           "E"
+          ]
+         ],
+         "cap": "Graph with 5 vertices and 7 edges."
+        },
+        {
+         "t": "sheet",
+         "title": "For the graph above",
+         "head": [
+          "Quantity",
+          "Value"
+         ],
+         "rows": [
+          [
+           "Degree of C",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "Number of edges",
+           {
+            "a": 7
+           }
+          ],
+          [
+           "Number of odd vertices",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Edges in K₅",
+           {
+            "a": 10
+           }
+          ]
+         ],
+         "cap": "K₅ has 5 × 4 ÷ 2 = 10 edges."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Count a loop twice for the degree, but enter it once in the adjacency matrix.",
+        "Check your degree count: the total must be even."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "How many edges does the complete graph \\(K_{[[n]]}\\) have?",
+       "vars": {
+        "n": [
+         3,
+         15,
+         1
+        ]
+       },
+       "ans": "n*(n-1)/2",
+       "dp": 0,
+       "s": [
+        "\\(\\dfrac{[[n]] \\times [[=n-1|0]]}{2} = [[=n*(n-1)/2|0]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "A graph has degrees summing to [[s]]. How many edges does it have?",
+       "vars": {
+        "s": [
+         4,
+         40,
+         2
+        ]
+       },
+       "ans": "s/2",
+       "dp": 0,
+       "s": [
+        "Edges = [[s]] ÷ 2 = [[=s/2|0]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "A vertex has 3 ordinary edges and 1 loop. Its degree is",
+       "o": [
+        "4",
+        "5",
+        "6",
+        "3"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is a bipartite graph?",
+       "a": "A graph whose vertices split into two groups, with edges only joining vertices in different groups.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-planar",
+     "title": "Planar graphs and Euler's formula",
+     "points": [
+      "A planar graph can be drawn with no edges crossing.",
+      "A planar drawing divides the plane into faces, including the outside (infinite) face.",
+      "Euler's formula for a connected planar graph: \\(v - e + f = 2\\).",
+      "Redraw edges to remove crossings before counting faces.",
+      "\\(K_4\\) is planar; \\(K_5\\) is not."
+     ],
+     "explain": "Explain why you should redraw a graph without crossings before using Euler's formula.",
+     "map": [
+      [
+       "Planar",
+       [
+        "no crossing edges",
+        "redraw to check"
+       ]
+      ],
+      [
+       "Faces",
+       [
+        "include the outside face"
+       ]
+      ],
+      [
+       "Euler",
+       [
+        "v − e + f = 2",
+        "connected planar only"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Faces: triangles ABC, BCD and CDE, plus the outside face: f = 4. Check: \\(5 - 7 + 4 = 2\\)."
+       ],
+       "fig": [
+        {
+         "t": "graph",
+         "nodes": {
+          "A": [
+           5,
+           50
+          ],
+          "B": [
+           35,
+           10
+          ],
+          "C": [
+           35,
+           90
+          ],
+          "D": [
+           70,
+           10
+          ],
+          "E": [
+           70,
+           90
+          ]
+         },
+         "edges": [
+          [
+           "A",
+           "B"
+          ],
+          [
+           "A",
+           "C"
+          ],
+          [
+           "B",
+           "C"
+          ],
+          [
+           "B",
+           "D"
+          ],
+          [
+           "C",
+           "D"
+          ],
+          [
+           "D",
+           "E"
+          ],
+          [
+           "C",
+           "E"
+          ]
+         ],
+         "cap": "A planar drawing: 5 vertices, 7 edges."
+        },
+        {
+         "t": "sheet",
+         "title": "Euler's formula: find the missing value",
+         "head": [
+          "v",
+          "e",
+          "f"
+         ],
+         "rows": [
+          [
+           "5",
+           "7",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "6",
+           "9",
+           {
+            "a": 5
+           }
+          ],
+          [
+           {
+            "a": 8
+           },
+           "12",
+           "6"
+          ],
+          [
+           "10",
+           {
+            "a": 15
+           },
+           "7"
+          ]
+         ],
+         "cap": "f = 2 − v + e."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Euler's formula only works for connected planar graphs.",
+        "Remember to count the outside face."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A connected planar graph has [[v]] vertices and [[e]] edges. How many faces does it have?",
+       "vars": {
+        "v": [
+         4,
+         12,
+         1
+        ],
+        "e": [
+         12,
+         20,
+         1
+        ]
+       },
+       "ans": "2-v+e",
+       "dp": 0,
+       "s": [
+        "\\(f = 2 - v + e = 2 - [[v]] + [[e]] = [[=2-v+e|0]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Which complete graph is not planar?",
+       "o": [
+        "K₃",
+        "K₄",
+        "K₅",
+        "K₂"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why must you count the outside region when using Euler's formula?",
+       "a": "It is one of the faces; leaving it out makes v − e + f = 1 instead of 2.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-traversing",
+     "title": "Walks, trails, paths and circuits",
+     "points": [
+      "Walk: any sequence of edges. Trail: no repeated edges. Path: no repeated vertices. Circuit: a closed trail. Cycle: a closed path.",
+      "Eulerian trail: uses every edge exactly once. It exists in a connected graph with exactly two odd vertices, starting at one and ending at the other.",
+      "Eulerian circuit: uses every edge once and returns to the start. It exists when every vertex has even degree.",
+      "Hamiltonian path: visits every vertex exactly once. Hamiltonian cycle: also returns to the start. There is no simple degree test.",
+      "Edges → Euler; vertices → Hamilton."
+     ],
+     "explain": "Explain how to decide whether a graph has an Eulerian circuit, an Eulerian trail or neither.",
+     "map": [
+      [
+       "Routes",
+       [
+        "walk",
+        "trail",
+        "path",
+        "circuit",
+        "cycle"
+       ]
+      ],
+      [
+       "Euler (edges)",
+       [
+        "trail: 2 odd vertices",
+        "circuit: all even"
+       ]
+      ],
+      [
+       "Hamilton (vertices)",
+       [
+        "path",
+        "cycle",
+        "trial and error"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "B and D are the only odd vertices, so there is an Eulerian trail (from B to D) but no Eulerian circuit. One trail: B–A–C–B–D–C–E–D.",
+        "A Hamiltonian cycle: A–B–D–E–C–A visits every vertex once and returns to A."
+       ],
+       "fig": [
+        {
+         "t": "graph",
+         "nodes": {
+          "A": [
+           5,
+           50
+          ],
+          "B": [
+           35,
+           10
+          ],
+          "C": [
+           35,
+           90
+          ],
+          "D": [
+           70,
+           10
+          ],
+          "E": [
+           70,
+           90
+          ]
+         },
+         "edges": [
+          [
+           "A",
+           "B"
+          ],
+          [
+           "A",
+           "C"
+          ],
+          [
+           "B",
+           "C"
+          ],
+          [
+           "B",
+           "D"
+          ],
+          [
+           "C",
+           "D"
+          ],
+          [
+           "D",
+           "E"
+          ],
+          [
+           "C",
+           "E"
+          ]
+         ],
+         "cap": "Degrees: A 2, B 3, C 4, D 3, E 2."
+        },
+        {
+         "t": "sheet",
+         "title": "Euler test (1 = Eulerian circuit, 2 = Eulerian trail only, 0 = neither)",
+         "head": [
+          "Odd vertices in a connected graph",
+          "Result"
+         ],
+         "rows": [
+          [
+           "0",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "2",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "4",
+           {
+            "a": 0
+           }
+          ]
+         ],
+         "cap": "Every graph has an even number of odd vertices."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: a postal route",
+       "p": [
+        "A postal worker wants to walk every street once and return to the depot. That is an Eulerian circuit: possible only if every intersection has even degree. A courier who visits every house once without repeating locations needs a Hamiltonian path."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Euler questions are about edges (every street); Hamilton questions are about vertices (every location).",
+        "For an Eulerian trail, start and finish at the two odd vertices."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A connected graph has exactly two odd vertices. It has",
+       "o": [
+        "an Eulerian circuit",
+        "an Eulerian trail but no circuit",
+        "no Eulerian trail",
+        "a Hamiltonian cycle"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A route visiting every vertex exactly once and returning to the start is",
+       "o": [
+        "an Eulerian circuit",
+        "a Hamiltonian cycle",
+        "a trail",
+        "a spanning tree"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "For the graph shown, where must an Eulerian trail start and finish?",
+       "a": "At B and D, the two odd vertices.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is the difference between a trail and a path?",
+       "a": "A trail has no repeated edges; a path has no repeated vertices (so no repeated edges either).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-trees",
+     "title": "Trees and minimum spanning trees",
+     "points": [
+      "A tree is a connected graph with no cycles; a tree with n vertices has n − 1 edges.",
+      "A spanning tree includes every vertex of a connected graph.",
+      "A minimum spanning tree (MST) is a spanning tree with the smallest total weight: it solves minimal connector problems.",
+      "Prim's algorithm: start at any vertex; repeatedly add the cheapest edge joining a vertex in the tree to one not yet in it; stop when all vertices are included.",
+      "An MST can also be found by inspection for small networks."
+     ],
+     "explain": "Explain why Prim's algorithm never creates a cycle.",
+     "map": [
+      [
+       "Trees",
+       [
+        "no cycles",
+        "e = v − 1"
+       ]
+      ],
+      [
+       "Spanning tree",
+       [
+        "all vertices"
+       ]
+      ],
+      [
+       "MST",
+       [
+        "minimum total weight"
+       ]
+      ],
+      [
+       "Prim's",
+       [
+        "grow from one vertex",
+        "cheapest connecting edge"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: Prim's algorithm",
+       "p": [
+        "Start at A. Cheapest edge from {A}: AC (2). From {A, C}: CB (1). From {A, B, C}: BD (5) (AB would make a cycle). From {A, B, C, D}: DE (2). Then EF (3). Total: 2 + 1 + 5 + 2 + 3 = 13."
+       ],
+       "fig": [
+        {
+         "t": "graph",
+         "nodes": {
+          "A": [
+           5,
+           50
+          ],
+          "B": [
+           35,
+           10
+          ],
+          "C": [
+           35,
+           90
+          ],
+          "D": [
+           65,
+           10
+          ],
+          "E": [
+           65,
+           90
+          ],
+          "F": [
+           95,
+           50
+          ]
+         },
+         "edges": [
+          [
+           "A",
+           "B",
+           4
+          ],
+          [
+           "A",
+           "C",
+           2
+          ],
+          [
+           "B",
+           "C",
+           1
+          ],
+          [
+           "B",
+           "D",
+           5
+          ],
+          [
+           "C",
+           "D",
+           8
+          ],
+          [
+           "C",
+           "E",
+           10
+          ],
+          [
+           "D",
+           "E",
+           2
+          ],
+          [
+           "D",
+           "F",
+           6
+          ],
+          [
+           "E",
+           "F",
+           3
+          ]
+         ],
+         "cap": "A network (costs in $1000s). Minimum spanning tree highlighted.",
+         "hl": [
+          "AC",
+          "CB",
+          "BD",
+          "DE",
+          "EF"
+         ]
+        },
+        {
+         "t": "sheet",
+         "title": "Prim's algorithm from A",
+         "head": [
+          "Step",
+          "Edge added (weight)"
+         ],
+         "rows": [
+          [
+           "1",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "2",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "3",
+           {
+            "a": 5
+           }
+          ],
+          [
+           "4",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "5",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Total weight",
+           {
+            "a": 13
+           }
+          ]
+         ],
+         "cap": "6 vertices, so 5 edges."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Check the number of edges in your tree: one fewer than the number of vertices.",
+        "Show the order in which edges are added if the question asks for Prim's algorithm."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A tree has [[v]] vertices. How many edges does it have?",
+       "vars": {
+        "v": [
+         3,
+         30,
+         1
+        ]
+       },
+       "ans": "v-1",
+       "dp": 0,
+       "s": [
+        "Edges = [[v]] − 1 = [[=v-1|0]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Which is true of every tree?",
+       "o": [
+        "It contains a cycle",
+        "It has one more edge than vertices",
+        "It is connected with no cycles",
+        "Every vertex has even degree"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Using Prim's algorithm from A on the network shown, what is the total weight of the MST?",
+       "a": "13 ($13 000).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What real problem does a minimum spanning tree solve?",
+       "a": "Connecting every location (e.g. with cables or pipes) at the lowest total cost.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-shortest-path",
+     "title": "Shortest paths and Dijkstra's algorithm",
+     "points": [
+      "For small networks, the shortest path between two vertices can be found by inspection.",
+      "Dijkstra's algorithm finds the shortest distance from a starting vertex to every other vertex.",
+      "Method: label the start 0. Repeatedly choose the unvisited vertex with the smallest label, mark it visited, and update its neighbours' labels to (its label + edge weight) if that is smaller.",
+      "Record which vertex each label came from, so you can trace the path back.",
+      "The shortest path is not always the one with the fewest edges."
+     ],
+     "explain": "Explain why Dijkstra's algorithm always visits the vertex with the smallest current label next.",
+     "map": [
+      [
+       "Inspection",
+       [
+        "small networks"
+       ]
+      ],
+      [
+       "Dijkstra",
+       [
+        "label start 0",
+        "visit smallest label",
+        "update neighbours"
+       ]
+      ],
+      [
+       "Result",
+       [
+        "distance to every vertex",
+        "trace the path"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Labels: A 0 → C 2 (from A), B 3 (from C, beating AB = 4) → D 8 (from B; C–D would give 10) → E 10 (from D; C–E would give 12) → F 13 (from E; D–F would give 14).",
+        "Shortest path A–C–B–D–E–F, length 13."
+       ],
+       "fig": [
+        {
+         "t": "graph",
+         "nodes": {
+          "A": [
+           5,
+           50
+          ],
+          "B": [
+           35,
+           10
+          ],
+          "C": [
+           35,
+           90
+          ],
+          "D": [
+           65,
+           10
+          ],
+          "E": [
+           65,
+           90
+          ],
+          "F": [
+           95,
+           50
+          ]
+         },
+         "edges": [
+          [
+           "A",
+           "B",
+           4
+          ],
+          [
+           "A",
+           "C",
+           2
+          ],
+          [
+           "B",
+           "C",
+           1
+          ],
+          [
+           "B",
+           "D",
+           5
+          ],
+          [
+           "C",
+           "D",
+           8
+          ],
+          [
+           "C",
+           "E",
+           10
+          ],
+          [
+           "D",
+           "E",
+           2
+          ],
+          [
+           "D",
+           "F",
+           6
+          ],
+          [
+           "E",
+           "F",
+           3
+          ]
+         ],
+         "cap": "Shortest path from A to F highlighted.",
+         "hl": [
+          "AC",
+          "CB",
+          "BD",
+          "DE",
+          "EF"
+         ]
+        },
+        {
+         "t": "sheet",
+         "title": "Dijkstra from A",
+         "head": [
+          "Vertex",
+          "Shortest distance"
+         ],
+         "rows": [
+          [
+           "B",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "C",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "D",
+           {
+            "a": 8
+           }
+          ],
+          [
+           "E",
+           {
+            "a": 10
+           }
+          ],
+          [
+           "F",
+           {
+            "a": 13
+           }
+          ]
+         ],
+         "cap": "Each final label is the shortest distance from A."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Update a label only if the new distance is smaller.",
+        "When asked for the shortest path, give the vertices in order as well as the length."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A vertex has label [[a]]. It is joined to vertex X (label [[x]]) by an edge of weight [[w]]. What is X's label after the update?",
+       "vars": {
+        "a": [
+         0,
+         20,
+         1
+        ],
+        "x": [
+         5,
+         40,
+         1
+        ],
+        "w": [
+         1,
+         15,
+         1
+        ]
+       },
+       "ans": "Math.min(x,a+w)",
+       "dp": 0,
+       "s": [
+        "New option: [[a]] + [[w]] = [[=a+w|0]]",
+        "Keep the smaller: min([[x]], [[=a+w|0]]) = [[=Math.min(x,a+w)|0]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Dijkstra's algorithm finds",
+       "o": [
+        "a minimum spanning tree",
+        "the shortest distance from one vertex to all others",
+        "the maximum flow",
+        "an Eulerian circuit"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is A–B (weight 4) not part of the shortest path from A to B in the network shown?",
+       "a": "A–C–B has length 2 + 1 = 3, which is shorter.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is the shortest distance from A to D in the network shown?",
+       "a": "8 (A–C–B–D).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-flow",
+     "title": "Network flow",
+     "points": [
+      "In a flow network, each directed edge has a capacity: the most that can flow along it. Flow starts at the source and ends at the sink.",
+      "Flow into a vertex (other than the source and sink) equals flow out of it.",
+      "A cut separates the source from the sink. Its capacity is the sum of capacities of edges crossing from the source side to the sink side (edges crossing backwards are not counted).",
+      "Maximum-flow minimum-cut theorem: the maximum flow equals the capacity of the minimum cut.",
+      "Find the maximum flow by inspection for small networks, and confirm it with a cut of equal capacity."
+     ],
+     "explain": "Explain why edges crossing a cut from the sink side to the source side are not counted.",
+     "map": [
+      [
+       "Parts",
+       [
+        "source, sink",
+        "capacity"
+       ]
+      ],
+      [
+       "Cuts",
+       [
+        "separate source and sink",
+        "count forward edges only"
+       ]
+      ],
+      [
+       "Theorem",
+       [
+        "max flow = min cut"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "By inspection: S→A can carry 8, but A can pass on only 4 (to T) + 3 (to B) = 7. S→B carries 5, so B receives 5 + 3 = 8 ≤ 9. Maximum flow = 4 + 8 = 12.",
+        "Check with a cut separating {S, A} from {B, T}: edges S→B (5), A→B (3) and A→T (4) give 12. A cut equal to the flow proves the flow is maximal."
+       ],
+       "fig": [
+        {
+         "t": "graph",
+         "nodes": {
+          "S": [
+           5,
+           50
+          ],
+          "A": [
+           45,
+           12
+          ],
+          "B": [
+           45,
+           88
+          ],
+          "T": [
+           92,
+           50
+          ]
+         },
+         "edges": [
+          [
+           "S",
+           "A",
+           8
+          ],
+          [
+           "S",
+           "B",
+           5
+          ],
+          [
+           "A",
+           "B",
+           3
+          ],
+          [
+           "A",
+           "T",
+           4
+          ],
+          [
+           "B",
+           "T",
+           9
+          ]
+         ],
+         "cap": "A flow network (capacities in litres per second).",
+         "dir": true
+        },
+        {
+         "t": "sheet",
+         "title": "Capacities of cuts",
+         "head": [
+          "Cut (source side | sink side)",
+          "Capacity"
+         ],
+         "rows": [
+          [
+           "{S} | {A, B, T}",
+           {
+            "a": 13
+           }
+          ],
+          [
+           "{S, A} | {B, T}",
+           {
+            "a": 12
+           }
+          ],
+          [
+           "{S, A, B} | {T}",
+           {
+            "a": 13
+           }
+          ],
+          [
+           "{S, B} | {A, T}",
+           {
+            "a": 17
+           }
+          ]
+         ],
+         "cap": "The minimum cut has capacity 12."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "When finding a cut's capacity, include only edges pointing from the source side to the sink side.",
+        "State the maximum flow with units."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A cut crosses three forward edges with capacities [[a]], [[b]] and [[c]], and one backward edge of capacity [[d]]. Find the cut's capacity.",
+       "vars": {
+        "a": [
+         1,
+         20,
+         1
+        ],
+        "b": [
+         1,
+         20,
+         1
+        ],
+        "c": [
+         1,
+         20,
+         1
+        ],
+        "d": [
+         1,
+         20,
+         1
+        ]
+       },
+       "ans": "a+b+c",
+       "dp": 0,
+       "s": [
+        "Count forward edges only: [[a]] + [[b]] + [[c]] = [[=a+b+c|0]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "The maximum flow through a network equals",
+       "o": [
+        "the sum of all capacities",
+        "the capacity of the minimum cut",
+        "the largest capacity",
+        "the number of edges"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "For the network shown, find the maximum flow and a cut that confirms it.",
+       "a": "12; the cut separating {S, A} from {B, T}.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-matching",
+     "title": "Matching and the Hungarian algorithm",
+     "points": [
+      "A bipartite graph can show which people can do which tasks; a table (matrix) of costs or times represents an allocation problem.",
+      "Small problems can be solved by inspection: try the possible allocations and compare totals.",
+      "Hungarian algorithm (for minimum total): subtract each row's smallest value from that row; then each column's smallest value from that column.",
+      "Cover all zeros with the fewest lines. If the number of lines equals the number of rows, an optimal allocation exists among the zeros.",
+      "Otherwise, subtract the smallest uncovered value from all uncovered values, add it where lines cross, and cover again."
+     ],
+     "explain": "Explain what it means when the zeros can be covered by fewer lines than there are rows.",
+     "map": [
+      [
+       "Representing",
+       [
+        "bipartite graph",
+        "cost matrix"
+       ]
+      ],
+      [
+       "Hungarian",
+       [
+        "row reduce",
+        "column reduce",
+        "cover zeros",
+        "adjust"
+       ]
+      ],
+      [
+       "Allocate",
+       [
+        "one zero per row and column",
+        "total from original"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Row reduction (subtract 1, 0, 2): W1 [3, 0, 2], W2 [2, 0, 5], W3 [1, 0, 0]. Column reduction (subtract 1 from T1): W1 [2, 0, 2], W2 [1, 0, 5], W3 [0, 0, 0].",
+        "Cover the zeros: column T2 and row W3: 2 lines, fewer than 3. Smallest uncovered value: 1. Subtract 1 from uncovered values and add 1 where the lines cross: W1 [1, 0, 1], W2 [0, 0, 4], W3 [0, 1, 0]. Now 3 lines are needed, so an allocation exists.",
+        "W1 has only one zero: W1 → T2. Then W2 → T1 and W3 → T3. Total from the original table: 1 + 2 + 2 = 5 hours."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "",
+          "T1",
+          "T2",
+          "T3"
+         ],
+         "rows": [
+          [
+           "W1",
+           "4",
+           "1",
+           "3"
+          ],
+          [
+           "W2",
+           "2",
+           "0",
+           "5"
+          ],
+          [
+           "W3",
+           "3",
+           "2",
+           "2"
+          ]
+         ],
+         "cap": "Hours for each worker to complete each task."
+        },
+        {
+         "t": "sheet",
+         "title": "Allocation",
+         "head": [
+          "Worker",
+          "Task number",
+          "Hours"
+         ],
+         "rows": [
+          [
+           "W1",
+           {
+            "a": 2
+           },
+           {
+            "a": 1
+           }
+          ],
+          [
+           "W2",
+           {
+            "a": 1
+           },
+           {
+            "a": 2
+           }
+          ],
+          [
+           "W3",
+           {
+            "a": 3
+           },
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Total",
+           "",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Always total from the original table, not the reduced one."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Total the allocation using the original values.",
+        "For a maximum problem (e.g. profits), the algorithm needs adapting; read the question."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A row of a cost matrix is [[a]], [[b]], [[c]]. After row reduction, what is the largest value in the row?",
+       "vars": {
+        "a": [
+         1,
+         20,
+         1
+        ],
+        "b": [
+         1,
+         20,
+         1
+        ],
+        "c": [
+         1,
+         20,
+         1
+        ]
+       },
+       "ans": "Math.max(a,b,c)-Math.min(a,b,c)",
+       "dp": 0,
+       "s": [
+        "Subtract the smallest, [[=Math.min(a,b,c)|0]]",
+        "Largest becomes [[=Math.max(a,b,c)|0]] − [[=Math.min(a,b,c)|0]] = [[=Math.max(a,b,c)-Math.min(a,b,c)|0]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "In the Hungarian algorithm, an optimal allocation can be made when the minimum number of covering lines equals",
+       "o": [
+        "the number of zeros",
+        "the number of rows",
+        "1",
+        "the smallest value"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "In the worked example, which task does W1 do, and why is it decided first?",
+       "a": "T2: W1's row has only one zero.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why must the total be taken from the original table?",
+       "a": "The reduced table has had values subtracted, so its entries are not the actual costs.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-critical-path",
+     "title": "Critical path analysis",
+     "points": [
+      "A precedence table lists each activity, its duration and its immediate predecessors.",
+      "In an activity network, edges are activities and vertices are events; a dummy activity (dashed, duration 0) shows a dependency without extra work.",
+      "Forward scan: earliest starting time EST = the largest finishing time of its predecessors. The project's minimum time is the largest finishing time.",
+      "Backward scan: latest starting time LST = (the smallest LST of following activities) − duration.",
+      "Float = LST − EST. Critical activities have zero float; together they form the critical path."
+     ],
+     "explain": "Explain why delaying a critical activity delays the whole project.",
+     "map": [
+      [
+       "Network",
+       [
+        "precedence table",
+        "dummy activities"
+       ]
+      ],
+      [
+       "Forward scan",
+       [
+        "EST: largest predecessor finish"
+       ]
+      ],
+      [
+       "Backward scan",
+       [
+        "LST: smallest following LST − duration"
+       ]
+      ],
+      [
+       "Critical path",
+       [
+        "zero float",
+        "longest path"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "The big idea: a project's length is set by its longest chain of dependent activities. Find that chain, and you know which activities must not slip and which have spare time."
+       ]
+      },
+      {
+       "h": "Worked example",
+       "p": [
+        "Forward scan: A 0, B 0, C 3, D 3, E = max(4, 5) = 5, F = max(3 + 4, 5 + 3) = 8. Minimum completion time: 8 + 2 = 10 days.",
+        "Backward scan: F 8; D 8 − 4 = 4; E 8 − 3 = 5; C 5 − 2 = 3; B 5 − 4 = 1; A min(3, 4) − 3 = 0."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Activity",
+          "Duration (days)",
+          "Immediate predecessors"
+         ],
+         "rows": [
+          [
+           "A",
+           "3",
+           "—"
+          ],
+          [
+           "B",
+           "4",
+           "—"
+          ],
+          [
+           "C",
+           "2",
+           "A"
+          ],
+          [
+           "D",
+           "4",
+           "A"
+          ],
+          [
+           "E",
+           "3",
+           "B, C"
+          ],
+          [
+           "F",
+           "2",
+           "D, E"
+          ]
+         ],
+         "cap": "Precedence table."
+        },
+        {
+         "t": "graph",
+         "nodes": {
+          "1": [
+           3,
+           50
+          ],
+          "2": [
+           27,
+           12
+          ],
+          "3": [
+           40,
+           88
+          ],
+          "4": [
+           64,
+           45
+          ],
+          "5": [
+           98,
+           45
+          ]
+         },
+         "edges": [
+          [
+           "1",
+           "2",
+           "A 3"
+          ],
+          [
+           "1",
+           "3",
+           "B 4"
+          ],
+          [
+           "2",
+           "3",
+           "C 2"
+          ],
+          [
+           "2",
+           "4",
+           "D 4"
+          ],
+          [
+           "3",
+           "4",
+           "E 3"
+          ],
+          [
+           "4",
+           "5",
+           "F 2"
+          ]
+         ],
+         "cap": "Activity network: each edge shows an activity and its duration.",
+         "hl": [
+          "12",
+          "23",
+          "34",
+          "45"
+         ],
+         "dir": true
+        },
+        {
+         "t": "sheet",
+         "title": "Scanning results",
+         "head": [
+          "Activity",
+          "EST",
+          "LST",
+          "Float"
+         ],
+         "rows": [
+          [
+           "A",
+           {
+            "a": 0
+           },
+           {
+            "a": 0
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "B",
+           {
+            "a": 0
+           },
+           {
+            "a": 1
+           },
+           {
+            "a": 1
+           }
+          ],
+          [
+           "C",
+           {
+            "a": 3
+           },
+           {
+            "a": 3
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "D",
+           {
+            "a": 3
+           },
+           {
+            "a": 4
+           },
+           {
+            "a": 1
+           }
+          ],
+          [
+           "E",
+           {
+            "a": 5
+           },
+           {
+            "a": 5
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "F",
+           {
+            "a": 8
+           },
+           {
+            "a": 8
+           },
+           {
+            "a": 0
+           }
+          ]
+         ],
+         "cap": "Critical path: A–C–E–F (10 days)."
+        }
+       ]
+      },
+      {
+       "h": "Dummy activities",
+       "p": [
+        "Suppose activity G needs A and B, but H needs only B. Both can't leave the same event if that event also waits for A, so a dummy activity (duration 0) is drawn to show that G also depends on A, while H depends on B alone."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "In the forward scan, take the largest predecessor finish; in the backward scan, take the smallest following LST.",
+        "List the critical path as activities in order, e.g. A–C–E–F."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "An activity has two predecessors finishing at times [[a]] and [[b]]. What is its EST?",
+       "vars": {
+        "a": [
+         1,
+         20,
+         1
+        ],
+        "b": [
+         1,
+         20,
+         1
+        ]
+       },
+       "ans": "Math.max(a,b)",
+       "dp": 0,
+       "s": [
+        "EST = max([[a]], [[b]]) = [[=Math.max(a,b)|0]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "An activity has EST [[e]] and LST [[l]]. What is its float?",
+       "vars": {
+        "e": [
+         0,
+         15,
+         1
+        ],
+        "l": [
+         15,
+         25,
+         1
+        ]
+       },
+       "ans": "l-e",
+       "dp": 0,
+       "s": [
+        "Float = LST − EST = [[l]] − [[e]] = [[=l-e|0]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Activities on the critical path have",
+       "o": [
+        "the longest durations",
+        "zero float",
+        "no predecessors",
+        "dummy activities"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "In the worked example, which activities can be delayed by 1 day without delaying the project?",
+       "a": "B and D (each has a float of 1 day).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-crashing",
+     "title": "Crashing a project",
+     "points": [
+      "Crashing reduces the duration of activities, usually at extra cost, to finish a project sooner.",
+      "Only crashing critical activities can shorten the project.",
+      "Crash the cheapest critical activity first, one time unit at a time.",
+      "After each reduction, recheck the critical path: another path may become critical, and then both paths must be shortened together.",
+      "Stop when the target time is reached, or when no further crashing is possible."
+     ],
+     "explain": "Explain why crashing a non-critical activity does not reduce the project time.",
+     "map": [
+      [
+       "Crashing",
+       [
+        "reduce durations",
+        "extra cost"
+       ]
+      ],
+      [
+       "Which activity",
+       [
+        "critical only",
+        "cheapest first"
+       ]
+      ],
+      [
+       "Recheck",
+       [
+        "new critical paths",
+        "shorten all critical paths"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Using the project from the previous lesson (critical path A–C–E–F, 10 days; A–D–F takes 9 days). Crash options: A $400 per day, C $200 per day, E $150 per day, F $300 per day, each by at most 1 day.",
+        "Reduce to 9 days: crash E (cheapest critical activity, $150). Now A–C–E–F takes 9 days and A–D–F also takes 9: both are critical.",
+        "Reduce to 8 days: both paths must shorten. Crashing F (on both paths) costs $300; crashing A (also on both) costs $400; crashing C or E alone would not shorten A–D–F. Choose F. Total extra cost: $150 + $300 = $450."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Crashing",
+         "head": [
+          "Target time",
+          "Activity crashed",
+          "Cumulative cost ($)"
+         ],
+         "rows": [
+          [
+           "9 days",
+           "E",
+           {
+            "a": 150
+           }
+          ],
+          [
+           "8 days",
+           "F",
+           {
+            "a": 450
+           }
+          ]
+         ],
+         "cap": "Recheck all paths after each step."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "After every reduction, list the lengths of all paths to see which are critical.",
+        "If two paths are critical, the crashed activity must lie on both, or you must crash one activity on each path."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A project takes [[t]] days. Crashing a critical activity by [[d]] days at $[[c]] per day (with no new critical path) gives what completion time?",
+       "vars": {
+        "t": [
+         10,
+         40,
+         1
+        ],
+        "d": [
+         1,
+         4,
+         1
+        ],
+        "c": [
+         100,
+         900,
+         50
+        ]
+       },
+       "ans": "t-d",
+       "dp": 0,
+       "s": [
+        "[[t]] − [[d]] = [[=t-d|0]] days (cost $[[=c*d|0]])"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "To shorten a project, crash",
+       "o": [
+        "any activity",
+        "a critical activity",
+        "the longest non-critical activity",
+        "a dummy activity"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why must F (not C) be crashed to go from 9 to 8 days in the worked example?",
+       "a": "Both A–C–E–F and A–D–F are critical; F lies on both paths, so crashing it shortens both.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Exam practice",
+   "topics": [
+    {
+     "id": "c-exam-data-finance",
+     "title": "Exam practice: data analysis and finance",
+     "points": [
+      "Extended-response questions follow one context through several parts.",
+      "Quote values from the data and use the study design's wording (e.g. 'strong, positive, linear').",
+      "For finance, write the recurrence relation or the finance solver inputs you used.",
+      "Round money to the nearest cent unless told otherwise."
+     ],
+     "explain": "Explain how to use r² and the residual plot together to judge a linear model.",
+     "map": [
+      [
+       "Data",
+       [
+        "describe",
+        "regression",
+        "residuals"
+       ]
+      ],
+      [
+       "Finance",
+       [
+        "recurrence relation",
+        "finance solver"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The scenario",
+       "p": [
+        "A café records daily temperature (x, °C) and iced-coffee sales (y). The least squares line is sales = −12 + 3.5 × temperature, with r = 0.9. The café also borrows $40 000 at 6.6% p.a. (monthly) to buy equipment."
+       ]
+      },
+      {
+       "h": "Parts (a)–(c): data",
+       "p": [
+        "(a) Interpret the slope. 'On average, iced-coffee sales increase by 3.5 for each 1 °C increase in temperature.'",
+        "(b) Find and interpret r². r² = 0.81: '81% of the variation in iced-coffee sales can be explained by the variation in temperature.'",
+        "(c) Predict sales at 30 °C: −12 + 3.5 × 30 = 93. The data covered 15–35 °C, so this is interpolation and reasonably reliable."
+       ]
+      },
+      {
+       "h": "Parts (d)–(f): the loan",
+       "p": [
+        "(d) Write a recurrence relation for monthly repayments of $900. \\(V_0 = 40000\\), \\(V_{n+1} = 1.0055V_n - 900\\).",
+        "(e) Find the balance after the first repayment: 1.0055 × 40 000 − 900 = $39 320.",
+        "(f) How long to repay? Finance solver: N ≈ 51.1, so 52 payments: 51 of $900 and a smaller final payment."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Check your answers",
+         "head": [
+          "Part",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "(b) r² (%)",
+           {
+            "a": 81
+           }
+          ],
+          [
+           "(c) predicted sales",
+           {
+            "a": 93
+           }
+          ],
+          [
+           "(e) balance ($)",
+           {
+            "a": 39320
+           }
+          ],
+          [
+           "(f) number of payments",
+           {
+            "a": 52
+           }
+          ]
+         ],
+         "cap": "Monthly rate: 6.6 ÷ 12 = 0.55%."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Interpret r² = 0.81 for temperature and iced-coffee sales.",
+       "a": "81% of the variation in iced-coffee sales can be explained by the variation in temperature.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A $40 000 loan at 6.6% p.a. (monthly) is repaid at $[[d]] per month. Find the balance after one payment.",
+       "vars": {
+        "d": [
+         500,
+         1500,
+         50
+        ]
+       },
+       "ans": "40000*1.0055-d",
+       "dp": 2,
+       "s": [
+        "1.0055 × 40 000 − [[d]] = $[[=40000*1.0055-d|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "c",
+       "q": "Write the recurrence relation for the café's loan with $900 monthly repayments.",
+       "a": "V₀ = 40 000, Vₙ₊₁ = 1.0055Vₙ − 900.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-exam-matrices-networks",
+     "title": "Exam practice: matrices and networks",
+     "points": [
+      "Show matrix calculations in matrix form, then state the answer in context.",
+      "For networks, name the algorithm or theorem used (Prim's, Dijkstra's, maximum-flow minimum-cut, Hungarian, critical path).",
+      "Check totals: transition matrices preserve the total; minimum spanning trees have v − 1 edges.",
+      "Answer in context with units."
+     ],
+     "explain": "Explain how to recognise which network algorithm a question needs.",
+     "map": [
+      [
+       "Matrices",
+       [
+        "transition",
+        "Leslie",
+        "dominance"
+       ]
+      ],
+      [
+       "Networks",
+       [
+        "MST",
+        "shortest path",
+        "flow",
+        "allocation",
+        "critical path"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Recognising the question type",
+       "p": [],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "The question asks for…",
+          "Use"
+         ],
+         "rows": [
+          [
+           "the cheapest way to connect all locations",
+           "minimum spanning tree (Prim's)"
+          ],
+          [
+           "the shortest route between two places",
+           "shortest path (inspection or Dijkstra's)"
+          ],
+          [
+           "the most that can pass through a system",
+           "maximum flow (minimum cut)"
+          ],
+          [
+           "the best assignment of people to tasks",
+           "Hungarian algorithm"
+          ],
+          [
+           "the shortest project completion time",
+           "critical path analysis"
+          ],
+          [
+           "a route using every road once",
+           "Eulerian trail or circuit"
+          ],
+          [
+           "a route visiting every location once",
+           "Hamiltonian path or cycle"
+          ]
+         ],
+         "cap": "Match the wording to the method."
+        }
+       ]
+      },
+      {
+       "h": "A worked multi-part question",
+       "p": [
+        "A gym's members choose between two classes each week, with \\(T = \\begin{bmatrix} 0.7 & 0.4 \\\\ 0.3 & 0.6 \\end{bmatrix}\\) (columns: from Yoga, from Spin) and \\(S_0 = \\begin{bmatrix} 200 \\\\ 100 \\end{bmatrix}\\).",
+        "(a) \\(S_1 = \\begin{bmatrix} 180.0 \\\\ 120.0 \\end{bmatrix} = \\begin{bmatrix} 180 \\\\ 120 \\end{bmatrix}\\). (b) In the long run, the proportion choosing Yoga settles at 0.4 ÷ (0.3 + 0.4) ≈ 0.571, about 171 of the 300 members.",
+        "(c) The gym's new building needs cabling between 6 rooms: that is a minimal connector problem, so use Prim's algorithm to find a minimum spanning tree with 5 edges."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Check your answers",
+         "head": [
+          "Part",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "(a) Yoga in week 1",
+           {
+            "a": 180
+           }
+          ],
+          [
+           "(a) Spin in week 1",
+           {
+            "a": 120
+           }
+          ],
+          [
+           "(b) Yoga long term (nearest whole)",
+           {
+            "a": 171
+           }
+          ],
+          [
+           "(c) edges in the spanning tree",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "The total (300) is preserved by T."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(T = \\begin{bmatrix} 0.7 & 0.4 \\\\ 0.3 & 0.6 \\end{bmatrix}\\), \\(S_0 = \\begin{bmatrix} [[a]] \\\\ [[b]] \\end{bmatrix}\\). Find the first element of \\(S_1\\).",
+       "vars": {
+        "a": [
+         100,
+         500,
+         50
+        ],
+        "b": [
+         100,
+         500,
+         50
+        ]
+       },
+       "ans": "0.7*a+0.4*b",
+       "dp": 1,
+       "s": [
+        "0.7 × [[a]] + 0.4 × [[b]] = [[=0.7*a+0.4*b|1]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Connecting all rooms with the least cable is a",
+       "o": [
+        "shortest path problem",
+        "minimal connector (MST) problem",
+        "flow problem",
+        "matching problem"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A question asks for the fastest a project can be finished. Which method applies?",
+       "a": "Critical path analysis: the minimum completion time is the length of the critical path.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ]
 }
