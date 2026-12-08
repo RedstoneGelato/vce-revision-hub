@@ -131,6 +131,62 @@
          "Fermentation produces only about 15% ethanol in water; distillation separates and concentrates the ethanol (b.p. 78 °C) from the water (b.p. 100 °C) so it burns effectively."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: comparing two fuels",
+       "p": [
+        "Question: 'A council is choosing between natural gas and biogas from a local landfill to heat its swimming pool. Compare the two fuels, with reference to renewability, energy content and greenhouse gas emissions.'",
+        "Model answer: 'Natural gas is a fossil fuel and non-renewable: it formed over millions of years. Biogas is renewable: it is produced continuously by anaerobic digestion of the landfill's waste. Natural gas releases more energy per gram (54 kJ g⁻¹) than biogas (14–24 kJ g⁻¹), because biogas contains CO₂, which does not burn, so more biogas is needed for the same heat. Both release CO₂ when burnt, but the carbon in biogas was recently part of living things; capturing landfill methane also stops it escaping, and methane is a much stronger greenhouse gas than CO₂. Overall, biogas is the more sustainable choice if the supply is reliable.'",
+        "Notice the structure: each criterion named, both fuels covered, data from the Data Book, and a judgement."
+       ]
+      },
+      {
+       "h": "Data: energy density and carbon",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Fuels per kilogram",
+         "head": [
+          "Fuel",
+          "Energy per kg (MJ)"
+         ],
+         "rows": [
+          [
+           "Petrol (45 kJ g⁻¹)",
+           {
+            "a": 45
+           }
+          ],
+          [
+           "Bioethanol (29.7 kJ g⁻¹)",
+           {
+            "a": 29.7,
+            "dp": 1
+           }
+          ],
+          [
+           "Natural gas (54 kJ g⁻¹)",
+           {
+            "a": 54
+           }
+          ],
+          [
+           "Biodiesel (about 37 kJ g⁻¹)",
+           {
+            "a": 37
+           }
+          ]
+         ],
+         "cap": "1 kJ g⁻¹ = 1 MJ kg⁻¹."
+        }
+       ],
+       "check": [
+        [
+         "How much more bioethanol than petrol (by mass) is needed for the same energy?",
+         "45 ÷ 29.7 = 1.52 times as much."
+        ]
+       ]
       }
      ],
      "qs": [
@@ -205,6 +261,48 @@
        "t": "c",
        "q": "Explain why biofuels are not completely carbon neutral.",
        "a": "Growing, harvesting, transporting and processing them (fertiliser, machinery, distillation) uses energy, often from fossil fuels, which releases CO₂.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which statement about bioethanol is correct?",
+       "o": [
+        "It releases more energy per gram than petrol",
+        "It is produced by fractional distillation of crude oil",
+        "It is renewable because its feedstock can be regrown quickly",
+        "It produces no CO₂ when burnt"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A car needs [[e]] MJ for a trip. What mass (kg, 1 d.p.) of bioethanol (29.7 kJ g⁻¹) is needed?",
+       "vars": {
+        "e": [
+         100,
+         900,
+         50
+        ]
+       },
+       "ans": "e/29.7",
+       "dp": 1,
+       "s": [
+        "29.7 kJ g⁻¹ = 29.7 MJ kg⁻¹",
+        "Mass = [[e]] ÷ 29.7 = [[=e/29.7|1]] kg"
+       ],
+       "unit": "kg"
+      },
+      {
+       "t": "c",
+       "q": "Explain why biogas has a variable energy content.",
+       "a": "Its methane content varies (45–75% by volume) depending on the source; the rest is mainly CO₂, which does not burn.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one social or environmental concern about large-scale biofuel crops.",
+       "a": "They compete with food crops for land and water, may raise food prices, and can lead to clearing of native vegetation.",
        "e": ""
       }
      ]
@@ -316,6 +414,55 @@
        "p": [
         "Respiration and combustion of glucose have the same overall equation and the same ΔH. The difference is the rate and the form of the energy: combustion releases it rapidly as heat and light; respiration captures much of it in the body's energy-carrying molecules. You will meet ΔH in the next lesson."
        ]
+      },
+      {
+       "h": "Exam-style: food energy and exercise",
+       "p": [
+        "A sports drink contains 30.0 g of glucose per bottle. (a) How much energy does it supply? (b) An athlete uses 1500 kJ per hour. For how long does one bottle fuel her?",
+        "Using the Data Book value for carbohydrates: 30.0 × 16 = 480 kJ. Time = 480 ÷ 1500 = 0.32 h ≈ 19 minutes. (Using the molar enthalpy instead: 30.0 ÷ 180.0 × 2803 = 467 kJ, a similar answer; the Data Book food value of 16 kJ g⁻¹ is the one to use for foods.)",
+        "Why do the body's values differ from bomb-calorimeter values? Not all of a food is digested and absorbed, and proteins are not fully oxidised in the body (nitrogen is excreted as urea), so the energy available to the body is less than the heat of combustion."
+       ]
+      },
+      {
+       "h": "Practice",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Energy in a meal",
+         "head": [
+          "Item",
+          "Energy (kJ)"
+         ],
+         "rows": [
+          [
+           "Pasta: 60 g carbohydrate, 10 g protein, 2 g fat",
+           {
+            "a": 1204
+           }
+          ],
+          [
+           "Chicken: 25 g protein, 8 g fat",
+           {
+            "a": 721
+           }
+          ],
+          [
+           "Olive oil: 10 g fat",
+           {
+            "a": 370
+           }
+          ],
+          [
+           "Total",
+           {
+            "a": 2295
+           }
+          ]
+         ],
+         "cap": "37 × fat + 17 × protein + 16 × carbohydrate."
+        }
+       ]
       }
      ],
      "qs": [
@@ -400,6 +547,47 @@
         "Energy = [[=m/180|4]] × 2803 = [[=m/180*2803|0]] kJ"
        ],
        "unit": "kJ"
+      },
+      {
+       "t": "n",
+       "q": "A bottle has [[g]] g of glucose. Energy (kJ) from the Data Book value of 16 kJ g⁻¹?",
+       "vars": {
+        "g": [
+         10,
+         60,
+         2
+        ]
+       },
+       "ans": "g*16",
+       "dp": 0,
+       "s": [
+        "[[g]] × 16 = [[=g*16]] kJ"
+       ],
+       "unit": "kJ"
+      },
+      {
+       "t": "c",
+       "q": "Why is the energy available to the body from protein less than its heat of combustion?",
+       "a": "Proteins are not fully oxidised in the body: their nitrogen is excreted (as urea), so some chemical energy is not released.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The overall equation for respiration is the reverse of…",
+       "o": [
+        "fermentation",
+        "photosynthesis",
+        "combustion of methane",
+        "esterification"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why both photosynthesis and respiration are important for a fuel's 'carbon cycle'.",
+       "a": "Photosynthesis removes CO₂ from the air and stores energy in glucose; respiration (or combustion) releases the energy and returns the CO₂.",
+       "e": ""
       }
      ]
     },
@@ -565,6 +753,64 @@
          "+92 kJ: reversing the equation reverses the sign."
         ]
        ]
+      },
+      {
+       "h": "Drawing and reading energy profiles in the exam",
+       "p": [
+        "Checklist for a full-mark energy profile: label the vertical axis 'energy' (or enthalpy); label reactants and products with formulas and states; draw ΔH as an arrow from reactants to products (pointing down for exothermic); draw Ea as an arrow from reactants up to the peak; include values if given.",
+        "Reading values: if the reactants are at 200 kJ, the peak at 350 kJ and the products at 120 kJ, then Ea (forward) = 150 kJ, ΔH = −80 kJ, and Ea for the reverse reaction = 350 − 120 = 230 kJ. The reverse of an exothermic reaction is endothermic, with a larger activation energy."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Read the profile",
+         "head": [
+          "Reactants, peak, products (kJ)",
+          "Ea forward",
+          "ΔH",
+          "Ea reverse"
+         ],
+         "rows": [
+          [
+           "200, 350, 120",
+           {
+            "a": 150
+           },
+           {
+            "a": -80
+           },
+           {
+            "a": 230
+           }
+          ],
+          [
+           "50, 260, 140",
+           {
+            "a": 210
+           },
+           {
+            "a": 90
+           },
+           {
+            "a": 120
+           }
+          ],
+          [
+           "400, 450, 100",
+           {
+            "a": 50
+           },
+           {
+            "a": -300
+           },
+           {
+            "a": 350
+           }
+          ]
+         ],
+         "cap": "Ea(forward) = peak − reactants; ΔH = products − reactants; Ea(reverse) = peak − products."
+        }
+       ]
       }
      ],
      "qs": [
@@ -646,6 +892,51 @@
         "−297 kJ"
        ],
        "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Reactants at [[r]] kJ, peak at [[p]] kJ, products at [[q]] kJ. Activation energy of the reverse reaction (kJ)?",
+       "vars": {
+        "r": [
+         100,
+         300,
+         10
+        ],
+        "p": [
+         310,
+         500,
+         10
+        ],
+        "q": [
+         0,
+         300,
+         10
+        ]
+       },
+       "ans": "p-q",
+       "dp": 0,
+       "s": [
+        "Ea(reverse) = peak − products = [[p]] − [[q]] = [[=p-q]] kJ"
+       ],
+       "unit": "kJ"
+      },
+      {
+       "t": "c",
+       "q": "Explain why ΔH for a reaction and its reverse have the same size but opposite signs.",
+       "a": "The energy difference between reactants and products is the same in both directions; in the reverse direction energy is absorbed instead of released.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A reaction has Ea = 80 kJ and ΔH = −30 kJ. The reverse reaction has Ea =…",
+       "o": [
+        "50 kJ",
+        "80 kJ",
+        "110 kJ",
+        "30 kJ"
+       ],
+       "a": 2,
        "e": ""
       }
      ]
@@ -751,6 +1042,57 @@
        "p": [
         "Sometimes ΔH comes from an experiment instead of the Data Book. If burning 0.050 mol of a fuel releases 68.4 kJ, the molar enthalpy is −68.4 ÷ 0.050 = −1368 kJ mol⁻¹. For an equation with 2 mol of the fuel, write ΔH = −2736 kJ. VCAA's 2025 report noted that bond-enthalpy arguments for differences in energy content are beyond the study design unless calculations are asked for: use Data Book or experimental values."
        ]
+      },
+      {
+       "h": "Exam-style: from experimental data to a thermochemical equation",
+       "p": [
+        "0.580 g of butane (M = 58.0) is burnt and releases 28.0 kJ. (a) Calculate the molar enthalpy of combustion. (b) Write the thermochemical equation with whole-number coefficients. (c) Why is the value smaller than the Data Book's −2877 kJ mol⁻¹?",
+        "(a) n = 0.580 ÷ 58.0 = 0.0100 mol; ΔH = −28.0 ÷ 0.0100 = −2800 kJ mol⁻¹. (b) 2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l), ΔH = −5600 kJ. (c) Heat was lost to the surroundings, combustion may have been incomplete, and the water may have formed as a gas (so its latent heat, 44.0 kJ mol⁻¹ at 25 °C, was not released).",
+        "Data Book values assume liquid water as a product. If water is formed as a gas, less energy is released: 44.0 kJ less per mole of water at 25 °C."
+       ]
+      },
+      {
+       "h": "Practice: balancing",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Coefficient of O₂ for complete combustion of one mole of fuel",
+         "head": [
+          "Fuel",
+          "O₂ coefficient"
+         ],
+         "rows": [
+          [
+           "Pentane, C₅H₁₂",
+           {
+            "a": 8
+           }
+          ],
+          [
+           "Hexane, C₆H₁₄",
+           {
+            "a": 9.5,
+            "dp": 1
+           }
+          ],
+          [
+           "Propan-1-ol, C₃H₇OH",
+           {
+            "a": 4.5,
+            "dp": 1
+           }
+          ],
+          [
+           "Glucose, C₆H₁₂O₆",
+           {
+            "a": 6
+           }
+          ]
+         ],
+         "cap": "O₂ needed = C + H/4 − O(in fuel)/2."
+        }
+       ]
       }
      ],
      "qs": [
@@ -822,6 +1164,40 @@
        "t": "c",
        "q": "Give two harmful effects of incomplete combustion.",
        "a": "Carbon monoxide is toxic (reduces oxygen transport in blood); soot particles damage lungs and dirty equipment; less energy is obtained from the fuel.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A fuel CₙH₂ₙ₊₂ with n = [[n]] burns completely. How many mol of O₂ per mol of fuel? (1 d.p.)",
+       "vars": {
+        "n": [
+         1,
+         8,
+         1
+        ]
+       },
+       "ans": "n+(2*n+2)/4",
+       "dp": 1,
+       "s": [
+        "O₂ = C + H/4 = [[n]] + [[=2*n+2]]/4 = [[=n+(2*n+2)/4|1]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Write a balanced equation for the incomplete combustion of ethanol producing carbon (soot).",
+       "a": "C₂H₅OH(l) + O₂(g) → 2C(s) + 3H₂O(l)",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Why do Data Book enthalpies of combustion assume liquid water?",
+       "o": [
+        "Water is always liquid",
+        "They are measured at SLC, where water is a liquid",
+        "Gas cannot be measured",
+        "It makes ΔH smaller"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -976,6 +1352,14 @@
          "cap": "n = V/24.8 at SLC; use mole ratios from the balanced equations."
         }
        ]
+      },
+      {
+       "h": "Exam-style: a multi-step gas problem",
+       "p": [
+        "A gas heater burns 2.00 m³ of methane at SLC (1 m³ = 1000 L, Data Book). (a) Find the energy released. (b) Find the mass of CO₂ produced. (c) The heater was supplied with 3.50 m³ of O₂. Which reactant is limiting, and how much of the other is left?",
+        "(a) n(CH₄) = 2000 ÷ 24.8 = 80.6 mol; energy = 80.6 × 890 = 7.18 × 10⁴ kJ. (b) n(CO₂) = 80.6 mol; mass = 80.6 × 44.0 = 3.55 × 10³ g = 3.55 kg. (c) n(O₂) = 3500 ÷ 24.8 = 141.1 mol; methane needs 161.3 mol, so O₂ is limiting. Methane that reacts = 141.1 ÷ 2 = 70.6 mol; left over = 80.6 − 70.6 = 10.1 mol = 0.250 m³ at SLC. (With O₂ limiting, the energy released is 70.6 × 890 = 6.28 × 10⁴ kJ.)",
+        "VCAA's 2025 report singled out the m³ to L conversion. 1 m³ = 1000 L = 10⁶ mL."
+       ]
       }
      ],
      "qs": [
@@ -1086,6 +1470,54 @@
         "V = [[=e/890|4]] × 24.8 = [[=e/890*24.8|1]] L"
        ],
        "unit": "L"
+      },
+      {
+       "t": "n",
+       "q": "A cylinder holds [[v]] m³ of methane at SLC. Amount (mol, 1 d.p.)?",
+       "vars": {
+        "v": [
+         0.5,
+         5,
+         0.5
+        ]
+       },
+       "ans": "v*1000/24.8",
+       "dp": 1,
+       "s": [
+        "V = [[v]] × 1000 = [[=v*1000]] L",
+        "n = [[=v*1000]] ÷ 24.8 = [[=v*1000/24.8|1]] mol"
+       ],
+       "unit": "mol"
+      },
+      {
+       "t": "n",
+       "q": "[[a]] L of propane burns in [[b]] L of oxygen (same T and P). Volume of CO₂ formed (L, 1 d.p.)?",
+       "vars": {
+        "a": [
+         1,
+         10,
+         0.5
+        ],
+        "b": [
+         5,
+         50,
+         2.5
+        ]
+       },
+       "ans": "3*Math.min(a, b/5)",
+       "dp": 1,
+       "s": [
+        "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+        "Propane that can react = min([[a]], [[b]] ÷ 5) = [[=Math.min(a,b/5)|2]] L",
+        "CO₂ = 3 × that = [[=3*Math.min(a,b/5)|1]] L"
+       ],
+       "unit": "L"
+      },
+      {
+       "t": "c",
+       "q": "Explain why excess oxygen is supplied in industrial burners.",
+       "a": "To ensure complete combustion: more energy is released and CO and soot are not formed.",
+       "e": ""
       }
      ]
     },
@@ -1194,6 +1626,46 @@
          "cap": "Show the mole step for pure substances."
         }
        ]
+      },
+      {
+       "h": "Exam-style: comparing fuels for a task",
+       "p": [
+        "To heat 50.0 kg of water by 30.0 °C, how much of each fuel is needed if the heater is 60% efficient? q = 50 000 × 4.18 × 30.0 = 6.27 × 10⁶ J = 6270 kJ. Energy needed from fuel = 6270 ÷ 0.60 = 10 450 kJ.",
+        "Methane: 10 450 ÷ 890 = 11.7 mol = 188 g, producing 11.7 mol (516 g) of CO₂. Ethanol: 10 450 ÷ 1367 = 7.64 mol = 352 g, producing 15.3 mol (672 g) of CO₂. Methane needs less fuel and produces less CO₂ for the same useful heat."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Practice",
+         "head": [
+          "Question",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Chemical energy needed (kJ) for 1200 kJ of useful heat at 40% efficiency",
+           {
+            "a": 3000
+           }
+          ],
+          [
+           "Mass of propane (g, 1 d.p.) to supply that energy (M 44.0, −2220 kJ mol⁻¹)",
+           {
+            "a": 59.5,
+            "dp": 1
+           }
+          ],
+          [
+           "CO₂ (g, 1 d.p.) produced by that propane",
+           {
+            "a": 178.4,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "Useful = efficiency × released."
+        }
+       ]
       }
      ],
      "qs": [
@@ -1289,6 +1761,46 @@
        "t": "c",
        "q": "Explain why diesel and biodiesel are compared by kJ g⁻¹ rather than kJ mol⁻¹.",
        "a": "Both are mixtures of many compounds with no single molar mass, so energy per gram (or per mL) is the meaningful measure.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A heater is [[e]]% efficient. How much chemical energy (kJ) must be released to deliver [[u]] kJ of heat?",
+       "vars": {
+        "e": [
+         30,
+         90,
+         5
+        ],
+        "u": [
+         500,
+         5000,
+         100
+        ]
+       },
+       "ans": "u/(e/100)",
+       "dp": 0,
+       "s": [
+        "Released = useful ÷ efficiency = [[u]] ÷ [[=e/100]] = [[=u/(e/100)|0]] kJ"
+       ],
+       "unit": "kJ"
+      },
+      {
+       "t": "c",
+       "q": "A student finds the efficiency of a spirit burner heating water is 35%. Suggest where the other 65% went.",
+       "a": "Heat to the surrounding air, the can and clamp; incomplete combustion; light and sound; evaporation of the fuel or water.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "For the same useful heat, which fuel releases least CO₂?",
+       "o": [
+        "Coal (mostly carbon)",
+        "Octane",
+        "Methane",
+        "Ethanol"
+       ],
+       "a": 2,
        "e": ""
       }
      ]
@@ -1397,6 +1909,14 @@
          "cap": "q (J) = m (g) × 4.18 × ΔT; divide by 1000 for kJ."
         }
        ]
+      },
+      {
+       "h": "Exam-style: evaluating an experiment",
+       "p": [
+        "A student burns a corn chip under a can of 100.0 g of water. The water warms from 21.0 to 38.5 °C, and the chip's mass falls from 1.20 g to 0.35 g. Energy = 100.0 × 4.18 × 17.5 = 7315 J = 7.32 kJ; per gram burnt = 7.32 ÷ 0.85 = 8.6 kJ g⁻¹. The packet states 21 kJ g⁻¹.",
+        "Evaluation: the result is much lower (inaccurate). The main source is systematic: heat lost to the air and the can, since the chip burns in the open; incomplete combustion (soot, unburnt residue). Repeating would improve precision but not fix this. Improvement: a draught shield, a lid, insulating the can, or a bomb calorimeter.",
+        "Language matters: heat loss is a systematic error (it always makes the result too low), so it affects accuracy, not precision."
+       ]
       }
      ],
      "qs": [
@@ -1473,6 +1993,58 @@
        "t": "c",
        "q": "Why does a bomb calorimeter give more accurate values than a can of water over a burner?",
        "a": "It is sealed and insulated, so almost no heat escapes, and burning in pure oxygen gives complete combustion.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A [[f]] g food sample heats [[m]] g of water from [[a]] °C to [[b]] °C. Energy per gram (kJ g⁻¹, 1 d.p.)?",
+       "vars": {
+        "f": [
+         0.5,
+         2,
+         0.1
+        ],
+        "m": [
+         50,
+         200,
+         10
+        ],
+        "a": [
+         18,
+         22,
+         0.5
+        ],
+        "b": [
+         30,
+         50,
+         0.5
+        ]
+       },
+       "ans": "m*4.18*(b-a)/1000/f",
+       "dp": 1,
+       "s": [
+        "ΔT = [[b]] − [[a]] = [[=b-a]] °C",
+        "q = [[m]] × 4.18 × [[=b-a]] = [[=m*4.18*(b-a)/1000|2]] kJ",
+        "Per gram = ÷ [[f]] = [[=m*4.18*(b-a)/1000/f|1]] kJ g⁻¹"
+       ],
+       "unit": "kJ/g"
+      },
+      {
+       "t": "m",
+       "q": "Heat loss in a spirit-burner experiment is…",
+       "o": [
+        "a random error, affecting precision",
+        "a systematic error, affecting accuracy",
+        "a mistake",
+        "not an error"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why would repeating the corn-chip experiment several times not fix its main error?",
+       "a": "Heat loss is systematic: every repeat loses heat in the same way, so the results are consistently low; repeating only improves precision.",
        "e": ""
       }
      ]
@@ -1680,6 +2252,53 @@
          "cap": "E = VIt; CF = E/ΔT; energy = CF × ΔT; ΔH = −energy/n."
         }
        ]
+      },
+      {
+       "h": "Exam-style: a full calorimetry question",
+       "p": [
+        "A calorimeter containing 100.0 mL of water is calibrated: 5.50 V and 3.20 A for 150 s raises the temperature by 1.85 °C. Then 2.00 g of anhydrous calcium chloride (M = 111.1) is dissolved; the extrapolated temperature rise is 1.52 °C.",
+        "E = 5.50 × 3.20 × 150 = 2640 J. CF = 2640 ÷ 1.85 = 1427 J °C⁻¹. Energy released = 1427 × 1.52 = 2169 J = 2.17 kJ. n(CaCl₂) = 2.00 ÷ 111.1 = 0.0180 mol. ΔH = −2.17 ÷ 0.0180 = −121 kJ mol⁻¹.",
+        "Why not q = mcΔT here? 100.0 × 4.18 × 1.85 = 773 J, far less than the 2640 J supplied: the rest heated the calorimeter itself. That is the point of calibrating.",
+        "If the calorimeter was not perfectly insulated during calibration as well, the CF partly corrects for heat loss, which is another advantage of calibrating under the same conditions as the reaction."
+       ]
+      },
+      {
+       "h": "Reading a cooling graph",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Temperature–time data: mixing at 3 min; readings 20.0 (0–3 min), 28.2 (4 min), 27.6 (5 min), 27.0 (6 min)",
+         "head": [
+          "Quantity",
+          "Value"
+         ],
+         "rows": [
+          [
+           "Cooling rate (°C per min)",
+           {
+            "a": 0.6,
+            "dp": 1
+           }
+          ],
+          [
+           "Extrapolated temperature at 3 min (°C)",
+           {
+            "a": 28.8,
+            "dp": 1
+           }
+          ],
+          [
+           "ΔT (°C)",
+           {
+            "a": 8.8,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "Extend the straight cooling line back to the time of mixing."
+        }
+       ]
       }
      ],
      "qs": [
@@ -1785,6 +2404,52 @@
        "t": "c",
        "q": "Give one advantage of electrical calibration over calibrating with a known reaction.",
        "a": "The energy supplied (E = VIt) is measured directly and precisely, and does not rely on a reaction going to completion or on a ΔH value.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "E = [[e]] J raised a calorimeter's temperature by [[d]] °C. A reaction then raises it by [[r]] °C. Energy released by the reaction (J)?",
+       "vars": {
+        "e": [
+         1000,
+         5000,
+         100
+        ],
+        "d": [
+         0.5,
+         3,
+         0.25
+        ],
+        "r": [
+         0.5,
+         6,
+         0.1
+        ]
+       },
+       "ans": "e/d*r",
+       "dp": 0,
+       "s": [
+        "CF = [[e]] ÷ [[d]] = [[=e/d|0]] J °C⁻¹",
+        "Energy = CF × [[r]] = [[=e/d*r|0]] J"
+       ],
+       "unit": "J"
+      },
+      {
+       "t": "c",
+       "q": "Why is q = mcΔT for the water alone smaller than the energy supplied during electrical calibration?",
+       "a": "Some energy also heats the calorimeter's container, stirrer and thermometer (and some is lost); calibration accounts for all of these.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In a solution calorimeter, a temperature fall during dissolving shows…",
+       "o": [
+        "an exothermic process, ΔH negative",
+        "an endothermic process, ΔH positive",
+        "an error",
+        "no reaction"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -1907,6 +2572,14 @@
          "Fe³⁺ is reduced (+3 → +2): oxidant. I⁻ is oxidised (−1 → 0): reductant."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: identifying redox in context",
+       "p": [
+        "In a breathalyser, ethanol is oxidised by acidified dichromate: 3C₂H₅OH + 2Cr₂O₇²⁻ + 16H⁺ → 3CH₃COOH + 4Cr³⁺ + 11H₂O. (a) Show with oxidation numbers which species is reduced. (b) Give the conjugate redox pairs.",
+        "(a) Cr goes from +6 in Cr₂O₇²⁻ to +3 in Cr³⁺: reduced, so dichromate is the oxidising agent. Carbon in ethanol (average −2) becomes 0 in ethanoic acid (average): oxidised, so ethanol is the reducing agent. (b) Cr₂O₇²⁻/Cr³⁺ and CH₃COOH/C₂H₅OH.",
+        "Disproportionation: sometimes one species is both oxidised and reduced, e.g. 2H₂O₂ → 2H₂O + O₂ (O goes from −1 to −2 and to 0)."
+       ]
       }
      ],
      "qs": [
@@ -1974,6 +2647,36 @@
        "t": "c",
        "q": "Show that the combustion of ethanol is a redox reaction.",
        "a": "C changes from −2 (in C₂H₅OH, average) to +4 in CO₂: oxidised. O changes from 0 in O₂ to −2: reduced. Electrons are transferred, so it is redox.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In 2H₂O₂(aq) → 2H₂O(l) + O₂(g), oxygen in H₂O₂ is…",
+       "o": [
+        "only oxidised",
+        "only reduced",
+        "both oxidised and reduced",
+        "neither"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The oxidation number of carbon in CO is…",
+       "o": [
+        "−2",
+        "0",
+        "+2",
+        "+4"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write the conjugate redox pair for the reduction of Fe³⁺ in the electrochemical series.",
+       "a": "Fe³⁺/Fe²⁺",
        "e": ""
       }
      ]
@@ -2075,6 +2778,20 @@
          "cap": "More balanced half-equations to study."
         }
        ]
+      },
+      {
+       "h": "Exam-style: a full redox equation from two half-equations",
+       "p": [
+        "Hydrogen peroxide oxidises iodide ions in acid. Write the half-equations and the overall equation.",
+        "Reduction: H₂O₂(aq) + 2H⁺(aq) + 2e⁻ → 2H₂O(l). Oxidation: 2I⁻(aq) → I₂(aq) + 2e⁻. Overall: H₂O₂(aq) + 2H⁺(aq) + 2I⁻(aq) → 2H₂O(l) + I₂(aq).",
+        "Basic conditions practice: permanganate in base forms MnO₂. Acidic first: MnO₄⁻(aq) + 4H⁺(aq) + 3e⁻ → MnO₂(s) + 2H₂O(l). Add 4OH⁻: MnO₄⁻ + 4H₂O + 3e⁻ → MnO₂ + 2H₂O + 4OH⁻. Cancel: MnO₄⁻(aq) + 2H₂O(l) + 3e⁻ → MnO₂(s) + 4OH⁻(aq)."
+       ],
+       "check": [
+        [
+         "Balance in basic conditions: Al(s) → Al(OH)₄⁻(aq).",
+         "Acidic: Al + 4H₂O → Al(OH)₄⁻ + 4H⁺ + 3e⁻. Add 4OH⁻: Al(s) + 4OH⁻(aq) → Al(OH)₄⁻(aq) + 3e⁻."
+        ]
+       ]
       }
      ],
      "qs": [
@@ -2124,6 +2841,30 @@
         "e⁻"
        ],
        "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Balance in acidic conditions: NO₂⁻(aq) → NO₃⁻(aq).",
+       "a": "NO₂⁻(aq) + H₂O(l) → NO₃⁻(aq) + 2H⁺(aq) + 2e⁻",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Balance in basic conditions: O₂(g) → H₂O(l) (reduction).",
+       "a": "Acidic: O₂ + 4H⁺ + 4e⁻ → 2H₂O. Add 4OH⁻: O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In the overall equation, electrons should…",
+       "o": [
+        "appear on both sides",
+        "cancel completely",
+        "be on the left",
+        "be doubled"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -2228,6 +2969,13 @@
        "p": [
         "Primary (non-rechargeable) cells, like everyday alkaline batteries, use a paste electrolyte so they can be portable. Once the reactants are used up, the cell is flat; the reaction cannot practically be reversed because products move away from the electrodes or change form. Specific cell designs are not required, but you should be able to apply these principles to any cell you are given."
        ]
+      },
+      {
+       "h": "Exam-style: describing a cell fully",
+       "p": [
+        "A cell is made from Ni(s) in 1.0 M Ni²⁺(aq) and Ag(s) in 1.0 M Ag⁺(aq), with a KNO₃ salt bridge. Full description: Ni²⁺/Ni (−0.24 V) is lower in the series, so nickel is the anode (−): Ni(s) → Ni²⁺(aq) + 2e⁻. Silver is the cathode (+): Ag⁺(aq) + e⁻ → Ag(s). Overall: Ni(s) + 2Ag⁺(aq) → Ni²⁺(aq) + 2Ag(s). E°cell = 0.80 − (−0.24) = 1.04 V. Electrons flow through the wire from Ni to Ag; NO₃⁻ moves into the nickel half-cell and K⁺ into the silver half-cell. Over time the nickel electrode loses mass and the silver gains mass; [Ag⁺] falls.",
+        "Why KNO₃ and not KCl here? Cl⁻ would precipitate with Ag⁺ as AgCl, removing Ag⁺ from the half-cell."
+       ]
       }
      ],
      "qs": [
@@ -2307,6 +3055,46 @@
        "q": "Explain why the reaction in a galvanic cell produces electricity rather than just heat.",
        "a": "The oxidant and reductant are separated, so electrons must travel through the external circuit to get from the reductant to the oxidant, which is an electric current.",
        "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In the Ni/Ag cell, the salt bridge should not contain chloride because…",
+       "o": [
+        "Cl⁻ is oxidised",
+        "AgCl would precipitate",
+        "Cl⁻ is too large",
+        "it would raise the voltage"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Over time, how does the concentration of Ni²⁺ change in the Ni/Ag cell, and why?",
+       "a": "It increases, because nickel is oxidised to Ni²⁺ at the anode.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A cell has [[a]] V at its cathode half-cell and an anode half-cell at E° = [[b]] V. E°cell (V)?",
+       "vars": {
+        "a": [
+         0.34,
+         1.36,
+         0.01
+        ],
+        "b": [
+         -2.36,
+         0.15,
+         0.01
+        ]
+       },
+       "ans": "a-b",
+       "dp": 2,
+       "s": [
+        "E°cell = [[a]] − ([[b]]) = [[=a-b|2]] V"
+       ],
+       "unit": "V"
       }
      ]
     },
@@ -2444,6 +3232,14 @@
          "1.10 V is for standard conditions (1.00 M); at other concentrations the voltage will differ, and the actual voltage is also reduced by internal resistance."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: predicting with three or more species",
+       "p": [
+        "A solution contains Cu²⁺ and Ag⁺, and a piece of zinc is added. Which ion reacts first? Ag⁺ (+0.80) is the strongest oxidant present, so it is reduced first: Zn + 2Ag⁺ → Zn²⁺ + 2Ag. Once Ag⁺ is used up, Cu²⁺ (+0.34) is reduced: Zn + Cu²⁺ → Zn²⁺ + Cu.",
+        "Ranking: list the oxidants (left side) present and order them by E°; list the reductants (right side) and order them. The strongest oxidant reacts with the strongest reductant first.",
+        "Storage questions: can a copper(II) sulfate solution be stored in an iron can? Cu²⁺ (+0.34) is above Fe (−0.44), so it would react with (corrode) the can: no."
+       ]
       }
      ],
      "qs": [
@@ -2515,6 +3311,30 @@
         "neither"
        ],
        "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which metal could be used to store Fe²⁺(aq) without reacting?",
+       "o": [
+        "Zinc",
+        "Magnesium",
+        "Copper",
+        "Aluminium"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Zinc is added to a solution of Pb²⁺ and Cu²⁺. Which metal is deposited first? Explain.",
+       "a": "Copper: Cu²⁺ (+0.34) is a stronger oxidant than Pb²⁺ (−0.13), so it is reduced first.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why the series cannot predict whether aluminium will react quickly with water.",
+       "a": "It predicts only whether a reaction is possible, not its rate; an oxide layer on aluminium makes the reaction very slow.",
        "e": ""
       }
      ]
@@ -2616,6 +3436,14 @@
         "Advantages over burning fuel in an engine: higher energy efficiency (about 40% to 60% versus 20% to 30%), because chemical energy goes directly to electricity rather than through heat; quiet; the hydrogen cell's only product is water. Challenges: platinum catalysts are expensive and scarce; hydrogen is hard to store and transport; most hydrogen today is made from fossil fuels, which releases CO₂.",
         "Innovation responds to these with green chemistry: design for energy efficiency (better membranes and catalysts) and renewable feedstocks (hydrogen from electrolysis powered by solar or wind, or fuel cells that run on biogas or bioethanol). VCE questions ask you to link a specific innovation to a specific principle."
        ]
+      },
+      {
+       "h": "Exam-style: fuel cell versus primary cell",
+       "p": [
+        "Question: 'Compare a hydrogen fuel cell with a primary galvanic cell, with reference to reactants, electrodes and energy conversion.'",
+        "Model answer: 'Both convert chemical energy into electrical energy using spontaneous redox reactions, with oxidation at the negative anode and reduction at the positive cathode. A primary cell contains a fixed amount of reactants, so it stops working when they are used up. A fuel cell has its reactants (H₂ and O₂) supplied continuously and its product (water) removed, so it operates as long as fuel is supplied. Fuel cells use porous electrodes coated with catalysts to give a large surface area for the gaseous reactants, increasing the rate and efficiency.'",
+        "Ethanol and methane fuel cells use the same principles: the fuel is oxidised at the anode, oxygen is reduced at the cathode, and the electrolyte decides whether H⁺ or OH⁻ appears in the half-equations."
+       ]
       }
      ],
      "qs": [
@@ -2665,6 +3493,30 @@
        "t": "c",
        "q": "Write the anode half-equation for an ethanol fuel cell with an acidic electrolyte.",
        "a": "C₂H₅OH(l) + 3H₂O(l) → 2CO₂(g) + 12H⁺(aq) + 12e⁻",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Write the overall equation for a methane fuel cell.",
+       "a": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Platinum is used on fuel cell electrodes as…",
+       "o": [
+        "a reactant",
+        "a catalyst",
+        "the electrolyte",
+        "a fuel"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one innovation that makes fuel cells more sustainable, linked to a green chemistry principle.",
+       "a": "Cheaper, non-precious-metal catalysts (catalysis); running on biogas or green hydrogen (use of renewable feedstocks); better membranes for higher efficiency (design for energy efficiency).",
        "e": ""
       }
      ]
@@ -2773,6 +3625,13 @@
          "cap": "O₂ + 4H⁺ + 4e⁻ → 2H₂O, so n(O₂) = n(e⁻)/4."
         }
        ]
+      },
+      {
+       "h": "Exam-style: a fuel cell powering a device",
+       "p": [
+        "A hydrogen fuel cell powers a drone that draws 12.0 A for 25.0 minutes. (a) What mass of hydrogen is used? (b) What volume of oxygen (SLC) is consumed? (c) The tank holds 30.0 g of H₂. How long can the drone fly?",
+        "(a) Q = 12.0 × 1500 = 18 000 C; n(e⁻) = 0.1865 mol; n(H₂) = 0.0933 mol; m = 0.187 g. (b) n(O₂) = 0.1865 ÷ 4 = 0.0466 mol; V = 1.16 L. (c) n(H₂) = 15.0 mol; n(e⁻) = 30.0 mol; Q = 2.895 × 10⁶ C; t = 2.895 × 10⁶ ÷ 12.0 = 2.41 × 10⁵ s = 67.0 h (ignoring efficiency losses)."
+       ]
       }
      ],
      "qs": [
@@ -2862,6 +3721,41 @@
        "t": "c",
        "q": "A fuel cell must produce 0.100 mol of electrons per minute. What current is needed?",
        "a": "Q per minute = 0.100 × 96 500 = 9650 C; I = Q/t = 9650 ÷ 60 = 161 A.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A cell must deliver [[I]] A for [[h]] h. What amount of electrons (mol, 3 d.p.)?",
+       "vars": {
+        "I": [
+         0.5,
+         10,
+         0.5
+        ],
+        "h": [
+         0.5,
+         8,
+         0.5
+        ]
+       },
+       "ans": "I*h*3600/96500",
+       "dp": 3,
+       "s": [
+        "Q = [[I]] × [[=h*3600]] = [[=I*h*3600]] C",
+        "n(e⁻) = ÷ 96 500 = [[=I*h*3600/96500|3]] mol"
+       ],
+       "unit": "mol"
+      },
+      {
+       "t": "m",
+       "q": "For the same charge, which fuel cell uses the smallest amount of fuel (mol)?",
+       "o": [
+        "H₂ (2e⁻ per molecule)",
+        "CH₃OH (6e⁻)",
+        "CH₄ (8e⁻)",
+        "C₂H₅OH (12e⁻)"
+       ],
+       "a": 3,
        "e": ""
       }
      ]
