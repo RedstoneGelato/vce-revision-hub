@@ -177,7 +177,7 @@ select, input[type=number] { border: 1px solid var(--line); background: var(--bg
 .fig .edge { stroke: var(--soft); stroke-width: 2; } .fig .edge.on { stroke: var(--c); stroke-width: 4; } .fig .arrow { fill: var(--soft); }
 .fig .wbg { fill: var(--panel); } .fig .vtx { fill: var(--panel); stroke: var(--c); stroke-width: 2.5; } .fig .vlbl { fill: var(--ink); font-weight: 600; }
 .fig .s { stroke: var(--ink); stroke-width: 2; fill: none; } .fig .a { stroke: var(--c); stroke-width: 2.5; fill: none; } .fig .fa { fill: var(--c); opacity: 0.25; } .fig .fp { fill: var(--panel); stroke: var(--ink); stroke-width: 2; }
-.fig-table { overflow-x: auto; } .fig-table table { border-collapse: collapse; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.fig-table { overflow-x: auto; position: relative; } /* relative: KaTeX's hidden MathML is absolutely positioned and would otherwise escape the scroll box */ .fig-table table { border-collapse: collapse; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
 .fig-table th, .fig-table td { border: 1px solid var(--line); padding: 5px 9px; text-align: left; } .fig-table th { background: var(--bg); }
 .flow { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 26px; }
 .flow li { position: relative; background: var(--bg); border: 1px solid var(--line); border-top: 3px solid var(--c); border-radius: 8px; padding: 8px 12px; display: flex; flex-direction: column; gap: 2px; max-width: 220px; }
