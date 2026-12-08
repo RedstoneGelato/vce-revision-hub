@@ -1,0 +1,2102 @@
+{
+ "title": "English Language Units 3 & 4: full lessons",
+ "aos": [
+  {
+   "name": "Unit 3 · Foundations: language, context and function",
+   "topics": [
+    {
+     "id": "c-subsystems",
+     "title": "The subsystems and metalanguage",
+     "points": [
+      "English Language analyses texts through five subsystems: phonetics and phonology (sounds and prosody), morphology and lexicology (word formation and word choice), syntax (sentence structure), semantics (meaning) and discourse and pragmatics (how texts and conversations are organised and how context shapes meaning).",
+      "Metalanguage is the technical vocabulary for describing language. Using it precisely is central to every assessment task.",
+      "A single example can be analysed through several subsystems; choose the one that best explains its effect.",
+      "Analysis always links a feature to its effect in context: feature → example → effect → context.",
+      "Year 12 builds on Units 1 and 2 metalanguage and adds terms for informal and formal language and for identity."
+     ],
+     "explain": "Explain why naming a language feature is not enough to earn marks in an analysis.",
+     "map": [
+      [
+       "Sounds",
+       [
+        "phonetics and phonology",
+        "prosody"
+       ]
+      ],
+      [
+       "Words",
+       [
+        "morphology",
+        "lexicology"
+       ]
+      ],
+      [
+       "Sentences",
+       [
+        "syntax"
+       ]
+      ],
+      [
+       "Meaning",
+       [
+        "semantics"
+       ]
+      ],
+      [
+       "Texts and talk",
+       [
+        "discourse and pragmatics"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Before this lesson you should know the subsystems and core metalanguage from Units 1 and 2 (word classes, sentence types, prosodic features).",
+        "The big idea: language is a system with layers. Every text you analyse in Units 3 and 4 can be described layer by layer, and the marks come from explaining why the writer or speaker made each choice in that context."
+       ]
+      },
+      {
+       "h": "The subsystems at a glance",
+       "p": [],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Subsystem",
+          "Looks at",
+          "Example metalanguage"
+         ],
+         "rows": [
+          [
+           "Phonetics and phonology",
+           "sounds, stress, intonation, pace, volume",
+           "elision, assimilation, intonation, emphatic stress, alliteration"
+          ],
+          [
+           "Morphology and lexicology",
+           "how words are built and chosen",
+           "affixation, shortening, blending, slang, jargon"
+          ],
+          [
+           "Syntax",
+           "how words combine into phrases and sentences",
+           "minor sentence, passive voice, nominalisation, clefting"
+          ],
+          [
+           "Semantics",
+           "meaning of words and texts",
+           "connotation, euphemism, metaphor, semantic field"
+          ],
+          [
+           "Discourse and pragmatics",
+           "organisation of texts and talk; implied meaning",
+           "turn-taking, adjacency pairs, cohesion, face, politeness"
+          ]
+         ],
+         "cap": "Learn at least five terms for each subsystem."
+        },
+        {
+         "t": "sheet",
+         "title": "Which subsystem? (1 phonology, 2 morphology/lexicology, 3 syntax, 4 semantics, 5 discourse/pragmatics)",
+         "head": [
+          "Feature",
+          "Subsystem"
+         ],
+         "rows": [
+          [
+           "'brekkie' (shortening + suffix)",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "rising intonation on a statement",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "a passive sentence hiding the agent",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "a euphemism such as 'passed away'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "an adjacency pair: greeting and greeting",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Some features fit more than one subsystem; choose the most useful one."
+        }
+       ]
+      },
+      {
+       "h": "Feature → example → effect → context",
+       "p": [
+        "Weak: 'The text uses slang.' Strong: 'The colloquial lexeme \"arvo\" (line 3) shortens \"afternoon\" with the typically Australian -o suffix, signalling a relaxed register that builds solidarity between the two friends.' The strong version names the feature, quotes it with a line number, explains the effect and links it to the relationship."
+       ],
+       "check": [
+        [
+         "Rewrite as a strong point: 'The speaker uses a pause.'",
+         "e.g. 'The short pause before \"maybe\" (line 4) softens the refusal, acting as a hedge that protects the listener's positive face.'"
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Which subsystem studies word formation, such as affixation?",
+       "o": [
+        "phonology",
+        "morphology",
+        "syntax",
+        "semantics"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Turn-taking belongs to",
+       "o": [
+        "syntax",
+        "semantics",
+        "discourse and pragmatics",
+        "lexicology"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is metalanguage?",
+       "a": "The technical vocabulary used to describe and analyse language.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give the four-part chain for an analytical point.",
+       "a": "Name the feature, give an example (with a line number), explain its effect, and link it to the context or purpose.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-context",
+     "title": "Context, register and formality",
+     "points": [
+      "Situational context: the field (topic), mode (spoken, written or a blend), setting (time and place), text type and the participants.",
+      "Cultural context: the values, attitudes and beliefs of the wider community that shape how language is used and judged.",
+      "Register is the level of formality, on a continuum from very informal to very formal.",
+      "Tenor is the relationship between participants (closeness, status, power); audience is who the text is for.",
+      "Language choices respond to context: change the audience or setting, and the register usually changes too."
+     ],
+     "explain": "Explain how tenor can change the register of a conversation about the same topic.",
+     "map": [
+      [
+       "Situational context",
+       [
+        "field",
+        "mode",
+        "setting",
+        "text type",
+        "participants"
+       ]
+      ],
+      [
+       "Cultural context",
+       [
+        "values",
+        "attitudes"
+       ]
+      ],
+      [
+       "Register",
+       [
+        "formality continuum"
+       ]
+      ],
+      [
+       "Tenor and audience",
+       [
+        "relationship",
+        "status",
+        "who it is for"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Same topic, different contexts",
+       "p": [
+        "A student explains being late to a friend: 'Sorry, bus was stuffed again.' To a teacher: 'Sorry I'm late; the bus broke down.' In a written note to the principal: 'I apologise for my late arrival, which was due to a breakdown of the 8.05 bus service.'",
+        "The field (lateness) is constant. The tenor moves from equals to a status difference, the mode from speech to writing, and the register rises: shortened clauses and slang give way to complete sentences, Latinate lexis ('arrival', 'service') and a nominalisation ('a breakdown')."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Rate the register (1 = very informal … 5 = very formal)",
+         "head": [
+          "Text",
+          "Register"
+         ],
+         "rows": [
+          [
+           "A text message to a close friend",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Chat with a classmate",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "A school newsletter article",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "A letter to a government department",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "A judge's sentencing remarks",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Formality is a continuum; most texts sit between the extremes."
+        }
+       ]
+      },
+      {
+       "h": "Writing about context",
+       "p": [
+        "Open an analysis with the context, briefly: 'This spoken, informal text is a conversation between two close friends at a café, discussing weekend plans. Their equal status and familiarity produce an informal register and a mainly phatic function.' Then every later point can connect back to these facts."
+       ],
+       "check": [
+        [
+         "What is the field of a weather forecast?",
+         "The weather (its topic)."
+        ]
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "The relationship between participants is called",
+       "o": [
+        "field",
+        "mode",
+        "tenor",
+        "setting"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Cultural context refers to",
+       "o": [
+        "the time and place",
+        "community values, attitudes and beliefs",
+        "the text type",
+        "the speaker's accent"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Identify the mode of a podcast and explain why it may blend features.",
+       "a": "Spoken (often prepared), so it may mix planned, written-like structures with spontaneous speech features.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why should an analysis begin with context?",
+       "a": "Every feature's effect depends on context; stating it first lets each later point link back to purpose, audience and relationship.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-standard-english",
+     "title": "Standard English and attitudes",
+     "points": [
+      "Standard English is the variety used in education, government, law and the media; it has codified spelling, grammar and punctuation.",
+      "Standard Australian English (SAE) is Australia's standard variety, codified in references such as the Macquarie Dictionary and style guides.",
+      "Formal texts usually adhere closely to Standard English; informal texts often depart from it, deliberately and meaningfully.",
+      "Prescriptivism judges language by fixed rules of 'correct' usage; descriptivism describes how language is actually used, without judging.",
+      "Non-standard does not mean wrong: varieties have their own consistent rules."
+     ],
+     "explain": "Explain the difference between a prescriptive and a descriptive response to the phrase 'me and him went'.",
+     "map": [
+      [
+       "Standard English",
+       [
+        "codified",
+        "institutions"
+       ]
+      ],
+      [
+       "SAE",
+       [
+        "Macquarie Dictionary",
+        "style guides"
+       ]
+      ],
+      [
+       "Attitudes",
+       [
+        "prescriptive",
+        "descriptive"
+       ]
+      ],
+      [
+       "Use",
+       [
+        "formal: close to standard",
+        "informal: departs by choice"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Standard and non-standard in use",
+       "p": [
+        "'Youse coming tonight?' uses the non-standard plural 'youse' and an elliptical question. Among friends it is efficient and signals solidarity. In a job application, the same features would be judged inappropriate, because the context expects Standard English.",
+        "A prescriptivist says 'youse is incorrect'. A descriptivist notes that 'youse' fills a gap (English lacks a distinct plural 'you') and is used systematically by many Australian speakers."
+       ]
+      },
+      {
+       "h": "Exam-style: discussing attitudes",
+       "p": [
+        "Essay prompts often ask whether 'correct' English matters. Strong answers recognise both sides: Standard English gives access to education and employment and aids clear communication across communities; but rigid prescriptivism can stigmatise speakers of other varieties and ignores that all varieties are rule-governed."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Avoid calling informal or non-standard features 'mistakes'; describe them as departures from Standard English with a purpose.",
+        "Use contemporary examples of attitudes, such as letters to editors or social media debates about language."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Which reference codifies Standard Australian English vocabulary?",
+       "o": [
+        "the Oxford English Dictionary only",
+        "the Macquarie Dictionary",
+        "a slang website",
+        "the IPA"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Define descriptivism.",
+       "a": "An approach that describes how language is actually used, without judging it as correct or incorrect.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why might a speaker choose a non-standard form in an informal text?",
+       "a": "To signal solidarity, informality or group membership; it suits the relaxed context.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A prescriptive comment would be:",
+       "o": [
+        "'Many Australians say youse.'",
+        "'Youse is not a real word.'",
+        "'Youse marks plural you.'",
+        "'Youse is common in some regions.'"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-functions",
+     "title": "The functions of language",
+     "points": [
+      "VCE English Language uses Jakobson's six functions: referential, emotive, conative, phatic, metalinguistic and poetic.",
+      "Referential: conveys information. Emotive (expressive): expresses the speaker's feelings. Conative: aims to make the audience do or think something (commands, questions, persuasion).",
+      "Phatic: creates and maintains social contact. Metalinguistic: talks about language itself. Poetic: draws attention to the form of the message (wordplay, rhythm, sound).",
+      "Most texts have several functions; identify the most prominent ones.",
+      "Functions answer 'what is this language doing?'; purposes and intents (later lessons) answer 'why, socially?'."
+     ],
+     "explain": "Explain why a greeting such as 'How are you going?' is mainly phatic rather than referential.",
+     "map": [
+      [
+       "Information",
+       [
+        "referential"
+       ]
+      ],
+      [
+       "Speaker",
+       [
+        "emotive"
+       ]
+      ],
+      [
+       "Audience",
+       [
+        "conative"
+       ]
+      ],
+      [
+       "Contact",
+       [
+        "phatic"
+       ]
+      ],
+      [
+       "Code",
+       [
+        "metalinguistic"
+       ]
+      ],
+      [
+       "Message form",
+       [
+        "poetic"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Identifying functions",
+       "p": [
+        "A council flyer saying 'Bin night is Tuesday: put yours out by 7 pm!' is referential (bin night) and conative (put it out), with a touch of the poetic if it rhymes in its slogan."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Main function (1 referential, 2 emotive, 3 conative, 4 phatic, 5 metalinguistic, 6 poetic)",
+         "head": [
+          "Utterance",
+          "Function"
+         ],
+         "rows": [
+          [
+           "'The train departs at 8.15 from platform 2.'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'I'm so over this week!'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'Hand in your forms by Friday.'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'Hey, how's it going?'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'What does \"vibe\" even mean here?'",
+           {
+            "a": 5
+           }
+          ],
+          [
+           "'Snap, crackle and pop.'",
+           {
+            "a": 6
+           }
+          ]
+         ],
+         "cap": "Ask: is the focus the information, the speaker, the audience, the contact, the code or the message form?"
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Name the function, quote the evidence, and explain how the function serves the text's purpose.",
+        "Don't force a single label: 'mainly conative, with a referential function in lines 4–7' is stronger."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Close the door, please.' is mainly",
+       "o": [
+        "referential",
+        "conative",
+        "phatic",
+        "poetic"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Language about language is",
+       "o": [
+        "metalinguistic",
+        "emotive",
+        "referential",
+        "phatic"
+       ],
+       "a": 0,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Identify the main function of 'Lovely weather today!' said to a neighbour, and explain.",
+       "a": "Phatic: its purpose is to establish friendly contact, not to share new information.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Which function focuses on the form of the message itself? Give an example.",
+       "a": "Poetic, e.g. alliteration or rhyme in an advertising slogan.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-transcripts",
+     "title": "Transcripts and spoken features",
+     "points": [
+      "A transcript records speech in writing, with symbols for prosodic and other features; the legend (key) explains the symbols and must be read first.",
+      "Lines are numbered so that analysis can refer to them precisely.",
+      "Prosodic features: pitch, intonation, stress, pace, volume, pauses. Paralinguistic features: facial expression, gesture, laughter, tone of voice.",
+      "Spontaneous speech has non-fluency features: fillers, pauses, false starts, repairs and overlaps. These are normal, not errors.",
+      "Always cite line numbers: '(line 4)' or '(lines 6–7)'."
+     ],
+     "explain": "Explain why non-fluency features should not be described as mistakes.",
+     "map": [
+      [
+       "Transcripts",
+       [
+        "legend first",
+        "line numbers"
+       ]
+      ],
+      [
+       "Prosody",
+       [
+        "pitch, intonation",
+        "stress, pace, volume",
+        "pauses"
+       ]
+      ],
+      [
+       "Paralinguistic",
+       [
+        "laughter, gesture"
+       ]
+      ],
+      [
+       "Non-fluency",
+       [
+        "fillers",
+        "false starts",
+        "repairs"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Spoken texts appear in every section of the exam. Practise reading transcripts until symbols such as overlaps and latching are automatic."
+       ]
+      },
+      {
+       "h": "Reading a transcript",
+       "p": [
+        "Line 1: the false start and repetition ('are we still (.) are we still') show unplanned speech; the rising intonation marks a question. Lines 2–3: the overlap is cooperative, as Mia supplies helpful information. Line 4: latching (=) and emphatic stress on 'SWEET' show enthusiasm, and laughter adds warmth: a positive, solidary relationship."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Mia",
+           "so are we still (.) are we still going tomorrow↑"
+          ],
+          [
+           "2",
+           "Sam",
+           "yeah (.) um [should be"
+          ],
+          [
+           "3",
+           "Mia",
+           "[cos I said I'd] drive"
+          ],
+          [
+           "4",
+           "Sam",
+           "=oh SWEET (.) that's so good @@"
+          ],
+          [
+           "5",
+           "Mia",
+           "yeah no (.) all good"
+          ]
+         ],
+         "cap": "Two friends planning an outing. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        },
+        {
+         "t": "sheet",
+         "title": "Find the line number",
+         "head": [
+          "Feature",
+          "Line"
+         ],
+         "rows": [
+          [
+           "False start",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Filler",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Latching",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "Laughter",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "Discourse marker 'yeah no'",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Always give line numbers in your analysis."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "The legend can differ between texts; use its symbols, not ones you assume.",
+        "Explain the effect of a spoken feature in context (e.g. an overlap that supports versus one that competes)."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A short pause is often shown as",
+       "o": [
+        "[ ]",
+        "(.)",
+        "=",
+        "@@"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is latching?",
+       "a": "When one speaker's turn follows another's with no gap at all.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Distinguish prosodic from paralinguistic features.",
+       "a": "Prosodic features are vocal (pitch, stress, pace, volume, pauses); paralinguistic features accompany speech (gesture, facial expression, laughter, tone).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Overlapping speech that supports the speaker is described as",
+       "o": [
+        "competitive",
+        "cooperative",
+        "a repair",
+        "a false start"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 3 · Area of Study 1: Informality",
+   "topics": [
+    {
+     "id": "c-informal-lexis",
+     "title": "Informal lexis: colloquial language, slang and taboo",
+     "points": [
+      "Colloquial language: everyday informal words and phrases ('heaps', 'reckon', 'no worries').",
+      "Slang: informal, often short-lived words used by particular groups, especially younger speakers ('sus', 'rizz', 'cooked'); it marks in-group membership.",
+      "Taboo language refers to subjects avoided in polite company (bodily functions, sex, death); swearing uses taboo words for emphasis or emotion.",
+      "Dysphemism replaces a neutral word with a harsher or more offensive one ('carked it' for 'died'); it is the opposite of euphemism.",
+      "Informal lexis is chosen for effect: intimacy, humour, solidarity, emphasis or exclusion."
+     ],
+     "explain": "Explain how the same swear word can create solidarity in one context and offence in another.",
+     "map": [
+      [
+       "Colloquial",
+       [
+        "everyday informal words"
+       ]
+      ],
+      [
+       "Slang",
+       [
+        "group-based",
+        "short-lived"
+       ]
+      ],
+      [
+       "Taboo and swearing",
+       [
+        "emphasis",
+        "solidarity or offence"
+       ]
+      ],
+      [
+       "Dysphemism",
+       [
+        "harsher than neutral",
+        "opposite of euphemism"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Slang ('cooked', line 1) and colloquial verbs ('bombed', 'smash', lines 3–4) mark the speakers as peers and create solidarity. The intensifier 'SO' with emphatic stress (line 1) shows emotion. 'mate' (line 2) is a colloquial address term signalling equality. Sharing the evaluation builds rapport and comfort after a stressful event."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Josh",
+           "that exam was cooked (.) like actually SO bad"
+          ],
+          [
+           "2",
+           "Lily",
+           "[mate I know"
+          ],
+          [
+           "3",
+           "Josh",
+           "[I reckon I bombed the whole] second half"
+          ],
+          [
+           "4",
+           "Lily",
+           "it's all good tho (.) we're gonna smash the next one"
+          ]
+         ],
+         "cap": "Two Year 12 friends after an exam. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        },
+        {
+         "t": "sheet",
+         "title": "Classify (1 colloquial, 2 slang, 3 dysphemism, 4 euphemism)",
+         "head": [
+          "Expression",
+          "Type"
+         ],
+         "rows": [
+          [
+           "'heaps good'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'that's sus'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'kicked the bucket'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'passed away'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'no worries'",
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "Dysphemism and euphemism are opposites."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Name the specific type (slang, colloquialism, dysphemism, swearing) rather than 'informal words'.",
+        "Explain why the speaker chose it: humour, solidarity, emphasis, rebellion or group identity."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A harsh replacement for a neutral word is",
+       "o": [
+        "euphemism",
+        "dysphemism",
+        "jargon",
+        "slang"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does slang change quickly?",
+       "a": "Groups (especially young people) create new terms to mark their identity; once adopted widely, terms lose that in-group value and are replaced.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How can swearing build solidarity?",
+       "a": "Among close friends, it signals a relaxed, intimate relationship in which normal politeness rules are suspended.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'Reckon' in 'I reckon it'll rain' is",
+       "o": [
+        "jargon",
+        "colloquial",
+        "taboo",
+        "formal"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-informal-morph",
+     "title": "Informal word formation and linguistic innovation",
+     "points": [
+      "Shortening: clipping a word ('uni', 'info'), often with a suffix in Australian English: '-ie/-y' ('brekkie', 'sunnies') or '-o' ('arvo', 'servo'). These shortened forms are called hypocorisms.",
+      "Initialisms (each letter said: 'OMG') and acronyms (said as a word: 'YOLO') compress phrases.",
+      "Blends combine parts of words ('hangry'); compounds join whole words ('selfie stick').",
+      "Neologisms are new words; conversion uses a word in a new word class ('to Google', 'a big ask').",
+      "Linguistic innovation shows creativity and group identity; many innovations start informally before entering the standard."
+     ],
+     "explain": "Explain how Australian hypocorisms such as 'arvo' contribute to an informal register.",
+     "map": [
+      [
+       "Shortening",
+       [
+        "clipping",
+        "-ie/-y and -o suffixes"
+       ]
+      ],
+      [
+       "Compressing",
+       [
+        "initialisms",
+        "acronyms"
+       ]
+      ],
+      [
+       "Combining",
+       [
+        "blends",
+        "compounds"
+       ]
+      ],
+      [
+       "New words",
+       [
+        "neologisms",
+        "conversion"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Hypocorisms ('footy', 'arvo', 'sunnies', 'servo', 'brekkie', lines 1–3) create a relaxed, typically Australian register and signal shared identity. The initialism 'GC' (group chat, line 4) and 'lol' assume in-group knowledge. The emoji and the shortened 'fave' (line 2) keep the tone light-hearted, and '+' and 'ur' save effort in a fast-moving chat."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Hey legends! Footy trip this arvo (2pm sharp lol)."
+          ],
+          [
+           "2",
+           "Bring sunnies + sunscreen + ur fave snacks 😂"
+          ],
+          [
+           "3",
+           "Servo stop on the way for brekkie rolls."
+          ],
+          [
+           "4",
+           "No dramas if ur running l8 – just msg the GC."
+          ]
+         ],
+         "cap": "A group chat message from a team captain."
+        },
+        {
+         "t": "sheet",
+         "title": "Word formation (1 shortening/hypocorism, 2 initialism, 3 acronym, 4 blend, 5 conversion)",
+         "head": [
+          "Word",
+          "Process"
+         ],
+         "rows": [
+          [
+           "'servo'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'GC'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'YOLO'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'hangry'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'Google it'",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Initialisms are spoken letter by letter; acronyms as a word."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Name the process precisely and explain its social effect (efficiency, solidarity, Australian identity, humour).",
+        "Link innovation to the purpose 'promoting linguistic innovation' from the study design."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Arvo' is an example of",
+       "o": [
+        "a blend",
+        "a hypocorism (shortening with -o)",
+        "an acronym",
+        "conversion"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'NASA', said as a word, is",
+       "o": [
+        "an initialism",
+        "an acronym",
+        "a blend",
+        "a clipping"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give an example of conversion and explain it.",
+       "a": "'Let's Zoom later': the proper noun 'Zoom' is used as a verb.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why might a group invent new words?",
+       "a": "To show creativity and mark group identity; insiders understand them and outsiders do not.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-informal-syntax-phon",
+     "title": "Informal syntax and phonology",
+     "points": [
+      "Informal syntax: elliptical clauses ('Coming?'), minor sentences ('No way!'), contractions, simple and compound sentences joined by 'and' or 'but', tag questions ('isn't it?') and non-standard forms.",
+      "Vague language ('and stuff', 'sort of', 'or whatever') assumes shared knowledge and softens statements.",
+      "Informal phonology: elision (dropping sounds: 'gonna', 'dunno'), assimilation (sounds becoming more alike: 'handbag' → 'hambag'), and reduced vowels in unstressed syllables.",
+      "Prosody carries much informal meaning: emphatic stress, rising or falling intonation, pace and volume.",
+      "Phonological patterning for effect: rhyme, alliteration and onomatopoeia create humour and play."
+     ],
+     "explain": "Explain why ellipsis is common in conversation between close friends.",
+     "map": [
+      [
+       "Syntax",
+       [
+        "ellipsis",
+        "minor sentences",
+        "tag questions",
+        "vague language"
+       ]
+      ],
+      [
+       "Phonology",
+       [
+        "elision",
+        "assimilation",
+        "reduced vowels"
+       ]
+      ],
+      [
+       "Prosody",
+       [
+        "stress",
+        "intonation",
+        "pace, volume"
+       ]
+      ],
+      [
+       "Play",
+       [
+        "rhyme",
+        "alliteration",
+        "onomatopoeia"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Elision ('dunno', 'wanna', line 1) and ellipsis ('had it yesterday', omitting 'I', line 3) are efficient because the friends share context. Minor sentences ('nah', 'fair') and vague language ('or something') keep the exchange relaxed. The tag question 'isn't it' (line 4) invites agreement, building consensus rather than imposing a choice."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Ava",
+           "dunno (.) wanna grab food or something↑"
+          ],
+          [
+           "2",
+           "Ben",
+           "yeah (.) maccas↑"
+          ],
+          [
+           "3",
+           "Ava",
+           "nah (.) had it yesterday"
+          ],
+          [
+           "4",
+           "Ben",
+           "fair (.) sushi then isn't it"
+          ]
+         ],
+         "cap": "Two friends deciding where to eat. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        },
+        {
+         "t": "sheet",
+         "title": "Identify (1 elision, 2 ellipsis, 3 minor sentence, 4 tag question, 5 vague language)",
+         "head": [
+          "Example",
+          "Feature"
+         ],
+         "rows": [
+          [
+           "'dunno'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'had it yesterday'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'nah'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'isn't it'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'or something'",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Ellipsis leaves out words; elision leaves out sounds."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Distinguish elision (sounds) from ellipsis (words or phrases).",
+        "Explain what the feature achieves: efficiency, intimacy, softening, or inviting agreement."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Gonna' for 'going to' is an example of",
+       "o": [
+        "ellipsis",
+        "elision",
+        "assimilation only",
+        "a tag question"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'Coming tonight?' (with 'Are you' omitted) shows",
+       "o": [
+        "elision",
+        "ellipsis",
+        "a minor sentence",
+        "conversion"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is the function of a tag question such as 'isn't it?'",
+       "a": "It invites the listener to agree, building rapport and softening the statement.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is vague language acceptable among friends but not in a report?",
+       "a": "Friends share background knowledge, so vagueness is understood; a report's audience needs precise information.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-informal-writing",
+     "title": "Informal writing: emojis and context-specific graphemes",
+     "points": [
+      "Emoticons (made from keyboard characters, e.g. :-) ) and emojis (pictographs) add tone, emotion and paralinguistic meaning to writing.",
+      "Context-specific graphemes include letter and number homophones ('u', 'gr8', 'l8r'), symbols ('+', '&'), and non-standard spelling that shows pronunciation ('nah', 'yeh').",
+      "Writing can imitate prosody: repeated letters ('sooo'), capitals for loudness, and repeated punctuation ('!!!').",
+      "Hashtags, initialisms ('tbh', 'ngl') and abbreviations save effort and mark in-group membership.",
+      "These features suit fast, informal, often digital communication between people who share conventions."
+     ],
+     "explain": "Explain how emojis can replace paralinguistic features in written messages.",
+     "map": [
+      [
+       "Emoticons and emojis",
+       [
+        "tone",
+        "emotion"
+       ]
+      ],
+      [
+       "Graphemes",
+       [
+        "u, gr8",
+        "symbols",
+        "phonetic spelling"
+       ]
+      ],
+      [
+       "Imitating speech",
+       [
+        "sooo",
+        "CAPITALS",
+        "!!!"
+       ]
+      ],
+      [
+       "Effects",
+       [
+        "speed",
+        "in-group",
+        "warmth"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Repeated punctuation ('!!!') and repeated letters ('sooo', line 2) imitate excited prosody. Emojis supply the paralinguistic warmth of a smile or hug (🎉, ❤️). Homophone graphemes ('u', 'l8r') and initialisms ('omg', 'ngl') create speed and informality, and assume shared conventions, signalling closeness. The playful 😜 marks the invitation as light-hearted, reducing any imposition."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "omg congrats!!! 🎉🎉"
+          ],
+          [
+           "2",
+           "u absolutely smashed it, sooo proud of u ❤️"
+          ],
+          [
+           "3",
+           "drinks on me l8r?? 😜"
+          ],
+          [
+           "4",
+           "ngl i cried a lil"
+          ]
+         ],
+         "cap": "A text message to a friend who got into university."
+        },
+        {
+         "t": "sheet",
+         "title": "Classify (1 emoji, 2 emoticon, 3 letter/number homophone, 4 imitated prosody, 5 initialism)",
+         "head": [
+          "Item",
+          "Type"
+         ],
+         "rows": [
+          [
+           "'gr8'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "':-)'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'🎉'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'sooo'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'ngl'",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Emoticons are built from keyboard characters; emojis are pictures."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Say what an emoji does in context (softens a request, signals irony, adds warmth), not just that it is present.",
+        "Use the study design term 'context-specific graphemes'."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "':-)' is",
+       "o": [
+        "an emoji",
+        "an emoticon",
+        "a hashtag",
+        "an initialism"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is a context-specific grapheme? Give an example.",
+       "a": "A written symbol used in a particular context, such as a number for a sound ('gr8').",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How do capitals and repeated punctuation act like prosody?",
+       "a": "They signal volume and intensity, as stress and loudness would in speech.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The main effect of shared abbreviations such as 'ngl' is",
+       "o": [
+        "formality",
+        "in-group membership and speed",
+        "politeness",
+        "clarity for outsiders"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-spoken-discourse",
+     "title": "Features of spoken discourse",
+     "points": [
+      "Openings and closings frame a conversation: greetings, phatic talk, pre-closings ('anyway…') and farewells.",
+      "Adjacency pairs are linked turns (question–answer, invitation–acceptance). A preferred response is the expected one; a dispreferred response (e.g. refusal) is usually delayed and softened.",
+      "Turn-taking: speakers signal the end of a turn (falling intonation, a pause, a question) and hold the floor (fillers, 'and so…').",
+      "Overlaps can be cooperative (supporting) or competitive (taking the floor); minimal responses ('mm', 'yeah') show listening.",
+      "Topic management (introducing, shifting, changing topics) and repair (fixing problems in talk) show who controls the conversation."
+     ],
+     "explain": "Explain why a dispreferred response is usually delayed and accompanied by a reason.",
+     "map": [
+      [
+       "Framing",
+       [
+        "openings",
+        "closings"
+       ]
+      ],
+      [
+       "Adjacency pairs",
+       [
+        "preferred",
+        "dispreferred"
+       ]
+      ],
+      [
+       "Turns",
+       [
+        "yielding cues",
+        "holding the floor"
+       ]
+      ],
+      [
+       "Overlaps",
+       [
+        "cooperative",
+        "competitive"
+       ]
+      ],
+      [
+       "Topic and repair",
+       [
+        "management",
+        "self/other repair"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Line 1–2: an invitation–refusal adjacency pair. The refusal is dispreferred, so it is delayed ('oh (..) um'), prefaced with appreciation ('I'd love to') and justified ('I've got work'), protecting Kate's positive face. Line 3: Kate minimises the imposition ('no stress'). Lines 4–6: 'anyway' is a pre-closing; the overlapping 'anyway' is cooperative, and the farewells close the conversation."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Kate",
+           "hey are you free saturday↑ (.) we're doing a barbie"
+          ],
+          [
+           "2",
+           "Liam",
+           "oh (..) um (.) I'd love to but I've got work (.) sorry"
+          ],
+          [
+           "3",
+           "Kate",
+           "no stress (.) next time"
+          ],
+          [
+           "4",
+           "Liam",
+           "yeah def (.) [anyway"
+          ],
+          [
+           "5",
+           "Kate",
+           "[anyway I'd better] go (.) catch ya"
+          ],
+          [
+           "6",
+           "Liam",
+           "see ya"
+          ]
+         ],
+         "cap": "A phone call between friends. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        },
+        {
+         "t": "sheet",
+         "title": "Find the line",
+         "head": [
+          "Feature",
+          "Line"
+         ],
+         "rows": [
+          [
+           "Invitation (first pair part)",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Dispreferred response",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Pre-closing",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "Farewell",
+           {
+            "a": 6
+           }
+          ]
+         ],
+         "cap": "Pre-closings signal the conversation is ending."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Identify the type of overlap (cooperative or competitive) and what it shows about the relationship.",
+        "Use 'holds the floor', 'yields the floor', 'self-initiated repair' and similar precise terms."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A refusal to an invitation is usually",
+       "o": [
+        "a preferred response",
+        "a dispreferred response",
+        "a minimal response",
+        "an opening"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two ways a speaker can hold the floor.",
+       "a": "Using fillers ('um'), continuing conjunctions ('and so'), avoiding pauses at clause ends, or listing.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is a minimal response and what does it show?",
+       "a": "A short feedback item such as 'mm' or 'yeah' that shows attention without taking the floor.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'Anyway, I'd better go' is",
+       "o": [
+        "an opening",
+        "a pre-closing",
+        "a repair",
+        "an adjacency pair"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-cooperation",
+     "title": "Cooperation, face and politeness",
+     "points": [
+      "Face is the public self-image people want to keep. Positive face: the desire to be liked and approved of. Negative face: the desire to be free from imposition.",
+      "A face-threatening act (a request, criticism or refusal) risks damaging someone's face.",
+      "Positive politeness attends to positive face: compliments, in-group markers ('mate'), shared jokes, agreement.",
+      "Negative politeness attends to negative face: hedges ('maybe', 'just'), indirect requests ('Could you…?'), apologies, giving options.",
+      "Cooperation is achieved through turn-taking, feedback, cooperative overlaps, repair and politeness."
+     ],
+     "explain": "Explain how a hedge such as 'just' in 'Could you just send it?' reduces a threat to negative face.",
+     "map": [
+      [
+       "Face",
+       [
+        "positive: liked",
+        "negative: not imposed on"
+       ]
+      ],
+      [
+       "Threats",
+       [
+        "requests",
+        "criticism",
+        "refusals"
+       ]
+      ],
+      [
+       "Positive politeness",
+       [
+        "compliments",
+        "in-group markers"
+       ]
+      ],
+      [
+       "Negative politeness",
+       [
+        "hedges",
+        "indirectness",
+        "apologies"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Ella's request (line 1) is a face-threatening act to Noah's negative face. She mitigates it with an apology ('sorry to bug you'), hedges ('maybe', 'just'), an indirect question form ('could you') and an option ('only if you've got time'): negative politeness. Line 3 uses positive politeness: the compliment 'you're a legend' attends to Noah's positive face."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Ella",
+           "sorry to bug you (.) could you maybe just check my draft↑ (.) only if you've got time"
+          ],
+          [
+           "2",
+           "Noah",
+           "yeah of course (.) send it through"
+          ],
+          [
+           "3",
+           "Ella",
+           "you're a legend (.) thank you"
+          ]
+         ],
+         "cap": "Two classmates. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        },
+        {
+         "t": "sheet",
+         "title": "Which face is attended to? (1 positive, 2 negative)",
+         "head": [
+          "Strategy",
+          "Face"
+         ],
+         "rows": [
+          [
+           "'Great idea, mate!'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'Sorry to interrupt, but…'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'Would you mind possibly…'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'We're all in this together'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'No pressure if you can't'",
+           {
+            "a": 2
+           }
+          ]
+         ],
+         "cap": "Positive: liking and inclusion. Negative: freedom from imposition."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Name the face need and the strategy: 'the hedge \"maybe\" mitigates the threat to the listener's negative face'.",
+        "Informal texts still use politeness; it is often positive politeness that builds solidarity."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Negative face is the desire to",
+       "o": [
+        "be liked",
+        "be free from imposition",
+        "be respected for expertise",
+        "be included"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A compliment mainly attends to",
+       "o": [
+        "positive face",
+        "negative face",
+        "neither",
+        "turn-taking"
+       ],
+       "a": 0,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is a request a face-threatening act?",
+       "a": "It imposes on the listener's freedom of action, threatening their negative face.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two negative politeness strategies.",
+       "a": "Hedges, indirect requests, apologies, giving options.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-informal-purposes",
+     "title": "Purposes of informal language",
+     "points": [
+      "The study design lists purposes and intents of informal language: encouraging intimacy, solidarity and equality; politeness strategies; promoting linguistic innovation; promoting social harmony, negotiating social taboos and building rapport; supporting in-group membership.",
+      "Intimacy and solidarity: shared slang, nicknames, swearing between friends and phatic talk reduce social distance.",
+      "Social harmony and rapport: humour, agreement, minimal responses and positive politeness keep relationships smooth.",
+      "Negotiating taboos: euphemism, humour or dysphemism let speakers discuss sensitive topics informally.",
+      "In-group membership: shared vocabulary and conventions include insiders and can exclude outsiders."
+     ],
+     "explain": "Explain how humour can help speakers negotiate a social taboo.",
+     "map": [
+      [
+       "Closeness",
+       [
+        "intimacy",
+        "solidarity",
+        "equality"
+       ]
+      ],
+      [
+       "Harmony",
+       [
+        "rapport",
+        "politeness"
+       ]
+      ],
+      [
+       "Taboo",
+       [
+        "euphemism",
+        "humour",
+        "dysphemism"
+       ]
+      ],
+      [
+       "Identity",
+       [
+        "in-group",
+        "innovation"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Humour and laughter (lines 2–3) let Max share an embarrassing story while saving face, building rapport. The ironic 'you legend' (line 3) is positive politeness between equals: teasing that shows intimacy. The colloquial address term 'mate' and the discourse marker 'yeah nah' signal Australian in-group identity and solidarity. The idiom 'wanted the ground to swallow me' expresses embarrassment indirectly."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Zoe",
+           "how'd the date go↑"
+          ],
+          [
+           "2",
+           "Max",
+           "@@ mate (.) a total DISASTER (.) spilled my drink all over her"
+          ],
+          [
+           "3",
+           "Zoe",
+           "nooo (.) you legend @@"
+          ],
+          [
+           "4",
+           "Max",
+           "yeah nah (.) she was cool about it but I wanted the ground to swallow me"
+          ]
+         ],
+         "cap": "Two close friends. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        }
+       ]
+      },
+      {
+       "h": "Writing about purpose",
+       "p": [
+        "Link features to the study design's purposes by name: 'Together, the teasing and shared laughter encourage intimacy and build rapport, reinforcing the friends' equal relationship.' Analysis organised by purpose tends to score better than a list of features."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Use the purposes as the backbone of your paragraphs, supported by features from several subsystems.",
+        "Show how the same feature can serve more than one purpose."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Shared slang that outsiders don't understand mainly supports",
+       "o": [
+        "social distance",
+        "in-group membership",
+        "obfuscation",
+        "expertise"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How can teasing build intimacy?",
+       "a": "Among close friends, playful insults signal that the relationship is secure enough not to need formal politeness.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two features that promote social harmony in conversation.",
+       "a": "Agreement, humour, minimal responses, compliments, cooperative overlaps.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Inventing new words in a friendship group promotes",
+       "o": [
+        "linguistic innovation and group identity",
+        "formality",
+        "authority",
+        "obfuscation"
+       ],
+       "a": 0,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-informal-cohesion",
+     "title": "Cohesion and coherence in informal texts",
+     "points": [
+      "Cohesion: the grammatical and lexical links that tie a text together.",
+      "Lexical cohesion: repetition, synonyms, antonyms, collocations and words from the same semantic field.",
+      "Grammatical cohesion: reference (anaphoric: pointing back; cataphoric: pointing forward), ellipsis, substitution ('one', 'do so'), and conjunctions and adverbials ('so', 'then', 'anyway').",
+      "Coherence: whether the text makes sense as a whole, through inference (shared knowledge), logical ordering, formatting, and consistency and conventions.",
+      "Informal texts rely heavily on inference and ellipsis, because participants share context."
+     ],
+     "explain": "Explain how inference helps an informal text stay coherent despite missing information.",
+     "map": [
+      [
+       "Lexical cohesion",
+       [
+        "repetition",
+        "synonyms",
+        "semantic field"
+       ]
+      ],
+      [
+       "Grammatical cohesion",
+       [
+        "reference",
+        "ellipsis",
+        "substitution",
+        "conjunctions"
+       ]
+      ],
+      [
+       "Coherence",
+       [
+        "inference",
+        "logical ordering",
+        "formatting",
+        "consistency"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Anaphoric reference ('They', line 2, refers back to 'tix'), the conjunction 'so' and the adverbial 'Then' (line 4) create grammatical cohesion. Substitution ('the one', line 3) avoids repetition. Coherence depends on inference: only the housemates know what 'the thing' is, which also signals intimacy."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Got the tix! 🎟️"
+          ],
+          [
+           "2",
+           "They're for the Sat show, so we'll need to leave early."
+          ],
+          [
+           "3",
+           "Bring the thing I lent you – you know the one."
+          ],
+          [
+           "4",
+           "Then we'll grab dinner after."
+          ]
+         ],
+         "cap": "A message between housemates."
+        },
+        {
+         "t": "sheet",
+         "title": "Identify (1 anaphoric reference, 2 cataphoric reference, 3 ellipsis, 4 substitution, 5 lexical cohesion)",
+         "head": [
+          "Example",
+          "Device"
+         ],
+         "rows": [
+          [
+           "'They' referring back to 'tix'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'Here's the plan: we leave at six.' ('the plan' pointing forward)",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'Want some?' with 'Do you' omitted",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'the one' replacing 'the thing'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'tix', 'show', 'concert' (same semantic field)",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Reference points; substitution replaces; ellipsis omits."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Distinguish cohesion (links between parts) from coherence (sense of the whole).",
+        "Explain why the device suits the context: e.g. heavy ellipsis reflects shared knowledge between intimates."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A pronoun that refers back to something already mentioned is",
+       "o": [
+        "cataphoric reference",
+        "anaphoric reference",
+        "substitution",
+        "ellipsis"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Distinguish cohesion from coherence.",
+       "a": "Cohesion is the grammatical and lexical linking of parts of a text; coherence is whether the text makes sense as a whole to its audience.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why can informal texts be coherent despite missing words?",
+       "a": "Participants share context, so they can infer the missing information.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'Then' at the start of a sentence contributes to",
+       "o": [
+        "lexical cohesion",
+        "grammatical cohesion (an adverbial)",
+        "phatic function",
+        "formality"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
