@@ -74,6 +74,10 @@ Each subject and unit has its own file in `content/`, for example `chem12.json` 
   - Text inside `plot`, `graph`, `svg` and mind maps must be plain Unicode (x², π): KaTeX cannot typeset inside SVG.
 - Topics are taught in the order they appear in the file. New topics can be inserted anywhere; give each a new `id`.
 
+### Full lessons and Revision
+
+Each unit page has two tabs. **Revision** shows the lessons in `content/<unit>.json`. **Full lessons** shows `content/course/<unit>.json`: a complete, step-by-step course in the same format (`aos` → `topics`), with topic ids that start with `c-`. A unit without a course file shows a "being written" note on that tab. Full lessons so far: Accounting, Chemistry, Mathematical Methods, General Mathematics and English Language, Units 3 & 4. AUDIT.md records how they were checked against VCAA sources.
+
 ### Glossary
 
 `content/glossary.json` is a list of terms:

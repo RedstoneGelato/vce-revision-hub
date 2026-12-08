@@ -192,12 +192,18 @@ async function loadContent() {
       if (!r.ok) return;
       const data = await r.json();
       content[uk] = data;
-      for (const a of data.aos) for (const t of a.topics) t.qs.forEach((q, i) => { QS[`${uk}.${t.id}.${i}`] = { uk, topic: t, q }; });
+      // Full lessons live in content/course/<uk>.json (topic ids start "c-"); the original lessons are the Revision tab.
+      const cr = await fetch(`content/course/${uk}.json`, { cache: "no-cache" }).catch(() => null);
+      if (cr?.ok) data.course = await cr.json();
+      for (const a of [...data.aos, ...(data.course?.aos || [])]) for (const t of a.topics) t.qs.forEach((q, i) => { QS[`${uk}.${t.id}.${i}`] = { uk, topic: t, q }; });
     } catch (e) { console.error("Content file failed:", uk, e); }
   }).concat(fetch("content/glossary.json", { cache: "no-cache" }).then((r) => r.json()).then((g) => { glossary = g; }).catch((e) => console.error("Glossary failed:", e)),
     fetch("content/vcaa.json", { cache: "no-cache" }).then((r) => r.json()).then((v) => { vcaa = v; }).catch((e) => console.error("VCAA resources failed:", e))));
 }
-const lessons = (uk) => content[uk].aos.flatMap((a) => a.topics); // topics in teaching order
+const lessons = (uk) => content[uk].aos.flatMap((a) => a.topics); // revision topics in teaching order
+const course = (uk) => content[uk]?.course?.aos.flatMap((a) => a.topics) || []; // full lessons
+const isFull = (tid) => tid.startsWith("c-");
+const listFor = (uk, tid) => (isFull(tid) ? course(uk) : lessons(uk));
 const isLearned = (uk, tid) => (state.learned?.[`${uk}.${tid}`] || 0) > 0;
 const topicQids = (uk, t) => t.qs.map((_, i) => `${uk}.${t.id}.${i}`);
 
@@ -296,7 +302,7 @@ function viewHome() {
   const week = Object.entries(state.log).filter(([d]) => d >= isoDay(today() - 6)).reduce((a, [, n]) => a + n, 0);
   const mastered = Object.values(state.cards).filter((c) => c.b >= 3).length;
   // resume at the last lesson opened, or the next unlearned one after it
-  const lm = (state.last || "").match(/^t-(\w+?\d\d)-(.+)$/), ll = lm && content[lm[1]] ? lessons(lm[1]) : [], li = ll.findIndex((t) => t.id === lm?.[2]);
+  const lm = (state.last || "").match(/^t-(\w+?\d\d)-(.+)$/), ll = lm && content[lm[1]] ? listFor(lm[1], lm[2]) : [], li = ll.findIndex((t) => t.id === lm?.[2]);
   const rt = li < 0 ? null : ll.slice(li).find((t) => !isLearned(lm[1], t.id)) || ll[li], resume = rt && { uk: lm[1], t: rt };
   // What to do next: due reviews, the lesson in progress, and the topics with the most open errors
   const weak = Object.values(openErrors().reduce((acc, [, e]) => { const { uk, topic } = QS[e.qid]; (acc[uk + topic.id] ||= { uk, topic, qids: [] }).qids.push(e.qid); return acc; }, {}))
@@ -332,20 +338,30 @@ function viewHome() {
     grid,
     el("div", { class: "notice" }, "How to use this: 1. Read a topic’s key points and explain them out loud. 2. Practise its questions without notes. 3. Do Review every day (5–10 minutes). 4. Before an exam, use Mixed quiz across topics and redo your error log."));
 }
-function viewUnit(uk) {
+// Two tabs per unit: Full lessons (content/course, a complete course) and Revision (the original, shorter lessons).
+function viewUnit(uk, tab) {
   const c = content[uk]; if (!c) return notFound();
-  const s = subjOf(uk), st = unitStats(uk), ls = lessons(uk), nextUp = ls.find((t) => !isLearned(uk, t.id)), nLearned = ls.filter((t) => isLearned(uk, t.id)).length;
-  const all = c.aos.flatMap((a) => a.topics.flatMap((t) => topicQids(uk, t)));
+  const rev = tab === "rev" || (!tab && !c.course), src = rev ? c : c.course, here = `#u-${uk}${rev ? "-rev" : "-full"}`;
+  const s = subjOf(uk), st = unitStats(uk), ls = rev ? lessons(uk) : course(uk), nextUp = ls.find((t) => !isLearned(uk, t.id)), nLearned = ls.filter((t) => isLearned(uk, t.id)).length;
+  const all = ls.flatMap((t) => topicQids(uk, t));
+  const tabs = el("nav", { class: "tabs", "aria-label": "Lesson type" },
+    el("a", { href: `#u-${uk}-full`, "aria-current": rev ? null : "page" }, "Full lessons"), el("a", { href: `#u-${uk}-rev`, "aria-current": rev ? "page" : null }, "Revision"));
+  if (!src) return show(el("div", { class: "crumbs" }, el("a", { href: "#home" }, "Subjects"), " / ", s.name), el("h1", {}, `${s.name} ${unitName(uk)}`), tabs,
+    el("section", { class: "panel" }, el("p", {}, "Full lessons for this unit are being written. They teach the whole course step by step, one or two study design dot points at a time, with worked examples and practice."),
+      el("p", {}, "Full lessons are ready for: ", UNIT_KEYS.filter((k) => content[k]?.course).map((k, i) => [i ? ", " : "", el("a", { href: `#u-${k}-full` }, ukLabel(k))]), ". Until then, use the ", el("a", { href: `#u-${uk}-rev` }, "Revision lessons"), ".")),
+    vcaaPanel(s.key, uk.slice(-2)));
   show(
     el("div", { class: "crumbs" }, el("a", { href: "#home" }, "Subjects"), " / ", s.name),
     el("section", { class: "hello " + s.cls },
-      el("div", {}, el("h1", {}, `${s.name} ${unitName(uk)}`), el("p", { class: "muted" }, `${nLearned}/${ls.length} lessons learned · ${st.total} questions · ${st.seen} tried · ${st.mastered} mastered${st.acc != null ? ` · ${st.acc}% correct so far` : ""}`)),
+      el("div", {}, el("h1", {}, `${s.name} ${unitName(uk)}`), el("p", { class: "muted" }, `${rev ? "Revision" : "Full lessons"}: ${nLearned}/${ls.length} learned · ${all.length} questions · unit total ${st.seen} tried, ${st.mastered} mastered${st.acc != null ? ` · ${st.acc}% correct so far` : ""}`)),
       el("div", { class: "row" },
         nextUp ? el("a", { class: "btn primary", href: `#t-${uk}-${nextUp.id}` }, `${nLearned ? "Continue" : "Start"}: ${nextUp.title}`) : null,
-        el("button", { class: "btn" + (nextUp ? "" : " primary"), onclick: () => runQuiz(shuffle([...all]).slice(0, 20), `${s.name} ${unitName(uk)}: mixed 20`, `#u-${uk}`) }, "Quiz 20 from this unit"),
-        el("button", { class: "btn", onclick: () => placement(uk) }, "Where should I start?"))),
+        el("button", { class: "btn" + (nextUp ? "" : " primary"), onclick: () => runQuiz(shuffle([...all]).slice(0, 20), `${s.name} ${unitName(uk)}: mixed 20`, here) }, "Quiz 20 from these lessons"),
+        el("button", { class: "btn", onclick: () => placement(uk, ls, here) }, "Where should I start?"))),
+    tabs,
+    el("p", { class: "muted" }, rev ? "Revision lessons summarise each topic: use them to revise, or once you have learned the content." : "Full lessons teach the whole course in order, a few study design dot points at a time. Work through them from the start, or use “Where should I start?”."),
     vcaaPanel(s.key, uk.slice(-2)),
-    ...c.aos.map((a) => el("section", { class: "aos " + s.cls }, el("h3", {}, a.name),
+    ...src.aos.map((a) => el("section", { class: "aos " + s.cls }, el("h3", {}, a.name),
       el("div", { class: "topics" }, a.topics.map((t) => {
         const ids = topicQids(uk, t), n = ids.filter((q) => state.cards[q]).length, m = ids.filter((q) => state.cards[q]?.b >= 3).length, d = ids.filter((q) => state.cards[q] && state.cards[q].due <= today()).length;
         return el("a", { class: "topic", href: `#t-${uk}-${t.id}` }, el("span", { class: "muted small" }, `Lesson ${ls.indexOf(t) + 1}${isLearned(uk, t.id) ? " · Learned ✓" : ""}`), el("h3", {}, t.title),
@@ -379,9 +395,9 @@ function viewResources() {
 }
 // One question from each lesson, in teaching order; the first lesson missed is where to start.
 const upTo = (n) => (n === 1 ? "lesson 1" : `lessons 1–${n}`);
-function placement(uk) {
-  const ls = lessons(uk), pick = ls.map((t) => { const ids = topicQids(uk, t); return ids[Math.floor(Math.random() * ids.length)]; });
-  runQuiz(pick, `${ukLabel(uk)}: where should I start?`, `#u-${uk}`, (missed) => {
+function placement(uk, ls = lessons(uk), back = `#u-${uk}`) {
+  const pick = ls.map((t) => { const ids = topicQids(uk, t); return ids[Math.floor(Math.random() * ids.length)]; });
+  runQuiz(pick, `${ukLabel(uk)}: where should I start?`, back, (missed) => {
     const wrong = ls.filter((_, k) => missed.includes(pick[k])), first = ls.indexOf(wrong[0]);
     const markTo = (n) => el("button", { class: "btn", onclick: (ev) => { ls.slice(0, n).forEach((t) => { (state.learned ||= {})[`${uk}.${t.id}`] = Date.now(); }); save(); ev.currentTarget.replaceWith(el("span", { class: "muted small" }, "Marked as learned.")); } },
       n === ls.length ? "Mark every lesson as learned" : `Mark ${upTo(n)} as learned`);
@@ -394,13 +410,13 @@ function placement(uk) {
   });
 }
 function viewTopic(uk, tid) {
-  const c = content[uk]; const all = c ? lessons(uk) : [], i = all.findIndex((x) => x.id === tid), t = all[i]; if (!t) return notFound();
+  const c = content[uk]; const all = c ? listFor(uk, tid) : [], i = all.findIndex((x) => x.id === tid), t = all[i]; if (!t) return notFound();
   const s = subjOf(uk), ids = topicQids(uk, t), here = `t-${uk}-${tid}`, learned = isLearned(uk, tid);
   if (state.last !== here) { state.last = here; save(); }
   const heads = (t.notes || []).map((n) => el("h3", { tabindex: "-1" }, n.h));
   const link = (x, label) => x ? el("a", { class: "btn", href: `#t-${uk}-${x.id}` }, label + x.title) : null;
   show(
-    el("div", { class: "crumbs" }, el("a", { href: "#home" }, "Subjects"), " / ", el("a", { href: `#u-${uk}` }, `${s.name} ${unitName(uk)}`), " / ", t.title),
+    el("div", { class: "crumbs" }, el("a", { href: "#home" }, "Subjects"), " / ", el("a", { href: `#u-${uk}-${isFull(tid) ? "full" : "rev"}` }, `${s.name} ${unitName(uk)}${isFull(tid) ? "" : " (revision)"}`), " / ", t.title),
     el("div", {}, el("p", { class: "muted small" }, `Lesson ${i + 1} of ${all.length}${learned ? " · Learned ✓" : ""}`), el("h1", {}, t.title)),
     el("section", { class: "learn " + s.cls }, el("h2", {}, "Key points"), el("ul", {}, t.points.map((p) => el("li", {}, p))),
       t.explain ? el("p", { class: "explain" }, el("b", {}, "Explain it back: "), t.explain) : null),
@@ -412,7 +428,7 @@ function viewTopic(uk, tid) {
     el("div", { class: "row" },
       el("button", { class: "btn primary", onclick: () => runQuiz(shuffle([...ids]), t.title, `#${here}`) }, `Practise ${ids.length} questions`),
       el("button", { class: "btn", "aria-pressed": String(learned), onclick: () => { (state.learned ||= {})[`${uk}.${tid}`] = learned ? -Date.now() : Date.now(); save(); route(); } }, learned ? "Learned ✓ (undo)" : "Mark as learned")),
-    el("div", { class: "row" }, link(all[i - 1], "← "), link(all[i + 1], "Next lesson: "), el("a", { class: "btn", href: `#u-${uk}` }, "All lessons")),
+    el("div", { class: "row" }, link(all[i - 1], "← "), link(all[i + 1], "Next lesson: "), el("a", { class: "btn", href: `#u-${uk}-${isFull(tid) ? "full" : "rev"}` }, "All lessons")),
     el("p", { class: "muted small" }, "Spotted a mistake in this lesson? ", reportLink(t.title, `Lesson: ${ukLabel(uk)}, ${t.title}`)));
 }
 function viewGlossary() {
@@ -541,7 +557,7 @@ function route() {
   document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("on", a.dataset.nav === navKey));
   let m;
   if (h === "home") viewHome();
-  else if ((m = h.match(/^u-(\w+?\d\d)$/))) viewUnit(m[1]);
+  else if ((m = h.match(/^u-(\w+?\d\d)(?:-(full|rev))?$/))) viewUnit(m[1], m[2]);
   else if ((m = h.match(/^t-(\w+?\d\d)-(.+)$/))) viewTopic(m[1], m[2]);
   else if (h === "review") viewReview();
   else if (h === "mix") viewMix();
