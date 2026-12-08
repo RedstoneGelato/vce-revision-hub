@@ -859,7 +859,7 @@
            "F₂",
            "+ 2e⁻ ⇌",
            "2F⁻",
-           "+2.87"
+           "+2.89"
           ],
           [
            "Ag⁺",
@@ -895,7 +895,7 @@
            "Mg²⁺",
            "+ 2e⁻ ⇌",
            "Mg",
-           "−2.37"
+           "−2.36"
           ]
          ]
         }
@@ -910,8 +910,8 @@
        ],
        "check": [
         [
-         "A cell uses Cu²⁺/Cu (+0.34 V) and Ni²⁺/Ni (−0.25 V). What is the cell voltage and which electrode is the anode?",
-         "0.34 − (−0.25) = 0.59 V. Nickel is the anode: it is the stronger reducing agent and is oxidised."
+         "A cell uses Cu²⁺/Cu (+0.34 V) and Ni²⁺/Ni (−0.24 V). What is the cell voltage and which electrode is the anode?",
+         "0.34 − (−0.24) = 0.58 V. Nickel is the anode: it is the stronger reducing agent and is oxidised."
         ]
        ],
        "fig": [
@@ -954,7 +954,7 @@
        "p": [
         "Method: list every species actually present. Find each on the series and decide whether it can act as an oxidising agent (left side) or a reducing agent (right side). A reaction occurs if an oxidising agent is higher on the series than a reducing agent.",
         "Example: will copper metal react with silver nitrate solution? Ag⁺ (oxidising agent, +0.80 V) is above Cu (reducing agent, +0.34 V), so yes: Cu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s).",
-        "Example: will copper react with dilute hydrochloric acid? The oxidising agent H⁺ (0.00 V) is below the reducing agent Cu (+0.34 V), so no reaction. Example: can an iron container store nickel(II) sulfate solution? Ni²⁺ (−0.25 V) is above Fe (−0.44 V), so the iron would be oxidised; it is not suitable."
+        "Example: will copper react with dilute hydrochloric acid? The oxidising agent H⁺ (0.00 V) is below the reducing agent Cu (+0.34 V), so no reaction. Example: can an iron container store nickel(II) sulfate solution? Ni²⁺ (−0.24 V) is above Fe (−0.44 V), so the iron would be oxidised; it is not suitable."
        ],
        "check": [
         [

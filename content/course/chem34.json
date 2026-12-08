@@ -187,6 +187,16 @@
          "45 ÷ 29.7 = 1.52 times as much."
         ]
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Convert units from the Data Book before using them: 1 m³ = 1000 L. Getting this wrong early wrecked whole limiting-reagent calculations. (2025)",
+        "If the question asks how much of the excess reactant is left, finish the job: amount supplied minus amount that reacted. (2025)",
+        "Explaining why two fuels release different amounts of energy by quoting bond enthalpies was not accepted without full calculations. Argue from the data and equations you are given. (2025)",
+        "When weighing up a new process for sustainability, give specific, balanced points: atom economy and by-products (explained in words is fine), plus practical and ethical limits such as access to renewable energy and jobs. (2025)"
+       ]
       }
      ],
      "qs": [
@@ -1917,6 +1927,15 @@
         "Evaluation: the result is much lower (inaccurate). The main source is systematic: heat lost to the air and the can, since the chip burns in the open; incomplete combustion (soot, unburnt residue). Repeating would improve precision but not fix this. Improvement: a draught shield, a lid, insulating the can, or a bomb calorimeter.",
         "Language matters: heat loss is a systematic error (it always makes the result too low), so it affects accuracy, not precision."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Stoichiometry appears in both the multiple-choice and short-answer sections every year. The examiners' main advice is to practise it until it is automatic. (2024)",
+        "Use values from the current Data Book only. Some students used 0.997 g/mL for the density of water, which came from the old Data Book. (2024)",
+        "In bond-enthalpy calculations, include every bond broken and formed, such as ½ O=O or 2 O–H, not just the bond that differs between two molecules. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -2791,6 +2810,15 @@
          "Balance in basic conditions: Al(s) → Al(OH)₄⁻(aq).",
          "Acidic: Al + 4H₂O → Al(OH)₄⁻ + 4H⁺ + 3e⁻. Add 4OH⁻: Al(s) + 4OH⁻(aq) → Al(OH)₄⁻(aq) + 3e⁻."
         ]
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Use exact redox language: the reductant loses electrons and is oxidised; the oxidant gains electrons and is reduced. Many students called a substance being oxidised 'the oxidant'. (2025)",
+        "Balancing half-equations in alkaline conditions was done poorly. Balance as if acidic, then add OH⁻ to both sides to turn every H⁺ into water. (2024)",
+        "If the question says the reaction is in acidic conditions, balance with H⁺ and H₂O only. Answers using OH⁻ scored nothing. (2024)"
        ]
       }
      ],
@@ -3949,6 +3977,15 @@
          "cap": "The limiting reactant sets the final amount of product."
         }
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "When a question is about a graph, refer to the graph: quote times, values or gradients. 'The rate was the same' on its own was not accepted. (2024)",
+        "For gas-collection experiments, sources of error include gas escaping before the stopper is fitted and gas not all reaching the burette or syringe. (2024)",
+        "High temperature denatures an enzyme (a protein). It is the enzyme that stops working; writing that 'the yeast is killed' was not accepted. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -4669,6 +4706,15 @@
          ],
          "cap": "Power = (sum of product coefficients) − (sum of reactant coefficients)."
         }
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Equilibrium calculations often need both an ICE (reaction) table and the Kc expression. Many students did only one. (2025)",
+        "Check the quantity asked for. The most common error was leaving the answer as a concentration when the question asked for amount in mol (n = cV). (2025)",
+        "When explaining the effect of a change, link every point to the stress you chose: what changed, which way the position shifts, and why. Generic Le Chatelier statements lost marks. (2024)"
        ]
       }
      ],
@@ -5748,6 +5794,15 @@
          ],
          "cap": "Compare all species present, including water."
         }
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "In commercial electroplating the electrolyte concentration must stay constant (the anode, made of the plating metal, replaces the ions used up). Many students missed this mark. (2025)",
+        "Adding an aqueous acid does not 'add water that causes new reactions': the solution is already aqueous. Decide which species reacts at each electrode. (2025)",
+        "Faraday questions are multi-step. Write Q = It, then n(e⁻) = Q ÷ F, then use the half-equation ratio, then convert to mass. Each line can earn a mark. (2025)"
        ]
       }
      ],
@@ -6877,6 +6932,14 @@
          "cap": "Check every name by drawing it back from the name."
         }
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "If the question asks for names, give IUPAC names. Many students gave formulas instead. (2025)",
+        "Write a terminal hydroxyl group properly: HOCH₂CH₂… or …CH₂OH. 'OHCH₂…' is an incorrect representation. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -7709,6 +7772,14 @@
         "Glycine and alanine can form two different dipeptides, Gly-Ala and Ala-Gly, because either amino group can bond to the other's carboxyl group. In each, the peptide (amide) link is –CO–NH–.",
         "Biodiesel: triglyceride + 3CH₃OH → glycerol + 3 fatty acid methyl esters (KOH catalyst). Each triglyceride gives one glycerol and three biodiesel molecules."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "When asked for a difference, compare both substances directly: 'oleic acid has one C=C double bond, stearic acid has none'. Describing only one of them was not enough. (2024)",
+        "Enzymes are proteins that are denatured by heat or pH changes. Answer in terms of the enzyme's shape and active site, not the organism. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -7991,6 +8062,15 @@
          "cap": "For fermentation, the desired product is both ethanol molecules: 2 × 46.0 ÷ 180.0."
         }
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Limewater is not a test for a carboxylic acid. To show an acid group, add a carbonate or hydrogencarbonate and observe bubbles of CO₂. (2024)",
+        "Atom economy and percentage yield are different calculations. If both are asked for, give both. (2024)",
+        "You can explain atom economy in words: compare the mass of the wanted product with the mass of by-products made. (2025)"
+       ]
       }
      ],
      "qs": [
@@ -8252,6 +8332,15 @@
          ],
          "cap": "Two tests are enough: bromine water then sodium carbonate."
         }
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "A low melting point does not always mean an impure sample. It may be a different compound altogether, such as unreacted starting material. The melting range (sharp or broad) is the better guide to purity. (2025)",
+        "Recrystallisation purifies solids. An oil is purified by distillation. (2024)",
+        "In multi-step titration or back-calculation questions, the most common error was ignoring a dilution or the mole ratio. (2025)"
        ]
       }
      ],
@@ -9653,6 +9742,15 @@
         "Reasoning: M = 74 fits C₄H₁₀O. IR shows an alcohol O–H and no C=O. Only 2 carbon environments and a 9H singlet mean three equivalent CH₃ groups on a carbon with no H. The compound is 2-methylpropan-2-ol, (CH₃)₃COH. Check: a tertiary alcohol, so it would not change the colour of acidified dichromate.",
         "Strategy: (1) M⁺ → molecular formula; (2) IR → functional groups; (3) ¹³C → number of carbon environments; (4) ¹H → neighbours and numbers of H; (5) propose a structure and check it against every piece of data."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Link each structural feature to specific evidence: a named IR band, splitting pattern, integration ratio or the data table given. Loose references to chemical shift values were not credited. (2025)",
+        "m/z is not a unit. Write 'a peak at m/z = 56', not '56 m/z'. (2024)",
+        "Integration curves give the ratio of hydrogens in each environment. Relate the ratio back to the structure you are proposing, and read each part's wording carefully: two parts often ask about different terms. (2024, 2025)"
+       ]
       }
      ],
      "qs": [
@@ -10241,6 +10339,13 @@
         "Model answer: 'From 10 to 37 °C, particles move faster, so substrate molecules collide with active sites more often and with more energy: the rate increases. Above about 45 °C, the bonds and attractions holding the tertiary structure (hydrogen bonds, ionic interactions, dispersion forces) are disrupted. The active site changes shape, so the substrate no longer fits: the enzyme is denatured, and the rate falls. The primary structure (the peptide bonds) is not broken.'",
         "pH changes the charges on acidic and basic side chains (–COOH ⇌ –COO⁻, –NH₂ ⇌ –NH₃⁺), disrupting ionic interactions and hydrogen bonds in the same way."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Enzymes are proteins: heat and extreme pH denature them by disrupting the bonds that hold their shape, so the substrate no longer fits the active site. Say the enzyme is denatured, not that the organism dies. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -10455,6 +10560,16 @@
          ],
          "cap": "Ask: does it push every result the same way?"
         }
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Resolution is the smallest change an instrument can show, and it needs a unit. For a digital balance it is the last displayed digit (for example 0.1 g). For a burette, check the scale markings. Many students could not state a burette's resolution. (2025)",
+        "Write final answers in the box provided and keep working out of answer boxes: extra working there can invalidate a correct answer. (2024)",
+        "Draw a diagram when you can: it often makes an explanation clearer and easier to mark. (2024)",
+        "Answer every part of the question. If it asks for a 'conflict' or a 'difference', state it explicitly. (2024)"
        ]
       }
      ],

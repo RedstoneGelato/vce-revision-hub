@@ -233,6 +233,16 @@
          "cap": "Matching situations to characteristics."
         }
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Verifiability means the information can be checked against evidence, usually source documents. Name the document and apply the definition to the situation, rather than reciting it. (2025)",
+        "For balance day adjustments, the best qualitative characteristic is usually faithful representation: the report is complete and items such as Accounts Receivable are not overstated. 'Free from error' and 'neutral' scored less well. (2024)",
+        "If asked for an accounting element, name the element (e.g. revenue) and give the evidence (e.g. assets increased because Bank or Accounts Receivable increased). Answering with an assumption such as accrual basis scored nothing. (2025)",
+        "Use the study design's terms in every theory answer. The examiners stress all the terminology, not just the common words. (2025)"
+       ]
       }
      ],
      "qs": [
@@ -2112,6 +2122,16 @@
        "p": [
         "A narration should let a reader understand the transaction without seeing the document: what happened, with whom where relevant, and the document reference. Too short: 'Sale.' Good: 'Credit sale of 4 wetsuits to Surf Club, Invoice 210.' For memos, say what the memo authorised: 'Inventory used as competition prizes, Memo 22.'",
         "VCAA's 2025 report criticised narrations that left out the memo number or the items involved. Including both costs nothing and is usually worth a mark."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Identify the transaction from the source document first. A credit note is a sales return: do not record it as a sale or a purchase return, and do not swap Inventory and Cost of Sales. (2025)",
+        "Each source document is a separate General Journal entry. A narration names the document (e.g. Memo 63) and adds what the user needs to know. (2024, 2025)",
+        "Ledger marks were lost for wrong cross-references, reversed debits and credits, missing entries and accounts not balanced and closed. (2025)",
+        "Practise posting directly from source documents into General Ledger accounts, including dates and opening balances. (2024, 2025)"
        ]
       }
      ],
@@ -4035,6 +4055,18 @@
        "h": "FIFO and profit when costs change",
        "p": [
         "When purchase costs are rising, FIFO assigns the older, cheaper costs to cost of sales, so cost of sales is lower and gross profit higher, while closing inventory is valued at the newer, higher costs. When costs are falling, the opposite happens. This is a consequence of the assumption, not of which items were physically sold."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "FIFO is a cost assignment assumption: it says which costs go to Cost of Sales, not which physical items are sold first. (2025)",
+        "Explain why a business would choose a cost assignment method (its benefits for that business), not just define it. (2024)",
+        "Product costs bring inventory to its condition and location for sale and can be allocated to units logically. A delivery charge that cannot be allocated per item is a period cost. (2024, 2025)",
+        "When asked how a choice affects net profit, say net profit is 'higher' or 'lower', and explain that some inventory is still unsold. (2024)",
+        "An inventory loss arises only when the records do not match the count. Damage recorded at the time is not a loss. Respect the constraints in the question: if it rules out theft, do not use theft. (2025)",
+        "When writing inventory down to net realisable value, include every item affected. (2025)"
        ]
       }
      ],
@@ -8020,6 +8052,14 @@
          "cap": "A loss is transferred by Dr Capital, Cr Profit and Loss Summary."
         }
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Drawings (cash and inventory) are closed to Capital with a transfer entry. Use account names as cross-references, e.g. Drawings, not 'Capital Contribution'. (2024)",
+        "Dates matter in ledger accounts. Know the closing and transfer entries and when each is made. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -9675,6 +9715,18 @@
          "cap": "Operating: 8 000 + 800 + 14 300 − 9 900 − 5 200 − 1 500 − 90 − 450 − 700. Financing: 10 000 − 800 − 1 200."
         }
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "The Cash Flow Statement contains cash only. Depreciation, bad debts, discount expense and losses on disposal never appear in it. (2025)",
+        "Net profit and net cash flow differ because of non-cash expenses, credit transactions and timing. Explain this difference directly. (2025)",
+        "Operating activities are the day-to-day trading activities. Get section titles exactly right (Operating, Investing, Financing). (2024)",
+        "A Balance Sheet extract includes current liabilities from balance day adjustments, and never revenues or expenses. (2025)",
+        "A deposit received in advance is a liability (unearned revenue), not revenue or an asset. (2025)",
+        "A trade-in is not cash. In the Cash Flow Statement only the cash paid for the new asset appears. (2025)"
+       ]
       }
      ],
      "qs": [
@@ -10504,6 +10556,18 @@
          ],
          "cap": "Use the study design formulas."
         }
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Return on Assets uses net profit, not revenue. (2025)",
+        "Indicators are linked: ROA depends on net profit margin and asset turnover. If asset turnover rose but ROA fell, the net profit margin must have fallen. (2025)",
+        "Turnover is 'faster' or 'slower', not 'increasing' or 'decreasing'. (2024)",
+        "Cash Flow Cover = net cash flows from operating activities ÷ average current liabilities. It shows whether day-to-day trading generates enough cash to meet short-term debts as they fall due. (2024)",
+        "When asked for two problems or two consequences, make them genuinely different. 'Cannot pay debts' and 'cannot pay suppliers' count as one. (2024, 2025)",
+        "Non-financial indicators count: the number of credit notes reflects the number of sales returns and so customer satisfaction. (2025)"
        ]
       }
      ],
@@ -11671,6 +11735,17 @@
          "Changing methods to manipulate profit rather than to reflect how the asset is used misleads users and reduces comparability; the choice should be made honestly."
         ]
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Depreciation is for the time the asset was held: an asset bought or sold halfway through the year gets six months' depreciation. (2025)",
+        "Depreciation expense (this year) is not accumulated depreciation (all years so far). (2025)",
+        "On a trade-in, credit the trade-in value to the Disposal account with the new asset as the cross-reference, not Bank, then total the ledger account. (2025)",
+        "Read the source document: a cash sale of an old asset is not a trade-in. Record each document separately. (2024)",
+        "Residual value is the expected value at the end of useful life. Reducing-balance depreciation depends on cost, residual value and useful life. On a graph, distinguish carrying value from accumulated depreciation. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -12553,6 +12628,15 @@
          "If accrued wages were not recorded at 30 June, which year's profit would be overstated, and which understated?",
          "This year's (June) profit overstated; next year's understated, because the whole $4 100 would be expensed in July."
         ]
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "GST is charged on the amount actually paid. Only use 'divide by 11' when the amount includes GST. Students lost marks on prepaid expenses and GST-exclusive purchases. (2025)",
+        "In the Allowance for Doubtful Debts, account for the opening balance before the adjustment. Practise each stage of the bad debts process on its own. (2024)",
+        "Do not use GST Clearing as the cross-reference in Unearned Revenue when recording a sale. (2024)"
        ]
       }
      ],
@@ -13884,6 +13968,16 @@
        "p": [
         "If collections change to 40% in the month and 60% the next, October receipts fall to 40% × 44 000 + 60% × 33 000 = $37 400, $2 200 less. A spreadsheet model shows the effect on every month instantly. This is the modelling the study design expects you to use with ICT."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "With a mark-up, Cost of Sales = Sales ÷ (1 + mark-up). Many students got this wrong in a budgeted Income Statement. (2024)",
+        "A budget is used during the year as a benchmark: compare actual with budget, investigate variances and hold staff accountable. It is not just a review of the past. (2024)",
+        "Budgets need not be prepared as often as actual reports. Know the difference between budgeted and actual reports. (2025)",
+        "When modelling a change, apply each given rate (gross profit %, wage increase) carefully, line by line. (2025)"
+       ]
       }
      ],
      "qs": [
@@ -15119,6 +15213,15 @@
          "(g)",
          "Recommend B: it is the only option that increases profit, and it does not train customers to expect discounts. Ethically, advertising must be honest about the products, and a price war could hurt small local competitors. Limitation: the 10% volume increase is an estimate; after October's experience the advertising should be targeted and its results checked against budget."
         ]
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Use reading time to highlight key words and constraints. Many students misread questions and answered something else. (2025)",
+        "In a 'discuss and recommend' question, cover both financial and ethical considerations, do not just repeat the information given, and finish with a clear recommendation. (2025)",
+        "'Describe' needs more than 'identify'. Justify a recommendation by comparing it with the other options. (2024, 2025)"
        ]
       }
      ],

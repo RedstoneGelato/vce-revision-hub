@@ -1127,6 +1127,15 @@
         "Only use the 68–95–99.7% rule when the distribution is approximately symmetric and bell-shaped.",
         "Give percentages, not proportions, if the question asks for a percentage."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "State outlier conditions separately: upper fence Q₃ + 1.5 × IQR, lower fence Q₁ − 1.5 × IQR. Combining them into one sentence produced incorrect statements. (2024)",
+        "Read what is asked: 'the number of values' is a count, not a data value. (2024)",
+        "Round only when the question tells you to. (2024, 2025)"
+       ]
       }
      ],
      "qs": [
@@ -1792,6 +1801,14 @@
         "Describe direction, form and strength in that order, then outliers.",
         "r = −0.9 is a strong association: the sign gives direction, not strength."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Strength (weak, moderate, strong) comes from r, not r². (2023)",
+        "Interpret r² using both variables: 'x% of the variation in [response] is explained by the variation in [explanatory]'. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -2086,6 +2103,17 @@
        "p": [
         "Write the equation with variable names, not just x and y.",
         "In slope interpretations, say 'on average', give the units and the direction of change."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "To draw a least squares line, calculate two points from the equation and use a ruler. Lines drawn by eye lost marks. (2023, 2024)",
+        "Interpret only what is asked: the slope or the intercept, not both. (2023)",
+        "Interpolation is within the range of the data; extrapolation is outside it, even if the value fits on the axes. (2023)",
+        "Give coefficients to the significant figures asked. 1.05E6 on a calculator means 1 050 000. (2023, 2024, 2025)",
+        "A random residual plot supports a linear model. If the question says a prediction is unreliable, accept that and explain why. (2024)"
        ]
       }
      ],
@@ -3367,6 +3395,14 @@
         "Divide to deseasonalise and multiply to reseasonalise.",
         "A missing seasonal index can be found because the indices add to the number of seasons."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Irregular fluctuations are present in every time series, so do not list them as a feature. Describe trend, seasonality, structural change or outliers. (2024, 2025)",
+        "When asked to describe seasonality in a plot, describe the pattern in this data, not the definition. (2023)"
+       ]
       }
      ],
      "qs": [
@@ -4060,6 +4096,16 @@
         "Read 'flat rate of 15%' carefully: it is 15% of the purchase price each year, a fixed amount.",
         "For reducing balance, R = 1 − r/100 (for 20%, R = 0.8, not 0.2)."
        ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Know a rule (Vₙ = …, in terms of n) from a recurrence relation (Vₙ₊₁ = …, V₀ = …). Many gave the same thing for both. (2025)",
+        "Write the recurrence relation exactly, with nothing extra on the end. (2024)",
+        "Show the recursive steps, and do not round in the middle of a calculation. (2023)",
+        "A weekly rate is the annual rate ÷ 52. Check the period. (2024)"
+       ]
       }
      ],
      "qs": [
@@ -4614,6 +4660,15 @@
        "p": [
         "In a finance solver, the loan amount (received) is positive and repayments (paid out) are negative; the final balance owed is negative if you still owe money.",
         "Interest in each row is calculated on the balance at the start of that period."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "The effective rate is higher than the nominal rate because interest is compounded within the year. Be able to say why in plain words. (2024)",
+        "Read loan questions closely: when the final payment is slightly different, find it and the total cost of the loan. (2024)",
+        "To the nearest cent means two decimal places. Watch signs in the finance solver, and whether a future value is added or subtracted. (2023, 2025)"
        ]
       }
      ],
@@ -5445,6 +5500,16 @@
        "p": [
         "Order is always rows × columns.",
         "When a matrix represents a table, label what each row and column stands for."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "eᵢⱼ is the element in row i, column j. Many students could not use this notation. (2024)",
+        "A diagonal matrix has zeros everywhere except the leading diagonal. Know which way rows and columns sum. (2025)",
+        "In transition matrices, read which entry is asked for (staying vs moving), and account for members who leave or join. (2023, 2024, 2025)",
+        "Use the notation the question gives, such as lower-case letters and subscript order. (2023)"
        ]
       }
      ],
@@ -6840,6 +6905,12 @@
         "Euler's formula only works for connected planar graphs.",
         "Remember to count the outside face."
        ]
+      },
+      {
+       "h": "Euler's rule",
+       "p": [
+        "The study design calls Euler's formula 'Euler's rule': for any connected planar graph, v − e + f = 2. Use either name in an answer, and show the substitution, e.g. '6 − 9 + f = 2, so f = 5'."
+       ]
       }
      ],
      "qs": [
@@ -7028,6 +7099,16 @@
        "p": [
         "Euler questions are about edges (every street); Hamilton questions are about vertices (every location).",
         "For an Eulerian trail, start and finish at the two odd vertices."
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Know the difference between walk, trail, path, circuit and cycle. Answering 'path' when 'trail' was needed lost the mark. (2024)",
+        "Answer the question asked: a minimum distance is a number, not a route. A reduction in time is not the new completion time. (2023)",
+        "Do not add edges that are not in the original graph. (2025)",
+        "Maximum flow = minimum cut. Use the theorem or check the paths. (2023, 2024)"
        ]
       }
      ],
@@ -8443,6 +8524,17 @@
          ],
          "cap": "Monthly rate: 6.6 ÷ 12 = 0.55%."
         }
+       ]
+      },
+      {
+       "h": "From the VCAA examiners' reports",
+       "p": [
+        "What cost students marks in recent VCAA exams, in our words. The year is the examiners' report it comes from; the reports are linked on the unit page.",
+        "Know the formula sheet before the exam and bring a ruler. (2023, 2024)",
+        "Anything extra you write must also be correct, or the mark can be lost. (2024)",
+        "Show working for questions worth more than one mark. A 'show that' needs every step. (2023, 2025)",
+        "Round only when instructed and only at the end. Know decimal places from significant figures. (2023–2025)",
+        "Written answers can be in point form. (2024)"
        ]
       }
      ],
