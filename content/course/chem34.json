@@ -3887,6 +3887,68 @@
          "Use powdered marble (more surface area); use more concentrated acid; warm the acid. (Or add a catalyst, if one exists.)"
         ]
        ]
+      },
+      {
+       "h": "Exam-style: interpreting a rate graph",
+       "p": [
+        "Magnesium ribbon (0.12 g, in excess acid) reacts with 50.0 mL of 1.0 M HCl at 25 °C; the volume of H₂ is recorded. Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). The curve is steep at first, then levels off at about 122 mL.",
+        "Why does it level off? The magnesium is used up: n(Mg) = 0.12 ÷ 24.3 = 0.00494 mol, giving 0.00494 mol H₂ = 0.122 L at SLC. Why is it steepest at the start? Reactant concentrations (and the magnesium's surface) are greatest, so collisions are most frequent.",
+        "Predicting new curves: with 1.0 M acid at 35 °C, the curve is steeper but levels off at the same volume (same amount of limiting magnesium). With powdered magnesium, also steeper, same final volume. With half the magnesium, a lower final volume. VCAA's 2024 report: refer to the graph directly (gradients, times, values)."
+       ]
+      },
+      {
+       "h": "Practice",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Effect on (1) initial rate and (2) final volume of H₂: type 1 = increase, 0 = no change, −1 = decrease",
+         "head": [
+          "Change (Mg limiting)",
+          "Initial rate",
+          "Final volume"
+         ],
+         "rows": [
+          [
+           "Use powdered Mg (same mass)",
+           {
+            "a": 1
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Heat the acid to 40 °C",
+           {
+            "a": 1
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Use 0.5 M acid (still in excess)",
+           {
+            "a": -1
+           },
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Use twice the mass of Mg",
+           {
+            "a": 1
+           },
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "The limiting reactant sets the final amount of product."
+        }
+       ]
       }
      ],
      "qs": [
@@ -3940,6 +4002,42 @@
         "particles have more energy",
         "collisions are more frequent",
         "the equilibrium shifts"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "[[m]] g of Mg (M 24.3) reacts completely with excess acid. Volume of H₂ at SLC (mL, nearest whole)?",
+       "vars": {
+        "m": [
+         0.05,
+         0.5,
+         0.01
+        ]
+       },
+       "ans": "m/24.3*24.8*1000",
+       "dp": 0,
+       "s": [
+        "n(Mg) = n(H₂) = [[m]] ÷ 24.3 = [[=m/24.3|5]] mol",
+        "V = × 24.8 L = [[=m/24.3*24.8*1000|0]] mL"
+       ],
+       "unit": "mL"
+      },
+      {
+       "t": "c",
+       "q": "Why does a reaction graph of product volume against time level off?",
+       "a": "One reactant (the limiting reactant) has been used up, so no more product forms.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which change alters the final volume of gas when Mg is the limiting reactant?",
+       "o": [
+        "Heating the acid",
+        "Using powdered Mg",
+        "Using more Mg",
+        "Adding a catalyst"
        ],
        "a": 2,
        "e": ""
@@ -4062,6 +4160,14 @@
        "p": [
         "Catalysis is one of the green chemistry principles in the Data Book: catalysts should be selected to give the same product with less waste and using less energy. Running a reaction at a lower temperature saves fuel and CO₂; a selective catalyst produces fewer unwanted by-products."
        ]
+      },
+      {
+       "h": "Exam-style: catalysts on graphs",
+       "p": [
+        "Question: 'Hydrogen peroxide decomposes slowly: 2H₂O₂(aq) → 2H₂O(l) + O₂(g), ΔH = −196 kJ. Adding MnO₂ makes it rapid. Using an energy profile and a Maxwell–Boltzmann distribution, explain why.'",
+        "Model answer: 'MnO₂ is a catalyst: it provides an alternative pathway with a lower activation energy. On the energy profile, the catalysed peak is lower, while the reactant and product levels (and ΔH = −196 kJ) are unchanged. On the Maxwell–Boltzmann distribution, the curve is unchanged (same temperature), but the lower Ea lies further left, so a much larger proportion of particles have energy at or above Ea. More collisions are successful per second, so the rate increases.'",
+        "Enzymes in the body work the same way, but are very specific and work best near body temperature and a particular pH (Unit 4)."
+       ]
       }
      ],
      "qs": [
@@ -4111,6 +4217,30 @@
         "It changes the products"
        ],
        "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A catalyst lowers Ea from 75 kJ to 50 kJ for an exothermic reaction with ΔH = −40 kJ. What is the catalysed Ea for the reverse reaction?",
+       "a": "50 + 40 = 90 kJ (the reverse activation energy = forward Ea − ΔH).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "On a Maxwell–Boltzmann distribution, adding a catalyst…",
+       "o": [
+        "moves the curve to the right",
+        "flattens the curve",
+        "moves the Ea line to the left",
+        "changes the area under the curve"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why enzymes are described as specific catalysts.",
+       "a": "Each enzyme's active site has a shape that fits only one substrate (or a small group), so it catalyses only one reaction.",
        "e": ""
       }
      ]
@@ -4282,6 +4412,20 @@
          "N₂O₄ decomposes to NO₂: [N₂O₄] falls and [NO₂] rises (twice as fast, 1 : 2 ratio), more slowly over time, until both become constant at equilibrium."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: reading an equilibrium graph",
+       "p": [
+        "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), 2.0 mol SO₂ and 1.0 mol O₂ are placed in a 1.0 L vessel. Equilibrium is reached at time t₁, with 1.2 mol SO₃.",
+        "Describe the graph: [SO₂] falls from 2.0 to 0.8 M, [O₂] falls from 1.0 to 0.4 M, and [SO₃] rises from 0 to 1.2 M, each curving and becoming flat at t₁. The changes are in the ratio 2 : 1 : 2 (SO₂ −1.2, O₂ −0.6, SO₃ +1.2).",
+        "Forward and reverse rates: the forward rate is greatest at the start and falls; the reverse rate starts at zero and rises; they become equal at t₁ and stay equal while at equilibrium."
+       ],
+       "check": [
+        [
+         "At equilibrium, are [SO₂], [O₂] and [SO₃] equal?",
+         "No: they are constant (0.8, 0.4 and 1.2 M), not equal."
+        ]
+       ]
       }
      ],
      "qs": [
@@ -4331,6 +4475,42 @@
         "the temperature is constant"
        ],
        "a": 0,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In a closed system at equilibrium, the forward rate is…",
+       "o": [
+        "zero",
+        "greater than the reverse rate",
+        "equal to the reverse rate",
+        "less than the reverse rate"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "For 2SO₂ + O₂ ⇌ 2SO₃, SO₂ falls by [[x]] M on reaching equilibrium. By how much (M) does O₂ fall?",
+       "vars": {
+        "x": [
+         0.1,
+         2,
+         0.1
+        ]
+       },
+       "ans": "x/2",
+       "dp": 2,
+       "s": [
+        "Ratio SO₂ : O₂ = 2 : 1",
+        "O₂ falls by [[x]] ÷ 2 = [[=x/2|2]] M"
+       ],
+       "unit": "M"
+      },
+      {
+       "t": "c",
+       "q": "Why can't an equilibrium be established in an open beaker of a reaction producing a gas?",
+       "a": "The gas escapes, so the reverse reaction cannot occur; the system is not closed.",
        "e": ""
       }
      ]
@@ -4436,6 +4616,60 @@
          "1/4.0 = 0.25 M⁻¹."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: what the size of Kc tells you",
+       "p": [
+        "At 25 °C, N₂(g) + O₂(g) ⇌ 2NO(g) has Kc ≈ 4.5 × 10⁻³¹: almost no NO forms. In a hot car engine (about 2000 °C), Kc is far larger, so NO forms and pollutes. Because the forward reaction is endothermic, raising the temperature increases Kc.",
+        "Equations and Kc: for 2NO(g) ⇌ N₂(g) + O₂(g), K = 1/(4.5 × 10⁻³¹) = 2.2 × 10³⁰. The same chemistry, but a different equation gives a different number. Always quote Kc with its equation and temperature."
+       ]
+      },
+      {
+       "h": "Practice",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Units of Kc (type the power of M; e.g. M⁻² → −2, no units → 0)",
+         "head": [
+          "Equation",
+          "Power of M"
+         ],
+         "rows": [
+          [
+           "N₂ + 3H₂ ⇌ 2NH₃",
+           {
+            "a": -2
+           }
+          ],
+          [
+           "2NH₃ ⇌ N₂ + 3H₂",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "H₂ + Cl₂ ⇌ 2HCl",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "PCl₅ ⇌ PCl₃ + Cl₂",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "CO + 2H₂ ⇌ CH₃OH",
+           {
+            "a": -2
+           }
+          ]
+         ],
+         "cap": "Power = (sum of product coefficients) − (sum of reactant coefficients)."
+        }
+       ]
       }
      ],
      "qs": [
@@ -4535,6 +4769,45 @@
         "impossible to say"
        ],
        "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Kc for A ⇌ B is [[k]]. What is Kc for ½A ⇌ ½B? (3 d.p.)",
+       "vars": {
+        "k": {
+         "pick": [
+          4,
+          9,
+          16,
+          25,
+          36,
+          2.25
+         ]
+        }
+       },
+       "ans": "Math.sqrt(k)",
+       "dp": 3,
+       "s": [
+        "Halving the coefficients takes the square root: √[[k]] = [[=Math.sqrt(k)|3]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "For an exothermic reaction, how does Kc change when temperature increases? Explain.",
+       "a": "Kc decreases: the equilibrium shifts in the endothermic (reverse) direction, so the ratio of products to reactants at equilibrium is smaller.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Q = 3.0 and Kc = 3.0. The system…",
+       "o": [
+        "shifts forward",
+        "shifts in reverse",
+        "is at equilibrium",
+        "has no Kc"
+       ],
+       "a": 2,
        "e": ""
       }
      ]
@@ -4697,6 +4970,14 @@
          "cap": "Change: SO₂ −1.60, O₂ −0.80, SO₃ +1.60. Kc = 0.32² ÷ (0.08² × 0.14)."
         }
        ]
+      },
+      {
+       "h": "Exam-style: ICE with a volume change",
+       "p": [
+        "0.80 mol PCl₅ is placed in a 4.0 L vessel: PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At equilibrium, 0.20 mol Cl₂ is present. (a) Find Kc. (b) What amount of PCl₅ remains?",
+        "Change: PCl₅ −0.20, PCl₃ +0.20, Cl₂ +0.20 mol. Equilibrium amounts: 0.60, 0.20, 0.20 mol. Concentrations ÷ 4.0 L: 0.15, 0.050, 0.050 M. Kc = (0.050 × 0.050) ÷ 0.15 = 0.0167 M. Amount of PCl₅ remaining: 0.60 mol (answer in mol, as asked).",
+        "Percentage decomposed = 0.20 ÷ 0.80 × 100 = 25%."
+       ]
       }
      ],
      "qs": [
@@ -4777,6 +5058,54 @@
        "t": "c",
        "q": "For H₂ + I₂ ⇌ 2HI with Kc = 49, starting with 1.0 M H₂ and 1.0 M I₂, find [HI] at equilibrium.",
        "a": "(2x)² / (1.0 − x)² = 49 → 2x/(1.0 − x) = 7 → 2x = 7 − 7x → x = 0.78; [HI] = 2x = 1.56 M.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "[[a]] mol of PCl₅ is placed in a [[v]] L vessel; [[p]]% decomposes. Kc (M, 3 d.p.)?",
+       "vars": {
+        "a": [
+         0.5,
+         2,
+         0.1
+        ],
+        "v": {
+         "pick": [
+          1,
+          2,
+          4
+         ]
+        },
+        "p": [
+         10,
+         60,
+         5
+        ]
+       },
+       "ans": "((a*p/100)/v)**2/((a*(1-p/100))/v)",
+       "dp": 3,
+       "s": [
+        "Reacts: [[a]] × [[p]]% = [[=a*p/100|3]] mol",
+        "[PCl₃] = [Cl₂] = [[=a*p/100/v|4]] M; [PCl₅] = [[=a*(1-p/100)/v|4]] M",
+        "Kc = [[=(a*p/100/v)**2|5]] ÷ [[=a*(1-p/100)/v|4]] = [[=((a*p/100)/v)**2/((a*(1-p/100))/v)|3]] M"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Why must amounts be divided by the volume before substituting into Kc?",
+       "a": "Kc is defined in terms of concentrations (M = mol L⁻¹), not amounts; using mol would give the wrong value whenever the volume is not 1 L (and the units do not cancel).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The 'C' row of an ICE table must be in…",
+       "o": [
+        "the ratio of molar masses",
+        "the mole ratio of the equation",
+        "equal amounts",
+        "concentrations only"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -4893,6 +5222,57 @@
          "Heating favours the endothermic reverse reaction, so equilibrium shifts left, forming more brown NO₂."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: explaining a shift fully",
+       "p": [
+        "Question: 'The equilibrium 2CrO₄²⁻(aq) (yellow) + 2H⁺(aq) ⇌ Cr₂O₇²⁻(aq) (orange) + H₂O(l) is yellow-orange. Predict and explain the colour change when a few drops of concentrated HCl are added.'",
+        "Model answer: 'Adding HCl increases [H⁺]. By Le Chatelier's principle the system partially opposes this by shifting to the right, using up some of the added H⁺. More Cr₂O₇²⁻ forms and [CrO₄²⁻] falls, so the solution becomes more orange. Kc is unchanged because the temperature is constant.'",
+        "Adding NaOH removes H⁺ (H⁺ + OH⁻ → H₂O), so the system shifts left and becomes more yellow."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Predict the shift: 1 = right, −1 = left, 0 = none",
+         "head": [
+          "System and change",
+          "Shift"
+         ],
+         "rows": [
+          [
+           "N₂O₄(g) ⇌ 2NO₂(g): increase volume",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "2SO₂ + O₂ ⇌ 2SO₃, ΔH < 0: cool",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "H₂ + I₂ ⇌ 2HI: add a catalyst",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺: add water",
+           {
+            "a": -1
+           }
+          ],
+          [
+           "CO + 2H₂ ⇌ CH₃OH, ΔH < 0: heat",
+           {
+            "a": -1
+           }
+          ]
+         ],
+         "cap": "Concentration/pressure: away from what is added. Temperature: towards the endothermic side when heated."
+        }
+       ]
       }
      ],
      "qs": [
@@ -4948,6 +5328,30 @@
        "t": "c",
        "q": "Describe the shape of the concentration–time graph when a reactant gas is added to an equilibrium mixture.",
        "a": "A vertical jump in that reactant's concentration, then a gradual decrease in it and in the other reactant(s), and a gradual increase in the product(s), until new flat lines (new equilibrium).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "For CO(g) + 2H₂(g) ⇌ CH₃OH(g), predict the effect of adding argon at constant volume.",
+       "a": "No shift: the concentrations (partial pressures) of the reacting gases are unchanged.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why Le Chatelier's principle says the system 'partially' opposes a change.",
+       "a": "The shift reduces the effect of the change but does not completely reverse it; for example, after adding a reactant its concentration settles above the original value.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "For 2NO₂(g) ⇌ N₂O₄(g), ΔH < 0, the value of Kc increases when…",
+       "o": [
+        "pressure increases",
+        "temperature decreases",
+        "NO₂ is added",
+        "a catalyst is added"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -5058,6 +5462,13 @@
          "The yield is already high (above 95%) at moderate pressure, so the extra cost and energy of high pressure are not worth the small gain."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: green chemistry and an industrial process",
+       "p": [
+        "Question: 'Ammonia production uses about 1–2% of the world's energy. Discuss how the choice of conditions reflects the conflict between rate and yield, and suggest how green chemistry principles could reduce its environmental impact.'",
+        "Model points: the reaction is exothermic, so a low temperature favours yield but gives a slow rate; about 400–450 °C with an iron catalyst is a compromise. High pressure (about 20 000 kPa) favours both yield (4 gas → 2 gas) and rate but costs energy. Removing NH₃ and recycling N₂ and H₂ give a high overall conversion. Green chemistry: better catalysts that work at lower temperatures (catalysis, design for energy efficiency); hydrogen from renewable-powered electrolysis instead of natural gas (renewable feedstocks), removing most of the process's CO₂ emissions."
+       ]
       }
      ],
      "qs": [
@@ -5101,6 +5512,30 @@
         "the temperature"
        ],
        "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why ammonia is removed from the reaction mixture as it forms.",
+       "a": "Lowering [NH₃] shifts the equilibrium to the right (Le Chatelier), so more N₂ and H₂ convert to ammonia.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "An endothermic industrial reaction is best run at…",
+       "o": [
+        "a low temperature for high yield",
+        "a high temperature, which favours both rate and yield",
+        "any temperature",
+        "0 °C"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Suggest one way to make an industrial process more energy efficient.",
+       "a": "Use a more effective catalyst to allow a lower temperature; recover and reuse heat from exothermic steps; recycle unreacted reactants.",
        "e": ""
       }
      ]
@@ -5261,6 +5696,59 @@
          "2Cu²⁺(aq) + 2H₂O(l) → 2Cu(s) + O₂(g) + 4H⁺(aq)"
         ]
        ]
+      },
+      {
+       "h": "Exam-style: electrolysis of a mixture",
+       "p": [
+        "Aqueous solution containing 1.0 M Cu(NO₃)₂ and 1.0 M ZnSO₄ is electrolysed with inert electrodes. Cathode: oxidants present are Cu²⁺ (+0.34), H₂O (−0.83), Zn²⁺ (−0.76). The strongest, Cu²⁺, is reduced first: Cu deposits. Anode: reductants present are H₂O (+1.23), NO₃⁻ and SO₄²⁻ (not listed as reductants): water is oxidised: O₂ and H⁺ form, so the solution becomes acidic.",
+        "Once the Cu²⁺ is used up, what is reduced next? Zn²⁺/Zn (−0.76 V) sits above water (−0.83 V), so Zn²⁺ is the stronger oxidant and zinc plates next. The two values are close, so some H₂ also forms in practice: always state that predictions from the series assume standard conditions."
+       ]
+      },
+      {
+       "h": "Practice",
+       "p": [],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Products of electrolysis (inert electrodes): type 1 if the claim is correct, 0 if not",
+         "head": [
+          "Electrolyte",
+          "Claim",
+          "Correct?"
+         ],
+         "rows": [
+          [
+           "Molten ZnCl₂",
+           "zinc at the cathode",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Aqueous KCl (dilute)",
+           "potassium at the cathode",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "Aqueous AgNO₃",
+           "silver at the cathode, oxygen at the anode",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Aqueous NaBr (1 M)",
+           "bromine at the anode",
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "Compare all species present, including water."
+        }
+       ]
       }
      ],
      "qs": [
@@ -5316,6 +5804,30 @@
        "t": "c",
        "q": "State one limitation of using the electrochemical series to predict electrolysis products.",
        "a": "It assumes standard conditions (1.00 M); at high concentration, for example, Cl⁻ is oxidised to Cl₂ instead of water to O₂. It also ignores the rates of the electrode reactions.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Predict the products of electrolysing 1 M aqueous CuCl₂ with inert electrodes, using the series.",
+       "a": "Cathode: copper (Cu²⁺ is a stronger oxidant than water). Anode: the series predicts oxygen (water, +1.23, is a slightly stronger reductant than Cl⁻, +1.36), though with concentrated chloride, chlorine forms.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "During electrolysis of aqueous Na₂SO₄, the solution near the anode becomes…",
+       "o": [
+        "basic",
+        "acidic",
+        "neutral",
+        "a precipitate"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does the anode in electroplating with copper lose mass?",
+       "a": "The copper anode is the strongest reductant present, so it is oxidised to Cu²⁺(aq) and dissolves.",
        "e": ""
       }
      ]
@@ -5406,6 +5918,14 @@
          "It is a solid that stays on the electrodes, so it is available to be converted back to Pb and PbO₂ when the reaction is reversed."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: a rechargeable cell",
+       "p": [
+        "A nickel–metal hydride cell discharges with the half-equations (simplified): at the negative electrode MH(s) + OH⁻(aq) → M(s) + H₂O(l) + e⁻; at the positive electrode NiOOH(s) + H₂O(l) + e⁻ → Ni(OH)₂(s) + OH⁻(aq).",
+        "(a) Which electrode is the anode during discharge? The negative electrode (oxidation of MH). (b) Write the reaction at the positive electrode during recharging: Ni(OH)₂(s) + OH⁻(aq) → NiOOH(s) + H₂O(l) + e⁻ (oxidation, so it is now the anode). (c) Why can it be recharged? All the reactants and products are solids that stay on the electrodes, and the reactions are reversible. (d) To recharge, connect the charger's positive terminal to the cell's positive electrode.",
+        "Specific cells are not required, but VCAA gives unfamiliar cells and expects you to apply the principles: identify oxidation and reduction, polarity, and what happens when the reactions are reversed."
+       ]
       }
      ],
      "qs": [
@@ -5461,6 +5981,30 @@
         "becomes zero"
        ],
        "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "When recharging, the charger's negative terminal is connected to…",
+       "o": [
+        "the cell's positive electrode",
+        "the cell's negative electrode",
+        "either electrode",
+        "the electrolyte"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give a reason rechargeable cells eventually stop holding charge.",
+       "a": "Side reactions and changes in the electrodes (e.g. crystal growth, loss of active material) mean the reactions are not perfectly reversed each cycle.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why products in a commercial electrolytic cell are removed as they form.",
+       "a": "To stop them reacting with each other or the electrolyte (lowering yield or causing hazards) and to allow continuous operation.",
        "e": ""
       }
      ]
@@ -5531,6 +6075,19 @@
          "2 mol (2H⁺ + 2e⁻ → H₂)."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: evaluating hydrogen production",
+       "p": [
+        "Question: 'Hydrogen can be made by steam reforming of methane (CH₄ + 2H₂O → CO₂ + 4H₂) or by PEM electrolysis powered by wind. Evaluate the two methods with reference to green chemistry.'",
+        "Model points: steam reforming is cheap and established, but uses a fossil feedstock and releases 1 mol CO₂ for every 4 mol H₂. PEM electrolysis with wind power uses a renewable feedstock (water) and renewable energy, releasing no CO₂ in production; its by-product, O₂, is harmless. But electrolysers and their platinum and iridium catalysts are expensive, and wind is intermittent, so hydrogen storage is needed. Green hydrogen better meets the principles of using renewable feedstocks and preventing waste, while catalysis research aims to cut its cost."
+       ],
+       "check": [
+        [
+         "How many moles of CO₂ are released per kilogram of hydrogen made by steam reforming?",
+         "1 kg H₂ = 500 mol; CO₂ = 500 ÷ 4 = 125 mol (5.5 kg)."
+        ]
+       ]
       }
      ],
      "qs": [
@@ -5568,6 +6125,30 @@
        "t": "c",
        "q": "Give two challenges in scaling up green hydrogen.",
        "a": "High cost of electrolysers and rare-metal catalysts; intermittent solar and wind supply; storing and transporting hydrogen safely.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which method produces hydrogen with no CO₂ emissions during production?",
+       "o": [
+        "Steam reforming of methane",
+        "Coal gasification",
+        "Wind-powered PEM electrolysis",
+        "Burning methane"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "In artificial photosynthesis, what are the roles of the two catalysts?",
+       "a": "The water-oxidation catalyst oxidises water to O₂ and H⁺; the proton-reduction catalyst reduces H⁺ to H₂.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is a membrane needed in a PEM electrolyser?",
+       "a": "It conducts H⁺ between the electrodes while keeping the H₂ and O₂ products separate, preventing an explosive mixture.",
        "e": ""
       }
      ]
@@ -5668,6 +6249,14 @@
          "Silver: 1 mol e⁻ gives 1 mol Ag (107.9 g) but only 0.5 mol Cu (31.8 g)."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: electroplating a part",
+       "p": [
+        "A steel bracket with a surface area of 150 cm² is to be plated with a 0.020 mm layer of nickel (density 8.90 g cm⁻³) using 2.50 A. How long will it take?",
+        "Volume of nickel = 150 cm² × 0.0020 cm = 0.300 cm³; mass = 0.300 × 8.90 = 2.67 g; n(Ni) = 2.67 ÷ 58.7 = 0.0455 mol; n(e⁻) = 0.0910 mol (Ni²⁺ + 2e⁻ → Ni); Q = 0.0910 × 96 500 = 8781 C; t = 8781 ÷ 2.50 = 3512 s = 58.5 minutes.",
+        "Current efficiency: if only 90% of the current actually deposits nickel (the rest produces H₂ from water), the time needed rises to 3512 ÷ 0.90 = 3902 s."
+       ]
       }
      ],
      "qs": [
@@ -5753,6 +6342,48 @@
        "t": "c",
        "q": "In the electrolysis of water, why is the volume of hydrogen twice the volume of oxygen?",
        "a": "Each H₂ needs 2 electrons while each O₂ releases 4, so the same charge gives twice as many moles of H₂ as O₂; at the same T and P, volume is proportional to moles.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A part needs [[g]] g of nickel (M 58.7) at [[I]] A. Time (min, 1 d.p.)?",
+       "vars": {
+        "g": [
+         0.5,
+         5,
+         0.5
+        ],
+        "I": [
+         0.5,
+         5,
+         0.5
+        ]
+       },
+       "ans": "g/58.7*2*96500/I/60",
+       "dp": 1,
+       "s": [
+        "n(Ni) = [[g]] ÷ 58.7 = [[=g/58.7|5]] mol; n(e⁻) = × 2 = [[=2*g/58.7|5]]",
+        "Q = × 96 500 = [[=2*g/58.7*96500|0]] C",
+        "t = Q ÷ [[I]] = [[=2*g/58.7*96500/I|0]] s = [[=g/58.7*2*96500/I/60|1]] min"
+       ],
+       "unit": "min"
+      },
+      {
+       "t": "c",
+       "q": "Why might the actual mass of metal deposited be less than the Faraday calculation predicts?",
+       "a": "Some current is used in side reactions (e.g. reduction of water to H₂), and some metal may not adhere or may be lost when the part is rinsed.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In an electroplating cell, the object to be plated is the…",
+       "o": [
+        "anode",
+        "cathode",
+        "salt bridge",
+        "electrolyte"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -5866,6 +6497,57 @@
          "Three: pentane, 2-methylbutane and 2,2-dimethylpropane."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: from percentage composition to structure",
+       "p": [
+        "An organic liquid contains 54.5% C, 9.1% H and 36.4% O by mass; its molar mass is 88.0 g mol⁻¹. Find its molecular formula.",
+        "In 100 g: C 54.5 ÷ 12.0 = 4.54 mol; H 9.1 ÷ 1.0 = 9.1 mol; O 36.4 ÷ 16.0 = 2.28 mol. Divide by the smallest (2.28): 2 : 4 : 1, so the empirical formula is C₂H₄O (M = 44.0). 88.0 ÷ 44.0 = 2, so the molecular formula is C₄H₈O₂.",
+        "C₄H₈O₂ could be butanoic acid, 2-methylpropanoic acid, or an ester such as ethyl ethanoate or methyl propanoate: these are structural isomers. Spectroscopy (Unit 4 Area of Study 2) decides between them."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Empirical formula: 40.0% C, 6.7% H, 53.3% O; M = 180 g mol⁻¹",
+         "head": [
+          "Quantity",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Whole-number ratio C",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Whole-number ratio H",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Whole-number ratio O",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Empirical formula mass",
+           {
+            "a": 30
+           }
+          ],
+          [
+           "Multiplier",
+           {
+            "a": 6
+           }
+          ]
+         ],
+         "cap": "Divide each percentage by the molar mass, then by the smallest result. Molecular formula C₆H₁₂O₆."
+        }
+       ]
       }
      ],
      "qs": [
@@ -5921,6 +6603,42 @@
        "t": "c",
        "q": "Explain why long carbon chains are stable.",
        "a": "C–C and C–H bonds are strong covalent bonds, so a lot of energy is needed to break them.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "An alkane has [[n]] carbon atoms. What is its molar mass (g mol⁻¹)?",
+       "vars": {
+        "n": [
+         1,
+         10,
+         1
+        ]
+       },
+       "ans": "12*n+2*n+2",
+       "dp": 1,
+       "s": [
+        "CₙH₂ₙ₊₂: [[n]] C and [[=2*n+2|0]] H",
+        "M = [[n]] × 12.0 + [[=2*n+2|0]] × 1.0 = [[=14*n+2|1]]"
+       ],
+       "unit": "g/mol"
+      },
+      {
+       "t": "c",
+       "q": "How many alcohols have the formula C₄H₁₀O? Name them.",
+       "a": "Four: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "How many structural isomers does C₅H₁₂ have?",
+       "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -6114,6 +6832,51 @@
          "Propan-2-amine (note: this is a primary amine, as N is bonded to one carbon)."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: naming traps",
+       "p": [
+        "Three common traps in VCAA questions:",
+        "Hydroxy groups on a carboxylic acid are named as a prefix: CH₃CH(OH)CH₂COOH is 3-hydroxybutanoic acid (the –COOH carbon is C1)."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Structure",
+          "Wrong",
+          "Right",
+          "Why"
+         ],
+         "rows": [
+          [
+           "CH₃CHClCH(CH₃)CH₃",
+           "3-chloro-2-methylbutane",
+           "2-chloro-3-methylbutane",
+           "Locants tie (2,3 either way): give the lower number to the group first in alphabetical order"
+          ],
+          [
+           "CH₃CH₂CH(CH₃)CH₂OH",
+           "2-ethylpropan-1-ol",
+           "2-methylbutan-1-ol",
+           "Choose the longest chain containing the functional group"
+          ],
+          [
+           "CH₂=CHCH₂OH",
+           "prop-1-en-3-ol",
+           "prop-2-en-1-ol",
+           "The suffix group (–OH) gets the lowest locant"
+          ],
+          [
+           "CH₃CH₂COOCH₃",
+           "propyl methanoate",
+           "methyl propanoate",
+           "Alkyl from the alcohol first, then the acid part, which contains the C=O"
+          ]
+         ],
+         "cap": "Check every name by drawing it back from the name."
+        }
+       ]
       }
      ],
      "qs": [
@@ -6175,6 +6938,30 @@
        "t": "c",
        "q": "Give the semi-structural formula of butanamide.",
        "a": "CH₃CH₂CH₂CONH₂",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Name CH₃CH(NH₂)CH₂CH₃.",
+       "a": "Butan-2-amine.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Name the ester formed from methanoic acid and ethanol.",
+       "a": "Ethyl methanoate, HCOOCH₂CH₃.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The correct name of CH₃CH(CH₃)CH₂CH₂CH₃ is…",
+       "o": [
+        "4-methylpentane",
+        "2-methylpentane",
+        "1,1-dimethylbutane",
+        "hexane"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -6284,6 +7071,51 @@
          "Pentane < butan-1-ol < butanoic acid."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: explaining boiling points",
+       "p": [
+        "Question: 'Explain the order of boiling points: butane (−1 °C) < ethanol (78 °C) < propan-1-ol (97 °C) < propanoic acid (141 °C).'",
+        "Model answer: 'Butane molecules are held together only by dispersion forces, which are weak, so little energy is needed to separate them. Ethanol and propan-1-ol also have hydrogen bonds between –OH groups, which are much stronger. Propan-1-ol has a longer chain than ethanol, so its dispersion forces are stronger. Propanoic acid has both –OH and C=O, so each molecule can form more hydrogen bonds (pairs of acid molecules hydrogen bond strongly to each other), giving the highest boiling point.'",
+        "Branching: pentane (36 °C), 2-methylbutane (28 °C) and 2,2-dimethylpropane (10 °C) all have the same formula. More branched molecules are more compact, so they have less surface contact and weaker dispersion forces."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Rank boiling points from 1 (lowest) to 4 (highest)",
+         "head": [
+          "Compound",
+          "Rank"
+         ],
+         "rows": [
+          [
+           "propan-1-ol",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "butane",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "propanoic acid",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "ethanol",
+           {
+            "a": 2
+           }
+          ]
+         ],
+         "cap": "Compare intermolecular forces first, then chain length."
+        }
+       ]
       }
      ],
      "qs": [
@@ -6333,6 +7165,30 @@
         "C–O bonds"
        ],
        "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does 2,2-dimethylpropane boil at a lower temperature than pentane?",
+       "a": "It is more branched and compact, so there is less surface contact between molecules and weaker dispersion forces.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain why ethanoic acid mixes with water but octanoic acid does not dissolve well.",
+       "a": "Both can hydrogen bond with water, but octanoic acid's long non-polar chain disrupts water's hydrogen bonding and interacts only through dispersion forces.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Within a homologous series, viscosity generally…",
+       "o": [
+        "decreases as chains lengthen",
+        "increases as chains lengthen",
+        "does not change",
+        "depends only on the functional group"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -6433,6 +7289,14 @@
        "p": [
         "Addition reactions give one product with no by-product, so their atom economy is 100%. Substitution reactions always produce a by-product (HCl, NaCl, Cl⁻), so their atom economy is lower and there is waste to deal with. This is why industry makes ethanol by hydrating ethene rather than from chloroethane (and by fermentation where renewable feedstocks are preferred)."
        ]
+      },
+      {
+       "h": "Exam-style: predicting products",
+       "p": [
+        "Addition to an unsymmetrical alkene can give two products. Propene + HCl gives 1-chloropropane and 2-chloropropane; propene + H₂O (with an acid catalyst) gives propan-1-ol and propan-2-ol. A symmetrical alkene, such as but-2-ene, gives only one product (butan-2-ol with water).",
+        "Substitution of haloalkanes: CH₃CH₂CH₂Cl + OH⁻ → CH₃CH₂CH₂OH + Cl⁻ (heat with aqueous NaOH), and CH₃CH₂CH₂Cl + NH₃ → CH₃CH₂CH₂NH₂ + HCl (gives propan-1-amine).",
+        "Substitution of alkanes by chlorine (in UV light) gives a mixture: chloromethane, dichloromethane and so on, plus HCl. So it has a lower atom economy than addition, which has 100% atom economy because all atoms end up in the single product."
+       ]
       }
      ],
      "qs": [
@@ -6482,6 +7346,42 @@
        "t": "c",
        "q": "Why does adding water to propene give two products?",
        "a": "Propene is unsymmetrical: the OH can add to carbon 1 or carbon 2, giving propan-1-ol or propan-2-ol.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The product of but-2-ene + H₂O (catalyst) is…",
+       "o": [
+        "butan-1-ol only",
+        "butan-2-ol only",
+        "a mixture of butan-1-ol and butan-2-ol",
+        "butanoic acid"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "[[m]] g of ethene (M 28.0) reacts completely with steam. What mass of ethanol (M 46.0) forms (g, 1 d.p.)?",
+       "vars": {
+        "m": [
+         10,
+         200,
+         5
+        ]
+       },
+       "ans": "m/28*46",
+       "dp": 1,
+       "s": [
+        "n(C₂H₄) = [[m]] ÷ 28.0 = [[=m/28|4]] mol = n(C₂H₅OH)",
+        "m = × 46.0 = [[=m/28*46|1]] g"
+       ],
+       "unit": "g"
+      },
+      {
+       "t": "c",
+       "q": "Write an equation for the reaction of chloroethane with ammonia.",
+       "a": "CH₃CH₂Cl + NH₃ → CH₃CH₂NH₂ + HCl (ethanamine forms).",
        "e": ""
       }
      ]
@@ -6577,6 +7477,41 @@
          "Propanoic acid and methanol."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: a reaction pathway",
+       "p": [
+        "Question: 'Starting from ethene and any inorganic reagents, outline a pathway to ethyl ethanoate. Give reagents and conditions for each step.'",
+        "Points examiners look for: name both reactants in step 3, give the catalyst, and show water as a product. Tertiary alcohols are not oxidised by dichromate (no colour change); secondary alcohols give ketones."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Step",
+          "Reaction",
+          "Reagents and conditions"
+         ],
+         "rows": [
+          [
+           "1",
+           "ethene → ethanol",
+           "H₂O(g), H₃PO₄ catalyst, heat"
+          ],
+          [
+           "2",
+           "ethanol → ethanoic acid",
+           "acidified K₂Cr₂O₇ (orange → green) or acidified KMnO₄ (purple → colourless), heat"
+          ],
+          [
+           "3",
+           "ethanoic acid + ethanol → ethyl ethanoate + water",
+           "concentrated H₂SO₄ catalyst, heat under reflux"
+          ]
+         ],
+         "cap": "Use some of the ethanol from step 1 in step 3."
+        }
+       ]
       }
      ],
      "qs": [
@@ -6626,6 +7561,48 @@
        "t": "c",
        "q": "Why is concentrated sulfuric acid used in esterification?",
        "a": "It is a catalyst (speeds up the reaction); it also absorbs water, which helps shift the equilibrium towards the ester.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "[[m]] g of ethanoic acid (M 60.0) reacts with excess ethanol; the yield is [[p]]%. Mass of ethyl ethanoate (M 88.0) (g, 1 d.p.)?",
+       "vars": {
+        "m": [
+         5,
+         50,
+         1
+        ],
+        "p": [
+         40,
+         90,
+         5
+        ]
+       },
+       "ans": "m/60*88*p/100",
+       "dp": 1,
+       "s": [
+        "n(acid) = [[m]] ÷ 60.0 = [[=m/60|4]] mol",
+        "Theoretical mass = × 88.0 = [[=m/60*88|2]] g",
+        "Actual = × [[p]]% = [[=m/60*88*p/100|1]] g"
+       ],
+       "unit": "g"
+      },
+      {
+       "t": "m",
+       "q": "Which alcohol shows no colour change with acidified K₂Cr₂O₇?",
+       "o": [
+        "propan-1-ol",
+        "propan-2-ol",
+        "2-methylpropan-2-ol",
+        "ethanol"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Name the ester and write the equation for the reaction of propanoic acid with methanol.",
+       "a": "Methyl propanoate: CH₃CH₂COOH + CH₃OH ⇌ CH₃CH₂COOCH₃ + H₂O.",
        "e": ""
       }
      ]
@@ -6724,6 +7701,14 @@
          "Two (one per peptide link)."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: counting water in condensation and hydrolysis",
+       "p": [
+        "Joining n monomers in a chain releases (n − 1) water molecules; hydrolysing the chain needs (n − 1) water molecules. A triglyceride forms from glycerol and three fatty acids, releasing 3 H₂O; hydrolysis needs 3 H₂O.",
+        "Glycine and alanine can form two different dipeptides, Gly-Ala and Ala-Gly, because either amino group can bond to the other's carboxyl group. In each, the peptide (amide) link is –CO–NH–.",
+        "Biodiesel: triglyceride + 3CH₃OH → glycerol + 3 fatty acid methyl esters (KOH catalyst). Each triglyceride gives one glycerol and three biodiesel molecules."
+       ]
       }
      ],
      "qs": [
@@ -6784,6 +7769,46 @@
        "t": "c",
        "q": "Give one advantage and one disadvantage of biodiesel compared with diesel.",
        "a": "Advantage: renewable and biodegradable, and its CO₂ was recently absorbed by plants. Disadvantage: more viscous, can gel in cold weather; crops compete with food for land.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A polypeptide is made from [[n]] amino acids. How many water molecules are released?",
+       "vars": {
+        "n": [
+         5,
+         150,
+         1
+        ]
+       },
+       "ans": "n-1",
+       "dp": 0,
+       "s": [
+        "n − 1 = [[=n-1|0]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "[[m]] g of a triglyceride (M 885 g mol⁻¹) is fully hydrolysed. Mass of glycerol (M 92.0) formed (g, 2 d.p.)?",
+       "vars": {
+        "m": [
+         10,
+         100,
+         5
+        ]
+       },
+       "ans": "m/885*92",
+       "dp": 2,
+       "s": [
+        "n(triglyceride) = [[m]] ÷ 885 = [[=m/885|5]] mol = n(glycerol)",
+        "m = × 92.0 = [[=m/885*92|2]] g"
+       ],
+       "unit": "g"
+      },
+      {
+       "t": "c",
+       "q": "Why can glycine and alanine form two different dipeptides?",
+       "a": "The peptide bond can form between the –COOH of glycine and the –NH₂ of alanine, or the other way round, giving Gly-Ala or Ala-Gly.",
        "e": ""
       }
      ]
@@ -6918,6 +7943,54 @@
          "cap": "Atom economy uses the balanced equation."
         }
        ]
+      },
+      {
+       "h": "Exam-style: multi-step yield and atom economy",
+       "p": [
+        "Overall yield of a multi-step synthesis = the product of the step yields. Two steps at 80% and 70%: 0.80 × 0.70 = 0.56, so 56% overall. This is why short pathways are preferred.",
+        "Atom economy = (molar mass of desired product ÷ total molar mass of reactants) × 100. For ethanoic acid + ethanol → ethyl ethanoate + water: 88.0 ÷ (60.0 + 46.0) × 100 = 83.0%. Atom economy depends only on the equation; percentage yield depends on what happened in the lab."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Atom economy (%, 1 d.p.); use C 12.0, H 1.0, O 16.0, Cl 35.5",
+         "head": [
+          "Reaction",
+          "Atom economy"
+         ],
+         "rows": [
+          [
+           "C₂H₄ + H₂O → C₂H₅OH",
+           {
+            "a": 100,
+            "dp": 1
+           }
+          ],
+          [
+           "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O",
+           {
+            "a": 83.0,
+            "dp": 1
+           }
+          ],
+          [
+           "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+           {
+            "a": 51.1,
+            "dp": 1
+           }
+          ],
+          [
+           "C₂H₆ + Cl₂ → C₂H₅Cl + HCl",
+           {
+            "a": 63.9,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "For fermentation, the desired product is both ethanol molecules: 2 × 46.0 ÷ 180.0."
+        }
+       ]
       }
      ],
      "qs": [
@@ -6993,6 +8066,51 @@
        "t": "c",
        "q": "Give one example of the green chemistry principle 'use of renewable feedstocks'.",
        "a": "Making ethanol by fermenting sugar from crops, or biodiesel from plant oils, instead of from crude oil.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A three-step synthesis has step yields of [[a]]%, [[b]]% and [[c]]%. Overall yield (%, 1 d.p.)?",
+       "vars": {
+        "a": [
+         50,
+         95,
+         5
+        ],
+        "b": [
+         50,
+         95,
+         5
+        ],
+        "c": [
+         50,
+         95,
+         5
+        ]
+       },
+       "ans": "a*b*c/10000",
+       "dp": 1,
+       "s": [
+        "Overall = [[a]]% × [[b]]% × [[c]]% = [[=a*b*c/10000|1]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "c",
+       "q": "A reaction has 100% atom economy but a 45% yield. Explain how both can be true.",
+       "a": "Atom economy depends only on the balanced equation (all reactant atoms end up in the product); yield is lowered by incomplete reaction, side reactions or losses during purification.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which change improves atom economy rather than yield?",
+       "o": [
+        "Recycling unreacted reactants",
+        "Choosing a pathway with no by-products",
+        "Using a better catalyst",
+        "Careful filtration"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -7096,6 +8214,45 @@
          "Distillation: recrystallisation is for solids (VCAA 2024)."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: identifying unlabelled liquids",
+       "p": [
+        "Three bottles contain hex-1-ene, hexan-1-ol and hexanoic acid. Plan tests to identify them.",
+        "Purity: a pure solid melts sharply at its known melting point; an impure sample melts lower and over a wider range. Compare with the literature value."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Test",
+          "hex-1-ene",
+          "hexan-1-ol",
+          "hexanoic acid"
+         ],
+         "rows": [
+          [
+           "Bromine water",
+           "orange → colourless",
+           "stays orange",
+           "stays orange"
+          ],
+          [
+           "Sodium carbonate solution",
+           "no change",
+           "no change",
+           "bubbles of CO₂"
+          ],
+          [
+           "Acidified K₂Cr₂O₇, warm",
+           "no change expected",
+           "orange → green",
+           "no change"
+          ]
+         ],
+         "cap": "Two tests are enough: bromine water then sodium carbonate."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7151,6 +8308,30 @@
         "any temperature"
        ],
        "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which reagent gives bubbles with a carboxylic acid but not with an alcohol?",
+       "o": [
+        "Bromine water",
+        "Sodium carbonate",
+        "Acidified dichromate",
+        "Water"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A sample of aspirin melts over 128–133 °C; pure aspirin melts at 136 °C. What does this suggest?",
+       "a": "The sample is impure: its melting point is lower and spread over a range.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is bromine water decolourised by an alkene but not by an alkane in the dark?",
+       "a": "The alkene's C=C undergoes an addition reaction with Br₂; alkanes need UV light to react with bromine (substitution).",
        "e": ""
       }
      ]
@@ -7248,6 +8429,53 @@
          "cap": "Iodine number = mass of I₂ per 100 g."
         }
        ]
+      },
+      {
+       "h": "Exam-style: iodine number and C=C count",
+       "p": [
+        "Iodine number = mass of I₂ (g) that reacts with 100 g of fat or oil. A 0.500 g sample of oil reacts with 0.640 g of I₂: iodine number = 0.640 ÷ 0.500 × 100 = 128.",
+        "Counting C=C: an oil (M 878 g mol⁻¹) has iodine number 86.7. In 100 g: n(I₂) = 86.7 ÷ 253.8 = 0.342 mol; n(oil) = 100 ÷ 878 = 0.114 mol. Ratio 0.342 ÷ 0.114 = 3.0, so each molecule has 3 C=C bonds (one I₂ adds across each)."
+       ]
+      },
+      {
+       "h": "Exam-style: vitamin C by redox titration",
+       "p": [
+        "Vitamin C (ascorbic acid, C₆H₈O₆, M 176.0) reacts 1 : 1 with iodine: C₆H₈O₆ + I₂ → C₆H₆O₆ + 2H⁺ + 2I⁻. Starch indicator turns blue-black at the end point when excess I₂ appears."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "A 20.00 mL juice aliquot needs a titre of 12.40 mL of 0.00500 M I₂",
+         "head": [
+          "Quantity",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "n(I₂) in mmol (3 d.p.)",
+           {
+            "a": 0.062,
+            "dp": 3
+           }
+          ],
+          [
+           "Mass of vitamin C in the aliquot (mg, 1 d.p.)",
+           {
+            "a": 10.9,
+            "dp": 1
+           }
+          ],
+          [
+           "mg per 100 mL of juice (1 d.p.)",
+           {
+            "a": 54.6,
+            "dp": 1
+           }
+          ]
+         ],
+         "cap": "mmol × mg/mmol: molar mass in g mol⁻¹ equals mg mmol⁻¹."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7333,6 +8561,45 @@
        "t": "c",
        "q": "Why are concordant titres (within 0.10 mL) required?",
        "a": "They show precision; averaging concordant results reduces random error.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "[[o]] g of oil reacts with [[i]] g of I₂. Iodine number (nearest whole)?",
+       "vars": {
+        "o": [
+         0.2,
+         1,
+         0.1
+        ],
+        "i": [
+         0.2,
+         1.5,
+         0.05
+        ]
+       },
+       "ans": "i/o*100",
+       "dp": 0,
+       "s": [
+        "Iodine number = [[i]] ÷ [[o]] × 100 = [[=i/o*100|0]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Why does a higher iodine number indicate a more unsaturated oil?",
+       "a": "More C=C double bonds per molecule means more I₂ can add, so more iodine reacts per 100 g.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In the vitamin C titration with iodine, the end point is…",
+       "o": [
+        "colourless → pink",
+        "the first permanent blue-black colour",
+        "orange → green",
+        "purple → colourless"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -7434,6 +8701,45 @@
          "COOH⁺ (45) suggests a carboxylic acid, such as propanoic acid (M = 74)."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: using fragments and isotopes",
+       "p": [
+        "A compound has peaks at m/z 74 (molecular ion), 57, 45 and 29. Differences from 74: 74 − 57 = 17 (loss of OH), 74 − 29 = 45 (loss of COOH). The peaks at 45 (COOH⁺) and 29 (C₂H₅⁺) suggest propanoic acid, CH₃CH₂COOH (M = 74).",
+        "Chlorine has two isotopes, ³⁵Cl and ³⁷Cl, in about a 3 : 1 ratio. A compound with one Cl atom shows two molecular ion peaks 2 units apart with heights about 3 : 1, e.g. C₃H₇Cl at m/z 78 and 80."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Loss from M⁺",
+          "Likely fragment lost"
+         ],
+         "rows": [
+          [
+           "15",
+           "CH₃"
+          ],
+          [
+           "17",
+           "OH"
+          ],
+          [
+           "29",
+           "C₂H₅ (or CHO)"
+          ],
+          [
+           "31",
+           "OCH₃"
+          ],
+          [
+           "45",
+           "COOH"
+          ]
+         ],
+         "cap": "Fragments are lost as neutral species; only the charged piece is detected."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7497,6 +8803,41 @@
         "a peak at m/z = 56",
         "56 g mol⁻¹ m/z",
         "m/z 56 units"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "An alkane's molecular ion peak is at m/z [[=14*n+2|0]]. How many carbon atoms does it have?",
+       "vars": {
+        "n": [
+         2,
+         10,
+         1
+        ]
+       },
+       "ans": "n",
+       "dp": 0,
+       "s": [
+        "CₙH₂ₙ₊₂ has M = 14n + 2",
+        "n = ([[=14*n+2|0]] − 2) ÷ 14 = [[n]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "A spectrum shows peaks at m/z 78 and 80 in a 3 : 1 ratio. What does this suggest?",
+       "a": "The molecule contains one chlorine atom (³⁵Cl and ³⁷Cl).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A peak 15 units below the molecular ion suggests loss of…",
+       "o": [
+        "OH",
+        "CH₃",
+        "C₂H₅",
+        "COOH"
        ],
        "a": 1,
        "e": ""
@@ -7617,6 +8958,41 @@
          "A ketone (or aldehyde/ester): a carboxylic acid would also show the very broad O–H from 2500 to 3500 cm⁻¹."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: telling three compounds apart",
+       "p": [
+        "Propan-1-ol, propanal and propanoic acid: use the Data Book ranges.",
+        "The fingerprint region (below about 1500 cm⁻¹) is unique to each compound: match it against a reference spectrum to confirm identity. IR identifies functional groups; it does not give the carbon skeleton."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Compound",
+          "O–H",
+          "C=O"
+         ],
+         "rows": [
+          [
+           "propan-1-ol",
+           "broad, 3200–3600 cm⁻¹",
+           "absent"
+          ],
+          [
+           "propanal",
+           "absent",
+           "strong, 1660–1745 cm⁻¹"
+          ],
+          [
+           "propanoic acid",
+           "very broad, 2500–3500 cm⁻¹",
+           "strong, 1680–1740 cm⁻¹"
+          ]
+         ],
+         "cap": "All three show C–H at 2850–3090 cm⁻¹, so that peak does not help."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7666,6 +9042,30 @@
         "not used"
        ],
        "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A spectrum shows a very broad absorption from 2500–3500 cm⁻¹ and a strong peak at 1710 cm⁻¹. The compound is most likely…",
+       "o": [
+        "an alcohol",
+        "a ketone",
+        "a carboxylic acid",
+        "an alkane"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why can't IR spectroscopy alone distinguish propan-1-ol from propan-2-ol?",
+       "a": "Both have the same bonds (O–H, C–O, C–H), so their main absorptions match; only the fingerprint regions differ, which needs reference spectra (NMR distinguishes them easily).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "An ester and a ketone both show C=O. How could IR distinguish them?",
+       "a": "Use the Data Book ranges: esters 1720–1750 cm⁻¹, ketones 1680–1700 cm⁻¹; esters also show a C–O stretch.",
        "e": ""
       }
      ]
@@ -7762,6 +9162,61 @@
        "p": [
         "The Data Book table gives ranges: R–CH₃ 8–25; R–CH₂–R 20–45; R–CH₂–OH 50–90; R₂C=CR₂ and arenes 110–150; RCOOH 160–185; esters 165–175; aldehydes 190–200; ketones 205–220 ppm. A peak above 160 ppm means a C=O carbon; between 190 and 220 ppm suggests an aldehyde or ketone rather than an acid or ester."
        ]
+      },
+      {
+       "h": "Exam-style: counting carbon environments",
+       "p": [
+        "Isomers often differ in symmetry: pentan-2-one (CH₃COCH₂CH₂CH₃) has 5 carbon environments, while pentan-3-one (CH₃CH₂COCH₂CH₃) has 3. Both show a signal at 205–220 ppm (ketone C=O), so the number of signals decides."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Number of ¹³C-NMR signals",
+         "head": [
+          "Compound",
+          "Signals"
+         ],
+         "rows": [
+          [
+           "butane",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "2-methylpropane",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "butan-2-ol",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "propanone",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "ethyl ethanoate",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "pentan-3-one",
+           {
+            "a": 3
+           }
+          ]
+         ],
+         "cap": "Carbons related by symmetry give one signal."
+        }
+       ]
       }
      ],
      "qs": [
@@ -7816,6 +9271,30 @@
        "t": "c",
        "q": "Which compound, ethanal or ethanoic acid, would show a ¹³C peak at 195 ppm?",
        "a": "Ethanal: aldehyde carbons are 190–200 ppm; carboxylic acid carbons are 160–185 ppm.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "How many ¹³C signals does propan-2-ol, CH₃CH(OH)CH₃, give?",
+       "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A C₄H₈O₂ compound shows a ¹³C signal at 175 ppm and four signals in total. Suggest two possible structures.",
+       "a": "Butanoic acid (CH₃CH₂CH₂COOH) or an ester such as ethyl ethanoate or methyl propanoate (all have 4 environments; the C=O at 165–185 ppm fits both acids and esters).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "In which ppm range does the carbon of –CH₂–OH appear?",
+       "a": "50–90 ppm.",
        "e": ""
       }
      ]
@@ -8001,6 +9480,20 @@
          "cap": "Count environments; apply n + 1 to neighbours on adjacent carbons."
         }
        ]
+      },
+      {
+       "h": "Exam-style: two isomers of C₃H₆O₂",
+       "p": [
+        "Spectrum A: triplet (3H, about 1.1 ppm), quartet (2H, about 2.4 ppm), singlet (1H, about 11 ppm). Spectrum B: two singlets (3H each), at about 2.0 and 3.7 ppm. Identify each.",
+        "A: the 1H singlet at 9.0–13.0 ppm is a –COOH proton; the triplet and quartet show a CH₃CH₂– group (each is split by the neighbouring group's protons, n + 1). A is propanoic acid, CH₃CH₂COOH.",
+        "B: no splitting, so the two CH₃ groups have no H on neighbouring carbons. The 2.0 ppm signal fits CH₃–C(=O)–OR, and 3.7 ppm fits an O–CH₃. B is methyl ethanoate, CH₃COOCH₃."
+       ],
+       "check": [
+        [
+         "Predict the ¹H-NMR spectrum of ethyl ethanoate, CH₃COOCH₂CH₃.",
+         "Three signals: singlet (3H, ~2.0 ppm), quartet (2H, 3.7–4.8 ppm, CH₂ next to O), triplet (3H, ~1 ppm)."
+        ]
+       ]
       }
      ],
      "qs": [
@@ -8056,6 +9549,30 @@
        "t": "c",
        "q": "Why does the OH proton in ethanol usually appear as a singlet?",
        "a": "Under normal conditions the OH proton exchanges rapidly, so it is not split by (and does not split) neighbouring protons.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A signal split into a quartet has how many H atoms on neighbouring carbons?",
+       "o": [
+        "2",
+        "3",
+        "4",
+        "1"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does the –OH proton of an alcohol usually appear as a singlet?",
+       "a": "It exchanges rapidly between molecules, so it is not split by (and does not split) neighbouring protons.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How many ¹H environments does 2-methylpropane have, and what is the area ratio?",
+       "a": "Two: 9H (the three CH₃ groups) and 1H (the CH), ratio 9 : 1.",
        "e": ""
       }
      ]
@@ -8128,6 +9645,14 @@
          "Ethyl ethanoate, CH₃COOCH₂CH₃: C=O at 1740 with no O–H suggests an ester; 171 ppm is an ester C=O; the 3H singlet at 2.0 is CH₃ next to C=O (43 = CH₃CO⁺); the 2H quartet at 4.1 (O–CH₂) and 3H triplet form an ethyl group on the oxygen; M = 88."
         ]
        ]
+      },
+      {
+       "h": "A third case: C₄H₁₀O",
+       "p": [
+        "Data: mass spectrum M⁺ at 74; IR broad absorption 3200–3600 cm⁻¹, nothing at 1700 cm⁻¹; ¹³C-NMR: 2 signals; ¹H-NMR: singlet (9H) and singlet (1H).",
+        "Reasoning: M = 74 fits C₄H₁₀O. IR shows an alcohol O–H and no C=O. Only 2 carbon environments and a 9H singlet mean three equivalent CH₃ groups on a carbon with no H. The compound is 2-methylpropan-2-ol, (CH₃)₃COH. Check: a tertiary alcohol, so it would not change the colour of acidified dichromate.",
+        "Strategy: (1) M⁺ → molecular formula; (2) IR → functional groups; (3) ¹³C → number of carbon environments; (4) ¹H → neighbours and numbers of H; (5) propose a structure and check it against every piece of data."
+       ]
       }
      ],
      "qs": [
@@ -8171,6 +9696,24 @@
         "an ester"
        ],
        "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Which C₄H₁₀O alcohol has four ¹³C-NMR signals and gives a ketone when oxidised?",
+       "a": "Butan-2-ol, CH₃CH(OH)CH₂CH₃.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A compound's ¹H-NMR spectrum has a 9H singlet. This suggests…",
+       "o": [
+        "an ethyl group",
+        "a (CH₃)₃C– group",
+        "a –COOH group",
+        "an aldehyde"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -8303,6 +9846,14 @@
          "Retention time and peak response depend on the column, mobile phase, flow rate and temperature; only under identical conditions can retention times be compared and areas read from the same calibration line."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: calibration and dilution",
+       "p": [
+        "Standards of caffeine at 20, 40, 60 and 80 mg L⁻¹ give peak areas of 1200, 2400, 3600 and 4800 (a straight line through the origin: 60 units per mg L⁻¹). An energy drink is diluted 1 in 10 (10.0 mL made up to 100.0 mL); the diluted sample gives an area of 1950.",
+        "Diluted concentration = 1950 ÷ 60 = 32.5 mg L⁻¹. Original = 32.5 × 10 = 325 mg L⁻¹. A 250 mL can holds 325 × 0.250 = 81.3 mg of caffeine.",
+        "Why dilute? The sample's area must fall within the range of the standards, where the calibration is known to be linear. Identify a component by matching its retention time to a standard run under identical conditions."
+       ]
       }
      ],
      "qs": [
@@ -8376,6 +9927,54 @@
        "t": "c",
        "q": "Why is a calibration curve needed rather than a single standard?",
        "a": "It shows the relationship between peak area and concentration over a range, reducing the effect of a single measurement error and checking linearity.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A calibration gives [[k]] area units per mg L⁻¹. A sample diluted [[d]]-fold gives area [[a]]. Original concentration (mg L⁻¹, 1 d.p.)?",
+       "vars": {
+        "k": [
+         40,
+         80,
+         5
+        ],
+        "d": {
+         "pick": [
+          5,
+          10,
+          20
+         ]
+        },
+        "a": [
+         500,
+         4000,
+         50
+        ]
+       },
+       "ans": "a/k*d",
+       "dp": 1,
+       "s": [
+        "Diluted = [[a]] ÷ [[k]] = [[=a/k|2]] mg L⁻¹",
+        "Original = × [[d]] = [[=a/k*d|1]] mg L⁻¹"
+       ],
+       "unit": "mg/L"
+      },
+      {
+       "t": "c",
+       "q": "Why must the standards and the sample be run under identical conditions?",
+       "a": "Retention time and peak area depend on the column, mobile phase, flow rate and temperature, so changing any of these makes the comparison invalid.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A component that is strongly attracted to the stationary phase has…",
+       "o": [
+        "a short retention time",
+        "a long retention time",
+        "no peak",
+        "a larger peak area"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -8471,6 +10070,14 @@
          "Yes: carbon 2 is bonded to four different groups: H, OH, CH₃ and CH₂CH₃."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: making aspirin",
+       "p": [
+        "Aspirin is made by reacting salicylic acid (from willow bark, M 138.0) with ethanoic anhydride (M 102.0): C₇H₆O₃ + C₄H₆O₃ → C₉H₈O₄ (aspirin, M 180.0) + CH₃COOH. The –OH on the ring becomes an ester group.",
+        "Atom economy = 180.0 ÷ (138.0 + 102.0) × 100 = 75.0%. Theoretical yield from 2.00 g salicylic acid: 2.00 ÷ 138.0 × 180.0 = 2.61 g. If 2.05 g is obtained, the yield is 2.05 ÷ 2.609 × 100 = 78.6%.",
+        "Functional groups in aspirin: carboxylic acid, ester and a benzene ring. Purity can be checked by melting point or by testing for leftover salicylic acid."
+       ]
       }
      ],
      "qs": [
@@ -8512,6 +10119,48 @@
         "not chiral, because two groups on C2 are identical",
         "chiral at C1",
         "an enantiomer of propan-1-ol"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "[[m]] g of salicylic acid (M 138.0) gives aspirin (M 180.0) at [[p]]% yield. Mass of aspirin (g, 2 d.p.)?",
+       "vars": {
+        "m": [
+         1,
+         10,
+         0.5
+        ],
+        "p": [
+         50,
+         95,
+         5
+        ]
+       },
+       "ans": "m/138*180*p/100",
+       "dp": 2,
+       "s": [
+        "n = [[m]] ÷ 138.0 = [[=m/138|4]] mol",
+        "Theoretical = × 180.0 = [[=m/138*180|3]] g",
+        "Actual = × [[p]]% = [[=m/138*180*p/100|2]] g"
+       ],
+       "unit": "g"
+      },
+      {
+       "t": "c",
+       "q": "Why is only one enantiomer of a chiral drug often effective?",
+       "a": "The drug's target (an enzyme or receptor) is chiral, so only one enantiomer fits its binding site; the other may be inactive or cause side effects.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Converting salicylic acid to aspirin changes the ring's –OH into…",
+       "o": [
+        "an ether",
+        "an ester",
+        "an amide",
+        "a ketone"
        ],
        "a": 1,
        "e": ""
@@ -8584,6 +10233,14 @@
          "To fit into the enzyme's active site, which is shaped for the substrate (lock and key)."
         ]
        ]
+      },
+      {
+       "h": "Exam-style: explaining an enzyme activity graph",
+       "p": [
+        "Question: 'An enzyme's activity rises from 10 °C to 37 °C, then falls sharply above 45 °C. Explain both parts of the graph.'",
+        "Model answer: 'From 10 to 37 °C, particles move faster, so substrate molecules collide with active sites more often and with more energy: the rate increases. Above about 45 °C, the bonds and attractions holding the tertiary structure (hydrogen bonds, ionic interactions, dispersion forces) are disrupted. The active site changes shape, so the substrate no longer fits: the enzyme is denatured, and the rate falls. The primary structure (the peptide bonds) is not broken.'",
+        "pH changes the charges on acidic and basic side chains (–COOH ⇌ –COO⁻, –NH₂ ⇌ –NH₃⁺), disrupting ionic interactions and hydrogen bonds in the same way."
+       ]
       }
      ],
      "qs": [
@@ -8639,6 +10296,30 @@
         "denatures the enzyme"
        ],
        "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Denaturation of an enzyme disrupts…",
+       "o": [
+        "its primary structure only",
+        "peptide bonds",
+        "its secondary and tertiary structure",
+        "the substrate"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does cooling an enzyme slow it down without denaturing it?",
+       "a": "Lower temperature means fewer, less energetic collisions, but the structure and active site are unchanged, so activity returns on warming.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How does a competitive inhibitor reduce an enzyme's activity?",
+       "a": "It has a shape similar to the substrate and binds to the active site, blocking the substrate from binding.",
        "e": ""
       }
      ]
@@ -8725,6 +10406,56 @@
         "Keep a logbook: dated, ongoing records of plans, raw data, observations and changes, authenticating your work. Evidence can support or refute a hypothesis, but one investigation cannot prove it. Discuss the assumptions and limitations of your method and data.",
         "The poster: title, introduction (aim, hypothesis, background chemistry with key terms), methodology, results (tables and graphs with units and correct significant figures), discussion (patterns, errors, limitations, link to sustainability), conclusion, and acknowledgements and references. Use correct conventions: chemical formulas, states, SI units and abbreviations. Be succinct: posters are read quickly."
        ]
+      },
+      {
+       "h": "Exam-style: errors and data quality",
+       "p": [
+        "Random errors scatter results both ways and are reduced by repeating and averaging; they affect precision. Systematic errors shift every result in the same direction and are not reduced by repetition; they affect accuracy. Mistakes (e.g. spilling) are not errors: repeat the trial.",
+        "Percentage difference from an accepted value = |experimental − accepted| ÷ accepted × 100. A student measures ΔcH(ethanol) as −1050 kJ mol⁻¹ against the Data Book's −1367: 317 ÷ 1367 × 100 = 23.2%. The result is less negative than accepted: consistent with heat lost to the surroundings, a systematic error."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Classify: 1 = random error, 2 = systematic error, 3 = mistake",
+         "head": [
+          "Source",
+          "Type"
+         ],
+         "rows": [
+          [
+           "Balance not zeroed before each weighing",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Reading a burette meniscus from slightly different heights",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Thermometer always reads 1 °C high",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Some of the sample spilled",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Small draughts change the flame",
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "Ask: does it push every result the same way?"
+        }
+       ]
       }
      ],
      "qs": [
@@ -8774,6 +10505,42 @@
        "t": "c",
        "q": "Why can an investigation support but not prove a hypothesis?",
        "a": "Results apply to the conditions tested and are subject to error; further evidence could later contradict the hypothesis.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Experimental value [[x]] kJ mol⁻¹; accepted value 1367 kJ mol⁻¹. Percentage difference (%, 1 d.p.)?",
+       "vars": {
+        "x": [
+         900,
+         1300,
+         10
+        ]
+       },
+       "ans": "Math.abs(x-1367)/1367*100",
+       "dp": 1,
+       "s": [
+        "|[[x]] − 1367| = [[=Math.abs(x-1367)|0]]",
+        "÷ 1367 × 100 = [[=Math.abs(x-1367)/1367*100|1]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "m",
+       "q": "Repeating an experiment and averaging improves…",
+       "o": [
+        "accuracy when there is a systematic error",
+        "precision by reducing random error",
+        "validity of a poorly designed method",
+        "the accepted value"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Distinguish repeatability from reproducibility.",
+       "a": "Repeatability: the same person, method and equipment give close results. Reproducibility: close results are obtained by different people, equipment or methods.",
        "e": ""
       }
      ]
