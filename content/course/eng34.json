@@ -3205,6 +3205,1482 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Unit 4 · Area of Study 1: Language variation in Australian society",
+   "topics": [
+    {
+     "id": "c-sae",
+     "title": "Standard Australian English and national identity",
+     "points": [
+      "Standard Australian English (SAE) is the codified standard of Australia, used in education, government, law and most media.",
+      "It is codified in references such as the Macquarie Dictionary and the Australian Government Style Manual; spelling follows mainly British patterns ('colour', 'organise') with some local choices ('program').",
+      "Distinctively Australian lexis includes hypocorisms ('arvo', 'servo', 'footy'), idioms ('she'll be right', 'fair dinkum') and address terms ('mate').",
+      "Language is used to construct a perceived national identity: egalitarianism, informality, larrikin humour and understatement.",
+      "This 'national identity' is contested: it can exclude Australians whose language and identity differ from the stereotype."
+     ],
+     "explain": "Explain how hypocorisms are linked to a perceived Australian national identity.",
+     "map": [
+      [
+       "SAE",
+       [
+        "codified",
+        "Macquarie",
+        "Style Manual"
+       ]
+      ],
+      [
+       "Australian lexis",
+       [
+        "hypocorisms",
+        "idioms",
+        "'mate'"
+       ]
+      ],
+      [
+       "National identity",
+       [
+        "egalitarian",
+        "informal",
+        "larrikin"
+       ]
+      ],
+      [
+       "Contested",
+       [
+        "who is included?"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Unit 4 turns from purpose to identity: how language reflects and constructs who we are, as a nation, as communities and as individuals.",
+        "The big idea: there is no single 'Australian English'. SAE is one variety among many Australian Englishes, and how we talk about them reveals social attitudes."
+       ]
+      },
+      {
+       "h": "Worked example",
+       "p": [
+        "The post concentrates stereotypical Australianisms: hypocorisms ('arvo', 'barbie'), idioms ('fair dinkum', 'she'll be right'), the dated pair 'bloke and sheila' and the custom 'bring a plate'. They construct a relaxed, egalitarian national identity for an international audience. The density of such terms is performative: few Australians speak like this, which shows how language is used to market an image of the nation."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "G'day legends! Fair dinkum, this arvo's barbie was a ripper."
+          ],
+          [
+           "2",
+           "No worries about the rain – she'll be right."
+          ],
+          [
+           "3",
+           "Cheers to every bloke and sheila who brought a plate!"
+          ]
+         ],
+         "cap": "A social media post from a tourism campaign."
+        },
+        {
+         "t": "sheet",
+         "title": "Classify (1 hypocorism, 2 idiom, 3 address term, 4 SAE spelling)",
+         "head": [
+          "Item",
+          "Type"
+         ],
+         "rows": [
+          [
+           "'servo'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'she'll be right'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'mate'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'colour' (not 'color')",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'footy'",
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "Hypocorisms are shortened forms with -ie/-y or -o."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Distinguish SAE (the codified standard) from Australian Englishes (all varieties).",
+        "When discussing national identity, consider who is represented and who is left out."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Which reference codifies Australian English vocabulary?",
+       "o": [
+        "Macquarie Dictionary",
+        "Merriam-Webster",
+        "Urban Dictionary",
+        "the IPA chart"
+       ],
+       "a": 0,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why is the 'typical Australian' identity contested?",
+       "a": "It is based on stereotypes (often Anglo, male, rural) that do not represent Australia's diverse population and its many Englishes.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two examples of Australian idioms and their meanings.",
+       "a": "'She'll be right' (it will turn out fine); 'fair dinkum' (genuine, true).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'Arvo' is a",
+       "o": [
+        "blend",
+        "hypocorism",
+        "loanword",
+        "acronym"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-accents",
+     "title": "Broad, General and Cultivated accents",
+     "points": [
+      "Australian English accents are described on a continuum: Broad, General and Cultivated.",
+      "They differ mainly in vowels, especially diphthongs in words like 'day', 'high', 'boat' and 'see': Broad has the longest glides; Cultivated is closest to British Received Pronunciation (RP).",
+      "The accents emerged in the late nineteenth and early twentieth centuries. Cultivated was once the most prestigious and Broad was stigmatised as uneducated.",
+      "Today General is the most common accent (heard on mainstream news); Cultivated is now rare.",
+      "Australian English is non-rhotic ('r' is not pronounced after vowels, as in 'car') and is often noted for rising intonation on statements."
+     ],
+     "explain": "Explain why the Cultivated accent declined during the twentieth century.",
+     "map": [
+      [
+       "Continuum",
+       [
+        "Broad",
+        "General",
+        "Cultivated"
+       ]
+      ],
+      [
+       "Differences",
+       [
+        "vowels and diphthongs"
+       ]
+      ],
+      [
+       "History",
+       [
+        "Cultivated once prestigious",
+        "Broad stigmatised"
+       ]
+      ],
+      [
+       "Today",
+       [
+        "General most common",
+        "non-rhotic",
+        "rising intonation"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Attitudes to the accents",
+       "p": [
+        "As Australia's cultural ties to Britain weakened and national confidence grew, imitating British RP lost its appeal. Broadcasters, schools and popular culture spread the General accent, and accent became less tied to class."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Accent",
+          "Traditional stereotype",
+          "Typical public figures"
+         ],
+         "rows": [
+          [
+           "Broad",
+           "working class, rural, 'uneducated' but 'trustworthy'",
+           "some politicians and sports commentators"
+          ],
+          [
+           "General",
+           "neutral, middle class, 'clear'",
+           "most news presenters and actors"
+          ],
+          [
+           "Cultivated",
+           "upper class, 'refined', modelled on British RP",
+           "some older public figures"
+          ]
+         ],
+         "cap": "These are stereotypes, not facts about speakers."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: rising intonation",
+       "p": [
+        "A rising intonation at the end of statements (sometimes called a high rising terminal) is common in Australian speech, especially among younger speakers. Prescriptive critics hear it as uncertainty; descriptive linguists note that it often checks understanding and invites the listener in, a cooperative strategy."
+       ],
+       "check": [
+        [
+         "What does 'non-rhotic' mean?",
+         "The 'r' is not pronounced after a vowel unless another vowel follows, as in 'car' or 'farm'."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Use 'continuum' and the study design names (Broad, General, Cultivated).",
+        "Link accent attitudes to class, education and national identity, with contemporary examples."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Which Australian accent is now the most common?",
+       "o": [
+        "Broad",
+        "General",
+        "Cultivated",
+        "Received Pronunciation"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The Cultivated accent is modelled on",
+       "o": [
+        "American English",
+        "British RP",
+        "Aboriginal English",
+        "Broad Australian"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why might a politician choose a Broad accent?",
+       "a": "To appear down-to-earth, relatable and trustworthy to ordinary voters (covert prestige).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Describe the main phonological difference between the three accents.",
+       "a": "The vowels, especially the length and glide of diphthongs, which are broadest in Broad and closest to RP in Cultivated.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-aboriginal-englishes",
+     "title": "Aboriginal Australian Englishes",
+     "points": [
+      "Aboriginal Australian Englishes (AAEs) are rule-governed varieties of English spoken by many Aboriginal and Torres Strait Islander people; they vary by region and community.",
+      "They express culture and identity, and maintain connection to Country, community and kin.",
+      "Features include distinctive lexis and meanings ('deadly' meaning excellent; 'shame' meaning public embarrassment; 'mob' for family or community group; kinship terms such as 'Aunty' and 'Uncle' for respected Elders).",
+      "Discourse features include yarning (sharing knowledge through conversation and story), discourse particles such as 'ey' ('unna' or 'inna' in some regions), indirect questioning and comfortable use of silence.",
+      "Many speakers are bidialectal, switching between AAE and SAE according to context. Attitudes that treat AAEs as 'bad English' can disadvantage speakers in education, health and law."
+     ],
+     "explain": "Explain why AAEs should be described as varieties rather than as errors in English.",
+     "map": [
+      [
+       "Varieties",
+       [
+        "rule-governed",
+        "regional variation"
+       ]
+      ],
+      [
+       "Lexis and meaning",
+       [
+        "'deadly'",
+        "'mob'",
+        "kinship terms"
+       ]
+      ],
+      [
+       "Discourse",
+       [
+        "yarning",
+        "'ey', 'unna'",
+        "indirectness, silence"
+       ]
+      ],
+      [
+       "Identity and attitudes",
+       [
+        "Country and kin",
+        "code switching",
+        "misunderstanding in institutions"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Features and their cultural meaning",
+       "p": [
+        "Misunderstandings can have serious consequences: in institutional settings such as courts, direct questioning and interpreting silence as guilt or evasiveness can disadvantage AAE speakers, whose norms may value indirectness and silence as thinking time or respect."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Feature",
+          "Example",
+          "Cultural significance"
+         ],
+         "rows": [
+          [
+           "Semantic difference",
+           "'deadly' = excellent",
+           "shared, positive in-group meaning"
+          ],
+          [
+           "Kinship terms",
+           "'Aunty', 'Uncle' for Elders",
+           "respect and social relationships, not only biology"
+          ],
+          [
+           "Collective noun",
+           "'mob' = family, community",
+           "belonging to a group and Country"
+          ],
+          [
+           "Discourse particle",
+           "'They my mob, ey?'",
+           "seeks confirmation, builds shared understanding"
+          ],
+          [
+           "Yarning",
+           "storytelling conversation",
+           "oral tradition, knowledge sharing"
+          ]
+         ],
+         "cap": "Features connect to values: community, kinship and connection to Country."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: language and identity",
+       "p": [
+        "Prompt: 'Aboriginal Australian Englishes are a powerful expression of identity.' Strong essay evidence includes the use of AAE lexis in public life (for example the reclaimed spelling 'Blak', and 'mob' used in community and media contexts), bidialectal code switching, and campaigns recognising AAEs in education. Discuss both the identity function and the attitudes that still stigmatise these varieties."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Write respectfully and precisely: say 'Aboriginal Australian Englishes', recognise variation, and avoid deficit language such as 'incorrect' or 'broken'.",
+        "Support claims with specific, contemporary examples."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "In many AAEs, 'deadly' means",
+       "o": [
+        "dangerous",
+        "excellent",
+        "tired",
+        "angry"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is yarning?",
+       "a": "A conversational, storytelling way of sharing knowledge and experience, central to many Aboriginal communities' oral traditions.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why might silence be misinterpreted in a courtroom?",
+       "a": "In many AAE contexts silence can show respect or thinking time, but an SAE-speaking court may read it as evasiveness or guilt.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Switching between AAE and SAE according to context is",
+       "o": [
+        "code switching",
+        "assimilation",
+        "prescriptivism",
+        "nominalisation"
+       ],
+       "a": 0,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-ethnolects",
+     "title": "Migrant ethnolects",
+     "points": [
+      "An ethnolect is a variety of English associated with a particular ethnic community, often shaped by a heritage language (e.g. Greek Australian, Italian Australian, Lebanese Australian and Vietnamese Australian English).",
+      "Features include borrowed words (lexical borrowing), code switching, distinctive prosody and pronunciation, discourse markers and culture-specific expressions.",
+      "Ethnolects express ethnic identity and belonging; second- and later-generation speakers may use them strongly with family and peers and less in formal settings.",
+      "They can carry covert prestige within a community while being stigmatised or stereotyped by outsiders (for example in comedy).",
+      "Some ethnolect features spread into wider youth language through multicultural friendship groups."
+     ],
+     "explain": "Explain why a speaker's use of an ethnolect may change depending on who they are talking to.",
+     "map": [
+      [
+       "Definition",
+       [
+        "ethnic community variety",
+        "heritage language influence"
+       ]
+      ],
+      [
+       "Features",
+       [
+        "borrowing",
+        "code switching",
+        "prosody",
+        "discourse markers"
+       ]
+      ],
+      [
+       "Identity",
+       [
+        "belonging",
+        "covert prestige"
+       ]
+      ],
+      [
+       "Attitudes",
+       [
+        "stereotypes",
+        "spread into youth language"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Lexical borrowings from Greek ('re' as an informal address term, line 1; 'yiayia', grandmother) mark shared family and ethnic identity. 'yalla' (line 4) is a borrowing from Arabic now used by many young people in multicultural Sydney and Melbourne communities, showing how ethnolect features can spread. Mixed with Australian colloquialisms ('heaps'), the talk shows a bicultural identity."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Nick",
+           "re (.) did you see yiayia's message↑"
+          ],
+          [
+           "2",
+           "Elena",
+           "yeah she wants us there sunday for lunch"
+          ],
+          [
+           "3",
+           "Nick",
+           "oh she'll make heaps (.) like always @@"
+          ],
+          [
+           "4",
+           "Elena",
+           "yalla (.) we'd better not be late"
+          ]
+         ],
+         "cap": "Two cousins in a Greek Australian family. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        }
+       ]
+      },
+      {
+       "h": "Research and attitudes",
+       "p": [
+        "A Melbourne study of Greek Australian students (Clyne, Eisikovits and Tollfree 2001) found their ethnolect features were strongest when talking with family and less pronounced with researchers, showing that speakers adjust their language to context and audience.",
+        "Media comedy has used exaggerated ethnolects for laughs, which can reinforce stereotypes; at the same time, speakers may embrace these features with pride as a marker of identity."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Use a range of ethnolects and real, contemporary examples rather than relying on stereotypes.",
+        "Connect ethnolects to covert prestige, code switching and identity."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "An ethnolect is",
+       "o": [
+        "a variety associated with an ethnic community",
+        "a professional jargon",
+        "a formal register",
+        "a slang word"
+       ],
+       "a": 0,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why might ethnolect features be strongest when speaking with family?",
+       "a": "They express shared identity and closeness; with outsiders, speakers often shift towards SAE.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How can ethnolect features enter wider Australian youth language?",
+       "a": "Through multicultural friendship groups and media, where features gain covert prestige and are adopted by peers.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Using a Greek word in an English sentence is an example of",
+       "o": [
+        "code switching or lexical borrowing",
+        "nominalisation",
+        "euphemism",
+        "clefting"
+       ],
+       "a": 0,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-attitudes",
+     "title": "Attitudes to varieties of English",
+     "points": [
+      "Prescriptive attitudes judge varieties against a standard and see departures as errors or decline.",
+      "Descriptive attitudes describe varieties as they are used, recognising that all varieties are rule-governed and change over time.",
+      "Attitudes appear in letters to editors, social media comments, style guides, comedy and policy debates.",
+      "Standard varieties have overt prestige; non-standard varieties may be stigmatised but have covert prestige within groups.",
+      "Attitudes to language are often attitudes to the people who speak it (their class, ethnicity, age or region)."
+     ],
+     "explain": "Explain how attitudes to a variety of English can reflect attitudes to its speakers.",
+     "map": [
+      [
+       "Prescriptive",
+       [
+        "standard as correct",
+        "decline"
+       ]
+      ],
+      [
+       "Descriptive",
+       [
+        "rule-governed",
+        "change is normal"
+       ]
+      ],
+      [
+       "Evidence",
+       [
+        "letters",
+        "social media",
+        "comedy",
+        "policy"
+       ]
+      ],
+      [
+       "Prestige",
+       [
+        "overt",
+        "covert"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: attitudes in a comment thread",
+       "p": [
+        "Comment 1 is prescriptive: it treats change as decline and links language to a negative view of young people. Comment 2 is descriptive, citing historical semantic change. Comment 3 recognises the overt prestige of SAE in formal contexts, a more nuanced position. Together they show that debates about language are often debates about social groups."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Comment 1: Kids today can't even speak properly. 'Literally' doesn't mean 'figuratively'!"
+          ],
+          [
+           "2",
+           "Comment 2: Words change meaning all the time – 'nice' used to mean 'silly'."
+          ],
+          [
+           "3",
+           "Comment 3: Proper English matters in job interviews though."
+          ]
+         ],
+         "cap": "Comments on a news article about teenage slang."
+        },
+        {
+         "t": "sheet",
+         "title": "Classify the attitude (1 prescriptive, 2 descriptive)",
+         "head": [
+          "Statement",
+          "Attitude"
+         ],
+         "rows": [
+          [
+           "'Youse is lazy English.'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'Youse fills a gap: a plural you.'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'Text speak is ruining spelling.'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'Emojis add tone to writing.'",
+           {
+            "a": 2
+           }
+          ]
+         ],
+         "cap": "Prescriptive: judges. Descriptive: explains."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Language is declining because of social media' is",
+       "o": [
+        "descriptive",
+        "prescriptive",
+        "neutral",
+        "phatic"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why are attitudes to language often attitudes to people?",
+       "a": "Varieties are associated with social groups, so judging a variety often expresses views about the group's class, ethnicity, age or region.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two sources of evidence about language attitudes.",
+       "a": "Letters to editors, social media comments, comedy, style guides, policy debates.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The value of a non-standard variety within its own group is",
+       "o": [
+        "overt prestige",
+        "covert prestige",
+        "jargon",
+        "codification"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-global-influences",
+     "title": "Global contact and technology",
+     "points": [
+      "English in Australia is influenced by global contact, especially American English through film, television, music and the internet ('guys', 'awesome', 'cookies', 'zip code').",
+      "Australian spelling remains mostly British-based, but American spellings appear in technology and online texts.",
+      "Technology creates new words and conventions (initialisms, emojis, '-gate' blends, verbs such as 'to google'), and spreads them quickly.",
+      "Australian English also exports words: 'selfie' is often traced to an Australian online forum post in 2002.",
+      "Attitudes range from concern about 'Americanisation' to acceptance of change as natural."
+     ],
+     "explain": "Explain why some Australians object to American features in Australian English.",
+     "map": [
+      [
+       "Global contact",
+       [
+        "American lexis",
+        "media"
+       ]
+      ],
+      [
+       "Technology",
+       [
+        "new words",
+        "rapid spread",
+        "online conventions"
+       ]
+      ],
+      [
+       "Exchange",
+       [
+        "Australian exports like 'selfie'"
+       ]
+      ],
+      [
+       "Attitudes",
+       [
+        "Americanisation fears",
+        "acceptance"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "American-influenced lexis ('guys' as a gender-neutral group address, 'cookies' rather than 'biscuits') and the global YouTube formula ('hit that subscribe button') show the influence of international online media. The intensifier 'literally' and 'obsessed' are part of global youth style. The local reference ('Melbourne') shows how global forms mix with local content."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Hey guys! Today I'm reviewing the best cookies in Melbourne – literally obsessed."
+          ],
+          [
+           "2",
+           "Make sure you hit that subscribe button and drop a comment below!"
+          ]
+         ],
+         "cap": "A transcript-style caption from a food vlogger."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Use specific, recent examples from media and technology.",
+        "Weigh both sides: global influence enriches vocabulary, but some see it as a threat to a distinct national identity."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Cookies' rather than 'biscuits' shows influence from",
+       "o": [
+        "British English",
+        "American English",
+        "Aboriginal English",
+        "Latin"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How does technology speed up language change?",
+       "a": "New words and conventions spread instantly and widely through social media and online platforms.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give an example of an Australian contribution to global English.",
+       "a": "'Selfie', often traced to an Australian online forum post in 2002.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Concern about 'Americanisation' is usually a",
+       "o": [
+        "descriptive",
+        "prescriptive",
+        "phatic",
+        "technical"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 4 · Area of Study 2: Individual and group identities",
+   "topics": [
+    {
+     "id": "c-sociolects",
+     "title": "Sociolects and idiolects",
+     "points": [
+      "A sociolect is a variety shared by a social group, defined by factors such as age, gender, sexuality, occupation, interests, aspirations or education.",
+      "An idiolect is an individual's unique way of speaking, shaped by all the groups they belong to and their personal history.",
+      "Age: younger speakers lead slang and innovation; older speakers may use dated terms. Occupation and interests: jargon (medicine, gaming, sport). Education: more formal lexis and SAE features.",
+      "Gender and sexuality: research has explored differences (e.g. in hedging or interruption), but findings vary and earlier claims are debated; avoid stereotyping.",
+      "Everyone belongs to several groups, so their idiolect draws on several sociolects."
+     ],
+     "explain": "Explain the difference between a sociolect and an idiolect.",
+     "map": [
+      [
+       "Sociolect",
+       [
+        "group variety",
+        "age, gender, occupation, interests, education"
+       ]
+      ],
+      [
+       "Idiolect",
+       [
+        "individual variety"
+       ]
+      ],
+      [
+       "Evidence",
+       [
+        "slang",
+        "jargon",
+        "lexis and prosody"
+       ]
+      ],
+      [
+       "Caution",
+       [
+        "avoid stereotypes",
+        "findings vary"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Area of Study 2 moves from national and cultural identity to individual and group identity: how the groups we belong to shape our language, and how we use language to belong."
+       ]
+      },
+      {
+       "h": "Worked example",
+       "p": [
+        "Gaming jargon ('sweaty' meaning try-hard, 'camping', 'nerf', 'gg' for 'good game', 'cracked' meaning highly skilled) marks the speakers' shared interest group, creating in-group identity and excluding outsiders. 'bro' is a common address term in young men's sociolects. Combined, these features reflect both an age-based and an interest-based sociolect."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Jay",
+           "bro that match was so sweaty (.) they were camping the whole time"
+          ],
+          [
+           "2",
+           "Kai",
+           "yeah the nerf ruined it (.) gg though"
+          ],
+          [
+           "3",
+           "Jay",
+           "gg (.) next game we're cracked"
+          ]
+         ],
+         "cap": "Two teenage gamers. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        },
+        {
+         "t": "sheet",
+         "title": "Main social factor (1 age, 2 occupation, 3 interests, 4 education)",
+         "head": [
+          "Example",
+          "Factor"
+         ],
+         "rows": [
+          [
+           "'That's sus, no cap' (teen slang)",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'The patient is tachycardic' (nurse)",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'He got stumped for 12' (cricket)",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'Notwithstanding the aforementioned…'",
+           {
+            "a": 4
+           }
+          ]
+         ],
+         "cap": "Many examples show several factors at once."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A variety shared by a social group is a",
+       "o": [
+        "dialect of a region",
+        "sociolect",
+        "idiolect",
+        "creole"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What shapes a person's idiolect?",
+       "a": "All the groups they belong to (age, occupation, interests, region, culture) and their personal experiences.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why should claims about gendered language be made carefully?",
+       "a": "Research findings vary, earlier claims have been challenged, and generalisations can reinforce stereotypes.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'gg' used by gamers is an example of",
+       "o": [
+        "occupational jargon",
+        "interest-based in-group language",
+        "SAE",
+        "euphemism"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-representation",
+     "title": "Representations of identity in texts",
+     "points": [
+      "Texts represent individuals and groups through language choices: labels, adjectives, verbs, metaphors and quoted speech.",
+      "Media representations can construct, reinforce or challenge stereotypes (e.g. of young people, migrants, women, or regional Australians).",
+      "Self-representation: individuals construct their own identity, for example in social media profiles, speeches and interviews.",
+      "Naming matters: who chooses the label, and its connotations, shape how the group is seen.",
+      "Analyse what is said, how it is said, and who has the power to say it."
+     ],
+     "explain": "Explain how a single label in a headline can shape perceptions of a group.",
+     "map": [
+      [
+       "Language choices",
+       [
+        "labels",
+        "adjectives",
+        "verbs",
+        "metaphor"
+       ]
+      ],
+      [
+       "Media",
+       [
+        "construct",
+        "reinforce",
+        "challenge"
+       ]
+      ],
+      [
+       "Self-representation",
+       [
+        "profiles",
+        "speeches"
+       ]
+      ],
+      [
+       "Power",
+       [
+        "who names whom"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Headline A uses the dysphemistic label 'thugs' and the dramatic verb phrase 'run riot', representing teenagers as violent and lawless; the alliteration ('Teen thugs') makes the label memorable. Headline B uses the neutral noun phrase 'young people' and the nominalisation 'disturbance', which is less emotive and assigns less blame. The choice of words constructs very different identities for the same group."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Headline A: 'Teen thugs run riot in city mall'"
+          ],
+          [
+           "2",
+           "Headline B: 'Young people involved in city mall disturbance'"
+          ]
+         ],
+         "cap": "Two headlines about the same event."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Compare how different texts represent the same group.",
+        "Consider whose voice is heard: is the group speaking for itself, or being spoken about?"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Teen thugs' is an example of",
+       "o": [
+        "euphemism",
+        "dysphemism",
+        "jargon",
+        "phatic language"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How can a social media bio construct identity?",
+       "a": "Through chosen labels, emojis, hashtags and lexis that present the person as belonging to particular groups and holding particular values.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why does it matter who chooses a group's label?",
+       "a": "Labels chosen by outsiders can carry negative connotations; self-chosen labels can express pride and identity.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-expectations",
+     "title": "Social expectations and community attitudes",
+     "points": [
+      "Social expectations and community attitudes shape how individuals and groups speak and are spoken about.",
+      "Changing attitudes lead to language change: gender-neutral terms ('chairperson', 'firefighter'), singular 'they', and inclusive language guidelines in workplaces and schools.",
+      "Expectations about politeness, swearing and formality vary by setting and group, and change over time.",
+      "People adjust their language to meet expectations (for example in job interviews), or deliberately challenge them.",
+      "Debates over 'political correctness' show tension between inclusion and resistance to change."
+     ],
+     "explain": "Explain how changing community attitudes have led to changes in language about gender.",
+     "map": [
+      [
+       "Expectations",
+       [
+        "politeness",
+        "formality",
+        "swearing"
+       ]
+      ],
+      [
+       "Change",
+       [
+        "gender-neutral terms",
+        "singular 'they'",
+        "inclusive guidelines"
+       ]
+      ],
+      [
+       "Responses",
+       [
+        "conform",
+        "challenge"
+       ]
+      ],
+      [
+       "Debate",
+       [
+        "inclusion vs resistance"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "The invitation to share pronouns (line 1) and the gender-neutral title 'chairperson' (line 2) reflect community attitudes that value inclusion and respect for diverse gender identities. The optional phrasing ('if you like') respects negative face. 'Safe space' (line 3) is a contemporary collocation signalling inclusive workplace norms."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Welcome, everyone! Please introduce yourself and, if you like, your pronouns."
+          ],
+          [
+           "2",
+           "Our chairperson, Sam, will open the meeting."
+          ],
+          [
+           "3",
+           "Remember: this is a safe space for all staff."
+          ]
+         ],
+         "cap": "Opening of a workplace meeting."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Use recent, real examples of language change driven by attitudes (guidelines, media debates, legislation).",
+        "Present multiple perspectives fairly: support for, and resistance to, change."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Firefighter' replacing 'fireman' reflects",
+       "o": [
+        "slang",
+        "non-discriminatory language driven by changing attitudes",
+        "jargon",
+        "Americanisation"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why might someone use more formal language in a job interview?",
+       "a": "Social expectations associate formality and SAE with professionalism and competence.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give an example of a debate about inclusive language.",
+       "a": "Debates over singular 'they' or gender-neutral titles, with some welcoming inclusion and others resisting change.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-prestige",
+     "title": "Linguistic repertoire, power and prestige",
+     "points": [
+      "A linguistic repertoire is the full range of languages, varieties and registers a person can use.",
+      "Overt prestige: the status of a variety valued by society at large, usually the standard (SAE), linked to education and power.",
+      "Covert prestige: the status of a non-standard variety within a group, linked to solidarity, toughness, authenticity or belonging.",
+      "People draw on their repertoire to gain power and prestige: e.g. a politician using formal SAE to sound authoritative, then colloquialisms to sound relatable.",
+      "Exploiting overt and covert norms is a deliberate choice to appeal to different audiences."
+     ],
+     "explain": "Explain how a politician might exploit both overt and covert prestige in one speech.",
+     "map": [
+      [
+       "Repertoire",
+       [
+        "languages",
+        "varieties",
+        "registers"
+       ]
+      ],
+      [
+       "Overt prestige",
+       [
+        "standard",
+        "education, power"
+       ]
+      ],
+      [
+       "Covert prestige",
+       [
+        "non-standard",
+        "solidarity, authenticity"
+       ]
+      ],
+      [
+       "Using it",
+       [
+        "switch to suit audience"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Line 1 uses formal SAE, Latinate lexis ('comprehensive', 'fiscal') and nominalisation, drawing on overt prestige to project competence. Lines 2–3 switch to Australian colloquialisms ('fair dinkum', 'having a go') and direct address ('you'), drawing on covert prestige to seem authentic and relatable. The shift shows a speaker exploiting both norms to win different audiences."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Our government has delivered a comprehensive economic strategy, underpinned by responsible fiscal management."
+          ],
+          [
+           "2",
+           "But let's be fair dinkum – what matters is whether you can pay the bills at the end of the week."
+          ],
+          [
+           "3",
+           "So we're having a go, and we'll get it done."
+          ]
+         ],
+         "cap": "Part of a politician's speech."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Name the norm (overt or covert) and explain the power or prestige it brings in context.",
+        "Show how the same person may use different parts of their repertoire for different audiences."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "The prestige of SAE in education and government is",
+       "o": [
+        "covert",
+        "overt",
+        "jargon",
+        "slang"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why might a teenager avoid 'proper' English with friends?",
+       "a": "Non-standard forms carry covert prestige within the group, signalling belonging and authenticity.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is a linguistic repertoire?",
+       "a": "The full range of languages, varieties and registers a speaker can use.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A politician using 'fair dinkum' is mainly seeking",
+       "o": [
+        "overt prestige",
+        "covert prestige",
+        "obfuscation",
+        "expertise"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-code-switching",
+     "title": "Code switching and belonging",
+     "points": [
+      "Code switching is changing between languages or varieties within a conversation or text.",
+      "Style shifting is changing register or features within one variety (for example becoming more formal).",
+      "Speakers code switch to show group membership and belonging, to express identity, to include or exclude listeners, or because a word fits better in one language.",
+      "Bilingual and bidialectal speakers (e.g. AAE and SAE speakers, or speakers of community languages) switch fluidly according to audience and topic.",
+      "Code switching is a skilled use of a linguistic repertoire, not a sign of weakness in either language."
+     ],
+     "explain": "Explain how code switching can include some listeners and exclude others.",
+     "map": [
+      [
+       "Definitions",
+       [
+        "code switching",
+        "style shifting"
+       ]
+      ],
+      [
+       "Reasons",
+       [
+        "belonging",
+        "identity",
+        "inclusion/exclusion",
+        "precision"
+       ]
+      ],
+      [
+       "Speakers",
+       [
+        "bilingual",
+        "bidialectal"
+       ]
+      ],
+      [
+       "Attitude",
+       [
+        "skill, not deficit"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Linh switches into Vietnamese for the address term ('mẹ ơi', 'Mum', line 1), showing respect and family belonging, then into English for the request. Her mother replies in Vietnamese. With her friend (line 4) Linh switches fully to informal Australian English with youth features ('let's gooo'). Each switch marks a different relationship and identity."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Linh",
+           "mẹ ơi (.) can I go to Anna's after school↑"
+          ],
+          [
+           "2",
+           "Mum",
+           "con làm bài tập chưa↑ (have you done your homework)"
+          ],
+          [
+           "3",
+           "Linh",
+           "yes mum (.) all done (.) promise"
+          ],
+          [
+           "4",
+           "Linh",
+           "(to her friend) she said yeah (.) let's gooo"
+          ]
+         ],
+         "cap": "A Vietnamese Australian teenager with her mother, then a friend. (Translation given in brackets.) Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Explain why the switch happens at that point: topic, audience, emphasis or identity.",
+        "Use the study design phrasing: code switching 'as a means of demonstrating group membership and belonging'."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Changing between two languages within a conversation is",
+       "o": [
+        "style shifting",
+        "code switching",
+        "nominalisation",
+        "elision"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Distinguish code switching from style shifting.",
+       "a": "Code switching moves between languages or varieties; style shifting changes register or features within one variety.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give two reasons speakers code switch.",
+       "a": "To show belonging, express identity, include or exclude listeners, or use a word that fits better.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Code switching is best described as",
+       "o": [
+        "a sign of poor language skills",
+        "a skilled use of a linguistic repertoire",
+        "always accidental",
+        "a formal register"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ]
 }
