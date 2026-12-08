@@ -1,0 +1,3464 @@
+{
+ "title": "General Mathematics Units 3 & 4: full lessons",
+ "aos": [
+  {
+   "name": "Unit 3 · Data analysis",
+   "topics": [
+    {
+     "id": "c-data-types",
+     "title": "Types of data and displays",
+     "points": [
+      "Categorical data place individuals into groups: nominal (no order, e.g. eye colour, postcode) or ordinal (ordered, e.g. a 1–5 satisfaction rating).",
+      "Numerical data are counts or measurements: discrete (counted, e.g. number of siblings) or continuous (measured, e.g. height).",
+      "Categorical data are displayed with frequency tables and bar charts (including segmented bar charts); numerical data with dot plots, stem plots and histograms.",
+      "A logarithmic (base 10) scale displays data spanning several orders of magnitude: each step of 1 on the log scale is a factor of 10.",
+      "Choose the display to suit the variable type and the statistical question."
+     ],
+     "explain": "Explain why a postcode is categorical data even though it is written with numbers.",
+     "map": [
+      [
+       "Categorical",
+       [
+        "nominal",
+        "ordinal",
+        "bar charts"
+       ]
+      ],
+      [
+       "Numerical",
+       [
+        "discrete",
+        "continuous",
+        "dot, stem, histogram"
+       ]
+      ],
+      [
+       "Log scale",
+       [
+        "powers of ten",
+        "log₁₀ x"
+       ]
+      ],
+      [
+       "Choosing",
+       [
+        "match display to type"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Before this lesson you should be able to read tables and simple graphs and calculate percentages.",
+        "The big idea: the first question in any data investigation is 'what type of variable is this?'. The answer decides which displays and summary statistics make sense."
+       ]
+      },
+      {
+       "h": "Classifying variables",
+       "p": [
+        "Ask: is it a label or a quantity? A postcode or jersey number is a label (nominal), because averaging postcodes is meaningless. A rating such as 'poor, fair, good' has a natural order (ordinal). Counts are discrete numerical; measurements are continuous numerical."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Classify (1 = nominal, 2 = ordinal, 3 = discrete numerical, 4 = continuous numerical)",
+         "head": [
+          "Variable",
+          "Type"
+         ],
+         "rows": [
+          [
+           "Eye colour",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Satisfaction rating: low, medium, high",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "Number of siblings",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "Height in cm",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "Postcode",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "Time to run 100 m",
+           {
+            "a": 4
+           }
+          ]
+         ],
+         "cap": "Numbers can be labels: check whether arithmetic on them makes sense."
+        }
+       ]
+      },
+      {
+       "h": "Logarithmic scales",
+       "p": [
+        "Animal masses range from grams to tonnes, so a normal scale squashes most values together. Plot \\(\\log_{10}\\) of each value instead: 100 g becomes 2, 10 000 g becomes 4, and 5000 g becomes \\(\\log_{10} 5000 \\approx 3.7\\).",
+        "Reading back: a log value of 4.5 means \\(10^{4.5} \\approx 31\\,623\\). Each step of 1 on the axis multiplies the value by 10."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Logarithms base 10 (2 d.p.)",
+         "head": [
+          "Value",
+          "log₁₀"
+         ],
+         "rows": [
+          [
+           "100",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "0.01",
+           {
+            "a": -2
+           }
+          ],
+          [
+           "5000",
+           {
+            "a": 3.7,
+            "dp": 2
+           }
+          ],
+          [
+           "1 000 000",
+           {
+            "a": 6
+           }
+          ]
+         ],
+         "cap": "log₁₀(10ⁿ) = n."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Name the variable type precisely: 'categorical (ordinal)', not just 'categorical'.",
+        "When reading a log-scale histogram, convert back to the original units before answering the question."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A variable records the number of cars owned by a household. It is",
+       "o": [
+        "categorical nominal",
+        "categorical ordinal",
+        "numerical discrete",
+        "numerical continuous"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Satisfaction rated as 'poor', 'fair', 'good' or 'excellent' is",
+       "o": [
+        "nominal",
+        "ordinal",
+        "discrete",
+        "continuous"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Find \\(\\log_{10} [[x]]\\), correct to 3 decimal places.",
+       "vars": {
+        "x": [
+         2,
+         900,
+         7
+        ]
+       },
+       "ans": "Math.log10(x)",
+       "dp": 3,
+       "s": [
+        "\\(\\log_{10} [[x]] = [[=Math.log10(x)|3]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "A value is plotted at [[a]] on a log₁₀ scale. Find the value, to the nearest whole number.",
+       "vars": {
+        "a": [
+         0.5,
+         5,
+         0.5
+        ]
+       },
+       "ans": "10**a",
+       "dp": 0,
+       "s": [
+        "\\(10^{[[a]]} = [[=10**a|,0]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Which displays suit a categorical variable, and which suit a numerical variable?",
+       "a": "Categorical: frequency tables, bar charts, segmented bar charts. Numerical: dot plots, stem plots, histograms, boxplots.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-describing",
+     "title": "Describing distributions",
+     "points": [
+      "Describe a numerical distribution by its shape, centre, spread and outliers.",
+      "Shape: symmetric, positively skewed (long tail to the right, towards larger values) or negatively skewed (tail to the left).",
+      "Centre: the median (middle value) or the mean. Spread: the range (max − min) or the interquartile range.",
+      "An outlier is a value well apart from the rest; investigate it before removing it.",
+      "Read a stem plot by combining stem and leaf, and use its key."
+     ],
+     "explain": "Explain how to tell from a histogram whether a distribution is positively or negatively skewed.",
+     "map": [
+      [
+       "Shape",
+       [
+        "symmetric",
+        "positive skew",
+        "negative skew"
+       ]
+      ],
+      [
+       "Centre",
+       [
+        "median",
+        "mode"
+       ]
+      ],
+      [
+       "Spread",
+       [
+        "range",
+        "IQR"
+       ]
+      ],
+      [
+       "Outliers",
+       [
+        "values far from the rest"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Reading a stem plot",
+       "p": [
+        "There are 17 values, so the median is the 9th: 64. The mode is 64. The range is 91 − 45 = 46. The distribution is roughly symmetric, centred in the mid-60s, with no outliers."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Stem",
+          "Leaf"
+         ],
+         "rows": [
+          [
+           "4",
+           "5 8"
+          ],
+          [
+           "5",
+           "2 6 7"
+          ],
+          [
+           "6",
+           "0 3 4 4 8"
+          ],
+          [
+           "7",
+           "1 2 5 9"
+          ],
+          [
+           "8",
+           "3 6"
+          ],
+          [
+           "9",
+           "1"
+          ]
+         ],
+         "cap": "Key: 6 | 3 = 63. Test scores for 17 students."
+        },
+        {
+         "t": "sheet",
+         "title": "From the stem plot",
+         "head": [
+          "Statistic",
+          "Value"
+         ],
+         "rows": [
+          [
+           "Number of students",
+           {
+            "a": 17
+           }
+          ],
+          [
+           "Median",
+           {
+            "a": 64
+           }
+          ],
+          [
+           "Range",
+           {
+            "a": 46
+           }
+          ],
+          [
+           "Lowest score",
+           {
+            "a": 45
+           }
+          ]
+         ],
+         "cap": "Median position: (n + 1) ÷ 2 = 9th value."
+        }
+       ]
+      },
+      {
+       "h": "Describing shape",
+       "p": [
+        "Positively skewed: most values are low, with a tail towards high values (e.g. incomes). Negatively skewed: most values are high, with a tail towards low values (e.g. scores on an easy test). In a skewed distribution the mean is pulled towards the tail, so the median is the better measure of centre."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          12
+         ],
+         "y": [
+          0,
+          10
+         ],
+         "fns": [],
+         "cap": "A positively skewed histogram: the tail extends to the right.",
+         "bars": [
+          [
+           1,
+           3
+          ],
+          [
+           2,
+           8
+          ],
+          [
+           3,
+           9
+          ],
+          [
+           4,
+           6
+          ],
+          [
+           5,
+           4
+          ],
+          [
+           6,
+           3
+          ],
+          [
+           7,
+           2
+          ],
+          [
+           8,
+           1
+          ],
+          [
+           9,
+           1
+          ],
+          [
+           11,
+           1
+          ]
+         ],
+         "bw": 1,
+         "xstep": 1,
+         "ystep": 2
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: writing a description",
+       "p": [
+        "Model answer: 'The distribution of test scores is approximately symmetric, with a median of 64 marks. The scores range from 45 to 91 marks, and there are no outliers.' Include shape, centre and spread with units, and mention outliers."
+       ],
+       "check": [
+        [
+         "A histogram has a long tail to the left. Is it positively or negatively skewed?",
+         "Negatively skewed."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Describe skew by the direction of the tail, not the peak.",
+        "Always state the units and the variable in your description."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A distribution with a long tail towards large values is",
+       "o": [
+        "symmetric",
+        "positively skewed",
+        "negatively skewed",
+        "bimodal"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A stem plot shows [[n]] values. Which position is the median? (If it is halfway between two values, give a .5 answer.)",
+       "vars": {
+        "n": [
+         5,
+         40,
+         1
+        ]
+       },
+       "ans": "(n+1)/2",
+       "dp": 1,
+       "s": [
+        "Median position = \\(\\dfrac{n + 1}{2} = \\dfrac{[[n]] + 1}{2} = [[=(n+1)/2|1]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "For a positively skewed distribution, which is usually larger: the mean or the median?",
+       "a": "The mean: it is pulled towards the long tail of large values.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What four features should a description of a numerical distribution include?",
+       "a": "Shape, centre, spread and outliers.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-boxplots",
+     "title": "The five-number summary and boxplots",
+     "points": [
+      "Five-number summary: minimum, Q1, median, Q3, maximum.",
+      "Find Q1 and Q3 as the medians of the lower and upper halves of the ordered data (leaving out the median itself when n is odd).",
+      "Interquartile range IQR = Q3 − Q1: the spread of the middle 50% of values.",
+      "Fences: lower fence = Q1 − 1.5 × IQR, upper fence = Q3 + 1.5 × IQR. Values outside the fences are possible outliers.",
+      "In a boxplot, outliers are shown as separate points and the whiskers end at the most extreme values inside the fences."
+     ],
+     "explain": "Explain how to decide whether a value is an outlier using the fences.",
+     "map": [
+      [
+       "Summary",
+       [
+        "min, Q1, median, Q3, max"
+       ]
+      ],
+      [
+       "Spread",
+       [
+        "IQR = Q3 − Q1",
+        "range"
+       ]
+      ],
+      [
+       "Outliers",
+       [
+        "Q1 − 1.5 IQR",
+        "Q3 + 1.5 IQR"
+       ]
+      ],
+      [
+       "Boxplot",
+       [
+        "box Q1 to Q3",
+        "whiskers to non-outliers"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: the five-number summary",
+       "p": [
+        "Test scores (17 values): 45, 48, 52, 56, 57, 60, 63, 64, 64, 68, 71, 72, 75, 79, 83, 86, 91.",
+        "Median = 9th value = 64. Lower half (first 8): Q1 = (56 + 57) ÷ 2 = 56.5. Upper half (last 8): Q3 = (75 + 79) ÷ 2 = 77. IQR = 20.5.",
+        "Fences: 56.5 − 1.5 × 20.5 = 25.75 and 77 + 1.5 × 20.5 = 107.75. Every score lies inside, so there are no outliers."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          40,
+          100
+         ],
+         "y": [
+          0,
+          2
+         ],
+         "fns": [],
+         "ystep": 100,
+         "cap": "Boxplot of the 17 test scores.",
+         "lines": [
+          {
+           "pts": [
+            [
+             45,
+             1
+            ],
+            [
+             56.5,
+             1
+            ],
+            [
+             56.5,
+             1.5
+            ],
+            [
+             77,
+             1.5
+            ],
+            [
+             77,
+             0.5
+            ],
+            [
+             56.5,
+             0.5
+            ],
+            [
+             56.5,
+             1
+            ],
+            [
+             56.5,
+             1.5
+            ],
+            [
+             64,
+             1.5
+            ],
+            [
+             64,
+             0.5
+            ],
+            [
+             77,
+             0.5
+            ],
+            [
+             77,
+             1
+            ],
+            [
+             91,
+             1
+            ]
+           ]
+          }
+         ],
+         "dots": [],
+         "xstep": 10
+        }
+       ]
+      },
+      {
+       "h": "A data set with an outlier",
+       "p": [
+        "Data: 3, 5, 6, 6, 7, 8, 9, 10, 24. Median 7; Q1 = (5 + 6) ÷ 2 = 5.5; Q3 = (9 + 10) ÷ 2 = 9.5; IQR = 4. Upper fence = 9.5 + 6 = 15.5, so 24 is an outlier. The upper whisker ends at 10, the largest value inside the fence."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          26
+         ],
+         "y": [
+          0,
+          2
+         ],
+         "fns": [],
+         "ystep": 100,
+         "cap": "The outlier 24 is plotted as a separate point.",
+         "lines": [
+          {
+           "pts": [
+            [
+             3,
+             1
+            ],
+            [
+             5.5,
+             1
+            ],
+            [
+             5.5,
+             1.5
+            ],
+            [
+             9.5,
+             1.5
+            ],
+            [
+             9.5,
+             0.5
+            ],
+            [
+             5.5,
+             0.5
+            ],
+            [
+             5.5,
+             1
+            ],
+            [
+             5.5,
+             1.5
+            ],
+            [
+             7,
+             1.5
+            ],
+            [
+             7,
+             0.5
+            ],
+            [
+             9.5,
+             0.5
+            ],
+            [
+             9.5,
+             1
+            ],
+            [
+             10,
+             1
+            ]
+           ]
+          }
+         ],
+         "dots": [
+          [
+           24,
+           1
+          ]
+         ],
+         "xstep": 2
+        },
+        {
+         "t": "sheet",
+         "title": "Data: 3, 5, 6, 6, 7, 8, 9, 10, 24",
+         "head": [
+          "Statistic",
+          "Value"
+         ],
+         "rows": [
+          [
+           "Q1",
+           {
+            "a": 5.5,
+            "dp": 1
+           }
+          ],
+          [
+           "Median",
+           {
+            "a": 7
+           }
+          ],
+          [
+           "Q3",
+           {
+            "a": 9.5,
+            "dp": 1
+           }
+          ],
+          [
+           "IQR",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "Upper fence",
+           {
+            "a": 15.5,
+            "dp": 1
+           }
+          ],
+          [
+           "End of upper whisker",
+           {
+            "a": 10
+           }
+          ]
+         ],
+         "cap": "24 > 15.5, so 24 is an outlier."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Order the data before finding quartiles, and check how many values are in each half.",
+        "A value exactly on a fence is not an outlier."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Q1 = [[a]] and Q3 = [[b]]. Find the upper fence.",
+       "vars": {
+        "a": [
+         10,
+         30,
+         1
+        ],
+        "b": [
+         32,
+         60,
+         2
+        ]
+       },
+       "ans": "b+1.5*(b-a)",
+       "dp": 1,
+       "s": [
+        "IQR = [[b]] − [[a]] = [[=b-a|0]]",
+        "Upper fence = [[b]] + 1.5 × [[=b-a|0]] = [[=b+1.5*(b-a)|1]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "Q1 = [[a]] and Q3 = [[b]]. Find the lower fence.",
+       "vars": {
+        "a": [
+         10,
+         30,
+         1
+        ],
+        "b": [
+         32,
+         60,
+         2
+        ]
+       },
+       "ans": "a-1.5*(b-a)",
+       "dp": 1,
+       "s": [
+        "IQR = [[=b-a|0]]",
+        "Lower fence = [[a]] − 1.5 × [[=b-a|0]] = [[=a-1.5*(b-a)|1]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "In a boxplot, the box spans",
+       "o": [
+        "the minimum to the maximum",
+        "Q1 to Q3",
+        "the mean ± 1 sd",
+        "the median to Q3"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Find the five-number summary of 2, 4, 4, 5, 7, 9, 12, 15.",
+       "a": "Min 2, Q1 4, median 6, Q3 10.5, max 15.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Data 3, 5, 6, 6, 7, 8, 9, 10, 24: where does the upper whisker end, and why?",
+       "a": "At 10: it is the largest value inside the upper fence (15.5); 24 is an outlier.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-mean-sd",
+     "title": "The mean and standard deviation",
+     "points": [
+      "Mean: \\(\\bar{x} = \\dfrac{\\sum x}{n}\\). Standard deviation (sample): \\(s = \\sqrt{\\dfrac{\\sum (x - \\bar{x})^2}{n - 1}}\\); use technology in practice.",
+      "The standard deviation measures the typical distance of values from the mean.",
+      "The mean and standard deviation are affected by outliers and skew; the median and IQR are resistant.",
+      "Use mean and sd for symmetric distributions without outliers; median and IQR otherwise.",
+      "Compare distributions by centre and spread, with values and units."
+     ],
+     "explain": "Explain why the median is a better measure of centre than the mean for house prices.",
+     "map": [
+      [
+       "Mean",
+       [
+        "Σx ÷ n",
+        "affected by outliers"
+       ]
+      ],
+      [
+       "Standard deviation",
+       [
+        "typical distance from mean",
+        "n − 1 for a sample"
+       ]
+      ],
+      [
+       "Choosing",
+       [
+        "symmetric: mean, sd",
+        "skewed: median, IQR"
+       ]
+      ],
+      [
+       "Comparing",
+       [
+        "centre and spread",
+        "with values"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Data: 4, 7, 8, 9, 12. Mean = 40 ÷ 5 = 8. Deviations: −4, −1, 0, 1, 4; squared: 16, 1, 0, 1, 16, total 34. \\(s = \\sqrt{34 \\div 4} \\approx 2.92\\).",
+        "Add an outlier, 40: the mean becomes 80 ÷ 6 ≈ 13.3 and the sd jumps to about 13.2, while the median only moves from 8 to 8.5."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Data: 4, 7, 8, 9, 12",
+         "head": [
+          "Statistic",
+          "Value (2 d.p.)"
+         ],
+         "rows": [
+          [
+           "Mean",
+           {
+            "a": 8
+           }
+          ],
+          [
+           "Sum of squared deviations",
+           {
+            "a": 34
+           }
+          ],
+          [
+           "Standard deviation",
+           {
+            "a": 2.92,
+            "dp": 2
+           }
+          ],
+          [
+           "Median",
+           {
+            "a": 8
+           }
+          ]
+         ],
+         "cap": "Divide by n − 1 = 4 for a sample."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: comparing two groups",
+       "p": [
+        "Class A: mean 68, sd 6. Class B: mean 72, sd 12. Model answer: 'On average Class B scored higher (mean 72 compared with 68), but Class B's scores were more variable (sd 12 compared with 6).' Compare centre, then spread, quoting values for both groups."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Report the statistic the question asks for, to the stated accuracy.",
+        "Don't say a larger sd means 'more scores' or 'higher scores'; it means more spread."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Find the mean of [[a]], [[b]], [[c]] and [[d]], correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         20,
+         1
+        ],
+        "b": [
+         1,
+         20,
+         1
+        ],
+        "c": [
+         1,
+         20,
+         1
+        ],
+        "d": [
+         1,
+         20,
+         1
+        ]
+       },
+       "ans": "(a+b+c+d)/4",
+       "dp": 2,
+       "s": [
+        "Sum = [[=a+b+c+d|0]]",
+        "Mean = [[=a+b+c+d|0]] ÷ 4 = [[=(a+b+c+d)/4|2]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "Find the (sample) standard deviation of [[a]], [[b]] and [[c]], correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         10,
+         1
+        ],
+        "b": [
+         11,
+         20,
+         1
+        ],
+        "c": [
+         21,
+         30,
+         1
+        ]
+       },
+       "ans": "Math.sqrt(((a-(a+b+c)/3)**2+(b-(a+b+c)/3)**2+(c-(a+b+c)/3)**2)/2)",
+       "dp": 2,
+       "s": [
+        "Mean = [[=(a+b+c)/3|3]]",
+        "\\(s = \\sqrt{\\dfrac{\\sum (x - \\bar{x})^2}{2}} = [[=Math.sqrt(((a-(a+b+c)/3)**2+(b-(a+b+c)/3)**2+(c-(a+b+c)/3)**2)/2)|2]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Which statistic is least affected by an outlier?",
+       "o": [
+        "mean",
+        "standard deviation",
+        "median",
+        "range"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Class A: mean 68, sd 6. Class B: mean 72, sd 12. Compare the classes.",
+       "a": "Class B scored higher on average (72 vs 68) but its scores were more spread out (sd 12 vs 6).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-normal-z",
+     "title": "The 68–95–99.7% rule and z-scores",
+     "points": [
+      "For a bell-shaped (approximately normal) distribution, about 68% of values lie within 1 sd of the mean, 95% within 2 sd and 99.7% within 3 sd.",
+      "By symmetry, 34% lie between the mean and 1 sd above; 13.5% between 1 and 2 sd; 2.35% between 2 and 3 sd; 0.15% beyond 3 sd.",
+      "z-score: \\(z = \\dfrac{x - \\bar{x}}{s}\\): the number of standard deviations above (positive) or below (negative) the mean.",
+      "z-scores compare values from different distributions.",
+      "Back-transform: \\(x = \\bar{x} + z \\times s\\)."
+     ],
+     "explain": "Explain what a z-score of −1.5 tells you about a data value.",
+     "map": [
+      [
+       "68–95–99.7",
+       [
+        "within 1, 2, 3 sd",
+        "34, 13.5, 2.35, 0.15"
+       ]
+      ],
+      [
+       "z-scores",
+       [
+        "(x − mean) ÷ sd",
+        "sign shows side"
+       ]
+      ],
+      [
+       "Comparing",
+       [
+        "higher z = relatively better"
+       ]
+      ],
+      [
+       "Back to x",
+       [
+        "mean + z × sd"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Using the rule",
+       "p": [
+        "Heights of adult women are approximately normal with mean 165 cm and sd 6 cm."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Question",
+          "Working",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "% taller than 177 cm",
+           "177 is 2 sd above: (100 − 95) ÷ 2",
+           "2.5%"
+          ],
+          [
+           "% between 159 and 171 cm",
+           "within 1 sd",
+           "68%"
+          ],
+          [
+           "% between 153 and 171 cm",
+           "47.5% + 34%",
+           "81.5%"
+          ],
+          [
+           "% shorter than 159 cm",
+           "50% − 34%",
+           "16%"
+          ]
+         ],
+         "cap": "Sketch a bell curve with the percentages marked before you start."
+        },
+        {
+         "t": "sheet",
+         "title": "Women's heights: mean 165, sd 6. Percentages",
+         "head": [
+          "Range",
+          "%"
+         ],
+         "rows": [
+          [
+           "above 171 cm",
+           {
+            "a": 16
+           }
+          ],
+          [
+           "between 165 and 177 cm",
+           {
+            "a": 47.5,
+            "dp": 1
+           }
+          ],
+          [
+           "below 147 cm",
+           {
+            "a": 0.15,
+            "dp": 2
+           }
+          ],
+          [
+           "between 159 and 183 cm",
+           {
+            "a": 83.85,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Split each range at the mean and add the pieces."
+        }
+       ]
+      },
+      {
+       "h": "Comparing with z-scores",
+       "p": [
+        "Sam scored 75 in Maths (mean 65, sd 8) and 80 in English (mean 72, sd 10). Maths: \\(z = \\tfrac{75 - 65}{8} = 1.25\\). English: \\(z = \\tfrac{80 - 72}{10} = 0.8\\). Sam did relatively better in Maths, even though the English mark is higher.",
+        "Back-transform: a z-score of −1.5 in English corresponds to \\(72 - 1.5 \\times 10 = 57\\) marks."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Only use the 68–95–99.7% rule when the distribution is approximately symmetric and bell-shaped.",
+        "Give percentages, not proportions, if the question asks for a percentage."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Mean [[m]], sd [[s]]. Find the z-score of [[x]], correct to 2 decimal places.",
+       "vars": {
+        "m": [
+         40,
+         80,
+         5
+        ],
+        "s": [
+         2,
+         12,
+         1
+        ],
+        "x": [
+         30,
+         95,
+         1
+        ]
+       },
+       "ans": "(x-m)/s",
+       "dp": 2,
+       "s": [
+        "\\(z = \\dfrac{[[x]] - [[m]]}{[[s]]} = [[=(x-m)/s|2]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "Mean [[m]], sd [[s]]. Which value has a z-score of [[z]]?",
+       "vars": {
+        "m": [
+         40,
+         80,
+         5
+        ],
+        "s": [
+         2,
+         12,
+         1
+        ],
+        "z": [
+         -3,
+         3,
+         0.5
+        ]
+       },
+       "ans": "m+z*s",
+       "dp": 1,
+       "s": [
+        "\\(x = [[m]] + ([[z]]) \\times [[s]] = [[=m+z*s|1]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "For a bell-shaped distribution, the percentage of values more than 2 sd above the mean is about",
+       "o": [
+        "5%",
+        "2.5%",
+        "16%",
+        "0.15%"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Maths: 75 (mean 65, sd 8). English: 80 (mean 72, sd 10). Which is the better relative result?",
+       "a": "Maths: z = 1.25 compared with 0.8.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Bell-shaped data: mean 165, sd 6. What percentage of values lie between 153 and 171?",
+       "vars": {},
+       "ans": "81.5",
+       "dp": 1,
+       "s": [
+        "153 is 2 sd below (47.5%); 171 is 1 sd above (34%)",
+        "47.5% + 34% = 81.5%"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c-categorical-assoc",
+     "title": "Associations between categorical variables",
+     "points": [
+      "The explanatory variable may explain or predict changes in the response variable.",
+      "Two-way (contingency) tables show counts for two categorical variables. Convert to percentages within each category of the explanatory variable.",
+      "Percentage segmented bar charts display these percentages, one bar per explanatory category.",
+      "There is an association if the percentages differ noticeably between categories.",
+      "Describe an association by quoting matching percentages."
+     ],
+     "explain": "Explain why you calculate percentages within each category of the explanatory variable, not of the whole table.",
+     "map": [
+      [
+       "Variables",
+       [
+        "explanatory",
+        "response"
+       ]
+      ],
+      [
+       "Tables",
+       [
+        "counts",
+        "column percentages"
+       ]
+      ],
+      [
+       "Charts",
+       [
+        "segmented bar chart"
+       ]
+      ],
+      [
+       "Describing",
+       [
+        "quote percentages",
+        "is there an association?"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "The groups have different sizes (80 and 120), so counts cannot be compared directly; percentages can."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Mode of travel",
+          "Year 7",
+          "Year 12"
+         ],
+         "rows": [
+          [
+           "Walk",
+           "20 (25%)",
+           "54 (45%)"
+          ],
+          [
+           "Bus",
+           "36 (45%)",
+           "30 (25%)"
+          ],
+          [
+           "Car",
+           "24 (30%)",
+           "36 (30%)"
+          ],
+          [
+           "Total",
+           "80 (100%)",
+           "120 (100%)"
+          ]
+         ],
+         "cap": "Year level is the explanatory variable, so percentages are calculated within each year level."
+        },
+        {
+         "t": "svg",
+         "vb": "0 0 540 200",
+         "svg": "<text class=\"t\" x=\"100\" y=\"56\" text-anchor=\"end\">Year 7</text><rect x=\"110.0\" y=\"30\" width=\"82.5\" height=\"40\" style=\"fill:var(--c);fill-opacity:0.9\" stroke=\"var(--ink)\" stroke-width=\"1\"/><text class=\"t\" x=\"151.2\" y=\"56\" text-anchor=\"middle\" style=\"font-size:13px;paint-order:stroke;stroke:var(--panel);stroke-width:3px\">25%</text><rect x=\"192.5\" y=\"30\" width=\"148.5\" height=\"40\" style=\"fill:var(--c);fill-opacity:0.55\" stroke=\"var(--ink)\" stroke-width=\"1\"/><text class=\"t\" x=\"266.8\" y=\"56\" text-anchor=\"middle\" style=\"font-size:13px;paint-order:stroke;stroke:var(--panel);stroke-width:3px\">45%</text><rect x=\"341.0\" y=\"30\" width=\"99.0\" height=\"40\" style=\"fill:var(--c);fill-opacity:0.25\" stroke=\"var(--ink)\" stroke-width=\"1\"/><text class=\"t\" x=\"390.5\" y=\"56\" text-anchor=\"middle\" style=\"font-size:13px;paint-order:stroke;stroke:var(--panel);stroke-width:3px\">30%</text><text class=\"t\" x=\"100\" y=\"126\" text-anchor=\"end\">Year 12</text><rect x=\"110.0\" y=\"100\" width=\"148.5\" height=\"40\" style=\"fill:var(--c);fill-opacity:0.9\" stroke=\"var(--ink)\" stroke-width=\"1\"/><text class=\"t\" x=\"184.2\" y=\"126\" text-anchor=\"middle\" style=\"font-size:13px;paint-order:stroke;stroke:var(--panel);stroke-width:3px\">45%</text><rect x=\"258.5\" y=\"100\" width=\"82.5\" height=\"40\" style=\"fill:var(--c);fill-opacity:0.55\" stroke=\"var(--ink)\" stroke-width=\"1\"/><text class=\"t\" x=\"299.8\" y=\"126\" text-anchor=\"middle\" style=\"font-size:13px;paint-order:stroke;stroke:var(--panel);stroke-width:3px\">25%</text><rect x=\"341.0\" y=\"100\" width=\"99.0\" height=\"40\" style=\"fill:var(--c);fill-opacity:0.25\" stroke=\"var(--ink)\" stroke-width=\"1\"/><text class=\"t\" x=\"390.5\" y=\"126\" text-anchor=\"middle\" style=\"font-size:13px;paint-order:stroke;stroke:var(--panel);stroke-width:3px\">30%</text><rect x=\"110\" y=\"170\" width=\"16\" height=\"16\" style=\"fill:var(--c);fill-opacity:0.9\" stroke=\"var(--ink)\"/><text class=\"t\" x=\"132\" y=\"183\" style=\"font-size:13px\">Walk</text><rect x=\"220\" y=\"170\" width=\"16\" height=\"16\" style=\"fill:var(--c);fill-opacity:0.55\" stroke=\"var(--ink)\"/><text class=\"t\" x=\"242\" y=\"183\" style=\"font-size:13px\">Bus</text><rect x=\"330\" y=\"170\" width=\"16\" height=\"16\" style=\"fill:var(--c);fill-opacity:0.25\" stroke=\"var(--ink)\"/><text class=\"t\" x=\"352\" y=\"183\" style=\"font-size:13px\">Car</text>",
+         "cap": "Percentage segmented bar chart of mode of travel by year level."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: describing the association",
+       "p": [
+        "Model answer: 'There is an association between year level and mode of travel. A higher percentage of Year 12 students walk to school (45%) than Year 7 students (25%), while a higher percentage of Year 7 students catch the bus (45% compared with 25%).'",
+        "Quote at least one pair of percentages; the identical car percentages (30%) do not support the association, so choose a category where they differ."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Calculate percentages in the direction of the explanatory variable.",
+        "A single sentence with matched percentages earns the mark; a general claim without numbers does not."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "In a group of [[n]] Year 7 students, [[k]] walk to school. What percentage walk, correct to 1 decimal place?",
+       "vars": {
+        "n": [
+         40,
+         200,
+         10
+        ],
+        "k": [
+         5,
+         35,
+         1
+        ]
+       },
+       "ans": "100*k/n",
+       "dp": 1,
+       "s": [
+        "[[k]] ÷ [[n]] × 100 = [[=100*k/n|1]]%"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Year level and mode of travel: which is the explanatory variable?",
+       "o": [
+        "mode of travel",
+        "year level",
+        "neither",
+        "both"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Year 7: 25% walk; Year 12: 45% walk. Describe the association.",
+       "a": "There is an association: a higher percentage of Year 12 students walk (45%) than Year 7 students (25%).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "No association between two categorical variables means",
+       "o": [
+        "all counts are equal",
+        "the percentages are about the same in each category",
+        "the totals are equal",
+        "one variable is numerical"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-numcat-assoc",
+     "title": "Associations between numerical and categorical variables",
+     "points": [
+      "Use back-to-back stem plots (two groups) or parallel dot plots and boxplots (two or more groups) to compare a numerical variable across categories.",
+      "The categorical variable is the explanatory variable.",
+      "Compare medians (centre), IQRs or ranges (spread), shape and outliers.",
+      "There is an association if the medians differ noticeably between groups.",
+      "Quote values from the plots in your comparison."
+     ],
+     "explain": "Explain how parallel boxplots can show an association between a numerical and a categorical variable.",
+     "map": [
+      [
+       "Displays",
+       [
+        "back-to-back stem plot",
+        "parallel boxplots"
+       ]
+      ],
+      [
+       "Compare",
+       [
+        "medians",
+        "IQRs",
+        "shape",
+        "outliers"
+       ]
+      ],
+      [
+       "Association",
+       [
+        "medians differ"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: parallel boxplots",
+       "p": [
+        "Reaction times (ms) for two groups: Group A (no phone): min 210, Q1 240, median 255, Q3 270, max 300. Group B (using a phone): min 230, Q1 270, median 295, Q3 320, max 370.",
+        "Model answer: 'Reaction time is associated with phone use. The median reaction time for drivers using a phone (295 ms) is higher than for those not using one (255 ms). Times were also more variable with a phone (IQR 50 ms compared with 30 ms).'"
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          200,
+          380
+         ],
+         "y": [
+          0,
+          4
+         ],
+         "fns": [],
+         "ystep": 100,
+         "cap": "Parallel boxplots of reaction time (ms): no phone (top), phone (bottom).",
+         "lines": [
+          {
+           "pts": [
+            [
+             210,
+             3
+            ],
+            [
+             240,
+             3
+            ],
+            [
+             240,
+             3.5
+            ],
+            [
+             270,
+             3.5
+            ],
+            [
+             270,
+             2.5
+            ],
+            [
+             240,
+             2.5
+            ],
+            [
+             240,
+             3
+            ],
+            [
+             240,
+             3.5
+            ],
+            [
+             255,
+             3.5
+            ],
+            [
+             255,
+             2.5
+            ],
+            [
+             270,
+             2.5
+            ],
+            [
+             270,
+             3
+            ],
+            [
+             300,
+             3
+            ]
+           ]
+          },
+          {
+           "pts": [
+            [
+             230,
+             1
+            ],
+            [
+             270,
+             1
+            ],
+            [
+             270,
+             1.5
+            ],
+            [
+             320,
+             1.5
+            ],
+            [
+             320,
+             0.5
+            ],
+            [
+             270,
+             0.5
+            ],
+            [
+             270,
+             1
+            ],
+            [
+             270,
+             1.5
+            ],
+            [
+             295,
+             1.5
+            ],
+            [
+             295,
+             0.5
+            ],
+            [
+             320,
+             0.5
+            ],
+            [
+             320,
+             1
+            ],
+            [
+             370,
+             1
+            ]
+           ]
+          }
+         ],
+         "dots": [],
+         "xstep": 20
+        },
+        {
+         "t": "sheet",
+         "title": "Reaction times",
+         "head": [
+          "Statistic",
+          "No phone",
+          "Phone"
+         ],
+         "rows": [
+          [
+           "Median",
+           {
+            "a": 255
+           },
+           {
+            "a": 295
+           }
+          ],
+          [
+           "IQR",
+           {
+            "a": 30
+           },
+           {
+            "a": 50
+           }
+          ],
+          [
+           "Range",
+           {
+            "a": 90
+           },
+           {
+            "a": 140
+           }
+          ]
+         ],
+         "cap": "IQR = Q3 − Q1; range = max − min."
+        }
+       ]
+      },
+      {
+       "h": "Back-to-back stem plots",
+       "p": [
+        "A back-to-back stem plot shares the stems in the middle, with one group's leaves to the left (read right to left) and the other's to the right. It suits exactly two groups; for three or more, use parallel boxplots."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Compare the same statistic for each group (median with median, IQR with IQR).",
+        "State the association in context first, then give supporting values."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Group A median [[a]], Group B median [[b]]. By how much is the larger median greater?",
+       "vars": {
+        "a": [
+         200,
+         300,
+         5
+        ],
+        "b": [
+         200,
+         300,
+         5
+        ]
+       },
+       "ans": "Math.abs(a-b)",
+       "dp": 0,
+       "s": [
+        "|[[a]] − [[b]]| = [[=Math.abs(a-b)|0]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Which display suits comparing a numerical variable across four groups?",
+       "o": [
+        "back-to-back stem plot",
+        "parallel boxplots",
+        "segmented bar chart",
+        "scatterplot"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "No phone: median 255, IQR 30. Phone: median 295, IQR 50. Write a comparison.",
+       "a": "Reaction times tended to be longer with a phone (median 295 ms vs 255 ms) and more variable (IQR 50 ms vs 30 ms).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "An association between a numerical and a categorical variable is shown mainly by",
+       "o": [
+        "equal sample sizes",
+        "different medians across groups",
+        "the shape of one group",
+        "the number of outliers"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-scatterplots",
+     "title": "Scatterplots and correlation",
+     "points": [
+      "A scatterplot displays two numerical variables, with the explanatory variable on the horizontal axis.",
+      "Describe an association by direction (positive or negative), form (linear or non-linear) and strength (strong, moderate, weak), and note outliers.",
+      "Pearson's correlation coefficient r (from −1 to 1) measures the strength of a linear association; find it with technology.",
+      "Guidelines for |r|: 0.75 to 1 strong; 0.5 to 0.75 moderate; 0.25 to 0.5 weak; below 0.25 no linear association.",
+      "Use r only when the association is linear, with no clear outliers."
+     ],
+     "explain": "Explain why r should only be used to describe linear associations.",
+     "map": [
+      [
+       "Scatterplot",
+       [
+        "explanatory on x-axis"
+       ]
+      ],
+      [
+       "Describe",
+       [
+        "direction",
+        "form",
+        "strength",
+        "outliers"
+       ]
+      ],
+      [
+       "Pearson's r",
+       [
+        "−1 to 1",
+        "strength guidelines"
+       ]
+      ],
+      [
+       "Cautions",
+       [
+        "linear only",
+        "outliers distort r"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Hours of study (x) and test score (y) for six students: (1, 3), (2, 5), (3, 6), (4, 9), (5, 10), (6, 13) (scores out of 15).",
+        "Model description: 'There is a strong, positive, linear association between hours of study and test score, with no outliers.' Technology gives r ≈ 0.990."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          7
+         ],
+         "y": [
+          0,
+          15
+         ],
+         "fns": [],
+         "cap": "Scatterplot of score against hours of study.",
+         "dots": [
+          [
+           1,
+           3
+          ],
+          [
+           2,
+           5
+          ],
+          [
+           3,
+           6
+          ],
+          [
+           4,
+           9
+          ],
+          [
+           5,
+           10
+          ],
+          [
+           6,
+           13
+          ]
+         ],
+         "xl": "hours",
+         "yl": "score",
+         "xstep": 1,
+         "ystep": 5
+        },
+        {
+         "t": "sheet",
+         "title": "Describe the strength (3 = strong, 2 = moderate, 1 = weak, 0 = none)",
+         "head": [
+          "r",
+          "Strength"
+         ],
+         "rows": [
+          [
+           "0.92",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "−0.60",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "0.31",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "−0.10",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "−0.81",
+           {
+            "a": 3
+           }
+          ]
+         ],
+         "cap": "Use |r| with the guideline bands."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Describe direction, form and strength in that order, then outliers.",
+        "r = −0.9 is a strong association: the sign gives direction, not strength."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "r = −0.82 indicates",
+       "o": [
+        "a weak negative linear association",
+        "a strong negative linear association",
+        "no association",
+        "a moderate positive association"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "In a study of temperature and ice-cream sales, the explanatory variable is",
+       "o": [
+        "ice-cream sales",
+        "temperature",
+        "both",
+        "neither"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Describe the association for r = 0.55 with a linear scatterplot.",
+       "a": "A moderate, positive, linear association.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why can a single outlier be misleading when using r?",
+       "a": "r is sensitive to outliers: one point can greatly strengthen or weaken the value.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-causation",
+     "title": "The coefficient of determination and causation",
+     "points": [
+      "The coefficient of determination r² gives the proportion of the variation in the response variable that is explained by the variation in the explanatory variable.",
+      "Standard wording: 'r² × 100% of the variation in [response] can be explained by the variation in [explanatory].'",
+      "An association, however strong, does not prove that one variable causes the other.",
+      "Other explanations: a confounding variable, a common response to a third variable, or coincidence.",
+      "Only a well-designed experiment (changing one variable while controlling others) can show cause and effect; observational data cannot."
+     ],
+     "explain": "Explain why a strong correlation between ice-cream sales and drownings does not mean ice cream causes drowning.",
+     "map": [
+      [
+       "r²",
+       [
+        "proportion of variation explained",
+        "use the standard sentence"
+       ]
+      ],
+      [
+       "Not causation",
+       [
+        "confounding",
+        "common response",
+        "coincidence"
+       ]
+      ],
+      [
+       "Evidence of cause",
+       [
+        "controlled experiment"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Interpreting r²",
+       "p": [
+        "Hours of study and test score: r = 0.9, so r² = 0.81. Model answer: '81% of the variation in test scores can be explained by the variation in hours of study.' The other 19% is due to other factors."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "From r to r² (as a percentage)",
+         "head": [
+          "r",
+          "r² (%)"
+         ],
+         "rows": [
+          [
+           "0.9",
+           {
+            "a": 81
+           }
+          ],
+          [
+           "−0.7",
+           {
+            "a": 49
+           }
+          ],
+          [
+           "0.5",
+           {
+            "a": 25
+           }
+          ],
+          [
+           "−0.95",
+           {
+            "a": 90.25,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Squaring removes the sign: r² is never negative."
+        }
+       ]
+      },
+      {
+       "h": "Association is not causation",
+       "p": [
+        "Ice-cream sales and drownings are strongly associated, but both rise in hot weather: a common response to temperature. Shoe size and reading ability in primary students are associated because both increase with age: age is a confounding variable. Some associations are pure coincidence.",
+        "To show that x causes y, run an experiment: randomly assign subjects to different values of x, keep everything else the same, and measure y."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Quote r² as a percentage in the standard sentence, naming both variables.",
+        "When asked for a possible non-causal explanation, name a specific third variable and say how it affects both."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "r = [[r]]. Find r² as a percentage, correct to 1 decimal place.",
+       "vars": {
+        "r": [
+         -0.95,
+         0.95,
+         0.05
+        ]
+       },
+       "ans": "100*r**2",
+       "dp": 1,
+       "s": [
+        "\\(r^2 = ([[r]])^2 = [[=r**2|4]]\\), so [[=100*r**2|1]]%"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "r² = [[q]] and the association is negative. Find r, correct to 3 decimal places.",
+       "vars": {
+        "q": [
+         0.1,
+         0.95,
+         0.05
+        ]
+       },
+       "ans": "-Math.sqrt(q)",
+       "dp": 3,
+       "s": [
+        "\\(r = -\\sqrt{[[q]]} = [[=-Math.sqrt(q)|3]]\\) (negative, matching the direction)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "r² = 0.64 for arm span (explanatory) and height (response). Interpret it.",
+       "a": "64% of the variation in height can be explained by the variation in arm span.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A strong association between two observed variables",
+       "o": [
+        "proves causation",
+        "may be due to a third variable",
+        "means r² = 1",
+        "means they are unrelated"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give a non-causal explanation for an association between shoe size and reading ability in primary students.",
+       "a": "Age is a confounding variable: older children have bigger feet and read better.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-least-squares",
+     "title": "The least squares line",
+     "points": [
+      "The least squares line y = a + bx minimises the sum of the squared vertical distances (residuals) from the points to the line.",
+      "Find a and b with technology, or from summary statistics: \\(b = r\\dfrac{s_y}{s_x}\\) and \\(a = \\bar{y} - b\\bar{x}\\).",
+      "Slope: 'on average, y increases (or decreases) by b units for each 1-unit increase in x'.",
+      "Intercept: the predicted y when x = 0; it may be meaningless if x = 0 is outside the data.",
+      "Interpolation (predicting inside the data range) is reliable; extrapolation (outside it) may not be."
+     ],
+     "explain": "Explain the difference between interpolation and extrapolation, and why extrapolation is risky.",
+     "map": [
+      [
+       "Equation",
+       [
+        "y = a + bx",
+        "b = r sy ÷ sx",
+        "a = ȳ − b x̄"
+       ]
+      ],
+      [
+       "Interpret",
+       [
+        "slope in context",
+        "intercept"
+       ]
+      ],
+      [
+       "Predict",
+       [
+        "interpolation",
+        "extrapolation"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example from summary statistics",
+       "p": [
+        "Hours of study (x): mean 5, sd 2. Test score (y): mean 62, sd 12. r = 0.8.",
+        "\\(b = 0.8 \\times \\dfrac{12}{2} = 4.8\\) and \\(a = 62 - 4.8 \\times 5 = 38\\). The line is score = 38 + 4.8 × hours.",
+        "Slope: 'On average, the test score increases by 4.8 marks for each additional hour of study.' Intercept: 'A student who does no study is predicted to score 38 marks.'"
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "score = 38 + 4.8 × hours",
+         "head": [
+          "Quantity",
+          "Answer"
+         ],
+         "rows": [
+          [
+           "Predicted score for 7 hours",
+           {
+            "a": 71.6,
+            "dp": 1
+           }
+          ],
+          [
+           "Predicted score for 3 hours",
+           {
+            "a": 52.4,
+            "dp": 1
+           }
+          ],
+          [
+           "Hours predicted to score 86",
+           {
+            "a": 10
+           }
+          ],
+          [
+           "Predicted score for 20 hours",
+           {
+            "a": 134
+           }
+          ]
+         ],
+         "cap": "The last prediction (134 marks) is impossible: extrapolation beyond the data."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: interpolation and extrapolation",
+       "p": [
+        "The data covered 1 to 9 hours of study. Predicting for 7 hours is interpolation, so it is reliable (with a strong r). Predicting for 20 hours is extrapolation: the linear pattern may not continue, and here gives an impossible score."
+       ],
+       "check": [
+        [
+         "Write the equation using the variable names.",
+         "Test score = 38 + 4.8 × hours of study."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Write the equation with variable names, not just x and y.",
+        "In slope interpretations, say 'on average', give the units and the direction of change."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "r = [[r]], \\(s_x = [[sx]]\\), \\(s_y = [[sy]]\\). Find the slope b, correct to 2 decimal places.",
+       "vars": {
+        "r": [
+         0.3,
+         0.95,
+         0.05
+        ],
+        "sx": [
+         1,
+         10,
+         1
+        ],
+        "sy": [
+         2,
+         30,
+         2
+        ]
+       },
+       "ans": "r*sy/sx",
+       "dp": 2,
+       "s": [
+        "\\(b = [[r]] \\times \\dfrac{[[sy]]}{[[sx]]} = [[=r*sy/sx|2]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "b = [[b]], \\(\\bar{x} = [[mx]]\\), \\(\\bar{y} = [[my]]\\). Find the intercept a, correct to 1 decimal place.",
+       "vars": {
+        "b": [
+         0.5,
+         6,
+         0.5
+        ],
+        "mx": [
+         2,
+         20,
+         1
+        ],
+        "my": [
+         40,
+         90,
+         1
+        ]
+       },
+       "ans": "my-b*mx",
+       "dp": 1,
+       "s": [
+        "\\(a = [[my]] - [[b]] \\times [[mx]] = [[=my-b*mx|1]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "y = [[a]] + [[b]]x. Predict y when x = [[x]], correct to 1 decimal place.",
+       "vars": {
+        "a": [
+         5,
+         40,
+         1
+        ],
+        "b": [
+         0.5,
+         5,
+         0.5
+        ],
+        "x": [
+         1,
+         20,
+         1
+        ]
+       },
+       "ans": "a+b*x",
+       "dp": 1,
+       "s": [
+        "y = [[a]] + [[b]] × [[x]] = [[=a+b*x|1]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Interpret the slope of: weight (kg) = −40 + 0.65 × height (cm).",
+       "a": "On average, weight increases by 0.65 kg for each 1 cm increase in height.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Predicting outside the range of the data is called",
+       "o": [
+        "interpolation",
+        "extrapolation",
+        "regression",
+        "residual analysis"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-residuals",
+     "title": "Residual analysis",
+     "points": [
+      "Residual = actual value − predicted value. A positive residual means the point lies above the line.",
+      "A residual plot graphs residuals against the explanatory variable.",
+      "Random scatter around zero (no pattern) supports a linear model.",
+      "A clear pattern (such as a curve) means the association is not linear; consider a transformation.",
+      "Use r², the residual plot and the scatterplot together to judge the quality of fit."
+     ],
+     "explain": "Explain what a curved pattern in a residual plot tells you.",
+     "map": [
+      [
+       "Residual",
+       [
+        "actual − predicted",
+        "+ above the line"
+       ]
+      ],
+      [
+       "Residual plot",
+       [
+        "residuals vs x"
+       ]
+      ],
+      [
+       "Reading it",
+       [
+        "random: linear OK",
+        "pattern: not linear"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "For the study data (1, 3), (2, 5), (3, 6), (4, 9), (5, 10), (6, 13), the least squares line is y = 0.867 + 1.943x (r² ≈ 0.981).",
+        "At x = 3: predicted y = 0.867 + 1.943 × 3 ≈ 6.70, so the residual is 6 − 6.70 = −0.70 (the point is below the line)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          7
+         ],
+         "y": [
+          -1,
+          1
+         ],
+         "fns": [],
+         "cap": "Residual plot: the points scatter randomly about zero, so a linear model is appropriate.",
+         "dots": [
+          [
+           1,
+           0.19
+          ],
+          [
+           2,
+           0.25
+          ],
+          [
+           3,
+           -0.7
+          ],
+          [
+           4,
+           0.36
+          ],
+          [
+           5,
+           -0.58
+          ],
+          [
+           6,
+           0.48
+          ]
+         ],
+         "dash": [
+          {
+           "y": 0
+          }
+         ],
+         "xstep": 1,
+         "ystep": 0.5,
+         "xl": "x",
+         "yl": "residual"
+        },
+        {
+         "t": "sheet",
+         "title": "Residuals for y = 0.867 + 1.943x (2 d.p.)",
+         "head": [
+          "x",
+          "Actual y",
+          "Predicted",
+          "Residual"
+         ],
+         "rows": [
+          [
+           "1",
+           "3",
+           {
+            "a": 2.81,
+            "dp": 2
+           },
+           {
+            "a": 0.19,
+            "dp": 2
+           }
+          ],
+          [
+           "3",
+           "6",
+           {
+            "a": 6.7,
+            "dp": 2
+           },
+           {
+            "a": -0.7,
+            "dp": 2
+           }
+          ],
+          [
+           "6",
+           "13",
+           {
+            "a": 12.52,
+            "dp": 2
+           },
+           {
+            "a": 0.48,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Residual = actual − predicted."
+        }
+       ]
+      },
+      {
+       "h": "When the residual plot shows a pattern",
+       "p": [
+        "If the residuals are positive at both ends and negative in the middle (a U shape), the data curve upward and a straight line is not the best model. Consider a transformation (next lesson). A high r² alone does not prove the association is linear."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          7
+         ],
+         "y": [
+          -2,
+          2
+         ],
+         "fns": [
+          {
+           "f": "0.4*(x-3.5)**2-1.1"
+          }
+         ],
+         "cap": "A curved residual pattern: the linear model is not appropriate.",
+         "dots": [
+          [
+           1,
+           1.3
+          ],
+          [
+           2,
+           -0.2
+          ],
+          [
+           3,
+           -1.0
+          ],
+          [
+           4,
+           -1.0
+          ],
+          [
+           5,
+           -0.2
+          ],
+          [
+           6,
+           1.3
+          ]
+         ],
+         "dash": [
+          {
+           "y": 0
+          }
+         ],
+         "xstep": 1,
+         "ystep": 1
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Residual = actual − predicted, in that order.",
+        "When asked whether a linear model is appropriate, refer to the residual plot ('random scatter, no clear pattern')."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "y = [[a]] + [[b]]x. A data point is ([[x]], [[y]]). Find its residual, correct to 1 decimal place.",
+       "vars": {
+        "a": [
+         1,
+         20,
+         1
+        ],
+        "b": [
+         0.5,
+         4,
+         0.5
+        ],
+        "x": [
+         1,
+         10,
+         1
+        ],
+        "y": [
+         5,
+         50,
+         1
+        ]
+       },
+       "ans": "y-(a+b*x)",
+       "dp": 1,
+       "s": [
+        "Predicted: [[a]] + [[b]] × [[x]] = [[=a+b*x|1]]",
+        "Residual: [[y]] − [[=a+b*x|1]] = [[=y-(a+b*x)|1]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "A residual plot shows random scatter about zero. This suggests",
+       "o": [
+        "the data are non-linear",
+        "a linear model is appropriate",
+        "r = 0",
+        "there are outliers"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A point has a residual of −3.2. What does this mean?",
+       "a": "The actual value is 3.2 below the value predicted by the line.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "The residual plot shows a clear U shape. What should you do?",
+       "a": "Conclude the association is non-linear and try a transformation of the data.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-transformations",
+     "title": "Transforming to linearity",
+     "points": [
+      "Some non-linear associations become linear after transforming one variable: x², log x or 1/x, or y², log y or 1/y (one axis only).",
+      "Increasing data that curve upward (concave up): try x², log y or 1/y.",
+      "Increasing data that level off (concave down): try log x, 1/x or y².",
+      "Fit the least squares line to the transformed data and check its residual plot and r².",
+      "When predicting, substitute into the transformed equation and undo the transformation if y was transformed."
+     ],
+     "explain": "Explain how to predict y from an equation of the form y² = a + bx.",
+     "map": [
+      [
+       "Choosing",
+       [
+        "concave up: x², log y, 1/y",
+        "concave down: log x, 1/x, y²"
+       ]
+      ],
+      [
+       "Fitting",
+       [
+        "least squares on transformed data"
+       ]
+      ],
+      [
+       "Predicting",
+       [
+        "substitute",
+        "undo the transformation"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked examples: predicting",
+       "p": [
+        "(a) y = 2.1 + 3.4 log₁₀ x. At x = 100: log₁₀ 100 = 2, so y = 2.1 + 6.8 = 8.9. At x = 50: y = 2.1 + 3.4 × 1.699 ≈ 7.88.",
+        "(b) y² = 4 + 3x. At x = 7: y² = 25, so y = 5.",
+        "(c) y = 5 + 20 × (1/x). At x = 4: y = 5 + 5 = 10.",
+        "(d) log₁₀ y = 0.5 + 0.2x. At x = 5: log₁₀ y = 1.5, so y = 10^1.5 ≈ 31.6."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Predictions",
+         "head": [
+          "Equation",
+          "x",
+          "y (2 d.p.)"
+         ],
+         "rows": [
+          [
+           "y = 2.1 + 3.4 log₁₀ x",
+           "1000",
+           {
+            "a": 12.3,
+            "dp": 2
+           }
+          ],
+          [
+           "y² = 4 + 3x",
+           "15",
+           {
+            "a": 7,
+            "dp": 2
+           }
+          ],
+          [
+           "y = 5 + 20 × (1/x)",
+           "8",
+           {
+            "a": 7.5,
+            "dp": 2
+           }
+          ],
+          [
+           "log₁₀ y = 0.5 + 0.2x",
+           "10",
+           {
+            "a": 316.23,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Undo a transformation of y: square root, or 10 to the power."
+        }
+       ]
+      },
+      {
+       "h": "Choosing a transformation",
+       "p": [
+        "Data that increase and level off, like y = log x, become linear if you plot y against log₁₀ x (or 1/x), or y² against x. Data that increase ever more steeply, like exponential growth, become linear if you plot log₁₀ y (or 1/y) against x, or y against x²."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          10
+         ],
+         "y": [
+          0,
+          3
+         ],
+         "fns": [
+          {
+           "f": "log(x)",
+           "dom": [
+            0.5,
+            10
+           ]
+          }
+         ],
+         "cap": "Concave-down increasing data: try log x, 1/x or y².",
+         "xstep": 1,
+         "ystep": 1
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Write the transformed equation with its variable names, e.g. 'life expectancy = 40.6 + 8.1 × log₁₀(income)'.",
+        "Check whether the transformation is on x or on y before predicting."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "y = [[a]] + [[b]] log₁₀ x. Predict y when x = [[x]], correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         10,
+         1
+        ],
+        "b": [
+         1,
+         5,
+         0.5
+        ],
+        "x": [
+         2,
+         500,
+         7
+        ]
+       },
+       "ans": "a+b*Math.log10(x)",
+       "dp": 2,
+       "s": [
+        "log₁₀ [[x]] = [[=Math.log10(x)|4]]",
+        "y = [[a]] + [[b]] × [[=Math.log10(x)|4]] = [[=a+b*Math.log10(x)|2]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "y² = [[a]] + [[b]]x. Predict y (positive) when x = [[x]], correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         20,
+         1
+        ],
+        "b": [
+         1,
+         6,
+         1
+        ],
+        "x": [
+         1,
+         20,
+         1
+        ]
+       },
+       "ans": "Math.sqrt(a+b*x)",
+       "dp": 2,
+       "s": [
+        "y² = [[a]] + [[b]] × [[x]] = [[=a+b*x|0]]",
+        "y = √[[=a+b*x|0]] = [[=Math.sqrt(a+b*x)|2]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Increasing data that level off could be linearised by plotting y against",
+       "o": [
+        "x²",
+        "log₁₀ x",
+        "x³",
+        "10ˣ"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "log₁₀ y = 0.5 + 0.2x. Predict y at x = 5.",
+       "a": "log₁₀ y = 1.5, so y = 10^1.5 ≈ 31.6.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-time-series",
+     "title": "Time series",
+     "points": [
+      "A time series plot shows a variable measured at regular time intervals, with time on the horizontal axis.",
+      "Features: trend (long-term direction), seasonality (regular, calendar-related pattern), irregular (random) fluctuations, outliers (one-off events) and structural change (a sudden shift).",
+      "A least squares line with time as the explanatory variable models the trend; use deseasonalised data if there is seasonality.",
+      "Forecasting assumes the trend continues; forecasts far into the future are less reliable."
+     ],
+     "explain": "Explain the difference between seasonality and irregular fluctuations in a time series.",
+     "map": [
+      [
+       "Features",
+       [
+        "trend",
+        "seasonality",
+        "irregular",
+        "outliers",
+        "structural change"
+       ]
+      ],
+      [
+       "Trend line",
+       [
+        "time on x-axis",
+        "deseasonalise first"
+       ]
+      ],
+      [
+       "Forecasts",
+       [
+        "assume trend continues",
+        "limitations"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "This lesson and the next two treat data collected over time: sales each quarter, temperatures each month, visitors each year.",
+        "The big idea: separate the long-term trend from the regular seasonal pattern and the random noise, so you can describe the series and forecast from it."
+       ]
+      },
+      {
+       "h": "Identifying features",
+       "p": [
+        "Model description: 'The time series shows an increasing trend and seasonality, with sales peaking in the third quarter of each year.'",
+        "Structural change is a sudden, lasting shift in level or trend (for example, after a new competitor opens); an outlier is a single unusual value."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          13
+         ],
+         "y": [
+          0,
+          40
+         ],
+         "fns": [],
+         "cap": "Quarterly sales over three years: an increasing trend, with a peak every third quarter (seasonality).",
+         "lines": [
+          {
+           "pts": [
+            [
+             1,
+             12
+            ],
+            [
+             2,
+             18
+            ],
+            [
+             3,
+             25
+            ],
+            [
+             4,
+             15
+            ],
+            [
+             5,
+             14
+            ],
+            [
+             6,
+             20
+            ],
+            [
+             7,
+             28
+            ],
+            [
+             8,
+             18
+            ],
+            [
+             9,
+             17
+            ],
+            [
+             10,
+             23
+            ],
+            [
+             11,
+             31
+            ],
+            [
+             12,
+             21
+            ]
+           ]
+          }
+         ],
+         "dots": [
+          [
+           1,
+           12
+          ],
+          [
+           2,
+           18
+          ],
+          [
+           3,
+           25
+          ],
+          [
+           4,
+           15
+          ],
+          [
+           5,
+           14
+          ],
+          [
+           6,
+           20
+          ],
+          [
+           7,
+           28
+          ],
+          [
+           8,
+           18
+          ],
+          [
+           9,
+           17
+          ],
+          [
+           10,
+           23
+          ],
+          [
+           11,
+           31
+          ],
+          [
+           12,
+           21
+          ]
+         ],
+         "xstep": 1,
+         "ystep": 10,
+         "xl": "quarter",
+         "yl": "sales"
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: a trend line and forecast",
+       "p": [
+        "The deseasonalised sales are modelled by sales = 120 + 3.5 × quarter number. Forecast for quarter 20: 120 + 3.5 × 20 = 190. Limitation: the forecast assumes the increasing trend continues unchanged; the further ahead, the less reliable it is."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "sales = 120 + 3.5 × quarter",
+         "head": [
+          "Quarter",
+          "Forecast"
+         ],
+         "rows": [
+          [
+           "16",
+           {
+            "a": 176
+           }
+          ],
+          [
+           "20",
+           {
+            "a": 190
+           }
+          ],
+          [
+           "24",
+           {
+            "a": 204
+           }
+          ]
+         ],
+         "cap": "Increase of 3.5 per quarter."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Name the features with the study design words: trend, seasonality, irregular fluctuations, outliers, structural change.",
+        "Interpret the slope of a trend line per time period, e.g. 'sales increase by 3.5 units per quarter, on average'."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A trend line is y = [[a]] + [[b]]t. Forecast y at t = [[t]].",
+       "vars": {
+        "a": [
+         50,
+         200,
+         10
+        ],
+        "b": [
+         -5,
+         8,
+         0.5
+        ],
+        "t": [
+         10,
+         40,
+         1
+        ]
+       },
+       "ans": "a+b*t",
+       "dp": 1,
+       "s": [
+        "y = [[a]] + [[b]] × [[t]] = [[=a+b*t|1]]"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "A regular, calendar-related pattern that repeats each year is",
+       "o": [
+        "a trend",
+        "seasonality",
+        "an outlier",
+        "structural change"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is structural change in a time series?",
+       "a": "A sudden, lasting change in the level or trend of the series, often due to a real-world event.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give one limitation of a forecast made 5 years ahead from a trend line.",
+       "a": "It assumes the trend continues unchanged; conditions may change, so long-range forecasts are unreliable.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-smoothing",
+     "title": "Smoothing time series",
+     "points": [
+      "Smoothing reduces irregular fluctuations to reveal the trend.",
+      "An n-point moving mean replaces each value with the mean of the n values centred on it (n odd).",
+      "With an even number of points, use centring: average two neighbouring 4-point means so the result lines up with a time period.",
+      "Median smoothing (odd number of points only) can be done graphically: take the median of each group of points by eye.",
+      "More points give a smoother series but lose more values at the ends."
+     ],
+     "explain": "Explain why a 4-point moving mean needs centring.",
+     "map": [
+      [
+       "Moving mean",
+       [
+        "odd n: centred already",
+        "even n: centre it"
+       ]
+      ],
+      [
+       "Moving median",
+       [
+        "odd n only",
+        "graphical"
+       ]
+      ],
+      [
+       "Choosing n",
+       [
+        "more points: smoother",
+        "match the season length"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: 3-point and centred 4-point moving means",
+       "p": [
+        "Quarterly sales: 12, 18, 25, 15, 14, 20, 28, 18 (t = 1 to 8).",
+        "3-point moving mean at t = 2: (12 + 18 + 25) ÷ 3 ≈ 18.33. At t = 3: (18 + 25 + 15) ÷ 3 ≈ 19.33.",
+        "Centred 4-point mean at t = 3: the 4-point means of t = 1–4 and t = 2–5 are 17.5 and 18. Their average, 17.75, lines up with t = 3."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Smoothed values (2 d.p.)",
+         "head": [
+          "t",
+          "Sales",
+          "3-point mean",
+          "Centred 4-point mean"
+         ],
+         "rows": [
+          [
+           "2",
+           "18",
+           {
+            "a": 18.33,
+            "dp": 2
+           },
+           "—"
+          ],
+          [
+           "3",
+           "25",
+           {
+            "a": 19.33,
+            "dp": 2
+           },
+           {
+            "a": 17.75,
+            "dp": 2
+           }
+          ],
+          [
+           "4",
+           "15",
+           {
+            "a": 18,
+            "dp": 2
+           },
+           {
+            "a": 18.25,
+            "dp": 2
+           }
+          ],
+          [
+           "5",
+           "14",
+           {
+            "a": 16.33,
+            "dp": 2
+           },
+           {
+            "a": 18.88,
+            "dp": 2
+           }
+          ],
+          [
+           "6",
+           "20",
+           {
+            "a": 20.67,
+            "dp": 2
+           },
+           {
+            "a": 19.63,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Centred 4-point mean = average of two adjacent 4-point means."
+        },
+        {
+         "t": "plot",
+         "x": [
+          0,
+          9
+         ],
+         "y": [
+          0,
+          30
+         ],
+         "fns": [],
+         "cap": "Sales (with dots) and the 3-point moving mean (smoother line).",
+         "lines": [
+          {
+           "pts": [
+            [
+             1,
+             12
+            ],
+            [
+             2,
+             18
+            ],
+            [
+             3,
+             25
+            ],
+            [
+             4,
+             15
+            ],
+            [
+             5,
+             14
+            ],
+            [
+             6,
+             20
+            ],
+            [
+             7,
+             28
+            ],
+            [
+             8,
+             18
+            ]
+           ]
+          },
+          {
+           "pts": [
+            [
+             2,
+             18.33
+            ],
+            [
+             3,
+             19.33
+            ],
+            [
+             4,
+             18.0
+            ],
+            [
+             5,
+             16.33
+            ],
+            [
+             6,
+             20.67
+            ],
+            [
+             7,
+             22.0
+            ]
+           ]
+          }
+         ],
+         "dots": [
+          [
+           1,
+           12
+          ],
+          [
+           2,
+           18
+          ],
+          [
+           3,
+           25
+          ],
+          [
+           4,
+           15
+          ],
+          [
+           5,
+           14
+          ],
+          [
+           6,
+           20
+          ],
+          [
+           7,
+           28
+          ],
+          [
+           8,
+           18
+          ]
+         ],
+         "xstep": 1,
+         "ystep": 5
+        }
+       ]
+      },
+      {
+       "h": "Median smoothing",
+       "p": [
+        "3-point moving medians: t = 2: median(12, 18, 25) = 18; t = 3: median(18, 25, 15) = 18; t = 4: median(25, 15, 14) = 15; t = 5: 15; t = 6: 20; t = 7: 20. On a graph, look at each group of three points and choose the middle one by height.",
+        "Medians ignore extreme values, so they resist outliers better than means."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "For an even number of points, always centre, and say so.",
+        "For quarterly data, a centred 4-point mean removes the seasonal pattern; for monthly data, use a centred 12-point mean."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Find the 3-point moving mean centred on the middle value of [[a]], [[b]], [[c]], correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         10,
+         50,
+         1
+        ],
+        "b": [
+         10,
+         50,
+         1
+        ],
+        "c": [
+         10,
+         50,
+         1
+        ]
+       },
+       "ans": "(a+b+c)/3",
+       "dp": 2,
+       "s": [
+        "([[a]] + [[b]] + [[c]]) ÷ 3 = [[=(a+b+c)/3|2]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "Two adjacent 4-point moving means are [[p]] and [[q]]. Find the centred value, correct to 2 decimal places.",
+       "vars": {
+        "p": [
+         10,
+         40,
+         0.25
+        ],
+        "q": [
+         10,
+         40,
+         0.25
+        ]
+       },
+       "ans": "(p+q)/2",
+       "dp": 2,
+       "s": [
+        "([[p]] + [[q]]) ÷ 2 = [[=(p+q)/2|2]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the 3-point moving median for t = 4 in 12, 18, 25, 15, 14, 20.",
+       "a": "median(25, 15, 14) = 15.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Median smoothing is used with",
+       "o": [
+        "an even number of points only",
+        "an odd number of points only",
+        "any number of points",
+        "seasonal indices"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-seasonal",
+     "title": "Seasonal adjustment",
+     "points": [
+      "A seasonal index (SI) compares a season with the average season: SI = 1.2 means 20% above average; SI = 0.8 means 20% below.",
+      "Calculate seasonal indices by dividing each value by its year's mean, then averaging these ratios for each season across the years.",
+      "The seasonal indices add up to the number of seasons (4 for quarters, 12 for months).",
+      "Deseasonalised value = actual value ÷ SI. Reseasonalised value = deseasonalised value × SI.",
+      "Fit a trend line to deseasonalised data, forecast, then reseasonalise the forecast."
+     ],
+     "explain": "Explain what a seasonal index of 1.25 for the December quarter means.",
+     "map": [
+      [
+       "Seasonal index",
+       [
+        "vs average season",
+        "sum = number of seasons"
+       ]
+      ],
+      [
+       "Calculating",
+       [
+        "value ÷ yearly mean",
+        "average across years"
+       ]
+      ],
+      [
+       "Using",
+       [
+        "deseasonalise: ÷ SI",
+        "reseasonalise: × SI"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: calculating seasonal indices",
+       "p": [
+        "Year 1 ratios: 20 ÷ 30 = 0.667, 1.000, 1.500, 0.833. Year 2 ratios: 24 ÷ 34 = 0.706, 1.000, 1.471, 0.824. Averaging: SI(Q1) = 0.686, SI(Q2) = 1.000, SI(Q3) = 1.485, SI(Q4) = 0.828. Check: they add to 4."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Year",
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4",
+          "Mean"
+         ],
+         "rows": [
+          [
+           "1",
+           "20",
+           "30",
+           "45",
+           "25",
+           "30"
+          ],
+          [
+           "2",
+           "24",
+           "34",
+           "50",
+           "28",
+           "34"
+          ]
+         ],
+         "cap": "Quarterly sales over two years."
+        },
+        {
+         "t": "sheet",
+         "title": "Seasonal indices (3 d.p.)",
+         "head": [
+          "Quarter",
+          "SI"
+         ],
+         "rows": [
+          [
+           "Q1",
+           {
+            "a": 0.686,
+            "dp": 3
+           }
+          ],
+          [
+           "Q2",
+           {
+            "a": 1.0,
+            "dp": 3
+           }
+          ],
+          [
+           "Q3",
+           {
+            "a": 1.485,
+            "dp": 3
+           }
+          ],
+          [
+           "Q4",
+           {
+            "a": 0.828,
+            "dp": 3
+           }
+          ]
+         ],
+         "cap": "Average the two ratios for each quarter."
+        }
+       ]
+      },
+      {
+       "h": "Deseasonalising and reseasonalising",
+       "p": [
+        "Year 2, Q3 sales were 50. Deseasonalised: 50 ÷ 1.485 ≈ 33.7. The high Q3 figure is mostly seasonal; the underlying level is about 34, the same as the year's mean.",
+        "If a trend line forecasts a deseasonalised value of 36 for a future Q3, the actual forecast is 36 × 1.485 ≈ 53.5.",
+        "Interpretation: 'SI = 1.485 means Q3 sales are typically 48.5% above the average quarter.'"
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Divide to deseasonalise and multiply to reseasonalise.",
+        "A missing seasonal index can be found because the indices add to the number of seasons."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Sales were [[v]] in a quarter with seasonal index [[si]]. Find the deseasonalised sales, correct to 1 decimal place.",
+       "vars": {
+        "v": [
+         20,
+         200,
+         5
+        ],
+        "si": [
+         0.6,
+         1.5,
+         0.05
+        ]
+       },
+       "ans": "v/si",
+       "dp": 1,
+       "s": [
+        "[[v]] ÷ [[si]] = [[=v/si|1]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "Three quarterly seasonal indices are [[a]], [[b]] and [[c]]. Find the fourth, correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         0.7,
+         1.2,
+         0.05
+        ],
+        "b": [
+         0.7,
+         1.2,
+         0.05
+        ],
+        "c": [
+         0.7,
+         1.2,
+         0.05
+        ]
+       },
+       "ans": "4-a-b-c",
+       "dp": 2,
+       "s": [
+        "The four add to 4: 4 − [[a]] − [[b]] − [[c]] = [[=4-a-b-c|2]]"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "A deseasonalised forecast is [[d]]; the seasonal index is [[si]]. Find the actual forecast, correct to 1 decimal place.",
+       "vars": {
+        "d": [
+         20,
+         200,
+         5
+        ],
+        "si": [
+         0.6,
+         1.5,
+         0.05
+        ]
+       },
+       "ans": "d*si",
+       "dp": 1,
+       "s": [
+        "[[d]] × [[si]] = [[=d*si|1]]"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "What does SI = 0.75 mean?",
+       "a": "That season is typically 25% below the average season.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "To deseasonalise a value, you",
+       "o": [
+        "multiply by the SI",
+        "divide by the SI",
+        "add the SI",
+        "subtract the SI"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
