@@ -4681,6 +4681,407 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Exam practice",
+   "topics": [
+    {
+     "id": "c-short-answer",
+     "title": "Exam practice: short-answer questions",
+     "points": [
+      "Short-answer questions test precise identification and explanation of features in a text, with line references.",
+      "Match the length of your answer to the marks: one mark usually needs one accurate point; more marks need more points or more explanation.",
+      "'Identify' needs the feature and an example; 'explain' or 'discuss' needs its effect in context.",
+      "Quote briefly and always give line numbers.",
+      "Use metalanguage precisely; one accurate term beats several vague ones."
+     ],
+     "explain": "Explain how to decide how much to write for a short-answer question.",
+     "map": [
+      [
+       "Read the question",
+       [
+        "command word",
+        "marks"
+       ]
+      ],
+      [
+       "Answer",
+       [
+        "feature",
+        "example + line",
+        "effect in context"
+       ]
+      ],
+      [
+       "Precision",
+       [
+        "metalanguage",
+        "brief quotes"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The text",
+       "p": [],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Barista",
+           "morning (.) the usual↑"
+          ],
+          [
+           "2",
+           "Priya",
+           "yes please (.) large flat white"
+          ],
+          [
+           "3",
+           "Barista",
+           "coming right up (.) how's uni going"
+          ],
+          [
+           "4",
+           "Priya",
+           "ugh (.) assignments everywhere @@ (.) but nearly done"
+          ],
+          [
+           "5",
+           "Barista",
+           "[you got this"
+          ],
+          [
+           "6",
+           "Priya",
+           "[thanks (.) I] need the coffee more than ever"
+          ],
+          [
+           "7",
+           "Barista",
+           "@@ extra shot on the house then"
+          ],
+          [
+           "8",
+           "Priya",
+           "you're a LEGEND (.) thank you so much"
+          ]
+         ],
+         "cap": "A conversation between a barista and a regular customer at a café. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        }
+       ]
+      },
+      {
+       "h": "Questions and model answers",
+       "p": [
+        "(a) Identify the register of this text and give one piece of evidence. Model: 'Informal: for example, the elliptical question \"the usual↑\" (line 1) relies on shared knowledge between regulars.'",
+        "(b) Explain the function of lines 1–2. Model: 'The greeting and offer form adjacency pairs with a phatic function: they open the interaction and confirm the familiar relationship before the transaction.'",
+        "(c) Identify and explain one politeness strategy in lines 7–8. Model: 'The barista's free extra shot (line 7) is positive politeness, attending to Priya's positive face; Priya responds with an emphatic compliment, \"you're a LEGEND\" (line 8), reinforcing rapport.'",
+        "(d) Explain the overlap in lines 5–6. Model: 'The overlap is cooperative: the barista's encouragement and Priya's thanks occur together, showing mutual support rather than competition for the floor.'"
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Underline the command word and note the marks before writing.",
+        "Avoid generalities such as 'it is friendly'; name the feature and its function."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Identify one phatic feature in the café transcript.",
+       "a": "The greeting 'morning' (line 1) or the question 'how's uni going' (line 3), which maintain the friendly relationship.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain the effect of the emphatic stress on 'LEGEND' (line 8).",
+       "a": "It intensifies Priya's gratitude, strengthening the compliment and the rapport between the two speakers.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Lines 5–6 show",
+       "o": [
+        "a competitive overlap",
+        "a cooperative overlap",
+        "a repair",
+        "a pre-closing"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-commentary-practice",
+     "title": "Exam practice: analytical commentary",
+     "points": [
+      "An analytical commentary analyses one text in depth: context, register, functions, purposes and features across subsystems.",
+      "Plan for a few minutes: annotate, identify two or three social purposes, and group features under them.",
+      "Introduction: context and purposes. Body: two to four paragraphs organised by purpose, each with several features and line numbers.",
+      "Discuss how features work together, not just individually.",
+      "Manage your time: depth on the most significant features beats a long list."
+     ],
+     "explain": "Explain why grouping features under social purposes makes a commentary more analytical.",
+     "map": [
+      [
+       "Plan",
+       [
+        "annotate",
+        "choose purposes"
+       ]
+      ],
+      [
+       "Introduce",
+       [
+        "context",
+        "register",
+        "functions"
+       ]
+      ],
+      [
+       "Body",
+       [
+        "purpose-led paragraphs",
+        "several subsystems",
+        "line numbers"
+       ]
+      ],
+      [
+       "Depth",
+       [
+        "features working together"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "The text",
+       "p": [],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Dear Valued Customer,"
+          ],
+          [
+           "2",
+           "We are writing to inform you of changes to our pricing structure, effective 1 July."
+          ],
+          [
+           "3",
+           "Following a comprehensive review of operational costs, your monthly plan will increase by $4."
+          ],
+          [
+           "4",
+           "We remain committed to delivering exceptional value and an outstanding customer experience."
+          ],
+          [
+           "5",
+           "Should you have any questions, our friendly team is here to help on 1300 000 000."
+          ],
+          [
+           "6",
+           "Warm regards,"
+          ],
+          [
+           "7",
+           "The Customer Care Team"
+          ]
+         ],
+         "cap": "An email from a mobile phone company to its customers."
+        }
+       ]
+      },
+      {
+       "h": "A model commentary (extract)",
+       "p": [
+        "Introduction: 'This written, formal email from a mobile phone company to its customers announces a price increase. The tenor is distant and institutional, though softened by warm address terms. Its functions are referential and conative, and its purposes are to maintain social harmony and to obfuscate the negative news.'",
+        "Paragraph on obfuscation: 'The writer minimises the face-threatening news through formal, impersonal syntax. The nominalisations \"changes to our pricing structure\" (line 2) and \"a comprehensive review of operational costs\" (line 3) present the increase as an abstract process, avoiding the direct statement \"we are raising your price\". The specific figure \"$4\" is placed late in the sentence, after the justification, so the reader meets the reason before the cost.'",
+        "Paragraph on harmony: 'Positive evaluative lexis (\"Valued\", \"exceptional value\", \"outstanding\", lines 1 and 4) and the warm closing (\"Warm regards\", \"friendly team\") build rapport and attend to the customer's positive face, aiming to retain loyalty despite the price rise.'"
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Every paragraph should name a social purpose in its topic sentence.",
+        "Quote short phrases with line numbers, and explain each feature's effect."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "Identify the social purposes of the phone company email.",
+       "a": "To maintain social harmony (retain customers) and to obfuscate the negative news of a price increase.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How does the nominalisation 'changes to our pricing structure' soften the message?",
+       "a": "It turns the action (raising prices) into an abstract noun phrase, hiding the agent and making the increase sound neutral.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'Should you have any questions…' is an example of",
+       "o": [
+        "slang",
+        "a formal conditional with inverted syntax",
+        "ellipsis",
+        "a tag question"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-essay",
+     "title": "Exam practice: the essay",
+     "points": [
+      "The essay responds to a prompt about language in Australian society, often with stimulus material.",
+      "Develop a clear, nuanced contention that answers the prompt directly.",
+      "Each body paragraph: topic sentence, linguistic evidence (contemporary examples with metalanguage), and analysis linking back to the contention.",
+      "Use a range of examples: media, politics, social media, everyday language, and examples from across the units.",
+      "Collect examples throughout the year in an evidence bank, organised by topic."
+     ],
+     "explain": "Explain why an essay needs contemporary Australian examples rather than only textbook examples.",
+     "map": [
+      [
+       "Prompt",
+       [
+        "key terms",
+        "nuanced contention"
+       ]
+      ],
+      [
+       "Paragraphs",
+       [
+        "topic sentence",
+        "evidence",
+        "analysis"
+       ]
+      ],
+      [
+       "Evidence",
+       [
+        "contemporary",
+        "varied",
+        "metalanguage"
+       ]
+      ],
+      [
+       "Preparation",
+       [
+        "evidence bank"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Unpacking a prompt",
+       "p": [
+        "Prompt: 'Australian English unites us more than it divides us.' Key terms: 'Australian English' (which varieties?), 'unites' and 'divides' (identity, inclusion, exclusion), 'more than' (a comparison: take a position on balance).",
+        "A nuanced contention: 'Shared features of Australian English, such as distinctive idioms and the General accent, create a sense of national unity; however, attitudes to Aboriginal Australian Englishes, ethnolects and Broad accents show that language can also divide, so unity depends on recognising Australia's many Englishes.'"
+       ]
+      },
+      {
+       "h": "A model body paragraph",
+       "p": [
+        "'Australian English unites speakers through a shared lexicon that marks national identity. Hypocorisms such as \"arvo\" and \"servo\", and idioms such as \"no worries\", are used across age groups and regions, and political leaders often adopt them in speeches to appear relatable, drawing on covert prestige. Their use in national campaigns and media shows how such features construct a sense of a common, egalitarian identity. Yet the same idealised \"Aussie\" lexicon can marginalise speakers whose English differs, which suggests that unity through language is only partial.'"
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Paragraph part",
+          "In the model"
+         ],
+         "rows": [
+          [
+           "Topic sentence",
+           "unites through a shared lexicon"
+          ],
+          [
+           "Evidence",
+           "hypocorisms, idioms, leaders' speeches"
+          ],
+          [
+           "Metalanguage",
+           "hypocorism, idiom, covert prestige, lexicon"
+          ],
+          [
+           "Analysis",
+           "constructs national identity"
+          ],
+          [
+           "Link to contention",
+           "unity is only partial"
+          ]
+         ],
+         "cap": "Check each paragraph against this structure."
+        }
+       ]
+      },
+      {
+       "h": "Building an evidence bank",
+       "p": [
+        "Organise examples under topics: national identity, accents, Aboriginal Australian Englishes, ethnolects, youth language, gender and inclusive language, politics, technology. For each, record the example, its source and date, and the metalanguage that describes it."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Answer the prompt in your introduction and keep returning to it.",
+        "Use recent examples; vague references such as 'the media' earn little credit."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "What makes a contention nuanced?",
+       "a": "It takes a clear position but acknowledges complexity or limits, e.g. 'on balance', 'however'.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "List four parts of a strong body paragraph.",
+       "a": "Topic sentence, specific evidence with metalanguage, analysis of its significance, and a link back to the contention.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The best evidence for a VCE English Language essay is",
+       "o": [
+        "general statements about 'the media'",
+        "specific, contemporary examples analysed with metalanguage",
+        "personal opinion only",
+        "dictionary definitions"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ]
 }
