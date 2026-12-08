@@ -2097,6 +2097,1114 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Unit 3 · Area of Study 2: Formality",
+   "topics": [
+    {
+     "id": "c-formal-features",
+     "title": "Features of formal language",
+     "points": [
+      "Formal lexis: Latinate and polysyllabic words ('commence' rather than 'start'), technical terms, and few contractions or colloquialisms.",
+      "Nominalisation turns processes into nouns ('the decision was made' rather than 'we decided'), packing information densely and sounding impersonal.",
+      "Formal syntax: complete, often complex sentences with subordinate clauses; passive voice (which can omit the agent); and standard punctuation.",
+      "Impersonal style: third person, modal verbs ('may', 'must'), and few personal pronouns.",
+      "Formal texts adhere closely to Standard English conventions in spelling, grammar and layout."
+     ],
+     "explain": "Explain how nominalisation makes a text sound more formal and impersonal.",
+     "map": [
+      [
+       "Lexis",
+       [
+        "Latinate",
+        "technical",
+        "no contractions"
+       ]
+      ],
+      [
+       "Syntax",
+       [
+        "complex sentences",
+        "passive voice",
+        "nominalisation"
+       ]
+      ],
+      [
+       "Style",
+       [
+        "impersonal",
+        "modality"
+       ]
+      ],
+      [
+       "Standard",
+       [
+        "conventions",
+        "layout"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Area of Study 2 mirrors Area of Study 1: the same subsystems, now applied to formal texts such as speeches, reports, legal documents and official announcements.",
+        "The big idea: formality increases social distance and authority. Formal features often signal expertise and seriousness, but they can also hide responsibility."
+       ]
+      },
+      {
+       "h": "Worked example",
+       "p": [
+        "Latinate lexis ('notification', 'facilitate', 'infrastructure') and nominalisations ('interruption', 'replacement') give an impersonal, authoritative register. The passive 'Residents are advised' (line 2) foregrounds the residents and omits the agent. The formal apology (line 4) uses the third-person 'Council', maintaining social distance while observing politeness."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Notification of Service Interruption"
+          ],
+          [
+           "2",
+           "Residents are advised that a scheduled interruption to the water supply will occur on Tuesday 4 March between 9 am and 1 pm."
+          ],
+          [
+           "3",
+           "The interruption is necessary to facilitate the replacement of ageing infrastructure."
+          ],
+          [
+           "4",
+           "Council apologises for any inconvenience caused."
+          ]
+         ],
+         "cap": "A council notice."
+        },
+        {
+         "t": "sheet",
+         "title": "Formal or informal version? (1 = formal, 2 = informal)",
+         "head": [
+          "Expression",
+          "Register"
+         ],
+         "rows": [
+          [
+           "'commence'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'kick off'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'the implementation of the policy'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'we're gonna try it'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'It is recommended that…'",
+           {
+            "a": 1
+           }
+          ]
+         ],
+         "cap": "Latinate words and nominalisations raise formality."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'The investigation of the incident' instead of 'we investigated what happened' shows",
+       "o": [
+        "ellipsis",
+        "nominalisation",
+        "slang",
+        "a tag question"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Which is the most formal choice?",
+       "o": [
+        "'get'",
+        "'obtain'",
+        "'grab'",
+        "'snag'"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How can the passive voice affect responsibility in a formal text?",
+       "a": "It can omit the agent ('Mistakes were made'), hiding who is responsible.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Name three syntactic features typical of formal texts.",
+       "a": "Complex sentences, passive voice, nominalisation, complete sentences.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-rhetoric",
+     "title": "Rhetoric and phonological patterning",
+     "points": [
+      "Rhetoric is the art of persuasive language, especially in speeches.",
+      "Rhetorical devices: tricolon (groups of three), parallelism (repeated structure), anaphora (repeated opening words), antithesis (contrasting ideas side by side), rhetorical questions and direct address.",
+      "Phonological patterning: alliteration, assonance, rhythm and rhyme make lines memorable.",
+      "Inclusive pronouns ('we', 'our') build unity between speaker and audience.",
+      "Rhetoric serves conative and poetic functions: it persuades and it is memorable."
+     ],
+     "explain": "Explain how a tricolon adds persuasive force to a speech.",
+     "map": [
+      [
+       "Structure",
+       [
+        "tricolon",
+        "parallelism",
+        "anaphora",
+        "antithesis"
+       ]
+      ],
+      [
+       "Audience",
+       [
+        "rhetorical questions",
+        "inclusive 'we'"
+       ]
+      ],
+      [
+       "Sound",
+       [
+        "alliteration",
+        "rhythm"
+       ]
+      ],
+      [
+       "Functions",
+       [
+        "conative",
+        "poetic"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "Antithesis ('not to mourn what was lost, / but to honour what was built', lines 1–2) reframes the event positively. Anaphora and parallelism ('We built it…', lines 3–4) create rhythm and a building sense of achievement, culminating in a tricolon (hands, hearts, together). Inclusive 'we' and 'together' unite the audience. The final line echoes 'build', giving closure and promoting social harmony."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Today we gather not to mourn what was lost,"
+          ],
+          [
+           "2",
+           "but to honour what was built."
+          ],
+          [
+           "3",
+           "We built it with our hands. We built it with our hearts."
+          ],
+          [
+           "4",
+           "We built it together."
+          ],
+          [
+           "5",
+           "And together, we will build again."
+          ]
+         ],
+         "cap": "Part of a speech at a community rebuilding ceremony after a bushfire."
+        },
+        {
+         "t": "sheet",
+         "title": "Identify the device (1 tricolon, 2 anaphora, 3 antithesis, 4 alliteration, 5 rhetorical question)",
+         "head": [
+          "Example",
+          "Device"
+         ],
+         "rows": [
+          [
+           "'not to mourn … but to honour'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'We built it … We built it …'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'hands … hearts … together'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'proud, passionate people'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'Who among us has not been touched?'",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Anaphora repeats the opening; parallelism repeats the structure."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Explain the effect of a rhetorical device on the audience, not just its name.",
+        "Rhetorical devices often work together; discuss the combined effect."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "Repeating the same words at the start of successive clauses is",
+       "o": [
+        "antithesis",
+        "anaphora",
+        "assonance",
+        "ellipsis"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is antithesis? Give an example.",
+       "a": "Placing contrasting ideas side by side, e.g. 'not to mourn what was lost, but to honour what was built'.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why do speakers use inclusive pronouns?",
+       "a": "To unite the audience with the speaker, building solidarity and shared purpose.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A group of three parallel items is a",
+       "o": [
+        "tricolon",
+        "triplet rhyme",
+        "cleft",
+        "hyponym"
+       ],
+       "a": 0,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-jargon-euphemism",
+     "title": "Jargon, euphemism, doublespeak and non-discriminatory language",
+     "points": [
+      "Jargon is specialised vocabulary of a field or profession ('hypertension', 'force majeure'). It is efficient among experts but can exclude or confuse outsiders.",
+      "Euphemism replaces an unpleasant or taboo word with a milder one ('passed away', 'let go').",
+      "Doublespeak is language deliberately designed to obscure or distort meaning ('collateral damage', 'negative patient outcome').",
+      "Non-discriminatory language avoids bias based on gender, ethnicity, disability, age or sexuality ('chairperson', 'person with a disability' or identity-first language as preferred by the community).",
+      "These features can clarify, establish expertise, negotiate taboos, or manipulate and obfuscate."
+     ],
+     "explain": "Explain the difference between a euphemism and doublespeak.",
+     "map": [
+      [
+       "Jargon",
+       [
+        "expert vocabulary",
+        "include or exclude"
+       ]
+      ],
+      [
+       "Euphemism",
+       [
+        "softens taboo"
+       ]
+      ],
+      [
+       "Doublespeak",
+       [
+        "deliberately obscures"
+       ]
+      ],
+      [
+       "Non-discriminatory",
+       [
+        "avoids bias",
+        "respects preference"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "'Workforce realignment' and 'roles will be impacted' are doublespeak for job cuts: the nominalisations and vague verbs obscure who loses jobs and who decided. 'Team members' and 'transition support' are euphemistic, softening the face threat. The overall purpose is to manipulate perception and protect the company's reputation."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Following a strategic review, the company will undertake a workforce realignment."
+          ],
+          [
+           "2",
+           "Approximately 200 roles will be impacted."
+          ],
+          [
+           "3",
+           "Affected team members will be offered transition support."
+          ]
+         ],
+         "cap": "A corporate media release."
+        },
+        {
+         "t": "sheet",
+         "title": "Classify (1 jargon, 2 euphemism, 3 doublespeak, 4 non-discriminatory)",
+         "head": [
+          "Expression",
+          "Type"
+         ],
+         "rows": [
+          [
+           "'myocardial infarction' (in a medical report)",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'between jobs'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'enhanced interrogation'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'firefighter' rather than 'fireman'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'rightsizing the workforce'",
+           {
+            "a": 3
+           }
+          ]
+         ],
+         "cap": "Doublespeak deliberately misleads; euphemism softens."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Decide whether a feature clarifies, establishes expertise, softens a taboo or obfuscates, and justify your judgement from context.",
+        "Jargon is not automatically bad: among experts it is precise and efficient."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Collateral damage' for civilian deaths is an example of",
+       "o": [
+        "jargon",
+        "doublespeak",
+        "slang",
+        "non-discriminatory language"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "When is jargon appropriate?",
+       "a": "When the audience shares the specialist knowledge, so it is precise and efficient.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give an example of non-discriminatory language and explain it.",
+       "a": "'Chairperson' instead of 'chairman' avoids assuming the role-holder's gender.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A euphemism mainly serves to",
+       "o": [
+        "establish authority",
+        "soften an unpleasant or taboo topic",
+        "exclude outsiders",
+        "create rhythm"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-formal-discourse",
+     "title": "Formal spoken discourse",
+     "points": [
+      "Formal spoken texts include speeches, interviews, meetings, ceremonies, court proceedings and news broadcasts.",
+      "They are often planned or scripted, with fewer non-fluency features than conversation.",
+      "Turn-taking is controlled, often by a chair, host or judge, with formal openings and closings and address terms ('Your Honour', 'Minister').",
+      "Interviews use structured adjacency pairs (question–answer); evasive answers and topic shifts can reveal strategies.",
+      "Prosody (pace, pauses, emphatic stress) is used deliberately for emphasis and authority."
+     ],
+     "explain": "Explain how a chairperson's control of turn-taking reinforces social distance and authority.",
+     "map": [
+      [
+       "Text types",
+       [
+        "speeches",
+        "interviews",
+        "meetings",
+        "ceremonies"
+       ]
+      ],
+      [
+       "Planning",
+       [
+        "scripted",
+        "fewer non-fluency features"
+       ]
+      ],
+      [
+       "Turn control",
+       [
+        "chair or host",
+        "formal address"
+       ]
+      ],
+      [
+       "Prosody",
+       [
+        "deliberate pauses",
+        "stress"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "The opening (lines 1–2) uses a formal address term and phatic courtesy. The host's yes–no question (line 3) expects a direct answer, but the Minister gives a dispreferred, evasive response: a shift to a broader topic and vague, positive lexis ('absolutely committed', 'world-class'). The repeated question (line 5) shows the host pursuing the topic; the second evasion ('in due course') avoids commitment, clarifying nothing while protecting the government's face."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Speaker",
+          "Utterance"
+         ],
+         "rows": [
+          [
+           "1",
+           "Host",
+           "Minister (.) thank you for joining us"
+          ],
+          [
+           "2",
+           "Minister",
+           "it's a pleasure"
+          ],
+          [
+           "3",
+           "Host",
+           "will the government guarantee the hospital opens next year↑"
+          ],
+          [
+           "4",
+           "Minister",
+           "what I can say is (.) we are absolutely committed to delivering world-class health services for every Victorian"
+          ],
+          [
+           "5",
+           "Host",
+           "but will it open next year↑"
+          ],
+          [
+           "6",
+           "Minister",
+           "the project is progressing well (.) and we'll have more to say in due course"
+          ]
+         ],
+         "cap": "A televised political interview. Key: (.) short pause; (..) longer pause; [ ] overlapping speech; = latching (no gap); ↑ rising and ↓ falling intonation; CAPITALS: emphasis; :: lengthened sound; @@ laughter; ( ) inaudible or description."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "In interviews, track whether second pair parts are preferred or dispreferred, and what that reveals.",
+        "Note that planned speech still uses prosody strategically."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "A host controlling who speaks in a formal panel shows",
+       "o": [
+        "cooperative overlap",
+        "managed turn-taking",
+        "ellipsis",
+        "phatic talk only"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why do formal spoken texts usually have fewer non-fluency features?",
+       "a": "They are often planned or scripted, and speakers aim to appear competent and authoritative.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How can evasive answers be identified in an interview transcript?",
+       "a": "The answer does not supply the expected second pair part; the speaker shifts topic or uses vague language.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "'Your Honour' is an example of",
+       "o": [
+        "slang",
+        "a formal address term",
+        "a minimal response",
+        "jargon"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-formal-purposes",
+     "title": "Purposes of formal language",
+     "points": [
+      "The study design lists purposes and intents of formal language: politeness strategies; reinforcing social distance and authority; establishing expertise; promoting social harmony, negotiating social taboos and building rapport; and clarifying, manipulating or obfuscating.",
+      "Social distance and authority: formal address, impersonal style, passive voice and directives with modal verbs ('must').",
+      "Expertise: jargon, precise technical lexis, data and complex syntax.",
+      "Clarifying: plain English, headings, defined terms. Manipulating or obfuscating: doublespeak, vague language, agentless passives.",
+      "Formal texts can still build rapport and harmony, for example in ceremonial speeches."
+     ],
+     "explain": "Explain how the same feature (the passive voice) can serve either clarity or obfuscation.",
+     "map": [
+      [
+       "Authority",
+       [
+        "distance",
+        "modality",
+        "impersonal"
+       ]
+      ],
+      [
+       "Expertise",
+       [
+        "jargon",
+        "precision"
+       ]
+      ],
+      [
+       "Clarity vs obscurity",
+       [
+        "plain English",
+        "doublespeak"
+       ]
+      ],
+      [
+       "Harmony",
+       [
+        "ceremony",
+        "rapport"
+       ]
+      ],
+      [
+       "Politeness",
+       [
+        "formal apologies",
+        "hedges"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "The modal 'must' and the passive 'is not permitted' (lines 1–2) reinforce the institution's authority and social distance. 'Please be advised' (line 3) adds formal politeness, softening the directive. The final sentence (line 4) uses the inclusive framing 'helping us' to build rapport and promote cooperation, showing that formal texts can combine authority with harmony."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "All visitors must sign in at reception."
+          ],
+          [
+           "2",
+           "Photography is not permitted within the ward."
+          ],
+          [
+           "3",
+           "Please be advised that visiting hours are 10 am to 8 pm."
+          ],
+          [
+           "4",
+           "We thank you for helping us provide a safe environment for our patients."
+          ]
+         ],
+         "cap": "A hospital sign."
+        },
+        {
+         "t": "sheet",
+         "title": "Main purpose (1 authority/distance, 2 expertise, 3 clarify, 4 obfuscate, 5 harmony/rapport)",
+         "head": [
+          "Example",
+          "Purpose"
+         ],
+         "rows": [
+          [
+           "'Students must not leave the grounds.'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'The patient presents with acute dyspnoea.'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'Step 1: Turn off the power.'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'Some adjustments to staffing levels may occur.'",
+           {
+            "a": 4
+           }
+          ],
+          [
+           "'We are proud to welcome you all.'",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Purposes overlap; choose the dominant one."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Use the study design purpose wording in your topic sentences.",
+        "Support each purpose with features from more than one subsystem."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'Visitors must sign in' mainly reinforces",
+       "o": [
+        "solidarity",
+        "authority and social distance",
+        "linguistic innovation",
+        "intimacy"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "How can formal language establish expertise?",
+       "a": "Through accurate jargon, precise technical vocabulary, data and complex, information-dense syntax.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give an example of formal language that obfuscates.",
+       "a": "'Staffing adjustments may occur' hides that people will lose jobs and who decided.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "A plain-English instruction list mainly aims to",
+       "o": [
+        "obfuscate",
+        "clarify",
+        "build intimacy",
+        "show in-group membership"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-formal-cohesion",
+     "title": "Information flow, cohesion and coherence in formal texts",
+     "points": [
+      "Information flow is the order in which information is presented to guide the audience.",
+      "Front focus places important information first; end focus places new or important information at the end, where it gets natural emphasis.",
+      "Clefting restructures a sentence to emphasise one part: 'It was the council that approved the plan' (it-cleft); 'What we need is action' (wh-cleft).",
+      "Formal texts achieve cohesion with explicit conjunctions and adverbials ('however', 'furthermore', 'consequently'), reference, and lexical repetition of key terms.",
+      "Coherence comes from logical ordering, formatting (headings, paragraphs, numbered points) and consistency with genre conventions."
+     ],
+     "explain": "Explain how an it-cleft can shift emphasis in a sentence.",
+     "map": [
+      [
+       "Information flow",
+       [
+        "front focus",
+        "end focus"
+       ]
+      ],
+      [
+       "Clefting",
+       [
+        "it-cleft",
+        "wh-cleft"
+       ]
+      ],
+      [
+       "Cohesion",
+       [
+        "explicit conjunctions",
+        "reference",
+        "repetition"
+       ]
+      ],
+      [
+       "Coherence",
+       [
+        "logical order",
+        "formatting",
+        "conventions"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "The wh-cleft (line 1) end-focuses 'certainty', the key value. The it-cleft (line 2) emphasises 'this reason', linking the plan to residents' needs. The adverbials 'Firstly', 'Secondly' and 'Consequently' (lines 3–4) create explicit cohesion and logical ordering, making the argument easy to follow and authoritative."
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "What residents need most is certainty."
+          ],
+          [
+           "2",
+           "It is for this reason that council has adopted a five-year plan."
+          ],
+          [
+           "3",
+           "Firstly, roads will be upgraded. Secondly, parks will be expanded."
+          ],
+          [
+           "4",
+           "Consequently, the area will be safer and greener."
+          ]
+         ],
+         "cap": "Part of a council report."
+        },
+        {
+         "t": "sheet",
+         "title": "Identify (1 it-cleft, 2 wh-cleft, 3 cohesive adverbial, 4 front focus)",
+         "head": [
+          "Example",
+          "Feature"
+         ],
+         "rows": [
+          [
+           "'It was the minister who resigned.'",
+           {
+            "a": 1
+           }
+          ],
+          [
+           "'What concerns us is the cost.'",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "'Furthermore, …'",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "'Urgently, the committee called for…' (placed first)",
+           {
+            "a": 4
+           }
+          ]
+         ],
+         "cap": "Clefts split one clause into two to focus one part."
+        }
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Show how information flow guides the reader towards the writer's purpose.",
+        "Formal cohesion is usually explicit; informal cohesion relies more on inference."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "m",
+       "q": "'It was the coach who made the call' is",
+       "o": [
+        "a wh-cleft",
+        "an it-cleft",
+        "a passive",
+        "an ellipsis"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What is end focus?",
+       "a": "Placing new or important information at the end of a clause or sentence, where it is naturally emphasised.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why do formal texts use explicit conjunctions such as 'consequently'?",
+       "a": "To make logical relationships clear for an audience who may not share context, improving coherence.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Headings and numbered points mainly help",
+       "o": [
+        "cohesion through ellipsis",
+        "coherence through formatting",
+        "phatic function",
+        "informality"
+       ],
+       "a": 1,
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-analytical-commentary",
+     "title": "Writing an analytical commentary",
+     "points": [
+      "An analytical commentary analyses a text's contextual factors, functions, purposes and features, using metalanguage, with quotes and line numbers.",
+      "Introduction: the text type, mode, field, setting, participants and their relationship, register, functions and social purposes.",
+      "Body paragraphs: organise by purpose or by subsystem; each point follows feature → example → effect → context.",
+      "Cover several subsystems, and discuss both what is said and how it is said.",
+      "No conclusion is required, but a brief final sentence linking back to purpose can help."
+     ],
+     "explain": "Explain why organising a commentary by social purpose often produces stronger analysis than organising by subsystem.",
+     "map": [
+      [
+       "Introduction",
+       [
+        "context",
+        "register",
+        "functions",
+        "purposes"
+       ]
+      ],
+      [
+       "Body",
+       [
+        "by purpose or subsystem",
+        "feature → example → effect → context"
+       ]
+      ],
+      [
+       "Evidence",
+       [
+        "metalanguage",
+        "quotes",
+        "line numbers"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "A model introduction and paragraph",
+       "p": [
+        "Model introduction: 'This text is a formal, spoken speech, delivered to a community audience at a rebuilding ceremony after a bushfire. The speaker, likely a community leader, addresses a grieving audience, so the register is formal yet warm. Its functions are mainly conative and poetic, and its social purposes are to promote social harmony and build rapport.'",
+        "Model body point: 'The speaker builds unity through inclusive pronouns and anaphora. The repeated \"We built it\" (line 3) and the inclusive \"together\" (lines 4–5) position the audience as one community, while the parallel structure gives the speech a memorable rhythm. This promotes social harmony at a time when the community needs reassurance.'"
+       ],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Line",
+          "Text"
+         ],
+         "rows": [
+          [
+           "1",
+           "Today we gather not to mourn what was lost,"
+          ],
+          [
+           "2",
+           "but to honour what was built."
+          ],
+          [
+           "3",
+           "We built it with our hands. We built it with our hearts."
+          ],
+          [
+           "4",
+           "We built it together."
+          ],
+          [
+           "5",
+           "And together, we will build again."
+          ]
+         ],
+         "cap": "The ceremony speech from the rhetoric lesson."
+        }
+       ]
+      },
+      {
+       "h": "Common weaknesses",
+       "p": [],
+       "fig": [
+        {
+         "t": "table",
+         "head": [
+          "Weakness",
+          "Fix"
+         ],
+         "rows": [
+          [
+           "Listing features without effects",
+           "Add 'which…' to explain the effect each time"
+          ],
+          [
+           "No line numbers",
+           "Quote briefly with (line n)"
+          ],
+          [
+           "Only one subsystem",
+           "Include syntax, lexis, phonology and discourse"
+          ],
+          [
+           "Ignoring context",
+           "Link each point back to audience and purpose"
+          ]
+         ],
+         "cap": "Use this as a checklist after writing."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "c",
+       "q": "List five things a commentary introduction should identify.",
+       "a": "Text type and mode, field, setting, participants and relationship, register, functions and social purposes.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Each analytical point should end with",
+       "o": [
+        "a new feature",
+        "a link to context or purpose",
+        "a quotation",
+        "a summary of the text"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Why quote briefly rather than copying whole lines?",
+       "a": "Short quotes show precisely which language creates the effect and leave space for analysis.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ]
 }
