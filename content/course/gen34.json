@@ -3459,6 +3459,1845 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Unit 3 · Recursion and financial modelling",
+   "topics": [
+    {
+     "id": "c-recurrence",
+     "title": "Recurrence relations",
+     "points": [
+      "A first-order linear recurrence relation: \\(u_0 = a\\), \\(u_{n+1} = Ru_n + d\\). Each term comes from the one before.",
+      "R = 1 gives adding a constant (arithmetic sequence, linear growth or decay); d = 0 gives multiplying by a constant (geometric sequence, exponential growth or decay).",
+      "Rules: for \\(u_{n+1} = u_n + d\\), \\(u_n = u_0 + nd\\); for \\(u_{n+1} = Ru_n\\), \\(u_n = R^nu_0\\).",
+      "Generate terms step by step, by hand or with a calculator's recursion feature (type the starting value, then 'answer × R + d').",
+      "Graphs: arithmetic sequences lie on a straight line; geometric sequences curve."
+     ],
+     "explain": "Explain how to tell from a recurrence relation whether its graph will be linear or curved.",
+     "map": [
+      [
+       "Form",
+       [
+        "u₀ = a",
+        "uₙ₊₁ = Ruₙ + d"
+       ]
+      ],
+      [
+       "Special cases",
+       [
+        "R = 1: arithmetic, linear",
+        "d = 0: geometric, exponential"
+       ]
+      ],
+      [
+       "Rules",
+       [
+        "uₙ = u₀ + nd",
+        "uₙ = Rⁿu₀"
+       ]
+      ],
+      [
+       "Using",
+       [
+        "generate terms",
+        "graph"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "Before this lesson you should be confident with percentages and with substituting into formulas.",
+        "The big idea: every model in this area of study (depreciation, interest, loans, annuities, investments) is the same recurrence relation with different values of R and d. Learn to read R and d, and you can model them all."
+       ]
+      },
+      {
+       "h": "Worked example: generating terms",
+       "p": [
+        "\\(u_0 = 100\\), \\(u_{n+1} = 1.1u_n - 5\\). Then \\(u_1 = 110 - 5 = 105\\), \\(u_2 = 115.5 - 5 = 110.5\\), \\(u_3 = 121.55 - 5 = 116.55\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "u₀ = 100, uₙ₊₁ = 1.1uₙ − 5 (2 d.p.)",
+         "head": [
+          "n",
+          "uₙ"
+         ],
+         "rows": [
+          [
+           "1",
+           {
+            "a": 105,
+            "dp": 2
+           }
+          ],
+          [
+           "2",
+           {
+            "a": 110.5,
+            "dp": 2
+           }
+          ],
+          [
+           "3",
+           {
+            "a": 116.55,
+            "dp": 2
+           }
+          ],
+          [
+           "4",
+           {
+            "a": 123.21,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Multiply by 1.1, then subtract 5."
+        },
+        {
+         "t": "plot",
+         "x": [
+          -0.5,
+          6.5
+         ],
+         "y": [
+          0,
+          220
+         ],
+         "fns": [],
+         "cap": "Arithmetic (dots on a line: uₙ₊₁ = uₙ + 20) and geometric (uₙ₊₁ = 1.3uₙ) sequences from u₀ = 50.",
+         "dots": [
+          [
+           0,
+           50
+          ],
+          [
+           1,
+           70
+          ],
+          [
+           2,
+           90
+          ],
+          [
+           3,
+           110
+          ],
+          [
+           4,
+           130
+          ],
+          [
+           5,
+           150
+          ],
+          [
+           6,
+           170
+          ],
+          [
+           0,
+           50.0
+          ],
+          [
+           1,
+           65.0
+          ],
+          [
+           2,
+           84.5
+          ],
+          [
+           3,
+           109.9
+          ],
+          [
+           4,
+           142.8
+          ],
+          [
+           5,
+           185.6
+          ]
+         ],
+         "lines": [
+          {
+           "pts": [
+            [
+             0,
+             50
+            ],
+            [
+             1,
+             70
+            ],
+            [
+             2,
+             90
+            ],
+            [
+             3,
+             110
+            ],
+            [
+             4,
+             130
+            ],
+            [
+             5,
+             150
+            ],
+            [
+             6,
+             170
+            ]
+           ]
+          },
+          {
+           "pts": [
+            [
+             0,
+             50.0
+            ],
+            [
+             1,
+             65.0
+            ],
+            [
+             2,
+             84.5
+            ],
+            [
+             3,
+             109.9
+            ],
+            [
+             4,
+             142.8
+            ],
+            [
+             5,
+             185.6
+            ]
+           ]
+          }
+         ],
+         "xstep": 1,
+         "ystep": 50
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: reading a recurrence relation",
+       "p": [
+        "'\\(V_0 = 2000\\), \\(V_{n+1} = 1.004V_n\\)' models an investment of $2000 earning 0.4% per period (\\(R = 1 + 0.004\\)). '\\(V_0 = 25000\\), \\(V_{n+1} = V_n - 3000\\)' models an asset losing $3000 per period. '\\(V_0 = 300000\\), \\(V_{n+1} = 1.005V_n - 2000\\)' models a loan of $300 000 at 0.5% per period with $2000 repayments."
+       ],
+       "check": [
+        [
+         "Write the rule for uₙ when u₀ = 40 and uₙ₊₁ = uₙ − 3.",
+         "uₙ = 40 − 3n."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Show at least the first line of working when generating terms: 'u₁ = 1.1 × 100 − 5 = 105'.",
+        "Check the subscript: u₃ is the fourth term when you start at u₀."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "\\(u_0 = [[a]]\\), \\(u_{n+1} = [[R]]u_n + [[d]]\\). Find \\(u_2\\), correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         10,
+         200,
+         10
+        ],
+        "R": [
+         0.8,
+         1.5,
+         0.1
+        ],
+        "d": [
+         -20,
+         20,
+         5
+        ]
+       },
+       "ans": "R*(R*a+d)+d",
+       "dp": 2,
+       "s": [
+        "\\(u_1 = [[R]] \\times [[a]] + ([[d]]) = [[=R*a+d|2]]\\)",
+        "\\(u_2 = [[R]] \\times [[=R*a+d|2]] + ([[d]]) = [[=R*(R*a+d)+d|2]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(u_0 = [[a]]\\), \\(u_{n+1} = u_n + [[d]]\\). Find \\(u_{[[n]]}\\).",
+       "vars": {
+        "a": [
+         0,
+         100,
+         5
+        ],
+        "d": [
+         -10,
+         10,
+         1
+        ],
+        "n": [
+         5,
+         30,
+         1
+        ]
+       },
+       "ans": "a+n*d",
+       "dp": 0,
+       "s": [
+        "\\(u_n = u_0 + nd = [[a]] + [[n]] \\times ([[d]]) = [[=a+n*d|0]]\\)"
+       ]
+      },
+      {
+       "t": "n",
+       "q": "\\(u_0 = [[a]]\\), \\(u_{n+1} = [[R]]u_n\\). Find \\(u_{[[n]]}\\), correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         100,
+         1000,
+         100
+        ],
+        "R": [
+         0.8,
+         1.2,
+         0.05
+        ],
+        "n": [
+         3,
+         12,
+         1
+        ]
+       },
+       "ans": "R**n*a",
+       "dp": 2,
+       "s": [
+        "\\(u_n = R^nu_0 = [[R]]^{[[n]]} \\times [[a]] = [[=R**n*a|2]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "The sequence from \\(u_{n+1} = 0.9u_n\\) shows",
+       "o": [
+        "linear decay",
+        "exponential (geometric) decay",
+        "linear growth",
+        "exponential growth"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "What does \\(V_{n+1} = 1.005V_n - 2000\\) with \\(V_0 = 300000\\) model?",
+       "a": "A loan of $300 000 with interest of 0.5% per period and repayments of $2000 per period.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-depreciation",
+     "title": "Depreciation",
+     "points": [
+      "Flat rate depreciation: the value falls by the same amount d each period: \\(V_{n+1} = V_n - d\\), \\(V_n = V_0 - nd\\).",
+      "Unit cost depreciation: d = cost per unit × units used (e.g. 15 cents per kilometre).",
+      "Reducing balance depreciation: the value falls by r% of its current value: \\(V_{n+1} = RV_n\\) with \\(R = 1 - \\dfrac{r}{100}\\), so \\(V_n = R^nV_0\\).",
+      "Flat rate and unit cost give linear graphs; reducing balance gives a curve that never reaches zero.",
+      "An asset is 'written off' when its value reaches zero (or a stated scrap value)."
+     ],
+     "explain": "Explain why reducing balance depreciation never reaches exactly zero.",
+     "map": [
+      [
+       "Flat rate",
+       [
+        "Vₙ₊₁ = Vₙ − d",
+        "linear"
+       ]
+      ],
+      [
+       "Unit cost",
+       [
+        "d = rate × units"
+       ]
+      ],
+      [
+       "Reducing balance",
+       [
+        "Vₙ₊₁ = RVₙ",
+        "R = 1 − r/100",
+        "curve"
+       ]
+      ],
+      [
+       "Comparing",
+       [
+        "which is larger after n years"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: comparing methods",
+       "p": [
+        "A car costs $30 000. Flat rate: 15% of the purchase price, $4500 per year: after 4 years \\(V_4 = 30000 - 4 \\times 4500 = \\$12000\\). Reducing balance: 20% per year, R = 0.8: \\(V_4 = 0.8^4 \\times 30000 = \\$12288\\). Unit cost: 20 cents per km for 25 000 km per year: $5000 per year, so after 4 years $10 000."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Car: $30 000",
+         "head": [
+          "Method",
+          "Value after 2 years",
+          "Value after 4 years"
+         ],
+         "rows": [
+          [
+           "Flat rate ($4500/yr)",
+           {
+            "a": 21000
+           },
+           {
+            "a": 12000
+           }
+          ],
+          [
+           "Reducing balance (20%)",
+           {
+            "a": 19200
+           },
+           {
+            "a": 12288
+           }
+          ],
+          [
+           "Unit cost (25 000 km/yr at 20c/km)",
+           {
+            "a": 20000
+           },
+           {
+            "a": 10000
+           }
+          ]
+         ],
+         "cap": "Reducing balance loses more early and less later."
+        },
+        {
+         "t": "plot",
+         "x": [
+          0,
+          7
+         ],
+         "y": [
+          0,
+          32000
+         ],
+         "fns": [],
+         "cap": "Flat rate ($4500/yr, straight) and reducing balance (20%, curved) depreciation of a $30 000 car.",
+         "lines": [
+          {
+           "pts": [
+            [
+             0,
+             30000
+            ],
+            [
+             1,
+             25500
+            ],
+            [
+             2,
+             21000
+            ],
+            [
+             3,
+             16500
+            ],
+            [
+             4,
+             12000
+            ],
+            [
+             5,
+             7500
+            ],
+            [
+             6,
+             3000
+            ]
+           ]
+          },
+          {
+           "pts": [
+            [
+             0,
+             30000
+            ],
+            [
+             1,
+             24000
+            ],
+            [
+             2,
+             19200
+            ],
+            [
+             3,
+             15360
+            ],
+            [
+             4,
+             12288
+            ],
+            [
+             5,
+             9830
+            ],
+            [
+             6,
+             7864
+            ],
+            [
+             7,
+             6291
+            ]
+           ]
+          }
+         ],
+         "dots": [
+          [
+           0,
+           30000
+          ],
+          [
+           1,
+           25500
+          ],
+          [
+           2,
+           21000
+          ],
+          [
+           3,
+           16500
+          ],
+          [
+           4,
+           12000
+          ],
+          [
+           5,
+           7500
+          ],
+          [
+           6,
+           3000
+          ],
+          [
+           0,
+           30000
+          ],
+          [
+           1,
+           24000
+          ],
+          [
+           2,
+           19200
+          ],
+          [
+           3,
+           15360
+          ],
+          [
+           4,
+           12288
+          ],
+          [
+           5,
+           9830
+          ],
+          [
+           6,
+           7864
+          ],
+          [
+           7,
+           6291
+          ]
+         ],
+         "xstep": 1,
+         "ystep": 5000,
+         "xl": "years",
+         "yl": "value ($)"
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: when is it written off?",
+       "p": [
+        "Flat rate: $30 000 at $4500 per year reaches zero after 30 000 ÷ 4500 ≈ 6.7 years, so during the 7th year. If the scrap value is $3000: \\(30000 - 4500n = 3000\\) gives n = 6.",
+        "Reducing balance: when does the value first fall below $5000? 0.8ⁿ × 30 000 < 5000: n = 8 (\\(0.8^8 \\times 30000 \\approx \\$5033\\); \\(0.8^9 \\times 30000 \\approx \\$4027\\)), so after 9 years."
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Read 'flat rate of 15%' carefully: it is 15% of the purchase price each year, a fixed amount.",
+        "For reducing balance, R = 1 − r/100 (for 20%, R = 0.8, not 0.2)."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "An asset costs $[[v]] and depreciates at a flat rate of $[[d]] per year. Find its value after [[n]] years.",
+       "vars": {
+        "v": [
+         10000,
+         50000,
+         1000
+        ],
+        "d": [
+         500,
+         3000,
+         100
+        ],
+        "n": [
+         1,
+         5,
+         1
+        ]
+       },
+       "ans": "v-n*d",
+       "dp": 0,
+       "s": [
+        "\\(V_n = [[v]] - [[n]] \\times [[d]] = [[=v-n*d|0]]\\)"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "An asset costs $[[v]] and depreciates by [[r]]% per year (reducing balance). Find its value after [[n]] years, to the nearest dollar.",
+       "vars": {
+        "v": [
+         10000,
+         50000,
+         1000
+        ],
+        "r": [
+         5,
+         30,
+         1
+        ],
+        "n": [
+         1,
+         10,
+         1
+        ]
+       },
+       "ans": "v*(1-r/100)**n",
+       "dp": 0,
+       "s": [
+        "R = 1 − [[r]] ÷ 100 = [[=1-r/100|2]]",
+        "\\(V_n = [[=1-r/100|2]]^{[[n]]} \\times [[v]] = [[=v*(1-r/100)**n|0]]\\)"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "A van depreciates at [[c]] cents per km. It travels [[k]] km in a year. Find the depreciation for the year.",
+       "vars": {
+        "c": [
+         5,
+         40,
+         5
+        ],
+        "k": [
+         5000,
+         40000,
+         1000
+        ]
+       },
+       "ans": "c*k/100",
+       "dp": 0,
+       "s": [
+        "[[k]] × $[[=c/100|2]] = $[[=c*k/100|0]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "m",
+       "q": "The recurrence relation for 12% reducing balance depreciation is",
+       "o": [
+        "\\(V_{n+1} = V_n - 0.12\\)",
+        "\\(V_{n+1} = 0.12V_n\\)",
+        "\\(V_{n+1} = 0.88V_n\\)",
+        "\\(V_{n+1} = 1.12V_n\\)"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Which depreciation method gives a curved graph, and why?",
+       "a": "Reducing balance: each year the value falls by a percentage of a smaller amount, so the drops get smaller.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-interest",
+     "title": "Simple and compound interest",
+     "points": [
+      "Simple interest is calculated on the original principal only: the same amount each period, \\(d = \\dfrac{r}{100}V_0\\), so \\(V_{n+1} = V_n + d\\) (linear growth).",
+      "Compound interest is calculated on the current balance: \\(V_{n+1} = RV_n\\), \\(R = 1 + \\dfrac{r}{100}\\), where r is the rate per compounding period (exponential growth).",
+      "For an annual rate compounded k times a year, the rate per period is the annual rate ÷ k, and there are k periods per year.",
+      "Future value: \\(V_n = R^nV_0\\).",
+      "Interest earned = final value − principal."
+     ],
+     "explain": "Explain why compound interest eventually earns more than simple interest at the same rate.",
+     "map": [
+      [
+       "Simple",
+       [
+        "interest on principal only",
+        "linear"
+       ]
+      ],
+      [
+       "Compound",
+       [
+        "interest on balance",
+        "Vₙ = RⁿV₀"
+       ]
+      ],
+      [
+       "Periods",
+       [
+        "annual rate ÷ k",
+        "n = years × k"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "$5000 for 3 years at 6% per annum. Simple interest: $300 per year, so $5900. Compound monthly: rate per month 0.5%, R = 1.005, 36 months: \\(V_{36} = 1.005^{36} \\times 5000 \\approx \\$5983.40\\). Interest earned: $983.40."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "$5000 at 6% p.a. for 3 years",
+         "head": [
+          "Method",
+          "Final value"
+         ],
+         "rows": [
+          [
+           "Simple interest",
+           {
+            "a": 5900,
+            "dp": 2
+           }
+          ],
+          [
+           "Compound annually (1.06³)",
+           {
+            "a": 5955.08,
+            "dp": 2
+           }
+          ],
+          [
+           "Compound monthly (1.005³⁶)",
+           {
+            "a": 5983.4,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "More frequent compounding gives slightly more interest."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: writing the recurrence relation",
+       "p": [
+        "'$8000 is invested at 4.2% per annum, compounding quarterly.' Rate per quarter: 1.05%, so \\(V_0 = 8000\\), \\(V_{n+1} = 1.0105V_n\\). After 2 years (8 quarters): \\(1.0105^8 \\times 8000 \\approx \\$8697.22\\)."
+       ],
+       "check": [
+        [
+         "How long until $8000 at 1.05% per quarter first exceeds $10 000?",
+         "1.0105ⁿ × 8000 > 10 000 first at n = 22 quarters (5.5 years)."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Match R to the compounding period: monthly compounding uses the monthly rate.",
+        "Round money to the nearest cent only at the end."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "$[[p]] is invested at [[r]]% p.a. simple interest. Find the value after [[n]] years.",
+       "vars": {
+        "p": [
+         1000,
+         20000,
+         500
+        ],
+        "r": [
+         2,
+         8,
+         0.5
+        ],
+        "n": [
+         1,
+         10,
+         1
+        ]
+       },
+       "ans": "p*(1+r*n/100)",
+       "dp": 2,
+       "s": [
+        "Interest per year: [[r]]% × [[p]] = $[[=p*r/100|2]]",
+        "Value: [[p]] + [[n]] × [[=p*r/100|2]] = $[[=p*(1+r*n/100)|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "$[[p]] is invested at [[r]]% p.a. compounding monthly. Find the value after [[y]] years, to the nearest cent.",
+       "vars": {
+        "p": [
+         1000,
+         20000,
+         500
+        ],
+        "r": [
+         1.2,
+         7.2,
+         0.6
+        ],
+        "y": [
+         1,
+         10,
+         1
+        ]
+       },
+       "ans": "p*(1+r/1200)**(12*y)",
+       "dp": 2,
+       "s": [
+        "R = 1 + [[r]] ÷ 1200 = [[=1+r/1200|4]]; n = [[=12*y|0]] months",
+        "\\(V = [[=1+r/1200|4]]^{[[=12*y|0]]} \\times [[p]] = \\$[[=p*(1+r/1200)**(12*y)|2]]\\)"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "m",
+       "q": "$8000 at 4.2% p.a. compounding quarterly: R =",
+       "o": [
+        "1.042",
+        "1.0105",
+        "1.0035",
+        "0.0105"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "$5000 at 6% p.a.: compare the value after 3 years with simple interest and with monthly compounding.",
+       "a": "Simple: $5900. Monthly compounding: $5983.40.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-effective-rate",
+     "title": "Nominal and effective interest rates",
+     "points": [
+      "The nominal rate is the stated annual rate; the effective annual rate is the actual percentage growth over one year once compounding is included.",
+      "\\(r_{\\text{effective}} = \\left(\\left(1 + \\dfrac{r}{100n}\\right)^n - 1\\right) \\times 100\\%\\), where n is the number of compounding periods per year; technology (such as a finance solver's conversion function) can compute it.",
+      "More frequent compounding gives a higher effective rate.",
+      "Compare investments or loans by their effective rates: higher is better for an investment, lower is better for a loan."
+     ],
+     "explain": "Explain why 6% per annum compounding monthly earns more than 6% per annum compounding annually.",
+     "map": [
+      [
+       "Nominal",
+       [
+        "stated annual rate"
+       ]
+      ],
+      [
+       "Effective",
+       [
+        "actual yearly growth",
+        "formula or technology"
+       ]
+      ],
+      [
+       "Comparing",
+       [
+        "investments: higher",
+        "loans: lower"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "6% p.a. compounding monthly: \\(\\left(1 + \\tfrac{0.06}{12}\\right)^{12} - 1 \\approx 0.0617\\), an effective rate of 6.17%.",
+        "Which loan is cheaper: 7.2% p.a. compounding weekly, or 7.3% p.a. compounding annually? Effective rates: weekly \\((1 + 0.072/52)^{52} - 1 \\approx 7.46\\%\\); annual 7.30%. The 7.3% loan is cheaper, despite its higher nominal rate."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Effective annual rates (%, 2 d.p.)",
+         "head": [
+          "Nominal rate and compounding",
+          "Effective rate"
+         ],
+         "rows": [
+          [
+           "6% monthly",
+           {
+            "a": 6.17,
+            "dp": 2
+           }
+          ],
+          [
+           "8% quarterly",
+           {
+            "a": 8.24,
+            "dp": 2
+           }
+          ],
+          [
+           "7.2% weekly",
+           {
+            "a": 7.46,
+            "dp": 2
+           }
+          ],
+          [
+           "7.3% annually",
+           {
+            "a": 7.3,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Annual compounding: effective rate = nominal rate."
+        }
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "Find the effective annual rate for [[r]]% p.a. compounding monthly, correct to 2 decimal places.",
+       "vars": {
+        "r": [
+         1.2,
+         12,
+         0.6
+        ]
+       },
+       "ans": "((1+r/1200)**12-1)*100",
+       "dp": 2,
+       "s": [
+        "\\(\\left(1 + \\dfrac{[[r]]}{1200}\\right)^{12} - 1 = [[=(1+r/1200)**12-1|5]]\\)",
+        "Effective rate: [[=((1+r/1200)**12-1)*100|2]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "n",
+       "q": "Find the effective annual rate for [[r]]% p.a. compounding quarterly, correct to 2 decimal places.",
+       "vars": {
+        "r": [
+         2,
+         12,
+         0.5
+        ]
+       },
+       "ans": "((1+r/400)**4-1)*100",
+       "dp": 2,
+       "s": [
+        "\\(\\left(1 + \\dfrac{[[r]]}{400}\\right)^4 - 1 = [[=(1+r/400)**4-1|5]]\\)",
+        "Effective rate: [[=((1+r/400)**4-1)*100|2]]%"
+       ],
+       "unit": "%"
+      },
+      {
+       "t": "m",
+       "q": "For a loan, the better choice is the one with the lower",
+       "o": [
+        "nominal rate",
+        "effective rate",
+        "number of compounding periods",
+        "principal"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Which is better for an investor: 5% compounding annually or 4.9% compounding daily?",
+       "a": "4.9% daily: its effective rate is about 5.02%, higher than 5%.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-loans",
+     "title": "Reducing balance loans",
+     "points": [
+      "A reducing balance loan: \\(V_0 = \\text{principal}\\), \\(V_{n+1} = RV_n - d\\), where R = 1 + rate per period and d is the repayment.",
+      "Each repayment pays the interest for the period, and the rest reduces the principal.",
+      "An amortisation table shows, for each payment: payment, interest, principal reduction and balance.",
+      "Early payments are mostly interest; later payments are mostly principal.",
+      "Technology (a finance solver) finds the repayment, the number of payments or the balance. Convention: money received is positive, money paid out is negative.",
+      "The final payment is usually adjusted (smaller) to clear the loan exactly."
+     ],
+     "explain": "Explain why the principal reduction increases with each repayment of a reducing balance loan.",
+     "map": [
+      [
+       "Model",
+       [
+        "Vₙ₊₁ = RVₙ − d"
+       ]
+      ],
+      [
+       "Each payment",
+       [
+        "interest = rate × balance",
+        "principal = payment − interest"
+       ]
+      ],
+      [
+       "Table",
+       [
+        "payment, interest, principal, balance"
+       ]
+      ],
+      [
+       "Technology",
+       [
+        "finance solver",
+        "sign convention"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Start here",
+       "p": [
+        "This is the most examined model in the area of study. Practise the amortisation table by hand until each line is automatic, then use the finance solver for the long calculations.",
+        "The big idea: interest is charged on what you still owe. As the balance falls, the interest falls, so more of each fixed payment goes to the principal."
+       ]
+      },
+      {
+       "h": "Worked example: an amortisation table",
+       "p": [
+        "$20 000 is borrowed at 6% p.a. (0.5% per month), with repayments of $500 per month: \\(V_{n+1} = 1.005V_n - 500\\).",
+        "With the finance solver (N unknown, I% = 6, PV = 20 000, PMT = −500, FV = 0, 12 payments and compounds per year): N ≈ 44.7, so 44 full payments and a smaller 45th payment."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Amortisation table",
+         "head": [
+          "Payment number",
+          "Payment",
+          "Interest",
+          "Principal reduction",
+          "Balance"
+         ],
+         "rows": [
+          [
+           "0",
+           "—",
+           "—",
+           "—",
+           "20 000.00"
+          ],
+          [
+           "1",
+           "500",
+           {
+            "a": 100,
+            "dp": 2
+           },
+           {
+            "a": 400,
+            "dp": 2
+           },
+           {
+            "a": 19600,
+            "dp": 2
+           }
+          ],
+          [
+           "2",
+           "500",
+           {
+            "a": 98,
+            "dp": 2
+           },
+           {
+            "a": 402,
+            "dp": 2
+           },
+           {
+            "a": 19198,
+            "dp": 2
+           }
+          ],
+          [
+           "3",
+           "500",
+           {
+            "a": 95.99,
+            "dp": 2
+           },
+           {
+            "a": 404.01,
+            "dp": 2
+           },
+           {
+            "a": 18793.99,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Interest = 0.5% of the previous balance."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: the final payment",
+       "p": [
+        "After 44 payments of $500, the solver gives a balance of about $368.49. The 45th payment must cover this balance plus one month's interest: 368.49 × 1.005 ≈ $370.33."
+       ],
+       "check": [
+        [
+         "Find the total interest paid on this loan.",
+         "Total paid ≈ 44 × 500 + 370.33 = $22 370.33, so interest ≈ $2370.33."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "In a finance solver, the loan amount (received) is positive and repayments (paid out) are negative; the final balance owed is negative if you still owe money.",
+        "Interest in each row is calculated on the balance at the start of that period."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A loan balance is $[[b]] and the interest rate is [[r]]% p.a., charged monthly. Find the interest for the next month, to the nearest cent.",
+       "vars": {
+        "b": [
+         5000,
+         400000,
+         5000
+        ],
+        "r": [
+         3,
+         9,
+         0.25
+        ]
+       },
+       "ans": "b*r/1200",
+       "dp": 2,
+       "s": [
+        "Monthly rate: [[r]] ÷ 12 = [[=r/12|4]]%",
+        "Interest: [[b]] × [[=r/1200|6]] = $[[=b*r/1200|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "A $[[p]] loan at [[r]]% p.a. (monthly) is repaid at $[[d]] per month. Find the balance after one payment, to the nearest cent.",
+       "vars": {
+        "p": [
+         10000,
+         50000,
+         1000
+        ],
+        "r": [
+         3,
+         9,
+         0.5
+        ],
+        "d": [
+         300,
+         900,
+         50
+        ]
+       },
+       "ans": "p*(1+r/1200)-d",
+       "dp": 2,
+       "s": [
+        "\\(V_1 = \\left(1 + \\tfrac{[[r]]}{1200}\\right) \\times [[p]] - [[d]]\\)",
+        "= $[[=p*(1+r/1200)-d|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "A loan of $[[p]] at [[r]]% p.a. compounding monthly is repaid over [[y]] years by equal monthly payments. Find the payment, to the nearest cent.",
+       "vars": {
+        "p": [
+         10000,
+         500000,
+         10000
+        ],
+        "r": [
+         3,
+         9,
+         0.5
+        ],
+        "y": [
+         3,
+         30,
+         1
+        ]
+       },
+       "ans": "((p)*(1+(r/1200))**(12*y)-(0))*(r/1200)/((1+(r/1200))**(12*y)-1)",
+       "dp": 2,
+       "s": [
+        "Use a finance solver: N = [[=12*y|0]], I% = [[r]], PV = [[p]], FV = 0",
+        "PMT ≈ −$[[=((p)*(1+(r/1200))**(12*y)-(0))*(r/1200)/((1+(r/1200))**(12*y)-1)|2]] (paid out)"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "m",
+       "q": "In the early repayments of a reducing balance loan, most of each payment goes to",
+       "o": [
+        "principal",
+        "interest",
+        "fees",
+        "the final payment"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain the sign convention for PV and PMT when using a finance solver for a loan.",
+       "a": "The borrower receives the principal (PV positive) and pays repayments (PMT negative).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-loan-changes",
+     "title": "Interest-only loans and changing conditions",
+     "points": [
+      "In an interest-only loan, each payment equals the interest, so the balance never decreases: \\(V_{n+1} = RV_n - d\\) with \\(d = (R - 1)V_0\\).",
+      "Total interest paid = total of all repayments − principal.",
+      "When the interest rate changes part-way through a loan, find the balance at that time, then treat it as a new loan for the remaining term.",
+      "Increasing the repayment shortens the loan and reduces the total interest; a lump-sum payment reduces the balance immediately.",
+      "Use the finance solver for each stage, carrying the balance from one stage to the next."
+     ],
+     "explain": "Explain why paying extra each month saves more interest than the extra amount paid.",
+     "map": [
+      [
+       "Interest-only",
+       [
+        "payment = interest",
+        "balance constant"
+       ]
+      ],
+      [
+       "Total interest",
+       [
+        "repayments − principal"
+       ]
+      ],
+      [
+       "Rate change",
+       [
+        "balance at change",
+        "new loan"
+       ]
+      ],
+      [
+       "Extra payments",
+       [
+        "shorter term",
+        "less interest"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: a mortgage with a rate change",
+       "p": [
+        "$400 000 at 6% p.a. (monthly) over 25 years: repayment ≈ $2577.21 per month (finance solver). Over 300 months the total is about $773 161.68, so the interest is about $373 161.68.",
+        "After 5 years (60 payments) the rate rises to 7%. Balance after 60 payments ≈ $359 728.35. New repayment to finish in the remaining 20 years at 7%: about $2788.97 per month."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Mortgage: $400 000, 6% p.a., 25 years",
+         "head": [
+          "Quantity",
+          "Value ($, 2 d.p.)"
+         ],
+         "rows": [
+          [
+           "Monthly repayment",
+           {
+            "a": 2577.21,
+            "dp": 2
+           }
+          ],
+          [
+           "Total repaid",
+           {
+            "a": 773161.68,
+            "dp": 2
+           }
+          ],
+          [
+           "Total interest",
+           {
+            "a": 373161.68,
+            "dp": 2
+           }
+          ],
+          [
+           "Balance after 5 years",
+           {
+            "a": 359728.35,
+            "dp": 2
+           }
+          ],
+          [
+           "New repayment at 7%",
+           {
+            "a": 2788.97,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Each stage uses the balance from the end of the stage before."
+        }
+       ]
+      },
+      {
+       "h": "Interest-only loans",
+       "p": [
+        "$300 000 interest-only at 5.4% p.a. (monthly): payment = 0.45% × 300 000 = $1350 per month. After 5 years the balance is still $300 000, and $81 000 of interest has been paid."
+       ],
+       "check": [
+        [
+         "Write the recurrence relation for this interest-only loan.",
+         "V₀ = 300 000, Vₙ₊₁ = 1.0045Vₙ − 1350."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Total interest = total repayments − principal (including any adjusted final payment).",
+        "When a question changes the rate, the new loan starts with the balance at the time of the change, not the original principal."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "An interest-only loan of $[[p]] at [[r]]% p.a. charged monthly. Find the monthly payment.",
+       "vars": {
+        "p": [
+         100000,
+         800000,
+         50000
+        ],
+        "r": [
+         3,
+         8,
+         0.25
+        ]
+       },
+       "ans": "p*r/1200",
+       "dp": 2,
+       "s": [
+        "Payment = monthly interest = [[p]] × [[r]] ÷ 1200 = $[[=p*r/1200|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "A loan of $[[p]] is repaid with [[n]] monthly payments of $[[d]]. Find the total interest paid.",
+       "vars": {
+        "p": [
+         10000,
+         50000,
+         1000
+        ],
+        "n": [
+         36,
+         84,
+         12
+        ],
+        "d": [
+         200,
+         900,
+         10
+        ]
+       },
+       "ans": "n*d-p",
+       "dp": 0,
+       "s": [
+        "Total repaid: [[n]] × [[d]] = $[[=n*d|0]]",
+        "Interest: [[=n*d|0]] − [[p]] = $[[=n*d-p|0]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "m",
+       "q": "For an interest-only loan, the balance after 5 years is",
+       "o": [
+        "zero",
+        "the original principal",
+        "half the principal",
+        "the total interest"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "A rate rises part-way through a loan. How do you find the new repayment?",
+       "a": "Find the balance at the time of the change, then use it as the new principal with the new rate and the remaining term.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-annuities",
+     "title": "Annuities and perpetuities",
+     "points": [
+      "An annuity is an invested sum that pays a regular amount until it runs out: \\(V_{n+1} = RV_n - d\\) (the same form as a loan, from the investor's side).",
+      "Each period the balance earns interest, then the payment is withdrawn.",
+      "A perpetuity pays only the interest each period, so the balance never changes and payments continue forever: \\(d = \\dfrac{r}{100} \\times V_0\\) per period.",
+      "Technology finds the amount needed to fund an annuity, how long it lasts, or the payment it can support.",
+      "In a finance solver, the amount invested is negative (paid in) and the payments received are positive."
+     ],
+     "explain": "Explain the difference between an annuity and a perpetuity.",
+     "map": [
+      [
+       "Annuity",
+       [
+        "Vₙ₊₁ = RVₙ − d",
+        "runs out"
+       ]
+      ],
+      [
+       "Perpetuity",
+       [
+        "payment = interest",
+        "lasts forever"
+       ]
+      ],
+      [
+       "Technology",
+       [
+        "how long",
+        "amount needed",
+        "payment"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example: how long will it last?",
+       "p": [
+        "A retiree invests $500 000 at 4.8% p.a. (0.4% per month) and withdraws $4000 per month: \\(V_{n+1} = 1.004V_n - 4000\\).",
+        "Finance solver: N ≈ 173.6, so 173 full payments of $4000 and a smaller final payment: about 14.5 years.",
+        "Perpetuity: the same $500 000 could pay 0.4% × 500 000 = $2000 per month forever."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "$500 000 at 4.8% p.a. (monthly)",
+         "head": [
+          "Quantity",
+          "Value"
+         ],
+         "rows": [
+          [
+           "Monthly interest on $500 000",
+           {
+            "a": 2000,
+            "dp": 2
+           }
+          ],
+          [
+           "Balance after 1 month (withdrawing $4000)",
+           {
+            "a": 498000,
+            "dp": 2
+           }
+          ],
+          [
+           "Balance after 2 months",
+           {
+            "a": 495992,
+            "dp": 2
+           }
+          ],
+          [
+           "Perpetuity payment",
+           {
+            "a": 2000,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Each month: add 0.4% interest, then subtract the payment."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: the amount needed",
+       "p": [
+        "How much must be invested at 4.8% p.a. (monthly) to pay $3000 per month for 20 years? Finance solver (N = 240, I% = 4.8, PMT = 3000, FV = 0): PV ≈ −$462 279.91, so about $462 280 must be invested."
+       ],
+       "check": [
+        [
+         "How much is needed to fund a perpetuity of $1500 per month at 4.8% p.a. (monthly)?",
+         "1500 ÷ 0.004 = $375 000."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "A perpetuity's payment is exactly the interest for one period: no more, or the balance would fall.",
+        "Check that the compounding period matches the payment period."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "A perpetuity of $[[v]] earns [[r]]% p.a. paid monthly. Find the monthly payment.",
+       "vars": {
+        "v": [
+         100000,
+         900000,
+         50000
+        ],
+        "r": [
+         3,
+         7.2,
+         0.6
+        ]
+       },
+       "ans": "v*r/1200",
+       "dp": 2,
+       "s": [
+        "Payment = [[v]] × [[r]] ÷ 1200 = $[[=v*r/1200|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "How much is needed for a perpetuity paying $[[d]] per month at [[r]]% p.a. (monthly)?",
+       "vars": {
+        "d": [
+         500,
+         5000,
+         100
+        ],
+        "r": [
+         3,
+         7.2,
+         0.6
+        ]
+       },
+       "ans": "d*1200/r",
+       "dp": 2,
+       "s": [
+        "\\(V_0 = \\dfrac{[[d]]}{[[r]] \\div 1200} = \\$[[=d*1200/r|2]]\\)"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "An annuity of $[[v]] earns [[r]]% p.a. (monthly) and pays $[[d]] per month. Find the balance after one month.",
+       "vars": {
+        "v": [
+         100000,
+         900000,
+         50000
+        ],
+        "r": [
+         3,
+         7.2,
+         0.6
+        ],
+        "d": [
+         1000,
+         6000,
+         500
+        ]
+       },
+       "ans": "v*(1+r/1200)-d",
+       "dp": 2,
+       "s": [
+        "\\(V_1 = \\left(1 + \\tfrac{[[r]]}{1200}\\right) \\times [[v]] - [[d]]\\)",
+        "= $[[=v*(1+r/1200)-d|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "m",
+       "q": "A perpetuity's balance",
+       "o": [
+        "falls to zero",
+        "stays the same",
+        "grows",
+        "halves each year"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Explain the difference between an annuity and a perpetuity.",
+       "a": "An annuity pays more than the interest, so its balance falls and it ends; a perpetuity pays only the interest, so it continues forever.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "id": "c-annuity-investments",
+     "title": "Annuity investments",
+     "points": [
+      "An annuity investment adds a regular deposit each period: \\(V_{n+1} = RV_n + d\\).",
+      "Each period the balance earns interest, then the deposit is added.",
+      "Future value: technology gives it directly; the table shows deposit, interest earned and balance step by step.",
+      "Technology also finds how long to reach a target, or the deposit or interest rate needed.",
+      "In a finance solver, the initial amount and deposits are negative (paid in) and the future value is positive."
+     ],
+     "explain": "Explain why regular deposits grow faster than the deposits alone.",
+     "map": [
+      [
+       "Model",
+       [
+        "Vₙ₊₁ = RVₙ + d"
+       ]
+      ],
+      [
+       "Each period",
+       [
+        "interest on balance",
+        "add deposit"
+       ]
+      ],
+      [
+       "Technology",
+       [
+        "future value",
+        "time to target",
+        "deposit needed"
+       ]
+      ]
+     ],
+     "notes": [
+      {
+       "h": "Worked example",
+       "p": [
+        "$10 000 is invested at 4.2% p.a. (0.35% per month) with deposits of $200 per month: \\(V_{n+1} = 1.0035V_n + 200\\).",
+        "After 10 years (120 months), the finance solver gives about $44 971.08. The total paid in is 10 000 + 120 × 200 = $34 000, so about $10 971 is interest."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Growth table",
+         "head": [
+          "Month",
+          "Interest",
+          "Deposit",
+          "Balance"
+         ],
+         "rows": [
+          [
+           "1",
+           {
+            "a": 35,
+            "dp": 2
+           },
+           "200",
+           {
+            "a": 10235,
+            "dp": 2
+           }
+          ],
+          [
+           "2",
+           {
+            "a": 35.82,
+            "dp": 2
+           },
+           "200",
+           {
+            "a": 10470.82,
+            "dp": 2
+           }
+          ],
+          [
+           "3",
+           {
+            "a": 36.65,
+            "dp": 2
+           },
+           "200",
+           {
+            "a": 10707.47,
+            "dp": 2
+           }
+          ]
+         ],
+         "cap": "Interest = 0.35% of the previous balance."
+        }
+       ]
+      },
+      {
+       "h": "Exam-style: reaching a target",
+       "p": [
+        "How many months until the balance first exceeds $30 000? Finance solver (PV = −10 000, PMT = −200, FV = 30 000, I% = 4.2): N ≈ 74.6, so after 75 months."
+       ],
+       "check": [
+        [
+         "Write the recurrence relation if the deposit doubles to $400.",
+         "V₀ = 10 000, Vₙ₊₁ = 1.0035Vₙ + 400."
+        ]
+       ]
+      },
+      {
+       "h": "Exam tips",
+       "p": [
+        "Distinguish V_{n+1} = RV_n + d (investing) from V_{n+1} = RV_n − d (loan or annuity).",
+        "Interest earned = final balance − (initial amount + total deposits)."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "t": "n",
+       "q": "$[[p]] at [[r]]% p.a. (monthly) with $[[d]] deposited each month. Find the balance after one month.",
+       "vars": {
+        "p": [
+         1000,
+         20000,
+         1000
+        ],
+        "r": [
+         2.4,
+         7.2,
+         0.6
+        ],
+        "d": [
+         50,
+         500,
+         50
+        ]
+       },
+       "ans": "p*(1+r/1200)+d",
+       "dp": 2,
+       "s": [
+        "\\(V_1 = \\left(1 + \\tfrac{[[r]]}{1200}\\right) \\times [[p]] + [[d]]\\)",
+        "= $[[=p*(1+r/1200)+d|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "n",
+       "q": "$[[p]] at [[r]]% p.a. (monthly) with $[[d]] deposited monthly. Find the balance after [[y]] years, to the nearest cent.",
+       "vars": {
+        "p": [
+         1000,
+         20000,
+         1000
+        ],
+        "r": [
+         2.4,
+         7.2,
+         0.6
+        ],
+        "d": [
+         50,
+         500,
+         50
+        ],
+        "y": [
+         1,
+         10,
+         1
+        ]
+       },
+       "ans": "p*(1+r/1200)**(12*y)+d*((1+r/1200)**(12*y)-1)/(r/1200)",
+       "dp": 2,
+       "s": [
+        "Finance solver: N = [[=12*y|0]], I% = [[r]], PV = −[[p]], PMT = −[[d]]",
+        "FV ≈ $[[=p*(1+r/1200)**(12*y)+d*((1+r/1200)**(12*y)-1)/(r/1200)|2]]"
+       ],
+       "unit": "$"
+      },
+      {
+       "t": "m",
+       "q": "The recurrence relation for an investment with regular deposits is",
+       "o": [
+        "\\(V_{n+1} = RV_n - d\\)",
+        "\\(V_{n+1} = RV_n + d\\)",
+        "\\(V_{n+1} = V_n + d\\)",
+        "\\(V_{n+1} = RV_n\\)"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "$10 000 plus $200 per month grows to $44 971.08 in 10 years. How much is interest?",
+       "a": "44 971.08 − 34 000 = $10 971.08.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ]
 }
