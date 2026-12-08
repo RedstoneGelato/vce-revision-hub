@@ -208,6 +208,51 @@
         "Use the names in the question. If the question defines \\(f\\), write \\(f(x)\\), \\(\\operatorname{dom} f\\) and \\(\\operatorname{ran} f\\).",
         "When the domain is restricted, recheck the range: it usually changes."
        ]
+      },
+      {
+       "h": "Exam-style: hybrid ranges and combined restrictions",
+       "p": [
+        "(a) \\(f(x) = -x\\) for \\(x < 0\\) and \\(f(x) = x^2\\) for \\(0 \\le x \\le 2\\). The left piece takes all values in \\((0, \\infty)\\); the right piece takes \\([0, 4]\\). Together the range is \\([0, \\infty)\\). Taking the union of the pieces' ranges is the key step.",
+        "(b) Find the implied domain of \\(h(x) = \\dfrac{\\log_e x}{x - 2} + \\sqrt{5 - x}\\). Conditions: \\(x > 0\\) (log), \\(x \\ne 2\\) (fraction), \\(x \\le 5\\) (root). Domain: \\((0, 2) \\cup (2, 5]\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Evaluate the hybrid function in (a)",
+         "head": [
+          "x",
+          "f(x)"
+         ],
+         "rows": [
+          [
+           "−3",
+           {
+            "a": 3
+           }
+          ],
+          [
+           "0",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "1.5",
+           {
+            "a": 2.25,
+            "dp": 2
+           }
+          ],
+          [
+           "2",
+           {
+            "a": 4
+           }
+          ]
+         ],
+         "cap": "Use the rule for the part of the domain containing x."
+        }
+       ]
       }
      ],
      "qs": [
@@ -309,6 +354,46 @@
         "At \\(x = 2\\): \\(2k + 1 = 4 + [[m]]\\)",
         "\\(k = \\dfrac{3 + [[m]]}{2} = [[=(3+m)/2|1]]\\)"
        ]
+      },
+      {
+       "t": "n",
+       "q": "Find the largest value in the implied domain of \\(f(x) = \\sqrt{[[a]] - [[b]]x}\\), correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         2,
+         20,
+         1
+        ],
+        "b": [
+         2,
+         7,
+         1
+        ]
+       },
+       "ans": "a/b",
+       "dp": 2,
+       "s": [
+        "\\([[a]] - [[b]]x \\ge 0\\)",
+        "\\(x \\le \\dfrac{[[a]]}{[[b]]} = [[=a/b|2]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "\\(f(x) = -x\\) for \\(x < 0\\) and \\(f(x) = x^2\\) for \\(0 \\le x \\le 2\\). The range of \\(f\\) is",
+       "o": [
+        "\\([0, 4]\\)",
+        "\\((0, \\infty)\\)",
+        "\\([0, \\infty)\\)",
+        "\\(\\mathbb{R}\\)"
+       ],
+       "a": 2,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Find the implied domain of \\(h(x) = \\dfrac{\\log_e x}{x - 2} + \\sqrt{5 - x}\\).",
+       "a": "\\((0, 2) \\cup (2, 5]\\).",
+       "e": ""
       }
      ]
     },
@@ -444,6 +529,49 @@
         "State the domain of a sum or product before sketching: it is easy to draw a branch where one function does not exist.",
         "Show asymptotic behaviour clearly. If the graph approaches a line such as \\(y = x\\), draw the line dashed and label it."
        ]
+      },
+      {
+       "h": "Exam-style: a sum that is always at least 2",
+       "p": [
+        "\\(y = e^x + e^{-x}\\). Adding ordinates: at \\(x = 0\\), \\(1 + 1 = 2\\); at \\(x = \\pm 1\\), \\(e + e^{-1} \\approx 3.09\\). The graph is symmetric about the \\(y\\)-axis (it is even) and has minimum point \\((0, 2)\\).",
+        "Algebraic proof that \\(e^x + e^{-x} \\ge 2\\): \\(e^x + e^{-x} - 2 = \\left(e^{x/2} - e^{-x/2}\\right)^2 \\ge 0\\), with equality only at \\(x = 0\\).",
+        "A difference: \\(y = \\log_e x - x\\) on \\((0, \\infty)\\). For small \\(x\\) the log dominates (\\(y \\to -\\infty\\)); for large \\(x\\) the \\(-x\\) dominates. Its maximum, \\(-1\\) at \\(x = 1\\), shows \\(\\log_e x < x\\) for every \\(x > 0\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -2.5,
+          2.5
+         ],
+         "y": [
+          0,
+          8
+         ],
+         "fns": [
+          {
+           "f": "exp(x)",
+           "label": "y = eˣ"
+          },
+          {
+           "f": "exp(-x)",
+           "label": "y = e⁻ˣ"
+          },
+          {
+           "f": "exp(x)+exp(-x)",
+           "label": "sum"
+          }
+         ],
+         "cap": "Adding y = eˣ and y = e⁻ˣ gives a U-shaped curve with minimum (0, 2).",
+         "pts": [
+          [
+           0,
+           2,
+           "(0, 2)"
+          ]
+         ]
+        }
+       ]
       }
      ],
      "qs": [
@@ -521,6 +649,41 @@
         "\\((fg)([[b]]) = \\sqrt{[[b]]} \\times \\log_e [[b]]\\)",
         "\\(= [[=Math.sqrt(b)|4]] \\times [[=Math.log(b)|4]] = [[=Math.sqrt(b)*Math.log(b)|3]]\\)"
        ]
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = e^x\\) and \\(g(x) = e^{-x}\\). Find \\((f - g)([[a]])\\), correct to 3 decimal places.",
+       "vars": {
+        "a": [
+         -2,
+         2,
+         0.5
+        ]
+       },
+       "ans": "Math.exp(a)-Math.exp(-a)",
+       "dp": 3,
+       "s": [
+        "\\(e^{[[a]]} - e^{-([[a]])} = [[=Math.exp(a)|4]] - [[=Math.exp(-a)|4]]\\)",
+        "\\(= [[=Math.exp(a)-Math.exp(-a)|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Show that \\(e^x + e^{-x} \\ge 2\\) for all \\(x\\).",
+       "a": "\\(e^x + e^{-x} - 2 = \\left(e^{x/2} - e^{-x/2}\\right)^2 \\ge 0\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The graph of \\(y = e^x + e^{-x}\\) is symmetric about",
+       "o": [
+        "the origin",
+        "the \\(y\\)-axis",
+        "the \\(x\\)-axis",
+        "the line \\(y = x\\)"
+       ],
+       "a": 1,
+       "e": ""
       }
      ]
     },
@@ -639,6 +802,51 @@
         "Test \\(\\operatorname{ran} g \\subseteq \\operatorname{dom} f\\). A common error is testing \\(\\operatorname{dom} g \\subseteq \\operatorname{dom} f\\) instead.",
         "State the domain of the composite: it is \\(\\operatorname{dom} g\\), even when the simplified rule looks as if it works everywhere."
        ]
+      },
+      {
+       "h": "Exam-style: both orders, with domains",
+       "p": [
+        "\\(f(x) = x^2 - 1\\) on \\(\\mathbb{R}\\) and \\(g(x) = \\sqrt{x + 2}\\) on \\([-2, \\infty)\\).",
+        "\\(g(f(x))\\): \\(\\operatorname{ran} f = [-1, \\infty) \\subseteq [-2, \\infty) = \\operatorname{dom} g\\), so it exists. \\(g(f(x)) = \\sqrt{x^2 + 1}\\), domain \\(\\mathbb{R}\\).",
+        "\\(f(g(x))\\): \\(\\operatorname{ran} g = [0, \\infty) \\subseteq \\mathbb{R}\\), so it exists. \\(f(g(x)) = (x + 2) - 1 = x + 1\\), but its domain is \\([-2, \\infty)\\) (the domain of \\(g\\)), so its range is \\([-1, \\infty)\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "\\(f(x) = 2x - 3\\) and \\(g(x) = x^2 + 1\\)",
+         "head": [
+          "Composite",
+          "Value"
+         ],
+         "rows": [
+          [
+           "\\(f(g(2))\\)",
+           {
+            "a": 7
+           }
+          ],
+          [
+           "\\(g(f(2))\\)",
+           {
+            "a": 2
+           }
+          ],
+          [
+           "\\(f(f(2))\\)",
+           {
+            "a": -1
+           }
+          ],
+          [
+           "\\(g(g(1))\\)",
+           {
+            "a": 5
+           }
+          ]
+         ],
+         "cap": "Work from the inside out."
+        }
+       ]
       }
      ],
      "qs": [
@@ -720,6 +928,51 @@
        "t": "c",
        "q": "\\(f(x) = \\log_e x\\) and \\(g(x) = x - 3\\). Find the largest domain of \\(g\\) for which \\(f \\circ g\\) exists, and state \\(f(g(x))\\).",
        "a": "\\((3, \\infty)\\); \\(f(g(x)) = \\log_e(x - 3)\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = [[a]]x + [[b]]\\). Find \\(f(f([[c]]))\\).",
+       "vars": {
+        "a": [
+         2,
+         5,
+         1
+        ],
+        "b": [
+         -5,
+         5,
+         1
+        ],
+        "c": [
+         -3,
+         3,
+         1
+        ]
+       },
+       "ans": "a*(a*c+b)+b",
+       "dp": 0,
+       "s": [
+        "\\(f([[c]]) = [[=a*c+b|0]]\\)",
+        "\\(f([[=a*c+b|0]]) = [[a]] \\times [[=a*c+b|0]] + ([[b]]) = [[=a*(a*c+b)+b|0]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "\\(f(x) = x^2 - 1\\) and \\(g(x) = \\sqrt{x + 2}\\). State \\(f(g(x))\\) and its domain.",
+       "a": "\\(x + 1\\), with domain \\([-2, \\infty)\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "\\(f(g(x)) = x + 1\\) with \\(\\operatorname{dom} g = [-2, \\infty)\\). The range of \\(f \\circ g\\) is",
+       "o": [
+        "\\(\\mathbb{R}\\)",
+        "\\([-1, \\infty)\\)",
+        "\\([-2, \\infty)\\)",
+        "\\([1, \\infty)\\)"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -863,6 +1116,69 @@
         "\\(f^{-1}(x)\\) is not \\(\\dfrac{1}{f(x)}\\).",
         "Check your branch: test one point. If \\(f(3) = 6\\), then \\(f^{-1}(6)\\) must equal \\(3\\)."
        ]
+      },
+      {
+       "h": "Exam-style: a decreasing function and its inverse",
+       "p": [
+        "\\(f: (-\\infty, 2] \\to \\mathbb{R},\\ f(x) = x^2 - 4x + 5 = (x - 2)^2 + 1\\). Range \\([1, \\infty)\\).",
+        "Swap: \\(x = (y - 2)^2 + 1\\), so \\(y - 2 = \\pm\\sqrt{x - 1}\\). The range of \\(f^{-1}\\) is \\((-\\infty, 2]\\), so take the negative root: \\(f^{-1}: [1, \\infty) \\to \\mathbb{R},\\ f^{-1}(x) = 2 - \\sqrt{x - 1}\\).",
+        "Intersections: \\(f\\) is decreasing, so solving \\(f(x) = x\\) is not enough. On \\(y = x\\): \\(x^2 - 5x + 5 = 0\\) gives \\(x = \\tfrac{5 - \\sqrt{5}}{2} \\approx 1.38\\). But \\(f(1) = 2\\) and \\(f(2) = 1\\), so \\((1, 2)\\) and \\((2, 1)\\) are on both graphs too: three intersection points.",
+        "A logarithmic inverse: \\(f(x) = \\log_e(2x - 1) + 3\\), \\(x > \\tfrac{1}{2}\\). Swap: \\(x - 3 = \\log_e(2y - 1)\\), so \\(f^{-1}(x) = \\dfrac{e^{x - 3} + 1}{2}\\), \\(x \\in \\mathbb{R}\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          4
+         ],
+         "y": [
+          0,
+          4
+         ],
+         "fns": [
+          {
+           "f": "(x-2)**2+1",
+           "dom": [
+            0.27,
+            2
+           ],
+           "label": "y = f(x)"
+          },
+          {
+           "f": "2-sqrt(x-1)",
+           "dom": [
+            1,
+            4
+           ],
+           "label": "y = f⁻¹(x)"
+          }
+         ],
+         "cap": "A decreasing function can meet its inverse off the line y = x (dashed).",
+         "segs": [
+          [
+           0,
+           0,
+           4,
+           4
+          ]
+         ],
+         "pts": [
+          [
+           1,
+           2,
+           "(1, 2)"
+          ],
+          [
+           2,
+           1,
+           "(2, 1)",
+           8,
+           14
+          ]
+         ]
+        }
+       ]
       }
      ],
      "qs": [
@@ -956,6 +1272,41 @@
         "\\(f^{-1}(x) = \\log_e(x - [[k]])\\)",
         "\\(f^{-1}([[c]]) = \\log_e [[=c-k|0]] = [[=Math.log(c-k)|3]]\\)"
        ]
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = \\log_e(2x - 1) + 3\\). Find \\(f^{-1}([[c]])\\), correct to 3 decimal places.",
+       "vars": {
+        "c": [
+         0,
+         6,
+         0.5
+        ]
+       },
+       "ans": "(Math.exp(c-3)+1)/2",
+       "dp": 3,
+       "s": [
+        "\\(f^{-1}(x) = \\dfrac{e^{x - 3} + 1}{2}\\)",
+        "\\(f^{-1}([[c]]) = \\dfrac{e^{[[=c-3|1]]} + 1}{2} = [[=(Math.exp(c-3)+1)/2|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the inverse of \\(f: (-\\infty, 2] \\to \\mathbb{R},\\ f(x) = x^2 - 4x + 5\\).",
+       "a": "\\(f^{-1}: [1, \\infty) \\to \\mathbb{R},\\ f^{-1}(x) = 2 - \\sqrt{x - 1}\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "For a strictly decreasing function, the graphs of \\(f\\) and \\(f^{-1}\\)",
+       "o": [
+        "never meet",
+        "meet only on \\(y = x\\)",
+        "may meet off the line \\(y = x\\)",
+        "are parallel"
+       ],
+       "a": 2,
+       "e": ""
       }
      ]
     },
@@ -1144,6 +1495,65 @@
         "Check horizontal translations: \\(f(x + 2)\\) moves the graph 2 units in the negative direction of the \\(x\\)-axis. Examiners report this is the most common error.",
         "Order matters when dilations and translations act in the same direction; see the next lesson."
        ]
+      },
+      {
+       "h": "Exam-style: transforming features, not just rules",
+       "p": [
+        "The graph of \\(y = f(x)\\) has domain \\([0, 4]\\), passes through \\((2, -1)\\) and has the horizontal asymptote \\(y = 3\\). Find the corresponding features after \\((x, y) \\to (3x - 1, -2y + 4)\\).",
+        "Point: \\((2, -1) \\to (5, 6)\\). Asymptote: every \\(y\\)-value 3 becomes \\(-2(3) + 4 = -2\\), so \\(y = -2\\). Domain: \\(x = 0 \\to -1\\) and \\(x = 4 \\to 11\\), so \\([-1, 11]\\).",
+        "Vertical features (asymptotes \\(y = k\\), ranges) follow the \\(y\\)-part of the mapping; horizontal features (asymptotes \\(x = h\\), domains) follow the \\(x\\)-part."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Image of \\((-1, 4)\\)",
+         "head": [
+          "Mapping",
+          "x′",
+          "y′"
+         ],
+         "rows": [
+          [
+           "\\((x, y) \\to (2x, y - 3)\\)",
+           {
+            "a": -2
+           },
+           {
+            "a": 1
+           }
+          ],
+          [
+           "\\((x, y) \\to (-x, 2y)\\)",
+           {
+            "a": 1
+           },
+           {
+            "a": 8
+           }
+          ],
+          [
+           "\\((x, y) \\to (x + 3, -y)\\)",
+           {
+            "a": 2
+           },
+           {
+            "a": -4
+           }
+          ],
+          [
+           "\\((x, y) \\to \\left(\\frac{x}{2}, 3y + 1\\right)\\)",
+           {
+            "a": -0.5,
+            "dp": 1
+           },
+           {
+            "a": 13
+           }
+          ]
+         ],
+         "cap": "Substitute x = −1 and y = 4."
+        }
+       ]
       }
      ],
      "qs": [
@@ -1256,6 +1666,50 @@
        ],
        "a": 1,
        "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A graph has asymptote \\(y = [[k]]\\). Find the asymptote of its image under \\((x, y) \\to (x - 2, [[a]]y + [[b]])\\): \\(y = ?\\)",
+       "vars": {
+        "k": [
+         -4,
+         4,
+         1
+        ],
+        "a": [
+         -3,
+         3,
+         2
+        ],
+        "b": [
+         -5,
+         5,
+         1
+        ]
+       },
+       "ans": "a*k+b",
+       "dp": 0,
+       "s": [
+        "\\(y' = [[a]] \\times ([[k]]) + ([[b]]) = [[=a*k+b|0]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "A graph has domain \\([0, 4]\\). Find the domain of its image under \\((x, y) \\to (3x - 1, -2y + 4)\\).",
+       "a": "\\([-1, 11]\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Under \\((x, y) \\to (x + 5, 2y)\\), a vertical asymptote \\(x = 1\\) becomes",
+       "o": [
+        "\\(x = 2\\)",
+        "\\(x = 6\\)",
+        "\\(x = -4\\)",
+        "\\(y = 2\\)"
+       ],
+       "a": 1,
+       "e": ""
       }
      ]
     },
@@ -1341,6 +1795,15 @@
         "Always factorise the coefficient of \\(x\\) out of the bracket before reading off a horizontal translation.",
         "If the question asks for a mapping, give \\((x, y) \\to (\\ldots, \\ldots)\\); if it asks for a sequence, list the transformations in order, with factors, directions and axes."
        ]
+      },
+      {
+       "h": "Exam-style: several transformations at once",
+       "p": [
+        "Describe a sequence of transformations from \\(y = \\sqrt{x}\\) to \\(y = -2\\sqrt{3 - x} + 1\\).",
+        "Write \\(-2\\sqrt{-(x - 3)} + 1\\). Matching: \\(X = -(x - 3) = 3 - x\\) and \\(Y = \\dfrac{y - 1}{-2}\\), so the mapping is \\((x, y) \\to (3 - x, -2y + 1)\\).",
+        "In words: a reflection in the \\(y\\)-axis, then a translation of 3 units in the positive direction of the \\(x\\)-axis; a dilation by a factor of 2 from the \\(x\\)-axis, a reflection in the \\(x\\)-axis, then a translation of 1 unit in the positive direction of the \\(y\\)-axis.",
+        "Check with one point: \\((1, 1)\\) maps to \\((2, -1)\\), and \\(-2\\sqrt{3 - 2} + 1 = -1\\). Correct."
+       ]
       }
      ],
      "qs": [
@@ -1399,6 +1862,46 @@
        "t": "c",
        "q": "Use \\(y = f(2x + 4)\\) to explain why the order of transformations matters.",
        "a": "\\(f(2(x + 2))\\): dilate by \\(\\tfrac{1}{2}\\) from the \\(y\\)-axis then translate 2 left; or translate 4 left then dilate by \\(\\tfrac{1}{2}\\). The translation size depends on whether it comes before or after the dilation.",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Give a mapping from \\(y = \\sqrt{x}\\) to \\(y = -2\\sqrt{3 - x} + 1\\).",
+       "a": "\\((x, y) \\to (3 - x, -2y + 1)\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(y = \\log_e([[a]]x + [[b]])\\) comes from \\(y = \\log_e x\\) by a dilation from the \\(y\\)-axis followed by a horizontal translation. Find the translation (positive means to the right), correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         2,
+         5,
+         1
+        ],
+        "b": [
+         1,
+         9,
+         1
+        ]
+       },
+       "ans": "-b/a",
+       "dp": 2,
+       "s": [
+        "\\([[a]]x + [[b]] = [[a]]\\left(x + \\dfrac{[[b]]}{[[a]]}\\right)\\)",
+        "Translation \\(-\\dfrac{[[b]]}{[[a]]} = [[=-b/a|2]]\\) (that is, to the left)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Which mapping takes \\(y = x^2\\) to \\(y = (x - 1)^2 + 3\\)?",
+       "o": [
+        "\\((x, y) \\to (x - 1, y + 3)\\)",
+        "\\((x, y) \\to (x + 1, y + 3)\\)",
+        "\\((x, y) \\to (x + 1, y - 3)\\)",
+        "\\((x, y) \\to (x - 1, y - 3)\\)"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -1613,6 +2116,34 @@
         "Show the factor theorem step: write '\\(P(-1) = 0\\), so \\((x + 1)\\) is a factor'. A factorised answer alone may not earn the method mark.",
         "On sketches, make touching and crossing clearly different, and label every intercept with coordinates."
        ]
+      },
+      {
+       "h": "Exam-style: two factors give two equations",
+       "p": [
+        "Question: \\(P(x) = x^3 + ax^2 + bx - 6\\) is divisible by \\((x - 1)\\) and \\((x + 2)\\). Find \\(a\\) and \\(b\\), then factorise \\(P\\).",
+        "\\(P(1) = 0\\): \\(a + b = 5\\). \\(P(-2) = 0\\): \\(-8 + 4a - 2b - 6 = 0\\), so \\(2a - b = 7\\). Adding: \\(3a = 12\\), so \\(a = 4\\) and \\(b = 1\\). \\(P(x) = x^3 + 4x^2 + x - 6 = (x - 1)(x + 2)(x + 3)\\).",
+        "Solving an inequality from the graph: \\(P(x) > 0\\) where the graph is above the axis. With roots \\(-3, -2, 1\\) and a positive leading coefficient, \\(P(x) > 0\\) for \\(x \\in (-3, -2) \\cup (1, \\infty)\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -4,
+          2
+         ],
+         "y": [
+          -8,
+          8
+         ],
+         "fns": [
+          {
+           "f": "x**3+4*x**2+x-6"
+          }
+         ],
+         "cap": "y = (x − 1)(x + 2)(x + 3): above the axis on (−3, −2) and (1, ∞).",
+         "ystep": 2
+        }
+       ]
       }
      ],
      "qs": [
@@ -1700,6 +2231,34 @@
        ],
        "a": 1,
        "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Solve \\((x - 1)(x + 2)(x + 3) > 0\\).",
+       "a": "\\(x \\in (-3, -2) \\cup (1, \\infty)\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "\\(x^3 + ax^2 + bx - 6\\) is divisible by \\((x - 1)\\) and \\((x + 2)\\). Find \\(a\\) and \\(b\\).",
+       "a": "\\(a = 4\\), \\(b = 1\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(P(x) = x^3 + 4x^2 + x - 6\\). Find \\(P([[c]])\\).",
+       "vars": {
+        "c": [
+         -4,
+         3,
+         1
+        ]
+       },
+       "ans": "c**3+4*c**2+c-6",
+       "dp": 0,
+       "s": [
+        "\\(([[c]])^3 + 4([[c]])^2 + ([[c]]) - 6 = [[=c**3+4*c**2+c-6|0]]\\)"
+       ]
       }
      ]
     },
@@ -1810,6 +2369,14 @@
         "When \\(ad - bc = 0\\), you must test each value; examiners regularly award a mark for rejecting the value that gives no solution.",
         "State restrictions in literal equations: 'provided \\(a \\ne c\\)'."
        ]
+      },
+      {
+       "h": "Exam-style: three equations with a parameter",
+       "p": [
+        "Question: for which \\(k\\) do \\(x + y + z = 1\\), \\(x - y + 2z = 3\\) and \\(2x + 3z = k\\) have infinitely many solutions? Give them.",
+        "Adding the first two equations gives \\(2x + 3z = 4\\). If \\(k = 4\\), the third equation adds nothing new: infinitely many solutions. If \\(k \\ne 4\\), it contradicts: no solution. (There is never a unique solution.)",
+        "For \\(k = 4\\), let \\(z = \\lambda\\): \\(x = \\dfrac{4 - 3\\lambda}{2}\\) and \\(y = 1 - x - z = \\dfrac{\\lambda - 2}{2}\\). Check in the second equation: \\(\\dfrac{4 - 3\\lambda - \\lambda + 2 + 4\\lambda}{2} = 3\\). Correct."
+       ]
       }
      ],
      "qs": [
@@ -1885,6 +2452,56 @@
         "no solution",
         "two solutions",
         "infinitely many solutions"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "For which \\(k\\) do \\(x + y + z = 1\\), \\(x - y + 2z = 3\\), \\(2x + 3z = k\\) have infinitely many solutions?",
+       "a": "\\(k = 4\\); for any other \\(k\\) there is no solution.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Solve \\([[a]]x + [[b]] = [[c]]x + [[d]]\\) for \\(x\\), correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         5,
+         9,
+         1
+        ],
+        "b": [
+         -9,
+         9,
+         1
+        ],
+        "c": [
+         1,
+         4,
+         1
+        ],
+        "d": [
+         -9,
+         9,
+         1
+        ]
+       },
+       "ans": "(d-b)/(a-c)",
+       "dp": 2,
+       "s": [
+        "\\(([[a]] - [[c]])x = [[d]] - ([[b]])\\)",
+        "\\(x = \\dfrac{[[=d-b|0]]}{[[=a-c|0]]} = [[=(d-b)/(a-c)|2]]\\)"
+       ]
+      },
+      {
+       "t": "m",
+       "q": "Three linear equations in three unknowns, where one equation is the sum of the other two, have",
+       "o": [
+        "exactly one solution",
+        "infinitely many solutions",
+        "no solution",
+        "three solutions"
        ],
        "a": 1,
        "e": ""
@@ -2104,6 +2721,47 @@
         "Give asymptotes as equations (\\(x = 1\\), \\(y = 3\\)), draw them dashed, and make the curve approach without touching.",
         "Label endpoints with coordinates and show whether they are included. A square-root graph starts at a closed endpoint."
        ]
+      },
+      {
+       "h": "Exam-style: inverse of a hyperbola, and a tangent line",
+       "p": [
+        "(a) \\(f(x) = \\dfrac{2}{x - 1} + 3\\). Swap and solve: \\(x - 3 = \\dfrac{2}{y - 1}\\), so \\(f^{-1}(x) = \\dfrac{2}{x - 3} + 1\\). The asymptotes swap too: \\(x = 3\\) and \\(y = 1\\).",
+        "(b) Show that \\(y = 2 - x\\) touches \\(y = \\dfrac{1}{x}\\). Solve \\(\\dfrac{1}{x} = 2 - x\\): \\(x^2 - 2x + 1 = 0\\), so \\((x - 1)^2 = 0\\). One repeated solution, so the line is a tangent at \\((1, 1)\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -1,
+          4
+         ],
+         "y": [
+          -1,
+          4
+         ],
+         "fns": [
+          {
+           "f": "1/x",
+           "dom": [
+            0.2,
+            4
+           ]
+          },
+          {
+           "f": "2-x",
+           "label": "y = 2 − x"
+          }
+         ],
+         "cap": "The line y = 2 − x touches y = 1/x at (1, 1).",
+         "pts": [
+          [
+           1,
+           1,
+           "(1, 1)"
+          ]
+         ]
+        }
+       ]
       }
      ],
      "qs": [
@@ -2206,6 +2864,56 @@
         "At \\(x = 0\\): \\(y = \\dfrac{[[a]]}{-[[h]]} + [[k]]\\)",
         "\\(= [[=k-a/h|2]]\\)"
        ]
+      },
+      {
+       "t": "n",
+       "q": "\\(f(x) = \\dfrac{[[a]]}{x - [[h]]} + [[k]]\\). Find \\(f^{-1}([[c]])\\), correct to 2 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         6,
+         1
+        ],
+        "h": [
+         1,
+         4,
+         1
+        ],
+        "k": [
+         1,
+         4,
+         1
+        ],
+        "c": [
+         6,
+         10,
+         1
+        ]
+       },
+       "ans": "h+a/(c-k)",
+       "dp": 2,
+       "s": [
+        "\\(f^{-1}(x) = \\dfrac{[[a]]}{x - [[k]]} + [[h]]\\)",
+        "\\(f^{-1}([[c]]) = \\dfrac{[[a]]}{[[=c-k|0]]} + [[h]] = [[=h+a/(c-k)|2]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the inverse of \\(f(x) = \\dfrac{2}{x - 1} + 3\\).",
+       "a": "\\(f^{-1}(x) = \\dfrac{2}{x - 3} + 1\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The implied domain of \\(y = x^{\\frac{3}{2}}\\) is",
+       "o": [
+        "\\(\\mathbb{R}\\)",
+        "\\([0, \\infty)\\)",
+        "\\((0, \\infty)\\)",
+        "\\(\\mathbb{R} \\setminus \\{0\\}\\)"
+       ],
+       "a": 1,
+       "e": ""
       }
      ]
     },
@@ -2345,6 +3053,57 @@
         "Check each solution in the original equation. Rejecting a valid solution costs as much as keeping an invalid one.",
         "Use the log laws in the right order: combine logs on each side into a single log before removing the logs."
        ]
+      },
+      {
+       "h": "Exam-style: rearranging first, and an inequality",
+       "p": [
+        "(a) Solve \\(2e^{2x} = 3 - 5e^x\\). Rearrange to \\(2e^{2x} + 5e^x - 3 = 0\\), then \\((2e^x - 1)(e^x + 3) = 0\\). \\(e^x = -3\\) is impossible, so \\(e^x = \\tfrac{1}{2}\\) and \\(x = -\\log_e 2\\).",
+        "(b) Solve \\(\\log_3(x + 1) - \\log_3 x = 2\\). \\(\\dfrac{x + 1}{x} = 9\\), so \\(x + 1 = 9x\\) and \\(x = \\tfrac{1}{8}\\), which is positive, so valid.",
+        "(c) Find the smallest whole \\(n\\) with \\(0.8^n < 0.1\\). Taking logs: \\(n\\log_e 0.8 < \\log_e 0.1\\). Since \\(\\log_e 0.8 < 0\\), dividing reverses the inequality: \\(n > \\dfrac{\\log_e 0.1}{\\log_e 0.8} \\approx 10.3\\), so \\(n = 11\\)."
+       ],
+       "fig": [
+        {
+         "t": "sheet",
+         "title": "Solve exactly",
+         "head": [
+          "Equation",
+          "x"
+         ],
+         "rows": [
+          [
+           "\\(2^x = 32\\)",
+           {
+            "a": 5
+           }
+          ],
+          [
+           "\\(e^x = 1\\)",
+           {
+            "a": 0
+           }
+          ],
+          [
+           "\\(\\log_{10} x = 2\\)",
+           {
+            "a": 100
+           }
+          ],
+          [
+           "\\(3^{x-1} = \\frac{1}{9}\\)",
+           {
+            "a": -1
+           }
+          ],
+          [
+           "\\(\\log_2(x + 3) = 4\\)",
+           {
+            "a": 13
+           }
+          ]
+         ],
+         "cap": "Rewrite each side with the same base, or convert log form to index form."
+        }
+       ]
       }
      ],
      "qs": [
@@ -2439,6 +3198,40 @@
        "t": "c",
        "q": "Solve \\(2^{2x} - 3 \\times 2^x - 4 = 0\\).",
        "a": "\\((2^x - 4)(2^x + 1) = 0\\), so \\(x = 2\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Find the smallest whole number \\(n\\) with \\([[r]]^n < 0.1\\).",
+       "vars": {
+        "r": {
+         "pick": [
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          0.95
+         ]
+        }
+       },
+       "ans": "Math.floor(Math.log(0.1)/Math.log(r))+1",
+       "dp": 0,
+       "s": [
+        "\\(n > \\dfrac{\\log_e 0.1}{\\log_e [[r]]} = [[=Math.log(0.1)/Math.log(r)|2]]\\) (the inequality reverses: \\(\\log_e [[r]] < 0\\))",
+        "\\(n = [[=Math.floor(Math.log(0.1)/Math.log(r))+1|0]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Solve \\(2e^{2x} = 3 - 5e^x\\).",
+       "a": "\\((2e^x - 1)(e^x + 3) = 0\\), so \\(x = -\\log_e 2\\).",
+       "e": ""
+      },
+      {
+       "t": "c",
+       "q": "Solve \\(\\log_3(x + 1) - \\log_3 x = 2\\).",
+       "a": "\\(x = \\tfrac{1}{8}\\).",
        "e": ""
       }
      ]
@@ -2601,6 +3394,65 @@
         "Draw and label the asymptote with its equation, and make the curve approach it.",
         "Give intercepts exactly (\\(1 + \\log_e 2\\)), then approximately if the scale needs it."
        ]
+      },
+      {
+       "h": "Exam-style: a log rule, and an exponential meeting its inverse",
+       "p": [
+        "(a) \\(y = a\\log_e(x - b) + c\\) has asymptote \\(x = 1\\) and passes through \\((2, 3)\\) and \\((e + 1, 5)\\). The asymptote gives \\(b = 1\\). At \\(x = 2\\): \\(a\\log_e 1 + c = 3\\), so \\(c = 3\\). At \\(x = e + 1\\): \\(a + 3 = 5\\), so \\(a = 2\\). The rule is \\(y = 2\\log_e(x - 1) + 3\\).",
+        "(b) \\(f(x) = e^x - 2\\) has inverse \\(f^{-1}(x) = \\log_e(x + 2)\\). Since \\(f\\) is strictly increasing, the graphs meet on \\(y = x\\): \\(e^x - 2 = x\\). CAS gives \\(x \\approx -1.841\\) and \\(x \\approx 1.146\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          -3,
+          3
+         ],
+         "y": [
+          -3,
+          3
+         ],
+         "fns": [
+          {
+           "f": "exp(x)-2",
+           "label": "y = eˣ − 2"
+          },
+          {
+           "f": "log(x+2)",
+           "dom": [
+            -1.99,
+            3
+           ],
+           "label": "inverse"
+          }
+         ],
+         "cap": "An increasing function meets its inverse on y = x (dashed): here at two points.",
+         "segs": [
+          [
+           -3,
+           -3,
+           3,
+           3
+          ]
+         ],
+         "pts": [
+          [
+           -1.841,
+           -1.841,
+           "",
+           0,
+           0
+          ],
+          [
+           1.146,
+           1.146,
+           "",
+           0,
+           0
+          ]
+         ]
+        }
+       ]
       }
      ],
      "qs": [
@@ -2707,6 +3559,51 @@
        "t": "c",
        "q": "\\(y = Ae^{kx} + c\\) has asymptote \\(y = 2\\) and passes through \\((0, 5)\\) and \\((1, 8)\\). Find the rule.",
        "a": "\\(c = 2\\), \\(A = 3\\), \\(e^k = 2\\): \\(y = 3e^{x\\log_e 2} + 2 = 3 \\times 2^x + 2\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "A population grows as \\(P = [[p]]e^{[[k]]t}\\). When does it reach \\([[T]]\\)? Give \\(t\\) correct to 2 decimal places.",
+       "vars": {
+        "p": [
+         100,
+         500,
+         100
+        ],
+        "k": [
+         0.05,
+         0.3,
+         0.05
+        ],
+        "T": [
+         1000,
+         5000,
+         500
+        ]
+       },
+       "ans": "Math.log(T/p)/k",
+       "dp": 2,
+       "s": [
+        "\\(e^{[[k]]t} = \\dfrac{[[T]]}{[[p]]}\\)",
+        "\\(t = \\dfrac{1}{[[k]]}\\log_e\\!\\left(\\dfrac{[[T]]}{[[p]]}\\right) = [[=Math.log(T/p)/k|2]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "\\(y = a\\log_e(x - b) + c\\) has asymptote \\(x = 1\\) and passes through \\((2, 3)\\) and \\((e + 1, 5)\\). Find the rule.",
+       "a": "\\(y = 2\\log_e(x - 1) + 3\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The graphs of \\(y = e^x - 2\\) and \\(y = \\log_e(x + 2)\\) meet",
+       "o": [
+        "nowhere",
+        "only on the line \\(y = x\\)",
+        "only on the \\(y\\)-axis",
+        "at infinitely many points"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -2881,6 +3778,14 @@
         "Exact answers need surds: write \\(\\tfrac{\\sqrt{3}}{2}\\), not \\(0.866\\).",
         "Choose the sign from the quadrant before you write the final answer."
        ]
+      },
+      {
+       "h": "Exam-style: exact values in another quadrant",
+       "p": [
+        "Given \\(\\cos x = -\\tfrac{5}{13}\\) and \\(\\pi < x < \\tfrac{3\\pi}{2}\\), find \\(\\sin x\\), \\(\\tan x\\), \\(\\sin(\\pi - x)\\) and \\(\\cos\\!\\left(\\tfrac{\\pi}{2} + x\\right)\\).",
+        "\\(\\sin^2 x = 1 - \\tfrac{25}{169} = \\tfrac{144}{169}\\); sine is negative in the third quadrant, so \\(\\sin x = -\\tfrac{12}{13}\\) and \\(\\tan x = \\tfrac{12}{5}\\). Then \\(\\sin(\\pi - x) = \\sin x = -\\tfrac{12}{13}\\) and \\(\\cos\\!\\left(\\tfrac{\\pi}{2} + x\\right) = -\\sin x = \\tfrac{12}{13}\\).",
+        "Two more symmetry rules: \\(\\sin\\!\\left(\\tfrac{\\pi}{2} + \\theta\\right) = \\cos\\theta\\) and \\(\\cos\\!\\left(\\tfrac{\\pi}{2} + \\theta\\right) = -\\sin\\theta\\). Sketch the unit circle to check signs rather than memorising them."
+       ]
       }
      ],
      "qs": [
@@ -2957,6 +3862,41 @@
        "t": "c",
        "q": "Find the exact value of \\(\\tan\\!\\left(\\tfrac{5\\pi}{6}\\right)\\).",
        "a": "\\(-\\tan\\!\\left(\\tfrac{\\pi}{6}\\right) = -\\tfrac{1}{\\sqrt{3}} = -\\tfrac{\\sqrt{3}}{3}\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(\\cos\\theta = [[c]]\\) and \\(\\tfrac{3\\pi}{2} < \\theta < 2\\pi\\). Find \\(\\sin\\theta\\), correct to 4 decimal places.",
+       "vars": {
+        "c": [
+         0.1,
+         0.9,
+         0.1
+        ]
+       },
+       "ans": "-Math.sqrt(1-c**2)",
+       "dp": 4,
+       "s": [
+        "\\(\\sin^2\\theta = 1 - [[c]]^2 = [[=1-c**2|2]]\\)",
+        "Fourth quadrant, so negative: \\(\\sin\\theta = [[=-Math.sqrt(1-c**2)|4]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "\\(\\cos x = -\\tfrac{5}{13}\\) with \\(\\pi < x < \\tfrac{3\\pi}{2}\\). Find \\(\\sin x\\) and \\(\\tan x\\).",
+       "a": "\\(\\sin x = -\\tfrac{12}{13}\\), \\(\\tan x = \\tfrac{12}{5}\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "\\(\\cos\\!\\left(\\tfrac{\\pi}{2} + \\theta\\right) =\\)",
+       "o": [
+        "\\(\\sin\\theta\\)",
+        "\\(-\\sin\\theta\\)",
+        "\\(\\cos\\theta\\)",
+        "\\(-\\cos\\theta\\)"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -3132,6 +4072,56 @@
         "Label the endpoints of the domain with coordinates, and show symmetry: maximums and minimums should line up.",
         "Use a scale in multiples of \\(\\pi\\) on the \\(x\\)-axis."
        ]
+      },
+      {
+       "h": "Exam-style: sketching on a full domain",
+       "p": [
+        "Sketch \\(y = 2\\sin\\!\\left(x - \\tfrac{\\pi}{3}\\right) + 1\\) for \\(0 \\le x \\le 2\\pi\\).",
+        "Endpoints: \\(y(0) = y(2\\pi) = 2\\sin\\!\\left(-\\tfrac{\\pi}{3}\\right) + 1 = 1 - \\sqrt{3}\\). Maximum 3 where \\(x - \\tfrac{\\pi}{3} = \\tfrac{\\pi}{2}\\), at \\(x = \\tfrac{5\\pi}{6}\\); minimum \\(-1\\) at \\(x = \\tfrac{11\\pi}{6}\\).",
+        "\\(x\\)-intercepts: \\(\\sin\\!\\left(x - \\tfrac{\\pi}{3}\\right) = -\\tfrac{1}{2}\\) with \\(x - \\tfrac{\\pi}{3} \\in \\left[-\\tfrac{\\pi}{3}, \\tfrac{5\\pi}{3}\\right]\\): \\(-\\tfrac{\\pi}{6}\\) or \\(\\tfrac{7\\pi}{6}\\), so \\(x = \\tfrac{\\pi}{6}\\) or \\(\\tfrac{3\\pi}{2}\\)."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          6.283185307179586
+         ],
+         "y": [
+          -1.5,
+          3.5
+         ],
+         "fns": [
+          {
+           "f": "2*sin(x-PI/3)+1"
+          }
+         ],
+         "cap": "y = 2sin(x − π/3) + 1 on [0, 2π]: label endpoints, turning points and intercepts.",
+         "xpi": true,
+         "xstep": 1.5707963267948966,
+         "pts": [
+          [
+           2.6179938779914944,
+           3,
+           "(5π/6, 3)"
+          ],
+          [
+           5.759586531581287,
+           -1,
+           "(11π/6, −1)",
+           -8,
+           16
+          ],
+          [
+           0,
+           -0.732,
+           "(0, 1 − √3)",
+           8,
+           16
+          ]
+         ]
+        }
+       ]
       }
      ],
      "qs": [
@@ -3239,6 +4229,46 @@
         "\\(y = [[a]]\\sin([[=n*t|2]]) + [[k]]\\)",
         "\\(= [[=a*Math.sin(n*t)+k|3]]\\) (calculator in radians)"
        ]
+      },
+      {
+       "t": "n",
+       "q": "Find \\(y\\) at \\(x = 0\\) for \\(y = [[a]]\\sin\\!\\left(x - \\tfrac{\\pi}{3}\\right) + [[k]]\\), correct to 3 decimal places.",
+       "vars": {
+        "a": [
+         1,
+         5,
+         1
+        ],
+        "k": [
+         -2,
+         4,
+         1
+        ]
+       },
+       "ans": "a*Math.sin(-Math.PI/3)+k",
+       "dp": 3,
+       "s": [
+        "\\([[a]]\\sin\\!\\left(-\\tfrac{\\pi}{3}\\right) + [[k]] = -\\tfrac{\\sqrt{3}}{2} \\times [[a]] + [[k]]\\)",
+        "\\(= [[=a*Math.sin(-Math.PI/3)+k|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Find the \\(x\\)-intercepts of \\(y = 2\\sin\\!\\left(x - \\tfrac{\\pi}{3}\\right) + 1\\) for \\(0 \\le x \\le 2\\pi\\).",
+       "a": "\\(x = \\tfrac{\\pi}{6}\\) and \\(x = \\tfrac{3\\pi}{2}\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The maximum of \\(y = 2\\sin\\!\\left(x - \\tfrac{\\pi}{3}\\right) + 1\\) on \\([0, 2\\pi]\\) occurs at",
+       "o": [
+        "\\(x = \\tfrac{\\pi}{2}\\)",
+        "\\(x = \\tfrac{5\\pi}{6}\\)",
+        "\\(x = \\tfrac{\\pi}{3}\\)",
+        "\\(x = \\tfrac{11\\pi}{6}\\)"
+       ],
+       "a": 1,
+       "e": ""
       }
      ]
     },
@@ -3348,6 +4378,15 @@
         "Give exactly the solutions in the stated domain: no extras, and no general solution unless asked.",
         "Count the expected solutions first: \\(\\sin(nx) = c\\) (with \\(0 < |c| < 1\\)) has \\(2n\\) solutions in \\([0, 2\\pi]\\)."
        ]
+      },
+      {
+       "h": "Exam-style: how many solutions?",
+       "p": [
+        "Question: for \\(0 \\le x \\le 2\\pi\\), how many solutions does \\(\\sin(2x) = k\\) have, for each real \\(k\\)?",
+        "\\(\\sin(2x)\\) completes two cycles on \\([0, 2\\pi]\\). A horizontal line \\(y = k\\) with \\(0 < |k| < 1\\) cuts it 4 times; \\(k = \\pm 1\\) touches 2 turning points; \\(k = 0\\) crosses at \\(x = 0, \\tfrac{\\pi}{2}, \\pi, \\tfrac{3\\pi}{2}, 2\\pi\\): 5 solutions; \\(|k| > 1\\): none.",
+        "Using symmetry: if \\(0 < a < 1\\), the solutions of \\(\\sin x = a\\) in \\([0, 2\\pi]\\) are \\(\\alpha\\) and \\(\\pi - \\alpha\\), so they add to \\(\\pi\\). The solutions of \\(\\cos x = a\\) are \\(\\alpha\\) and \\(2\\pi - \\alpha\\), adding to \\(2\\pi\\).",
+        "\\(\\sin(2x) = \\cos(2x)\\) for \\(0 \\le x \\le \\pi\\): divide by \\(\\cos(2x)\\) to get \\(\\tan(2x) = 1\\), so \\(2x = \\tfrac{\\pi}{4}, \\tfrac{5\\pi}{4}\\) and \\(x = \\tfrac{\\pi}{8}, \\tfrac{5\\pi}{8}\\)."
+       ]
       }
      ],
      "qs": [
@@ -3433,6 +4472,46 @@
         "\\(x = n\\pi + \\tfrac{\\pi}{4}\\)",
         "\\(x = n\\pi \\pm \\tfrac{\\pi}{4}\\)",
         "\\(x = \\tfrac{n\\pi}{4}\\)"
+       ],
+       "a": 1,
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Find the smallest positive solution of \\(\\tan([[n]]x) = [[a]]\\), correct to 3 decimal places.",
+       "vars": {
+        "n": [
+         1,
+         4,
+         1
+        ],
+        "a": [
+         0.5,
+         5,
+         0.5
+        ]
+       },
+       "ans": "Math.atan(a)/n",
+       "dp": 3,
+       "s": [
+        "\\([[n]]x = \\tan^{-1}([[a]]) = [[=Math.atan(a)|4]]\\)",
+        "\\(x = [[=Math.atan(a)/n|3]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "Solve \\(\\sin(2x) = \\cos(2x)\\) for \\(0 \\le x \\le \\pi\\).",
+       "a": "\\(x = \\tfrac{\\pi}{8}, \\tfrac{5\\pi}{8}\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "How many solutions does \\(\\sin(2x) = 0\\) have for \\(0 \\le x \\le 2\\pi\\)?",
+       "o": [
+        "4",
+        "5",
+        "2",
+        "3"
        ],
        "a": 1,
        "e": ""
@@ -3567,6 +4646,41 @@
         "Answer in the context: give times as clock times or durations with units, as the question asks.",
         "Check that the model's period matches the situation, e.g. 12 hours for a tide, not \\(12\\pi\\)."
        ]
+      },
+      {
+       "h": "Exam-style: a Ferris wheel",
+       "p": [
+        "A rider's height is \\(h(t) = 20 - 18\\cos\\!\\left(\\tfrac{\\pi t}{10}\\right)\\) metres, \\(t\\) minutes after boarding. Period \\(\\dfrac{2\\pi}{\\pi/10} = 20\\) minutes; lowest point 2 m (at \\(t = 0\\)), highest 38 m (at \\(t = 10\\)).",
+        "How long in each turn is the rider above 29 m? \\(-18\\cos\\!\\left(\\tfrac{\\pi t}{10}\\right) > 9\\), so \\(\\cos\\!\\left(\\tfrac{\\pi t}{10}\\right) < -\\tfrac{1}{2}\\), giving \\(\\tfrac{2\\pi}{3} < \\tfrac{\\pi t}{10} < \\tfrac{4\\pi}{3}\\), i.e. \\(\\tfrac{20}{3} < t < \\tfrac{40}{3}\\): \\(\\tfrac{20}{3} \\approx 6.67\\) minutes."
+       ],
+       "fig": [
+        {
+         "t": "plot",
+         "x": [
+          0,
+          20
+         ],
+         "y": [
+          0,
+          40
+         ],
+         "fns": [
+          {
+           "f": "20-18*cos(PI*x/10)"
+          }
+         ],
+         "cap": "h(t) = 20 − 18cos(πt/10): above 29 m (dashed) for one-third of each turn.",
+         "dash": [
+          {
+           "y": 29
+          }
+         ],
+         "xstep": 5,
+         "ystep": 10,
+         "xl": "t",
+         "yl": "h"
+        }
+       ]
       }
      ],
      "qs": [
@@ -3631,6 +4745,41 @@
        "t": "c",
        "q": "High water 5 m at \\(t = 2\\), next low water 1 m at \\(t = 8\\). Give a cosine model.",
        "a": "\\(D = 3 + 2\\cos\\!\\left(\\tfrac{\\pi(t - 2)}{6}\\right)\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "\\(h(t) = 20 - 18\\cos\\!\\left(\\tfrac{\\pi t}{10}\\right)\\). Find \\(h([[t]])\\), correct to 2 decimal places.",
+       "vars": {
+        "t": [
+         0,
+         20,
+         1
+        ]
+       },
+       "ans": "20-18*Math.cos(Math.PI*t/10)",
+       "dp": 2,
+       "s": [
+        "\\(h([[t]]) = 20 - 18\\cos\\!\\left(\\tfrac{[[t]]\\pi}{10}\\right) = [[=20-18*Math.cos(Math.PI*t/10)|2]]\\) m"
+       ],
+       "unit": "m"
+      },
+      {
+       "t": "c",
+       "q": "For how long in each turn is the rider above 29 m?",
+       "a": "\\(\\tfrac{20}{3} \\approx 6.67\\) minutes.",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "The period of \\(h(t) = 20 - 18\\cos\\!\\left(\\tfrac{\\pi t}{10}\\right)\\) is",
+       "o": [
+        "10 minutes",
+        "20 minutes",
+        "π/10 minutes",
+        "36 minutes"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -3802,6 +4951,14 @@
         "In 'show that' questions, every line must follow from the one before, ending exactly at the required result.",
         "When a parameter appears, read the question for restrictions on it (e.g. \\(k > 0\\)) before choosing solutions."
        ]
+      },
+      {
+       "h": "Exam-style: a family of lines through a fixed point",
+       "p": [
+        "\\(y = k(x - 1) + 2\\) is a family of lines all passing through \\((1, 2)\\). For which \\(k\\) is the line a tangent to \\(y = x^2 + 3\\)?",
+        "Equate: \\(x^2 + 3 = kx - k + 2\\), so \\(x^2 - kx + (k + 1) = 0\\). Tangent when \\(\\Delta = k^2 - 4(k + 1) = 0\\): \\(k^2 - 4k - 4 = 0\\), so \\(k = 2 \\pm 2\\sqrt{2}\\). Two tangents can be drawn from \\((1, 2)\\), which lies below the parabola.",
+        "A functional equation with a parameter: for \\(f(x) = ax^n\\), \\(f(2x) = a2^nx^n = 2^nf(x)\\). So \\(f(2x) = 8f(x)\\) for all \\(x\\) exactly when \\(n = 3\\)."
+       ]
       }
      ],
      "qs": [
@@ -3862,6 +5019,35 @@
        "t": "c",
        "q": "\\(f(x) = \\cos\\!\\left(\\tfrac{\\pi x}{2}\\right)\\). Show that \\(f(x + 2) = -f(x)\\).",
        "a": "\\(f(x + 2) = \\cos\\!\\left(\\tfrac{\\pi x}{2} + \\pi\\right) = -\\cos\\!\\left(\\tfrac{\\pi x}{2}\\right) = -f(x)\\).",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "For which positive \\(k\\) is \\(y = k(x - 1) + 2\\) a tangent to \\(y = x^2 + 3\\)? Give \\(k\\) correct to 3 decimal places.",
+       "vars": {},
+       "ans": "2+2*Math.sqrt(2)",
+       "dp": 3,
+       "s": [
+        "\\(x^2 - kx + (k + 1) = 0\\) needs \\(k^2 - 4k - 4 = 0\\)",
+        "\\(k = 2 + 2\\sqrt{2} \\approx 4.828\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "\\(f(x) = ax^n\\) satisfies \\(f(2x) = 8f(x)\\) for all \\(x\\). Find \\(n\\).",
+       "a": "\\(2^n = 8\\), so \\(n = 3\\).",
+       "e": ""
+      },
+      {
+       "t": "m",
+       "q": "Every line \\(y = k(x - 1) + 2\\) passes through",
+       "o": [
+        "\\((0, 2)\\)",
+        "\\((1, 2)\\)",
+        "\\((2, 1)\\)",
+        "\\((1, 0)\\)"
+       ],
+       "a": 1,
        "e": ""
       }
      ]
@@ -4074,6 +5260,17 @@
         "Update variables in the order the lines appear, and check the loop condition at the start of every pass.",
         "Count loop passes carefully: 'for i from 1 to 5' runs 5 times; a while loop may run zero times if its condition is false at the start."
        ]
+      },
+      {
+       "h": "Exam-style: completing and tracing algorithms",
+       "p": [
+        "(a) This algorithm finds the smallest \\(n\\) for which \\(1 + \\tfrac{1}{2} + \\tfrac{1}{3} + \\cdots + \\tfrac{1}{n} > 3\\).",
+        "s ← 0\nn ← 0\nwhile s ≤ 3\n    n ← n + 1\n    s ← s + 1 ÷ n\nend while\nprint n",
+        "Questions often blank out one line, such as 's ← s + 1 ÷ n'. Ask what must change on each pass. After 10 passes \\(s \\approx 2.929\\), so the loop runs again; after 11 passes \\(s \\approx 3.020\\), the condition fails and it prints 11. The order matters: \\(n\\) must increase before it is used.",
+        "(b) A loop containing a condition:",
+        "c ← 0\nfor k from 1 to 10\n    if k² > 20 then\n        c ← c + 1\n    end if\nend for\nprint c",
+        "It counts \\(k = 5, 6, \\ldots, 10\\) (since \\(4^2 = 16\\) is not greater than 20), and prints 6."
+       ]
       }
      ],
      "qs": [
@@ -4153,6 +5350,45 @@
        "q": "What does the doubling algorithm print if 1.05 is replaced by 1.10?",
        "a": "\\(1.1^7 \\approx 1.949\\) and \\(1.1^8 \\approx 2.144\\), so it prints 8.",
        "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Trace: p ← 1; for i from 1 to [[n]]: p ← p × 2; end for; print p. What is printed?",
+       "vars": {
+        "n": [
+         2,
+         10,
+         1
+        ]
+       },
+       "ans": "2**n",
+       "dp": 0,
+       "s": [
+        "\\(p\\) doubles \\([[n]]\\) times: \\(2^{[[n]]} = [[=2**n|0]]\\)"
+       ]
+      },
+      {
+       "t": "c",
+       "q": "In the harmonic-sum algorithm, what happens if the two lines inside the loop are swapped?",
+       "a": "\\(s\\) would add \\(\\tfrac{1}{0}\\) on the first pass (with \\(n = 0\\)): a division-by-zero error.",
+       "e": ""
+      },
+      {
+       "t": "n",
+       "q": "Trace: c ← 0; for k from 1 to 10: if k² > [[m]] then c ← c + 1; end for; print c. What is printed?",
+       "vars": {
+        "m": [
+         1,
+         99,
+         1
+        ]
+       },
+       "ans": "10-Math.floor(Math.sqrt(m))",
+       "dp": 0,
+       "s": [
+        "\\(k^2 > [[m]]\\) for \\(k > \\sqrt{[[m]]} \\approx [[=Math.sqrt(m)|2]]\\)",
+        "Count of \\(k\\) from \\([[=Math.floor(Math.sqrt(m))+1|0]]\\) to 10: \\([[=10-Math.floor(Math.sqrt(m))|0]]\\)"
+       ]
       }
      ]
     }
