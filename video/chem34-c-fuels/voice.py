@@ -16,12 +16,16 @@ def sentences(text, a, t):
     for i, q in enumerate([*quiet, False]):
         if q and s is None: s = i
         elif not q and s is not None: runs.append((s, i)); s = None
+    ends = [m.end() for m in re.finditer(r"[.?] ", text)]
+    # best in-order choice of one pause per full stop: long, and close to its share of the text
+    best = {-1: (0, [])}
+    for x in ends:
+        fit = lambda r: abs((r[0]+r[1])/2 - x/len(text)*len(quiet)) - 4*(r[1]-r[0])
+        best = {i: min(((c + fit(r), p + [r]) for k_, (c, p) in best.items() if k_ < i), key=lambda q: q[0])
+                for i, r in enumerate(runs) if r[0] > 15 and any(k_ < i for k_ in best)}
     out, at, start = [], 0, 0.0
-    for m in re.finditer(r"[.?] ", text):
-        x = m.end()/len(text)*len(quiet)
-        near = [r for r in runs if abs((r[0]+r[1])/2 - x) < max(80, .16*len(quiet)) and r[0]/100 > start + .2]
-        s, e = max(near, key=lambda r: r[1]-r[0])
-        out.append({"at": at, "len": m.end()-at, "start": round(t+start, 3), "end": round(t+s/100, 3)}); at, start = m.end(), e/100
+    for e_, (s, e) in zip(ends, min(best.values(), key=lambda q: q[0])[1]):
+        out.append({"at": at, "len": e_-at, "start": round(t+start, 3), "end": round(t+s/100, 3)}); at, start = e_, e/100
     return out + [{"at": at, "len": len(text)-at, "start": round(t+start, 3), "end": round(t+len(a)/sr, 3)}]
 silence(LEAD)
 for row in open("script.txt", encoding="utf8"):
