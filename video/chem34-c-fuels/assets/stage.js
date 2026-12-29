@@ -79,7 +79,7 @@ function frame(t) {
     let { x = W / 2, y = H / 2 } = v; if (v.on && old[v.on]) { const b = old[v.on]; x = b.x + b.w / 2; y = b.y + b.h / 2; }
     if (v.kind === "zoom") { // fly into the point (x, y); the next world opens out of it
       const e = E.in(p), k = E.out(clamp((p - .45) / .55)); c.fillStyle = v.fill || "#0b1513"; c.fillRect(0, 0, W, H); zoomed(bufA, x, y, 1 + e * 14, 1, e * 10);
-      const R = Math.hypot(W, H) * E.io(clamp((p - .35) / .5)); if (R > 1) { c.save(); c.beginPath(); c.arc(lerp(x, W / 2, k), lerp(y, H / 2, k), R, 0, TAU); c.clip(); zoomed(bufB, W / 2, H / 2, lerp(.45, 1, k), 1, (1 - k) * 8); c.restore(); }
+      const R = Math.hypot(W, H) * E.io(clamp((p - .35) / .5)); if (R > 1) { c.save(); c.beginPath(); c.arc(lerp(x, W / 2, k), lerp(y, H / 2, k), R, 0, TAU); c.clip(); zoomed(bufB, W / 2, H / 2, lerp(1.6, 1, k), 1, (1 - k) * 8); c.restore(); }
     } else if (v.kind === "out") { // pull back: the old world shrinks into a point of the new one
       const e = E.io(p); zoomed(bufB, x, y, lerp(5, 1, E.out(p)), 1, (1 - p) * 9); c.save(); c.beginPath(); c.arc(x, y, lerp(1300, 0, e), 0, TAU); c.clip(); zoomed(bufA, x, y, lerp(1, .15, e), 1); c.restore();
     } else if (v.kind === "whip") { const e = E.io(p), dx = (v.dir || 1) * W, b = Math.sin(Math.PI * p) * 22; c.save(); c.filter = `blur(${b.toFixed(1)}px)`; c.drawImage(bufA.canvas, -dx * e, 0); c.drawImage(bufB.canvas, dx * (1 - e), 0); c.restore();
