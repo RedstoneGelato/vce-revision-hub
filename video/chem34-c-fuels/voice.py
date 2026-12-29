@@ -1,9 +1,22 @@
-"""Kokoro narration: script.txt -> assets/voice.wav, assets/captions.vtt, timings.json.
-Usage: python voice.py <kokoro.onnx> <voices.bin>"""
-import json, re, sys, numpy as np, soundfile as sf
-from kokoro_onnx import Kokoro
-VOICE, SPEED, GAP, SCENE_GAP, LEAD = "bf_emma", 0.95, 0.35, 0.5, 0.6
-k = Kokoro(*sys.argv[1:3])
+"""Chatterbox narration: script.txt -> assets/voice.wav, assets/captions.vtt, timings.json.
+Usage: python voice.py <reference voice.wav> [number of scenes]. Each spoken line is cached in voice-cache/, so only edited lines are spoken again."""
+import hashlib, json, os, re, sys, numpy as np, soundfile as sf, torch
+GAP, SCENE_GAP, LEAD, SEED = 0.3, 0.45, 0.6, 7
+REF, LIMIT = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 99
+model = None
+def speak(text, seed=SEED):
+    """One line of speech. Lines with an exclamation mark are read with more energy."""
+    global model
+    lively = "!" in text; key = hashlib.sha1(f"{text}|{seed}|{lively}".encode()).hexdigest()[:16]; f = f"voice-cache/{key}.wav"
+    if not os.path.exists(f):
+        if model is None:
+            from chatterbox.tts import ChatterboxTTS
+            model = ChatterboxTTS.from_pretrained(device="cpu")
+        torch.manual_seed(seed); os.makedirs("voice-cache", exist_ok=True)
+        w = model.generate(text, audio_prompt_path=REF, exaggeration=0.8 if lively else 0.62, cfg_weight=0.35 if lively else 0.42)
+        sf.write(f, w[0].numpy(), model.sr); print(text[:60], round(w.shape[1]/model.sr, 1), "s", flush=True)
+    return sf.read(f, dtype="float32")
+RETAKE = json.load(open("retakes.json")) if os.path.exists("retakes.json") else {}  # {"start of a line": another seed}
 ts = lambda t: f"{int(t//3600):02}:{int(t//60)%60:02}:{t%60:06.3f}"
 audio, scenes, lines, cues, t, sr = [], [], [], [], 0.0, 24000
 def silence(s):
@@ -16,7 +29,7 @@ def sentences(text, a, t):
     for i, q in enumerate([*quiet, False]):
         if q and s is None: s = i
         elif not q and s is not None: runs.append((s, i)); s = None
-    ends = [m.end() for m in re.finditer(r"[.?] ", text)]
+    ends = [m.end() for m in re.finditer(r"[.?!] ", text)]
     # best in-order choice of one pause per full stop: long, close to its share of the text, and leaving at least 0.04 s a character
     best = {-1: (0, [])}
     for x in ends:
@@ -33,16 +46,17 @@ for row in open("script.txt", encoding="utf8"):
     row = row.strip()
     if not row or row.startswith("# "): continue
     if row.startswith("## "):
+        if len(scenes) == LIMIT: break
         if scenes: silence(SCENE_GAP)
         scenes.append({"id": row[3:], "start": 0 if not scenes else round(t - 0.35, 3), "line": len(lines)}); continue
     m = re.search(r"\s*\(([\d.]+)\)$", row); pause = float(m[1]) if m else 0
     row = row[:m.start()] if m else row
     say = re.sub(r"\{([^|]*)\|[^}]*\}", r"\1", row); show = re.sub(r"\{[^|]*\|([^}]*)\}", r"\1", row)
-    a, sr = k.create(say, voice=VOICE, speed=SPEED, lang="en-gb")
+    a, sr = speak(say, next((v for p, v in RETAKE.items() if say.startswith(p)), SEED))
     on = np.flatnonzero(np.abs(a) > 0.01); a = a[max(0, on[0]-600):on[-1]+2400].astype(np.float32)
     d = len(a)/sr; lines.append({"text": say, "start": round(t, 3), "end": round(t+d, 3), "sentences": sentences(say, a, t)})
     # captions: one per sentence or group of short ones, long ones in even parts of up to about 80 characters
-    shown = re.split(r"(?<=[.?]) ", show); assert len(shown) == len(lines[-1]["sentences"]), show
+    shown = re.split(r"(?<=[.?!]) ", show); assert len(shown) == len(lines[-1]["sentences"]), show
     groups = []
     for text, s in zip(shown, lines[-1]["sentences"]):  # short neighbours share a caption
         if groups and len(groups[-1][0]) + len(text) < 75 and min(len(groups[-1][0]), len(text)) < 32: groups[-1] = (groups[-1][0] + " " + text, {**groups[-1][1], "end": s["end"]})

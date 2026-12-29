@@ -6,7 +6,7 @@ Let's start with a real decision. Imagine you run a council swimming pool, and i
 You've got two offers. A gas company will pipe in natural gas, which comes from deep underground.
 Or, the rubbish tip down the road is giving off a gas of its own, called biogas, and you could pipe that in instead.
 
-Here's the odd part. The bit that burns is the same in both. It's a gas called methane.
+Here's the odd part! The bit that burns is the same in both. It's a gas called methane.
 Same molecule, same flame, and both give off carbon dioxide. (0.4)
 And yet we call one of them renewable, and the other one non-renewable. How can that be, if it's the same molecule? (0.8)
 
@@ -15,7 +15,7 @@ You don't need to know any of this already. We'll build it up from the beginning
 
 # 2. What a fuel actually does
 ## fuel
-First, what is a fuel? You already know some. Petrol in a car. Gas on a stove. Wood on a campfire.
+First, what is a fuel? You already know some! Petrol in a car. Gas on a stove. Wood on a campfire.
 What do they have in common? You burn them, and you get something useful out: heat, or movement, or light.
 So here's the definition. A fuel is a substance that reacts to release useful energy.
 Usually, that reaction is burning. The chemistry word for burning is combustion, and all it means is that the fuel is reacting with oxygen from the air. (0.4)
@@ -24,30 +24,30 @@ Let's look at methane doing it, because methane is about as simple as a fuel get
 One methane molecule is one carbon atom with four hydrogen atoms stuck to it. We write that as {C H four|CH₄}.
 When it burns, those atoms come apart, and they join up with oxygen instead.
 The carbon ends up with two oxygens. That's carbon dioxide. And the hydrogens end up with oxygen too, and that makes water.
-So nothing has vanished. Every atom you started with is still there. They've just swapped partners. (0.5)
+So nothing has vanished! Every atom you started with is still there. They've just swapped partners! (0.5)
 
 But then, where does the heat come from? This trips a lot of people up.
-You might have heard that energy is stored in bonds, and it bursts out when you break them. It's actually the other way around.
+You might have heard that energy is stored in bonds, and it bursts out when you break them. It's actually the other way around!
 Breaking a bond costs energy. Think of pulling two magnets apart. You have to put the effort in.
 Making a bond gives energy out, like when the magnets snap back together.
-When methane burns, the new bonds, in the carbon dioxide and the water, give out more energy than it cost to break the old ones. That difference is your heat.
+When methane burns, the new bonds, in the carbon dioxide and the water, give out more energy than it cost to break the old ones. That difference, is your heat!
 We'll do that part properly in a couple of lessons. For now, just hold on to the picture. A fuel swaps partners with oxygen, and we get energy out. (0.7)
 
 # 3. Where fossil fuels come from
 ## fossil
 So where do we get fuels from? Let's take the old ones first.
-Coal, natural gas and petrol are called fossil fuels. And the name is a pretty good clue. They're made from things that used to be alive.
+Coal, natural gas and petrol are called fossil fuels. And the name is a pretty good clue. They're made from things that used to be alive!
 
 Picture a swamp, hundreds of millions of years ago. Plants grow, they die, and they sink into the mud.
-More mud piles on top. Then more. Over a huge stretch of time, that dead material gets buried deep, squashed, and heated. What's left is coal.
+More mud piles on top. Then more. Over a huge stretch of time, that dead material gets buried deep, squashed, and heated. What's left, is coal!
 Oil and natural gas are a similar story, except most of that started as tiny living things in the sea.
-And petrol? Nobody digs up petrol. It's separated out of crude oil, and it's a mixture of molecules made of carbon and hydrogen. (0.4)
+And petrol? Nobody digs up petrol! It's separated out of crude oil, and it's a mixture of molecules made of carbon and hydrogen. (0.4)
 
-Now, the important part is how long that takes. Millions of years.
+Now, the important part is how long that takes. Millions of years!
 Try to feel that. If one year were a single step, the time back to the pyramids would be a walk of a few kilometres. A million years would take you from Melbourne to Sydney, and there would still be a very long way to go before you met the plants that made our coal.
 
 So yes, in a sense, the Earth is still making fossil fuels right now. But we burn in a year what took an enormous amount of time to form.
-It's like a bank account that pays you one cent a century. Technically, money's coming in. In practice, once you spend it, it's gone.
+It's like a bank account that pays you one cent a century. Technically, money's coming in. In practice, once you spend it, it's gone!
 That's what non-renewable means. It doesn't mean it can never form again. It means it forms far more slowly than we use it. (0.7)
 
 # 4. What renewable really means
