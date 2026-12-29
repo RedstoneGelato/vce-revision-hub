@@ -13,7 +13,7 @@ const seg = (t, a, d, e = E.io) => e(clamp((t - a) / d));               // 0 -> 
 const span = (t, a, b, f = .35) => clamp((t - a) / f) * clamp((b - t) / f); // on between a and b, with soft ends
 const rnd = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const wob = (t, i = 0, k = 1) => (Math.sin(t * k * 1.7 + i * 2.1) + Math.sin(t * k * 2.9 + i * 5.3) * .6) / 1.6;
-const mix = (a, b, x) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), A = p(a), B = p(b); return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i], x)))})`; };
+const mix = (a, b, x) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), A = p(a), B = p(b); return "#" + A.map((v, i) => Math.round(lerp(v, B[i], clamp(x))).toString(16).padStart(2, "0")).join(""); };
 
 // ---- cues: at("fuel", "3:combustion") = when the voice reaches that word in line 3 of the scene ----
 const lineOf = (id, n) => T.lines[T.scenes.find(s => s.id === id).line + n];
@@ -67,7 +67,7 @@ function drawNotes(t) {
 // ---- shots and the ways between them ----
 const shots = [];
 const shot = (from, draw, via = { kind: "cut", d: 0 }) => shots.push({ from, draw, via });
-const into = (g, s, t) => { const keep = c; c = g; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); c.save(); s.draw(t); c.restore(); c = keep; };
+const into = (g, s, t) => { const keep = c; c = g; c.reset(); try { s.draw(t); } catch (e) { c.reset(); c.fillStyle = "#c00"; c.fillRect(0, 0, W, H); c.fillStyle = "#fff"; c.font = "40px monospace"; c.fillText(`${t.toFixed(2)} ${e.message}`.slice(0, 80), 40, 500); console.error(t, e); } c = keep; };
 const zoomed = (g, x, y, s, a, blur = 0) => { c.save(); c.globalAlpha = a; if (blur > .6) c.filter = `blur(${blur.toFixed(1)}px)`; c.translate(x, y); c.scale(s, s); c.translate(-x, -y); c.drawImage(g.canvas, 0, 0); c.restore(); };
 function frame(t) {
   boxes = {}; c = main; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.filter = "none";

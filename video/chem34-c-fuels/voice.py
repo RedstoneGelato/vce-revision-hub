@@ -2,18 +2,18 @@
 Usage: python voice.py <reference voice.wav> [number of scenes]. Each spoken line is cached in voice-cache/, so only edited lines are spoken again."""
 import hashlib, json, os, re, sys, numpy as np, soundfile as sf, torch
 GAP, SCENE_GAP, LEAD, SEED = 0.3, 0.45, 0.6, 7
+EXPRESS = 0.5  # 0.25 is flat; above about 0.6, or with exclamation marks in the script, it over-acts
 REF, LIMIT = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 99
 model = None
 def speak(text, seed=SEED):
-    """One line of speech. Lines with an exclamation mark are read with more energy."""
     global model
-    lively = "!" in text; key = hashlib.sha1(f"{text}|{seed}|{lively}".encode()).hexdigest()[:16]; f = f"voice-cache/{key}.wav"
+    key = hashlib.sha1(f"{text}|{seed}|{EXPRESS}".encode()).hexdigest()[:16]; f = f"voice-cache/{key}.wav"
     if not os.path.exists(f):
         if model is None:
             from chatterbox.tts import ChatterboxTTS
             model = ChatterboxTTS.from_pretrained(device="cpu")
         torch.manual_seed(seed); os.makedirs("voice-cache", exist_ok=True)
-        w = model.generate(text, audio_prompt_path=REF, exaggeration=0.8 if lively else 0.62, cfg_weight=0.35 if lively else 0.42)
+        w = model.generate(text, audio_prompt_path=REF, exaggeration=EXPRESS, cfg_weight=0.45)
         sf.write(f, w[0].numpy(), model.sr); print(text[:60], round(w.shape[1]/model.sr, 1), "s", flush=True)
     return sf.read(f, dtype="float32")
 RETAKE = json.load(open("retakes.json")) if os.path.exists("retakes.json") else {}  # {"start of a line": another seed}
