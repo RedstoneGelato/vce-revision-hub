@@ -70,7 +70,7 @@ say("fuel", "0:Petrol", "car", { hold: .9 }); say("fuel", "0:Gas", "stove", { la
 
 const night = t => { fillAll(rad(W * .7, H * .75, 1400, "#4a1f12", "#1a0c12", "#0a0709")); for (let i = 0; i < 30; i++) { const k = (t * .08 + rnd(i)) % 1; circ(rnd(i + 5) * W + wob(t, i) * 30, H - k * H * 1.1, 2 + rnd(i) * 3, `rgba(255,180,90,${.6 * Math.sin(Math.PI * k)})`); } };
 shot(F("2"), t => { night(t); flame(1380, 960, 2.7, t, { sparks: true });
-  text("Fuel", 110, 330, { size: 190, fill: "#ffc21a", t, from: F("2:A fuel") }); [["a substance that ", "2:is a"], ["reacts", "2:reacts", "reacts"], ["to release ", "2:to rel"], ["useful energy", "2:useful", "energy"]].forEach(([s, q, name], i) => text(s, 116, 440 + i * 92, { size: 82, t, from: F(q), name }));
+  text("Fuel", 110, 330, { size: 190, fill: "#ffc21a", t, from: F("2:A fuel") }); [["a substance", "2:is a"], ["that reacts", "2:reacts", "reacts"], ["to release ", "2:to rel"], ["useful energy", "2:useful", "energy"]].forEach(([s, q, name], i) => text(s, 116, 440 + i * 92, { size: 82, t, from: F(q), name }));
   const o = F("3:reacting"); if (t > o - 1.5) for (let i = 0; i < 12; i++) { const k = ((t - o + 1.5) * .3 + rnd(i)) % 1, a = (rnd(i + 3) - .5) * 2.7, e = E.in(k); put({ a: Math.min(1, k * 5) * (1 - clamp((k - .85) / .15)) }, () => molecule("o2", lerp(1380 + Math.cos(a) * 1050, 1380, e), lerp(620 + Math.sin(a) * 760, 720, e), .62 * (1 - e * .5), t + i, t, i === 0 ? "oxy" : null)); }
   text("Combustion", 110, 880, { size: 110, fill: "#ff9a52", t, from: F("3:combustion"), name: "comb" }); text("reacting with oxygen", 116, 975, { size: 66, t, from: F("3:reacting"), name: "rwo" });
 }, { kind: "zoom", d: 1.1, on: "fire", fill: "#ff9422" });
