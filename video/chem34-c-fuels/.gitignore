@@ -7,3 +7,4 @@ check.log
 snap*/
 transcript.json
 meta.json
+__pycache__

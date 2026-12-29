@@ -17,11 +17,12 @@ def sentences(text, a, t):
         if q and s is None: s = i
         elif not q and s is not None: runs.append((s, i)); s = None
     ends = [m.end() for m in re.finditer(r"[.?] ", text)]
-    # best in-order choice of one pause per full stop: long, and close to its share of the text
+    # best in-order choice of one pause per full stop: long, close to its share of the text, and leaving at least 0.04 s a character
     best = {-1: (0, [])}
     for x in ends:
         fit = lambda r: abs((r[0]+r[1])/2 - x/len(text)*len(quiet)) - 4*(r[1]-r[0])
-        best = {i: min(((c + fit(r), p + [r]) for k_, (c, p) in best.items() if k_ < i), key=lambda q: q[0])
+        best = {i: min(((c + fit(r) + (500 if r[0] - (p[-1][1] if p else 0) < 4*(x - (ends[len(p)-1] if p else 0)) else 0), p + [r])
+                        for k_, (c, p) in best.items() if k_ < i), key=lambda q: q[0])
                 for i, r in enumerate(runs) if r[0] > 15 and any(k_ < i for k_ in best)}
     out, at, start = [], 0, 0.0
     for e_, (s, e) in zip(ends, min(best.values(), key=lambda q: q[0])[1]):
@@ -40,9 +41,13 @@ for row in open("script.txt", encoding="utf8"):
     a, sr = k.create(say, voice=VOICE, speed=SPEED, lang="en-gb")
     on = np.flatnonzero(np.abs(a) > 0.01); a = a[max(0, on[0]-600):on[-1]+2400].astype(np.float32)
     d = len(a)/sr; lines.append({"text": say, "start": round(t, 3), "end": round(t+d, 3), "sentences": sentences(say, a, t)})
-    # captions: one per sentence, long ones in even parts of up to about 80 characters
+    # captions: one per sentence or group of short ones, long ones in even parts of up to about 80 characters
     shown = re.split(r"(?<=[.?]) ", show); assert len(shown) == len(lines[-1]["sentences"]), show
-    for text, s in zip(shown, lines[-1]["sentences"]):
+    groups = []
+    for text, s in zip(shown, lines[-1]["sentences"]):  # short neighbours share a caption
+        if groups and len(groups[-1][0]) + len(text) < 75 and min(len(groups[-1][0]), len(text)) < 32: groups[-1] = (groups[-1][0] + " " + text, {**groups[-1][1], "end": s["end"]})
+        else: groups.append((text, s))
+    for text, s in groups:
         k_ = -(-len(text)//80); parts, words = [""], text.split()
         for w in words:
             if len(parts) < k_ and len(parts[-1]) + len(w)/2 > len(text)/k_: parts.append("")
