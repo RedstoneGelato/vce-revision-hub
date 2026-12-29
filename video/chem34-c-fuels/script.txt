@@ -1,0 +1,47 @@
+# One spoken line per row; "## id" starts a scene; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+## pool
+A council wants to heat its swimming pool.
+It can use natural gas from underground, or biogas from the local landfill.
+The main fuel in both is methane, and both release carbon dioxide when they burn.
+So why is one of them called renewable, and not the other? (0.8)
+## time
+A fuel is a substance that reacts, usually by burning in oxygen, to release useful energy.
+Coal, natural gas and petrol are fossil fuels. They formed from living things that were buried and compressed over millions of years.
+Biofuels come from biomass, such as crops and waste, which can be produced again within a season or so.
+And that is the definition to learn. Renewable means that natural processes can replace the resource within a relatively short period of time.
+Notice what it does not say. Renewable does not mean zero emissions. (0.7)
+## three
+There are three biofuels to know.
+Biogas is made when bacteria break down organic waste without oxygen. This is called anaerobic digestion.
+Biodiesel is made from plant oils or animal fats, by a reaction called transesterification, which you will meet in Unit {four|4}.
+Bioethanol is made by fermenting sugars. Let's follow that one step by step. (0.5)
+## ferment
+Start with glucose, from a crop such as sugar cane.
+With no oxygen, at about {thirty to thirty-five|30 to 35} degrees, enzymes in yeast turn each glucose molecule into two ethanol molecules, and two carbon dioxide molecules. (0.6)
+Count the atoms. Six carbons, twelve hydrogens and six oxygens on each side, so the equation is balanced. (0.6)
+## distil
+But fermentation stops at about {fifteen percent|15%} ethanol. The rest is mostly water.
+So the mixture is distilled. Ethanol boils at {seventy-eight|78} degrees, and water at {one hundred|100}.
+The ethanol vaporises more readily, so it can be collected and concentrated into a usable fuel. (0.6)
+## energy
+Now the numbers, from the Chemistry Data Book. How much energy does each gram release?
+Natural gas gives {fifty-four|54} {kilojoules|kJ} per gram, and petrol gives {forty-five|45}.
+Biodiesel gives about {thirty-seven|37}, and bioethanol {twenty-nine point seven|29.7}.
+Biogas gives only {fourteen to twenty-four|14 to 24}, because part of it is carbon dioxide, which does not burn.
+So what does that mean at the pump? {Forty-five divided by twenty-nine point seven is about one point five|45 ÷ 29.7 is about 1.5}.
+For the same energy, you need about one and a half times as much bioethanol as petrol, by mass. (0.6)
+## carbon
+What about carbon? When a biofuel burns, the carbon dioxide it releases was recently absorbed by plants, through photosynthesis.
+A fossil fuel is different. It releases carbon that was locked underground for millions of years.
+So a biofuel adds much less carbon dioxide overall. But it is not zero.
+Farming, fertiliser, transport and distillation all use energy, and that energy often comes from fossil fuels. (0.6)
+## answer
+Back to the pool. Compare natural gas and biogas on renewability, energy content, and greenhouse gas emissions.
+Pause the video here, and try it yourself. (2.5)
+Renewability. Natural gas formed over millions of years, so it is non-renewable. Biogas is renewable, because the landfill's waste keeps producing it.
+Energy content. Natural gas releases {fifty-four|54} {kilojoules|kJ} per gram, and biogas {fourteen to twenty-four|14 to 24}, so more biogas is needed for the same heat.
+Emissions. Both release carbon dioxide, but the carbon in biogas was recently part of living things. And capturing landfill methane stops a much stronger greenhouse gas from escaping.
+Then make a judgement. If the supply is reliable, biogas is the more sustainable choice. (0.6)
+## end
+Name each criterion. Cover both fuels. Use the data. And finish with a judgement.
+So why is biogas renewable? Not because it burns cleanly, but because nature can replace it quickly. (1.6)

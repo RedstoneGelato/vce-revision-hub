@@ -1,0 +1,55 @@
+"""Kokoro narration: script.txt -> assets/voice.wav, assets/captions.vtt, timings.json.
+Usage: python voice.py <kokoro.onnx> <voices.bin>"""
+import json, re, sys, numpy as np, soundfile as sf
+from kokoro_onnx import Kokoro
+VOICE, SPEED, GAP, SCENE_GAP, LEAD = "bf_emma", 0.95, 0.35, 0.5, 0.6
+k = Kokoro(*sys.argv[1:3])
+ts = lambda t: f"{int(t//3600):02}:{int(t//60)%60:02}:{t%60:06.3f}"
+audio, scenes, lines, cues, t, sr = [], [], [], [], 0.0, 24000
+def silence(s):
+    global t
+    audio.append(np.zeros(round(s*sr), np.float32)); t += round(s*sr)/sr
+def sentences(text, a, t):
+    """Each sentence's place in the text and its start/end, found from the longest quiet run near where the full stop should fall."""
+    win = sr//100; quiet = np.abs(a[:len(a)//win*win]).reshape(-1, win).max(1) < 0.02
+    runs, s = [], None
+    for i, q in enumerate([*quiet, False]):
+        if q and s is None: s = i
+        elif not q and s is not None: runs.append((s, i)); s = None
+    out, at, start = [], 0, 0.0
+    for m in re.finditer(r"[.?] ", text):
+        x = m.end()/len(text)*len(quiet)
+        near = [r for r in runs if abs((r[0]+r[1])/2 - x) < max(80, .16*len(quiet)) and r[0]/100 > start + .2]
+        s, e = max(near, key=lambda r: r[1]-r[0])
+        out.append({"at": at, "len": m.end()-at, "start": round(t+start, 3), "end": round(t+s/100, 3)}); at, start = m.end(), e/100
+    return out + [{"at": at, "len": len(text)-at, "start": round(t+start, 3), "end": round(t+len(a)/sr, 3)}]
+silence(LEAD)
+for row in open("script.txt", encoding="utf8"):
+    row = row.strip()
+    if not row or row.startswith("# "): continue
+    if row.startswith("## "):
+        if scenes: silence(SCENE_GAP)
+        scenes.append({"id": row[3:], "start": 0 if not scenes else round(t - 0.35, 3), "line": len(lines)}); continue
+    m = re.search(r"\s*\(([\d.]+)\)$", row); pause = float(m[1]) if m else 0
+    row = row[:m.start()] if m else row
+    say = re.sub(r"\{([^|]*)\|[^}]*\}", r"\1", row); show = re.sub(r"\{[^|]*\|([^}]*)\}", r"\1", row)
+    a, sr = k.create(say, voice=VOICE, speed=SPEED, lang="en-gb")
+    on = np.flatnonzero(np.abs(a) > 0.01); a = a[max(0, on[0]-600):on[-1]+2400].astype(np.float32)
+    d = len(a)/sr; lines.append({"text": say, "start": round(t, 3), "end": round(t+d, 3), "sentences": sentences(say, a, t)})
+    # captions: one per sentence, long ones in even parts of up to about 80 characters
+    shown = re.split(r"(?<=[.?]) ", show); assert len(shown) == len(lines[-1]["sentences"]), show
+    for text, s in zip(shown, lines[-1]["sentences"]):
+        k_ = -(-len(text)//80); parts, words = [""], text.split()
+        for w in words:
+            if len(parts) < k_ and len(parts[-1]) + len(w)/2 > len(text)/k_: parts.append("")
+            parts[-1] = f"{parts[-1]} {w}".strip()
+        u, step = s["start"], (s["end"]-s["start"])/sum(map(len, parts))
+        for p in parts: cues.append((u, u+step*len(p), p)); u += step*len(p)
+    audio.append(a); t += d; silence(GAP + pause)
+for a, b in zip(scenes, scenes[1:]): a["end"] = b["start"]
+scenes[-1]["end"] = round(t, 3)
+w = np.concatenate(audio); w *= 0.89/np.abs(w).max()
+sf.write("assets/voice.wav", w, sr)
+open("assets/captions.vtt", "w", encoding="utf8").write("WEBVTT\n\n" + "\n".join(f"{ts(a)} --> {ts(b)}\n{p}\n" for a, b, p in cues))
+json.dump({"duration": round(t, 3), "scenes": scenes, "lines": lines}, open("timings.json", "w"), indent=1)
+print(f"{t:.1f}s"); [print(s["id"], s["start"], s["end"]) for s in scenes]

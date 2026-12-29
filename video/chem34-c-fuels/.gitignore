@@ -1,0 +1,9 @@
+index.html
+timings.json
+assets/voice.wav
+*.mp4
+check.log
+.hyperframes
+snap*/
+transcript.json
+meta.json
