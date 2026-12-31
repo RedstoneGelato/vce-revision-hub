@@ -2,7 +2,7 @@ index.html
 timings.json
 voice.wav
 *.mp4
-check.log
+*.log
 .hyperframes
 snap*/
 transcript.json
