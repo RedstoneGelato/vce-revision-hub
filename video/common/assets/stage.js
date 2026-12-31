@@ -86,7 +86,7 @@ function frame(t) {
     } else if (v.kind === "whip") { const e = E.io(p), dx = (v.dir || 1) * W, b = Math.sin(Math.PI * p) * 22; c.save(); c.filter = `blur(${b.toFixed(1)}px)`; c.drawImage(bufA.canvas, -dx * e, 0); c.drawImage(bufB.canvas, dx * (1 - e), 0); c.restore();
     } else if (v.kind === "drop") { const e = E.io(p), b = Math.sin(Math.PI * p) * 16; c.save(); c.filter = `blur(${b.toFixed(1)}px)`; c.drawImage(bufA.canvas, 0, -H * e); c.drawImage(bufB.canvas, 0, H * (1 - e)); c.restore();
     } else { // flood: a wave of colour sweeps over and drains into the next world
-      const edge = q => { c.beginPath(); c.moveTo(-10, H + 10); for (let X = -10; X <= W + 10; X += 30) c.lineTo(X, H * (1.25 - 1.5 * q) + Math.sin(X * .006 + p * 9) * 55 + Math.sin(X * .013 - p * 7) * 25); c.lineTo(W + 10, H + 10); c.closePath(); };
+      const edge = q => { c.beginPath(); c.moveTo(-10, H + 10); for (let X = -10; X <= W + 40; X += 30) c.lineTo(X, H * (1.25 - 1.5 * q) + Math.sin(X * .006 + p * 9) * 55 + Math.sin(X * .013 - p * 7) * 25); c.lineTo(W + 10, H + 10); c.closePath(); };
       c.drawImage(bufA.canvas, 0, 0); edge(E.io(clamp(p / .72))); c.fillStyle = v.fill || "#0f7a6c"; c.fill(); c.save(); edge(E.io(clamp((p - .16) / .84))); c.clip(); c.drawImage(bufB.canvas, 0, 0); c.restore(); }
   }
   if (p >= .9) drawNotes(t);
