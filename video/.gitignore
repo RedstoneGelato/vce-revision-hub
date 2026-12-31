@@ -14,5 +14,5 @@ voice-cache
 /*/common
 /*/pv/
 # renderer working folders
-.raw.hf-*/
+.*.hf-*/
 work-*/
