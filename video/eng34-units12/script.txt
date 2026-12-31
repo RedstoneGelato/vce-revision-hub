@@ -154,7 +154,7 @@ So let's go back to our friend. Yeah nah, I'm gonna duck down the servo this arv
 Phonology. Gonna is reduced and squashed, the way relaxed speech always is.
 Morphology. Servo and arvo both have that hypocoristic suffix.
 Lexicology. Everyday words, and not one of them is formal.
-Syntax. It's a declarative, with an adverbial at the end that tells us when.
+Syntax. It's a {de-clarrative|declarative}, with an adverbial at the end that tells us when.
 Discourse. Yeah nah is a discourse marker that softens a no, so nobody loses face. And {eh|ay} invites you to agree.
 Semantics. Nobody's a duck. It's a playful way to say, I'll be quick. (0.4)
 And every one of those is pointing at the same thing. We're close. We're relaxed. We're Australian.
