@@ -10,7 +10,7 @@ meta.json
 __pycache__
 voice-cache
 
-# link to common/assets, made by mk.py
+# copy of common/assets, made by mk.py
 /*/common
 /*/pv/
 # renderer working folders
