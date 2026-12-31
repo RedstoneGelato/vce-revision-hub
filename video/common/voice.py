@@ -1,9 +1,9 @@
 """Chatterbox narration: script.txt -> assets/voice.wav, assets/captions.vtt, timings.json.
-Usage: python voice.py <reference voice.wav> [number of scenes]. Each spoken line is cached in voice-cache/, so only edited lines are spoken again."""
+Run in a lesson folder: python ../common/voice.py [number of scenes]. Each spoken line is cached in voice-cache/, so only edited lines are spoken again."""
 import hashlib, json, os, re, sys, numpy as np, soundfile as sf, torch
 GAP, SCENE_GAP, LEAD, SEED = 0.3, 0.45, 0.6, 7
 EXPRESS = 0.5  # 0.25 is flat; above about 0.6, or with exclamation marks in the script, it over-acts
-REF, LIMIT = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 99
+REF, LIMIT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice-ref.wav"), int(sys.argv[1]) if len(sys.argv) > 1 else 99
 model = None
 def speak(text, seed=SEED):
     global model
@@ -41,7 +41,7 @@ def sentences(text, a, t):
     for e_, (s, e) in zip(ends, min(best.values(), key=lambda q: q[0])[1]):
         out.append({"at": at, "len": e_-at, "start": round(t+start, 3), "end": round(t+s/100, 3)}); at, start = e_, e/100
     return out + [{"at": at, "len": len(text)-at, "start": round(t+start, 3), "end": round(t+len(a)/sr, 3)}]
-silence(LEAD)
+silence(LEAD); os.makedirs("assets", exist_ok=True)
 for row in open("script.txt", encoding="utf8"):
     row = row.strip()
     if not row or row.startswith("# "): continue

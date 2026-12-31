@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en-AU"><head><meta charset="utf-8"><title>Fuels: fossil fuels and biofuels</title>
-<script src="assets/gsap.min.js"></script>
+<html lang="en-AU"><head><meta charset="utf-8"><title>{{TITLE}}</title>
+<script src="common/gsap.min.js"></script>
 <style>
-@font-face { font-family: "Space Grotesk"; src: url("assets/fonts/space-grotesk-latin-wght-normal.woff2") format("woff2"); font-weight: 300 700; }
-@font-face { font-family: "Inter"; src: url("assets/fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Space Grotesk"; src: url("common/fonts/space-grotesk-latin-wght-normal.woff2") format("woff2"); font-weight: 300 700; }
+@font-face { font-family: "Inter"; src: url("common/fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
 html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1513; }
 #root, #cv { position: absolute; inset: 0; width: 1920px; height: 1080px; }
 .fonts { position: absolute; left: 0; top: 0; color: #0b1513; font-size: 30px; }
@@ -15,7 +15,7 @@ html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; backgro
 <canvas id="cv" width="1920" height="1080" role="img" aria-label="Animated lesson; the narration and captions carry the content"></canvas>
 </div>
 <script>const T = {{TIMINGS}};</script>
-<script src="assets/stage.js"></script>
+<script src="common/stage.js"></script>
 {{SCENES}}
 <script>
 const clock = { v: 0, get t() { return this.v; }, set t(x) { this.v = x; frame(x); } };

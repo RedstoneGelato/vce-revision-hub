@@ -1,0 +1,312 @@
+# English Language: Units 1 and 2 for Units 3 and 4
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# PART 1: THE TOOLS
+## intro
+A lot of people get to Year Twelve English Language, and treat Units One and Two like they're finished. Done, and forgotten.
+And that's a waste, because those two units are hiding some of the best essay material you're ever going to get. (0.4)
+So here's the plan. Everything from Units One and Two that still matters in Units Three and Four, and how to actually use it.
+There are three parts. First, your tools. That's all of the metalanguage in the study design, across all six subsystems.
+Second, two big stories. How children learn language, and how English became English.
+And third, the part I care about most. What those stories are really telling us, and how you turn that into an essay. (0.5)
+The first part moves quickly, so treat it like a tour. You'll see each term land on the wall as we go. Gold ones are listed for Units Three and Four. Blue ones are only listed for Units One and Two, and those are the ones that turn into ideas later on.
+And we'll take one sentence with us the whole way. It's a voice message from a friend. (0.3)
+Yeah nah, I'm gonna duck down the servo this arvo, ay. (0.5)
+It sounds like nothing. By the end, you'll see how much is packed inside it. (0.7)
+
+## phon
+Floor one. Phonetics and phonology. Phonetics is how speech sounds are made, and phonology is how a language organises them into patterns.
+Let's start with consonants. You can describe any consonant by asking three questions.
+Voicing. Are your vocal cords buzzing? Put your fingers on your throat, and say zoo, and then Sue. The first one buzzes.
+Place of articulation. Where in your mouth is the air being blocked? For a P, it's both lips. For a K, it's right at the back.
+And manner of articulation. How is it blocked? A P stops the air completely. An S lets it hiss through a gap. An M sends it out through your nose.
+Vowels have three questions of their own. Height. Is your tongue high, or low? Backness. Is it towards the front, or the back? And roundedness. Are your lips rounded? Say tea, then say two, and feel your lips change. (0.3)
+To write all of that down, we use the International Phonetic Alphabet, the {I P A|IPA}. One symbol for each sound. English spelling can't do that. Just look at tough, though, and through. For Australian English, the study design uses the symbols from Harrington, Cox and Evans. (0.5)
+
+But nobody speaks one sound at a time. We run them together, and that gives us the connected speech processes.
+Assimilation, where a sound becomes more like its neighbour. Handbag comes out closer to {hambag|“hambag”}.
+Elision, where a sound drops out. Next day turns into {necks day|“nex' day”}.
+Insertion, where an extra sound slips in. Listen for the little R in {law rand order|“law-r-and order”}.
+And vowel reduction, where a vowel weakens into that lazy little sound at the start of the word about.
+Now look at gonna. That's going to, squashed by those same processes. It isn't laziness. It follows rules. Remember that, because it's going to become an argument. (0.5)
+
+On top of the sounds, there's the music. Those are the prosodic features.
+Pitch is how high or low your voice is. Stress is which part gets the push. Volume is how loud. Tempo is how fast. And intonation is the tune of the whole phrase.
+You're going. (0.2)
+You're going? (0.3)
+Same words. The intonation turned one of them into a question. (0.4)
+
+And when somebody plays with sound on purpose, that's phonological patterning.
+Alliteration repeats the sound at the start of words. Slip, slop, slap. Assonance repeats a vowel. Consonance repeats a consonant, anywhere in the words.
+Onomatopoeia sounds like the thing it names, like sizzle. Rhythm is the beat. And rhyme is when the endings match. You'll find these in slogans, and in speeches. (0.7)
+
+## morph
+Floor two. Morphology. That's how words are built.
+The smallest piece of meaning is called a morpheme. Take unfriendly. There are three in there. Un, friend, and {lee|-ly}.
+Friend is the root. It's what's left when you take everything else away. And it's a free morpheme, because it can stand on its own. The other two are bound morphemes. They have to be attached to something.
+A stem is whatever you're adding the next piece to. So friendly is the stem that un gets stuck onto.
+And the pieces you attach are called affixes. A prefix goes at the front, a suffix goes at the end, and an infix goes in the middle. English hardly has any infixes, outside of fun ones, like {abso bloody lutely|“abso-bloody-lutely”}.
+Affixes do two different jobs. An inflectional affix changes the grammar, but it's still the same word. Walk, walked. A derivational affix makes a new word. Teach, teacher. (0.5)
+
+Next, word formation. You'll use this list constantly, so let's take it one at a time.
+Affixation adds a piece. Unfollow.
+Compounding joins two whole words. Smartphone.
+Blending mashes parts of words together. Slopaganda is slop and propaganda, and it was Oxford's Word of the Year for {twenty twenty-six|2026}.
+Shortening cuts a word down. University becomes uni.
+Backformation takes off something that looks like an affix. Editor came first, and we made edit out of it.
+Conversion of word class gives a word a new job, without changing its shape. Google was a name, and now you can google something.
+An abbreviation is a shortened form, like {doctor written as D R|“Dr” for doctor}. If you say the letters one by one, it's an initialism, like the {A F L|AFL}. If you say it as a word, it's an acronym, like {Anzac|ANZAC}.
+And a contraction squeezes words together. I am becomes I'm. (0.5)
+
+Then there's the very Australian one. The hypocoristic use of suffixes. You shorten a word, add an ending, and suddenly it's friendly. Arvo. Servo. Tradie.
+The meaning hasn't changed at all. The relationship has. (0.4)
+And one more, from Unit One. Morphological over-generalisation. That's when a little kid says goed, or mouses. Hold on to that one. It's worth more than it looks. (0.7)
+
+## lex
+Floor three. Lexicology. This is the study of words themselves, and it starts with word classes.
+Nouns name things, and pronouns stand in for them. Verbs are what happens, or what is.
+Auxiliary verbs help the main verb, like have, in have eaten. And modal verbs are the ones that show certainty or obligation. Must. Might. Should. Watch for those in rules and policies.
+Adjectives describe nouns. Adverbs describe nearly everything else. How, when, where, and how much.
+Prepositions show how things relate, like under, or during.
+Conjunctions join. Coordinators join equals, with words like and, but, and or. Subordinators make one part lean on another, with words like because, although, and if.
+Determiners come before a noun, and pin it down. The servo. My servo. That servo.
+And interjections just burst out on their own. Wow. Ouch. (0.4)
+You can also sort words into two big groups. Content words carry the meaning, like nouns, main verbs and adjectives. Function words are the glue that holds them together. (0.5)
+
+New words keep arriving. A neologism is any brand new word.
+Borrowings come in from other languages. Kangaroo comes from Guugu Yimithirr, in far north Queensland.
+Commonisation is when a brand or a name becomes an ordinary word, like esky.
+And nominalisation turns a verb or an adjective into a noun. We decided becomes the decision. Did you notice what disappeared? The people. That's why formal writing loves it. (0.5)
+And words leave, too. That's word loss. Obsolescence is the process of falling out of use, and an archaism is an old word that's still hanging around, like thou. (0.7)
+
+## syn
+Floor four. Syntax. How words are put in order, to make phrases, clauses and sentences.
+A phrase is a group of words built around one main word. A noun phrase, the old servo. A verb phrase, is closing. An adjective phrase, really hungry. An adverb phrase, very quickly. And a prepositional phrase, down the road. (0.3)
+A clause is bigger. It has a verb, and each part has a function. Take this one. Mia made lunch yesterday.
+Mia is the subject. Everything we say about her is the predicate. Lunch is the object. Yesterday is an adverbial, because it tells us when.
+And if we say Mia is tired, then tired is the complement. It completes the description of Mia. (0.3)
+You can combine clauses in two ways. Coordination joins them as equals. Subordination makes one depend on the other. (0.3)
+And that gives you your sentence structures. A fragment isn't a full clause. Too easy.
+A simple sentence has one clause. A compound sentence has two equal ones. A complex sentence has a main clause, and one that depends on it. And a compound-complex sentence does both at once. (0.4)
+
+Then there are sentence types, and those are about what the sentence is doing.
+A declarative tells you something. An interrogative asks. An imperative gives an order. An exclamative exclaims, like, what a day.
+And watch for the ones in disguise. Could you close the door? That's an interrogative, doing the job of an imperative. That's politeness, happening in the grammar. (0.4)
+
+Next, word order. English likes subject, then verb, then object. The dog bit the man is not the same story as the man bit the dog.
+Modifiers gather around the noun in a noun phrase. The old servo on the corner. And adverbials are the ones that can move around. Yesterday, Mia made lunch. (0.4)
+Now, one of the most useful things on this floor. Active and passive voice.
+Active. The company lost your data. Passive. Your data was lost by the company. And an agentless passive. Your data was lost.
+Lost by whom? Exactly. Whenever you see one of those in a formal text, ask who's missing. (0.4)
+And last, syntactic patterning. Listing stacks things up. Parallelism repeats the same structure. And antithesis puts opposites side by side. One small step for man, one giant leap for mankind. (0.7)
+
+## cohere
+Floor five is the biggest, so we'll take it in two halves. Discourse and pragmatics. How whole texts hang together, and what people really mean in context.
+First, two words that always get mixed up. Cohesion is the links you can point to. Coherence is whether the whole thing makes sense. (0.4)
+So what creates cohesion? Start with lexical choice. Synonymy is similar meanings. Antonymy is opposites. Hyponymy is a member of a group, and hypernymy is the name of the whole group. So corgi is a hyponym, and dog is its hypernym.
+Collocation is words that keep each other company. Fish and chips. Heavy rain.
+Then there's reference. Anaphoric reference points back. Mia's here, and she's early. Cataphoric reference points forward. Listen to this.
+Deictics only make sense if you know the situation. Here. Now. You. That one.
+You can use repetition. You can use substitution, and swap in a word like one. Or you can use ellipsis, and leave the word out completely. Want some?
+Conjunctions and adverbials show how the ideas connect. However. As a result.
+And then there's information flow, which is about what gets the spotlight. End focus saves the important part for last. Front focus moves it to the start. That pie, I loved. And clefting splits the sentence, to shine a light on one piece. It was Mia who ate the pie. (0.5)
+
+And coherence? It comes from cohesion, plus inference, logical ordering, formatting, and consistency and conventions.
+Think of a recipe. You know what it is before you've read a word, because it looks and behaves the way a recipe should. (0.7)
+
+## talk
+Now the second half. Conversation.
+Openings and closings get you in and out. Hey, how's it going? Anyway, I'd better head off.
+Adjacency pairs come in twos, like a question and an answer. And minimal responses, or backchannels, are the little noises that say, I'm listening. Mm. Yeah. True.
+Overlapping speech is when two people talk at once. It can be rude. But between friends, it's often just excitement.
+Discourse markers, or particles, manage the talk. So. Well. Like. And our old friend, yeah nah. (0.3)
+Then there are non-fluency features. Pauses. Filled pauses, or voiced hesitations, like um. False starts. Repetition. And repairs, where you go back and fix something. None of that is bad English. It's just what thinking out loud sounds like. (0.4)
+
+There are strategies as well. Topic management is who brings up a subject, changes it, or closes it. Turn-taking is how the floor gets passed around. And management of repair sequences is how people fix a problem together. (0.3)
+Around the words, there are paralinguistic features. Vocal effects, like whispers and laughter. Creakiness, and breathiness. And non-verbal communication, like gestures, facial expressions, and eye contact.
+When speech gets written down, there are conventions for the transcription of spoken language. Every symbol is explained in the legend, so read the legend first. (0.3)
+And code switching is moving between languages, or between varieties. In Unit One, it's part of learning a language. In Unit Four, it's a way of showing who you belong with. (0.5)
+
+And last, politeness strategies. The idea comes from Brown and Levinson, and it all starts with face.
+Positive face is your need to be liked and respected. Negative face is your need to be left free to do what you want.
+A face threatening act puts one of those at risk. An insult threatens your positive face. A request threatens your negative face, because it asks for your time.
+So we soften things. Positive politeness builds closeness. Love your work, mate. Negative politeness gives people space. Sorry to bother you, but would you mind? (0.7)
+
+## sem
+Top floor. Semantics. Meaning.
+And it starts with the relation of meaning and sign. There's nothing doggy about the word dog. In French, it's chien. The link between a word and its meaning is arbitrary. We've all just agreed on it. Hold on to that as well. (0.4)
+A semantic domain is a set of words about one area. Goal, siren, umpire, mark. You know exactly where you are.
+Inference is meaning you work out for yourself. It's cold in here. And somebody gets up, and closes the window. (0.4)
+
+Etymology is the history of a word. And over time, meanings move. That's semantic change.
+Broadening is when a meaning gets wider. A holiday used to be a holy day. Narrowing is when it gets tighter. Meat once meant any food at all.
+Elevation is when it gets nicer. Nice itself used to mean foolish. Deterioration is when it gets worse. Silly once meant blessed. And shift is when it moves somewhere new, like the mouse on your desk. (0.4)
+Denotation is what a word literally points to. Connotation is the feeling that comes with it, and that can change as well. Slim and skinny. Same denotation, more or less. Very different feeling. (0.4)
+
+Then there are sense relations. That's synonymy, antonymy, hyponymy and hypernymy again. And idiom, where the whole means something the parts don't. Spill the beans. (0.3)
+Semantic patterning is playing with meaning. Most of it is figurative language.
+A metaphor says one thing is another. A simile says it's like another. Personification makes something act like a person. Animation makes something lifeless seem alive. Hyperbole exaggerates. An oxymoron puts two opposites together, like deafening silence. Irony says one thing, and means another. And puns play on lexical ambiguity, where one word has two meanings. (0.4)
+Euphemism makes something sound softer. Passed away. Dysphemism makes it sound harsher. Australia's Macquarie Dictionary picked pervert glasses as its word for {twenty twenty-six|2026}. That's a compound for smart glasses with a camera, and nobody has to tell you what the speaker thinks of them. (0.4)
+And last, one more from Unit One. Semantic over-generalisation. When a toddler points at a horse, and says dog. (0.7)
+
+## tools
+So let's go back to our friend. Yeah nah, I'm gonna duck down the servo this arvo, ay. Six floors, one sentence.
+Phonology. Gonna is reduced and squashed, the way relaxed speech always is.
+Morphology. Servo and arvo both have that hypocoristic suffix.
+Lexicology. Everyday words, and not one of them is formal.
+Syntax. It's a declarative, with an adverbial at the end that tells us when.
+Discourse. Yeah nah is a discourse marker that softens a no, so nobody loses face. And ay invites you to agree.
+Semantics. Nobody's a duck. It's a playful way to say, I'll be quick. (0.4)
+And every one of those is pointing at the same thing. We're close. We're relaxed. We're Australian.
+That's the move, right there. Don't just name a feature. Say what it does to the relationship. (0.8)
+
+# PART 2: THE STORIES
+## child
+Part two. The stories. And the first one begins with a baby.
+Around their first birthday, most children say a word. Within a few years, they're chatting away in whole sentences. And nobody ever sat them down for a grammar lesson. (0.3)
+It happens in stages. First there's babbling. Then the one-word stage, where juice can mean I want some, or I spilled some. Then two words. Daddy gone. Then telegraphic speech, which is just the content words, like a telegram. Me want that one. And after that, the function words fill in. (0.4)
+
+But here's the clue. A child says, I goed to the park, and I saw two mouses.
+Where did they get that from? No adult says goed. So they can't just be copying. They've worked out a rule, all by themselves, and they've used it a little too widely.
+That's over-generalisation. It looks like a mistake. It's really proof that there's a system. (0.5)
+
+So how do they do it? There are two explanations you need to know.
+Universal grammar comes from Noam Chomsky. It says children are born with built-in knowledge of how language works.
+Usage-based theory is linked to Michael Tomasello. It says children build their grammar out of all the language they hear, using the same clever brains they use for everything else. And it says child-directed speech helps. That slower, higher, sing-song way we talk to little kids. (0.4)
+There's also the critical period. Between birth and puberty, language seems to come easily. After that, it's usually harder. That's one reason somebody who moves here at thirty often keeps an accent, and their kids don't.
+And when people learn an additional language, the first one comes along for the ride. Its sounds and its patterns show up in the new one. And switching between the two isn't confusion. It's a skill. (0.8)
+
+## history
+The second story is fifteen hundred years long, so here's the fast version.
+English belongs to a huge family called Indo-European, and it sits on the Germanic branch.
+Around the year {four fifty|450}, the Angles, Saxons and Jutes brought it to Britain. That's Old English. House. Eat. Night. Later, the Vikings added a few. Sky. Egg. They. (0.3)
+Then, in {ten sixty-six|1066}, the Normans invaded. For about three centuries, the people in power spoke French. So while the animal was in the field, it stayed English. A cow. And once it was on a rich man's plate, it turned French. Beef.
+Over the same time, English lost most of its word endings, so word order had to do the work. That's why it matters so much who bit whom. (0.4)
+
+In {fourteen seventy-six|1476}, William Caxton brought the printing press to England, and printers had to start choosing spellings. Mostly, they chose the ones from around London.
+But the sounds were on the move. That's the Great Vowel Shift. Bite used to sound more like beet. The spelling froze, and the sounds kept going. So if you've ever been annoyed by English spelling, that's a big part of the reason. (0.3)
+Then came the scholars, and they borrowed thousands of words from Latin and Greek.
+So now English has layers. Ask is Old English. Question came from French. Interrogate came from Latin. Feel how each one gets a bit colder, and a bit more official? Keep that one. (0.5)
+
+And then came the rule books. Samuel Johnson's dictionary, in {seventeen fifty-five|1755}, and a pile of grammar guides. That's codification. One variety gets written down, and it becomes the standard.
+Was it the best variety? No. It was the one that powerful people around London happened to speak. (0.4)
+And people have complained about change the entire time. In {seventeen ten|1710}, Jonathan Swift wrote that he'd tried for years to stop a nasty new word. The word was mob. It had been cut down from a Latin phrase, {mobbilay vulgus|mobile vulgus}, the fickle crowd. (0.3)
+He lost. But remember that word. It's coming back.
+We've got names for the two sides of that argument. Prescriptivism is about how language should be used. Descriptivism is about how it really is used. (0.8)
+
+## contact
+Then English got on a ship. Trade, and colonisation, and much later, films and the internet, carried it all over the world.
+Everywhere it landed, it changed. So now there are Englishes, plural. In Singapore, in India, and here.
+And it became a lingua franca, a shared language for people who don't have one in common. (0.3)
+Sometimes, people with no shared language had to talk to each other, and they built something new. That's a pidgin, and it's nobody's first language. But when children grow up speaking it, it becomes a creole. A full language, with native speakers. Kriol, in northern Australia, is one. (0.5)
+
+But there was a cost, and it was enormous. Before colonisation, there were more than two hundred and fifty Aboriginal and Torres Strait Islander languages. People were punished for speaking them, and children were taken from the families who would have passed them on.
+When a community is pushed from its own language into another one, that's called language shift. Keeping a language going is maintenance. And bringing one back is reclamation.
+When a language goes quiet, it isn't only words that are lost. It's stories, and law, and knowledge of Country. It's a way of seeing the world. (0.9)
+
+# PART 3: THE IDEAS
+## bridge
+Right. Part three. This is the one that matters most.
+Your exam is on Units Three and Four. Nobody is going to ask you to list the stages of acquisition, or tell them what happened in {ten sixty-six|1066}. So how can any of this help you?
+It comes down to one word. Because. (0.6)
+Most essays can tell you what people do with language. Slang builds solidarity. Standard English has prestige. People complain about teenagers. And then they stop.
+Units One and Two are how you explain why.
+So here are seven ideas. For each one, I'll tell you where it comes from, what it's really saying, and where to use it. And I'll give you a sentence you could build on. (0.8)
+
+## equal
+Idea one. No variety is naturally better than any other.
+You've seen this twice. Words are arbitrary, so no word is more correct by nature. And Standard English became the standard because of who spoke it, and who wrote the dictionaries.
+So what does that tell us about Australia? Standard Australian English has overt prestige. It's the variety you hear in court, and in the classroom. But that status is social. It isn't because the grammar is better.
+Use this whenever a topic mentions the standard, or prestige, or attitudes.
+Here's the sentence. The overt prestige of Standard Australian English is social rather than linguistic, so calling another variety incorrect often says more about power than about language. (0.4)
+But don't push it too far. The standard does a real job. It lets strangers understand each other, in a contract, or an emergency warning. Say both, and your essay sounds like it's thinking. (0.8)
+
+## rules
+Idea two. Every variety follows rules.
+This is the goed idea. If a three year old is following a system, then so is every adult on earth.
+So when a speaker of an Aboriginal Australian English says, he tall, without the is, that isn't a mistake. It's a pattern, and it's used consistently. The same goes for the features of a migrant ethnolect.
+And it isn't only grammar. In many communities, silence is a comfortable part of a conversation. In a courtroom, somebody might read that silence as guilt. That's what's at stake when people don't recognise a system.
+Use this for Aboriginal Australian Englishes, for ethnolects, and for anything about attitudes.
+Here's the sentence. Aboriginal Australian Englishes are not failed attempts at the standard, but systematic varieties with their own grammar, vocabulary, and rules for conversation. (0.8)
+
+## roots
+Idea three. Your language carries where you come from.
+Think back to the critical period. Somebody who migrates as an adult brings the sounds and patterns of their first language with them. That's where a lot of ethnolect features start.
+But their children grew up here. They can sound exactly like everyone else in the room. And plenty of them still use those features, with family, and with friends.
+So for them, it isn't something left over. It's a choice. And that's the difference between language that reflects who you are, and language that constructs it. Examiners have asked for exactly that distinction.
+Use this for ethnolects, code switching, and identity.
+Here's the sentence. For second generation speakers, ethnolect features do not simply reflect a migrant background. They construct a shared identity, because these speakers could use the standard, and choose not to. (0.8)
+
+## audience
+Idea four. We build our language around the person in front of us.
+You already do this. Nobody talks to a baby the way they talk to a magistrate.
+Unit One gave you the words for it. Field is the topic. Tenor is the relationship. Mode is speaking or writing. Then there's the setting, and the text type, and the cultural context around all of it. Together, those shape your register.
+And it gave you six functions, from Roman Jakobson. Referential gives information. Emotive shows feeling. Conative gets someone to do something. Phatic keeps the connection going. Metalinguistic talks about language. And poetic plays with it.
+So formal and informal aren't good and bad. They're different answers to one question. Who am I talking to, and what do I want us to be to each other?
+Use this for everything in Unit Three. A Prime Minister who goes by Albo is still the Prime Minister. The nickname just closes the gap.
+Here's the sentence. Informality is not a lack of care. It is a deliberate way to reduce social distance, and to build solidarity with an audience. (0.8)
+
+## layers
+Idea five. English has a formality dial, and history built it.
+Ask, question, interrogate. When somebody wants to sound official, they reach for the French and Latin layers. Commence, instead of start. Terminate, instead of end.
+Now put that together with your syntax. Your position has been terminated, as part of a workforce rationalisation.
+Latin words, so it feels official. A nominalisation, so it sounds like a thing that just happened. And an agentless passive, so nobody did it.
+That's doublespeak, and you can now explain how it works, and not just that it's there.
+Use this for formality, authority, euphemism, and anything about hiding the truth.
+Here's the sentence. By combining Latinate vocabulary with an agentless passive, the company creates social distance, and hides who is responsible. (0.8)
+
+## change
+Idea six. Language always changes, and somebody always complains.
+Remember Jonathan Swift, and mob? He saw it as ugly slang, ruining English. Three hundred years later, it's an ordinary word.
+And it kept moving. In Aboriginal Australian Englishes, mob means your people. Your family, your community. Who's your mob? A word that began as an insult for a crowd is now one of the warmest words we have.
+So when someone says that teenagers are destroying English, you've heard it before. The words are new. The complaint is ancient.
+And look at what the new words are about. AI slop. Slopaganda. Pervert glasses. Those are all recent words of the year, and all three are about technology that people don't trust. New words show you what a society is worried about.
+Use this for slang, technology, and prescriptivist attitudes.
+Here's the sentence. Complaints about new slang repeat an argument as old as Swift, which suggests that people are resisting the speakers, and not the words. (0.8)
+
+## naming
+Idea seven. Naming is power.
+You saw it when languages were taken away, and you see it when they come back. In {twenty twenty-three|2023}, Fraser Island officially became {Gurri|K'gari} again, the name its Butchulla people had always used.
+You see it in one missing letter. The artist Destiny Deacon spelled {black|Blak} without the C, and took the word back for her own people. Now it's used right across the country.
+And you see it with Australian English itself. When the Macquarie Dictionary came out, in {nineteen eighty-one|1981}, it treated the way Australians speak as a real variety, and not as a bad copy of British.
+Use this for identity, for national identity, and for non-discriminatory language. The question is always the same. Who gets to choose the name?
+Here's the sentence. When a community chooses its own name, language does more than describe an identity. It claims the right to define it. (0.9)
+
+## method
+So how do you put one of these into an essay, without it turning into a history lesson?
+Here's the golden rule. Units Three and Four stay in charge. Your example is Australian, and it's recent. The Unit One or Two idea gets a sentence, maybe two, and its only job is to explain.
+So every paragraph has five steps. Make a point. Give an example. Name the language feature. Then say, because. And then come back to the question.
+Most people do four of those. The because is where the marks are hiding. (0.5)
+
+Let's build one together. Here's a topic. Attitudes to language are really attitudes to people. To what extent do you agree?
+First, pull the topic apart. Attitudes could be prescriptivist, or descriptivist. Really is a strong word. And to what extent means you have to find a limit. (0.4)
+The point. Negative attitudes to a variety often have more to do with the speaker than with the language.
+The example. A speaker of an Aboriginal Australian English who says, my mob, may be told that it isn't proper English.
+The feature. But here, the noun mob has gone through semantic change. It's been elevated, from a word for an unruly crowd, to a word for family and belonging.
+And now, because. Every variety is systematic, and the standard has its prestige because it was codified, and not because it's better. This very same word was attacked three hundred years ago, for completely different reasons.
+And back to the question. So the word can't be the problem. The word has been loved, and hated, and loved again. What changed was who was saying it. (0.6)
+Can you hear how much stronger that is? One example, two units, and a real argument.
+Then your next paragraph finds the limit. If someone asks for standard English in a legal contract, that isn't about people. It's about being clear. Now you're answering to what extent. (0.8)
+
+## traps
+There are three traps, and all of them turn up in the examiners' reports.
+Trap one. The history dump. If your paragraph has more about the year {ten sixty-six|1066} than about Australia today, turn it around.
+Trap two. The borrowed quote. Dropping in a famous linguist doesn't earn marks by itself, and the {twenty twenty-five|2025} report says those quotes are often out of context, or given to the wrong person. Explain the idea in your own words.
+Trap three. The essay you wrote last week. Memorise ideas, and not paragraphs. Then you can bend them to fit whatever the topic asks. (0.4)
+And don't forget the stimulus. You have to use it. A good test is to ask, which of my seven ideas is this one about? (0.4)
+The tools work in the other two sections as well. For short answers, name the feature, quote it with the line number, and say what it does. For the commentary, group your features by what they achieve, and not by subsystem. (0.4)
+Here's a cheat sheet. If the topic is the standard, or prestige, use ideas one and five. If it's varieties, use two and three. Informality and formality, four and five. Technology and change, six. And identity, three and seven. (0.9)
+
+## recap
+Last thing. Three quick questions. Say your answer out loud before I do.
+One. Somebody tells you that Aboriginal Australian English is just bad English. Which idea from Unit One answers them? (4)
+Every variety follows rules. Even a three year old's mistakes are systematic, so an entire community's grammar certainly is. (0.4)
+Two. Why does your employment has been terminated feel colder than we're letting you go? (4)
+Terminated comes from the Latin layer, so it sounds official. And the agentless passive takes the people out. (0.4)
+And three. What does the because step do in a paragraph? (4)
+It explains why the example matters, using an idea about how language works. (0.7)
+
+So, one last time. Yeah nah, I'm gonna duck down the servo this arvo, ay.
+Eleven words. In there, you've got sounds that shrink by rule, a suffix that turns strangers into mates, and a tiny act of kindness that saves somebody's face.
+None of it is lazy, and none of it is wrong. It's a system, and it's a choice, and it says who we are to each other.
+That's what Units One and Two were teaching you the whole time. Now go and use it. (1.6)

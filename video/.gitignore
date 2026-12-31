@@ -1,6 +1,6 @@
 index.html
 timings.json
-assets/voice.wav
+voice.wav
 *.mp4
 check.log
 .hyperframes
@@ -9,3 +9,7 @@ transcript.json
 meta.json
 __pycache__
 voice-cache
+
+# link to common/assets, made by mk.py
+/*/common
+/*/pv/

@@ -1,0 +1,180 @@
+# Photosynthesis, respiration and food as fuel
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. A solar-powered runner
+## solar
+Here's a strange thing to say to a runner. You're solar powered.
+It sounds like a joke, but let's follow the energy backwards. Her legs are moving because of the muesli bar she ate an hour ago.
+That muesli bar is mostly oats. The oats were a plant, standing in a field. And the plant got its energy from the sun. (0.4)
+So some sunlight landed on a leaf, months ago, and this morning it's running up a hill. (0.7)
+
+How does that work? How do you catch light, keep it in a cupboard for months, and then get it back out when you need it?
+That's what this lesson is about. And along the way, you'll learn how to work out how much energy is in a muesli bar, using nothing but the label on the back.
+Like last time, you don't need to know any of this already. We'll build it up piece by piece. (0.6)
+
+# 2. Catching the light
+## photo
+Let's start with the leaf, because a leaf can do something that you and I can't. It can make its own food.
+And what does it make it out of? Just two things. Carbon dioxide, which drifts in from the air. And water, which comes up from the roots.
+Out of those, it builds a sugar called glucose. There's some oxygen left over, so it lets that go. And that's where the oxygen you're breathing came from. (0.4)
+The name for this is photosynthesis. It's two words stuck together. Photo means light, and synthesis means putting something together. (0.6)
+
+Let's write that the way a chemist would, and count the atoms as we go.
+Glucose has six carbons in it, and each carbon dioxide only brings one. So we need six carbon dioxides.
+Glucose has twelve hydrogens, and each water brings two. So we need six waters as well.
+Now the oxygens. The carbon dioxides bring twelve, and the waters bring six, so that's eighteen going in. Glucose keeps six of them. That leaves twelve, and they pair up into six molecules of oxygen gas. (0.4)
+So there it is. Six carbon dioxide, plus six water, makes one glucose, plus six oxygen. You do need to know that one, but look how friendly it is. It's nearly all sixes.
+And put the states in, because exams check them. Carbon dioxide and oxygen are gases. Water is a liquid. And glucose is aqueous, which just means it's dissolved in water, inside the plant. (0.7)
+
+# 3. Pushing uphill
+## uphill
+But something's missing from that equation. Where's the light?
+Think about a glass of fizzy water. That's carbon dioxide and water, already mixed together. And you can leave it on the bench for as long as you like, it's never going to turn into sugar.
+Something has to push. And here's why. (0.3)
+
+Remember this from last time. Breaking bonds costs energy, and making bonds gives energy out.
+The bonds in carbon dioxide and water are strong, so it costs a lot to pull them apart. When the glucose and the oxygen form, you get some of that back. But not all of it.
+So the plant comes up short. It has to get the difference from somewhere, and it gets it from sunlight. (0.5)
+
+Picture pushing a heavy ball up a hill. You put the effort in, and the ball ends up sitting at the top.
+Your effort hasn't disappeared. It's waiting up there. Let the ball go, and you'd get it back.
+That's what a plant has done. The glucose and the oxygen are sitting at the top of the hill. (0.4)
+A reaction that takes in energy overall is called endothermic. Endo means inside, so the energy is going in. And the products end up with more chemical energy than you started with.
+So if an exam asks what energy change happens in photosynthesis, here's what to say. Light energy is transformed into chemical energy. (0.8)
+
+# 4. Rolling back down
+## resp
+So now she's eaten the muesli bar, and there's glucose in her blood. How does she get the energy back out?
+She lets the ball roll back down. Her cells take the glucose, and react it with oxygen. And what comes out is carbon dioxide, and water.
+That's called cellular respiration. Have a look at the equation. One glucose, plus six oxygen, makes six carbon dioxide, plus six water. It's photosynthesis, read backwards. (0.5)
+And because it's going downhill, it gives energy out. We call that exothermic. Exo, like exit. The energy is leaving. (0.6)
+
+There are two mix-ups here that catch a lot of people, so let's clear them up now.
+One. Respiration isn't another word for breathing. Breathing is moving air in and out of your lungs. Respiration is a chemical reaction, and it's going on inside your cells all the time, even while you're asleep.
+They are connected, though. Breathing brings the oxygen in, and it takes the carbon dioxide away. So the air you're breathing out right now has carbon in it that used to be your breakfast. (0.5)
+Two. People say that plants photosynthesise, and animals respire. But plants do both. A plant still needs energy in the middle of the night, and it gets it the same way you do, by breaking down its own sugar. (0.8)
+
+# 5. Why aren't you on fire?
+## stairs
+Now, does that equation remind you of anything? Fuel, plus oxygen, makes carbon dioxide and water. That's combustion. It's exactly what you'd write for setting fire to sugar.
+And the energy is the same, too. One mole of glucose, which is {one hundred and eighty|180} grams, releases {two thousand, eight hundred and three|2803} {kilojoules|kJ}. Burn it in a flame, or respire it in a cell, and the total is the same.
+So why aren't you on fire? (0.8)
+
+It comes down to how it's done. Imagine an egg at the top of a staircase.
+You could drop it over the rail. It gets to the bottom very quickly, and it makes a mess.
+Or you could carry it down, one step at a time. It's the same height, and the same egg. But this way, you're in control. (0.4)
+A flame is the drop. All the energy comes out at once, as heat and light.
+Your cells take the stairs. They break glucose down in lots of small steps, and each step has its own enzyme in charge of it. You met enzymes last time, inside the yeast.
+As it goes down the steps, a good part of the energy gets caught, in small molecules that carry it to wherever the cell needs it. If you do Biology, that's {A T P|ATP}. (0.4)
+The rest gets away as heat. And that's why you get hot when you run. (0.8)
+
+# 6. Bread is a string of sugar
+## chains
+Glucose is the main carbohydrate your body runs on. But think about bread, or pasta, or oats. They don't taste like sugar. So where's the glucose?
+It's in there. It's just been tied up. Those foods are full of starch, and starch is hundreds of glucose units, or even thousands, joined together in long chains. It's how a plant stores its sugar for later. (0.4)
+
+Your cells can't use a chain that big, so first it has to be cut up. And the thing that does the cutting is water.
+Every time a link is broken, one water molecule gets used up. That's called hydrolysis. Hydro is water, and lysis is splitting. Splitting, with water.
+You can taste this happening. Keep a bit of plain bread in your mouth for a minute, and it starts to turn sweet. There's an enzyme in your spit, and it's already cutting up the starch. (0.5)
+
+Your body makes chains, too. When there's more glucose around than you need, it joins some of it up and stores it in your liver and your muscles. That one's called glycogen.
+So that's our runner's reserve tank. When she's running low, she breaks the glycogen back down into glucose. (0.8)
+
+# 7. Three numbers on the label
+## label
+Alright, let's get to the numbers. How much energy is actually in food?
+Turn the packet over, and nearly all of it comes from just three things. Carbohydrates, which means sugars and starch. Proteins, like you'd get from eggs, or beans, or chicken. And fats and oils. (0.4)
+
+For each of those, your Data Book tells you how much energy your body can get out of one gram.
+Carbohydrates give {sixteen|16} {kilojoules|kJ}. Proteins give {seventeen|17}. And fats and oils give {thirty-seven|37}. (0.5)
+To get a feel for that, one gram of sugar is about a quarter of a teaspoon. And its {sixteen|16} {kilojoules|kJ} would warm a cup of water by about {fifteen|15} degrees. That's a lot, for a pinch of sugar.
+But look at those three numbers again. Sixteen and seventeen are almost the same. And then fat is more than double. Why would fat be so different? (0.8)
+
+# 8. Why fat packs more in
+## fats
+It's the same idea as petrol and ethanol, from last time. Look for the oxygen.
+Here's a glucose molecule. Six carbons, and six oxygens. That's one oxygen for every carbon.
+And here's a fat molecule. It's a big one, with three long tails, and those tails are nothing but carbon and hydrogen. This one has {fifty-seven|57} carbons. So how many oxygens do you think it has? (0.8)
+Six. The same as that tiny little glucose. (0.6)
+
+So the glucose is already part of the way to being burnt. The chemistry word for that is oxidised. Glucose is partly oxidised before you even eat it. The fat has barely started.
+Think of two candles. One's already burnt halfway down, and the other one is brand new. Light them both, and it's the new one that has more left to give. (0.5)
+
+Here's how you'd say that in an exam. Fat molecules are mostly long hydrocarbon chains, with very few oxygen atoms, so they're less oxidised to begin with. That means more energy is released, per gram, when they're fully oxidised to carbon dioxide and water.
+And be careful with one thing. Don't say it's because fat is a bigger molecule. We're comparing one gram with one gram, so the size of the molecule isn't the point. The oxygen is. (0.5)
+This is also why animals store their spare energy as fat. To carry the same energy as carbohydrate, you'd need more than twice the weight. A camel's hump isn't full of water. It's full of fat. (0.8)
+
+# 9. Working out the muesli bar
+## bar
+Okay, let's go and get that muesli bar.
+The label says six grams of fat, three grams of protein, and {twenty-five|25} grams of carbohydrate. How much energy is that?
+You take each one, and multiply its mass by its energy per gram.
+Fat first. Six times {thirty-seven|37} is {two hundred and twenty-two|222}.
+Protein. Three times {seventeen|17} is {fifty-one|51}.
+And carbohydrate. {Twenty-five|25} times {sixteen|16} is {four hundred|400}.
+Then add them up, and you get {six hundred and seventy-three|673} {kilojoules|kJ}. That's the whole method. Three multiplications, and one addition. (0.6)
+
+Now look at who's doing the work. Most of the energy comes from the carbohydrate, just because there's so much of it.
+But look at the fat. It's only six grams, and it's giving you about a third of the energy. (0.5)
+Two traps to watch for. A label usually has two columns, one for each serve, and one for every {hundred|100} grams. Check which one the question is asking about.
+And use the grams of each nutrient, not the mass of the whole bar. The bar weighs more than those three added together, because there are other things in it, like water. (0.8)
+
+# 10. How far will it get you?
+## drink
+Let's try a harder one, the kind you'd see in an exam. A bottle of sports drink has {thirty|30} grams of glucose in it. Our runner uses {fifteen hundred|1500} {kilojoules|kJ} every hour. How long will one bottle keep her going?
+Start with the energy. Glucose is a carbohydrate, so {thirty|30} times {sixteen|16} is {four hundred and eighty|480} {kilojoules|kJ}.
+Now the time. {Four hundred and eighty|480} divided by {fifteen hundred|1500} is {nought point three two|0.32}.
+Careful, though. That isn't {thirty-two|32} minutes. It's {nought point three two|0.32} of an hour. So multiply by {sixty|60}, and you get about {nineteen|19} minutes.
+A whole bottle, for nineteen minutes of running. (0.7)
+
+Now, some of you are thinking, hang on. Glucose is just a chemical. Couldn't I do this with moles? And yes, you could.
+{Thirty|30} grams, divided by {one hundred and eighty|180} grams per mole, is one sixth of a mole. Times {two thousand, eight hundred and three|2803}, and you get {four hundred and sixty-seven|467} {kilojoules|kJ}.
+So we've got {four hundred and eighty|480} one way, and {four hundred and sixty-seven|467} the other. Did we make a mistake?
+No. The {sixteen|16} is a typical value, for all kinds of carbohydrates, so it was never going to match glucose exactly.
+Here's how to choose. If the question is about food, use the Data Book food values. If it gives you a chemical equation, or {kilojoules per mole|kJ per mole}, use moles. (0.8)
+
+# 11. What your body can't get
+## body
+There's one more thing about those Data Book numbers. They say how much energy is available to your body. And that's a bit less than you'd get by burning the food completely.
+Why would that be? There are two reasons. (0.3)
+The first one's simple. You don't digest everything you eat. Some of it goes straight through.
+The second one is about protein. Protein has nitrogen in it, and your body can't burn that all the way. It gets rid of the nitrogen in your urine, as something called urea.
+And urea still has some chemical energy left in it. It's like pulling a log off the fire before it's finished burning. So protein never gets fully oxidised inside you. (0.8)
+
+# 12. Round and round
+## circle
+Let's step back, and put the whole picture together.
+Photosynthesis takes carbon dioxide out of the air, and stores sunlight in glucose. Respiration lets that energy out again, and puts the carbon dioxide back. So the same atoms go round, and round, and round.
+But the energy doesn't. It comes in as light, it does some work, and it drifts off as heat. That's why we need the sun to keep on shining. (0.5)
+And now you can see what a fuel really is. Ethanol is sunlight from last summer. Coal is sunlight from hundreds of millions of years ago. And a muesli bar is just the kind you can eat. (0.8)
+
+# 13. Your turn: the exam question
+## answer
+Right. Your turn. Here's one in the style of an exam.
+A tub of yoghurt has three grams of fat, eight grams of protein, and {fifteen|15} grams of carbohydrate. Part {A|(a)}, calculate the energy available from it. Part {B|(b)}, explain why fats release more energy per gram than carbohydrates.
+Pause the video, and have a proper go. I'll wait. (4)
+
+Okay, part {A|(a)}. Three times {thirty-seven|37} is {one hundred and eleven|111}. Eight times {seventeen|17} is {one hundred and thirty-six|136}. And {fifteen|15} times {sixteen|16} is {two hundred and forty|240}. Add those up, and it's {four hundred and eighty-seven|487} {kilojoules|kJ}.
+Write down every line of that. If you slip up on one of them, the person marking it can still see that you knew what you were doing. (0.5)
+
+Now part {B|(b)}. And here's an answer that wouldn't get you very far.
+Fats have more energy because they store more energy. (0.4)
+Can you see the problem? It just says the question back again. There's no reason in it, and it never mentions carbohydrates. (0.5)
+Here's a stronger one, and it goes in three steps. What the molecule looks like, what that means, and what happens to the energy.
+Fat molecules are mostly long hydrocarbon chains, with few oxygen atoms. So they are less oxidised than carbohydrates. So more energy is released per gram, when they are fully oxidised to carbon dioxide and water. (0.5)
+Structure, then oxidation, then energy. If you can remember those three words, you can build that answer again from nothing. (0.8)
+
+# 14. Can you explain it yourself?
+## recap
+Before you go, three quick questions. Say the answer out loud before I do.
+
+One. What's the energy change in photosynthesis, and is it endothermic or exothermic? (3)
+Light energy is transformed into chemical energy, and it's endothermic. (0.5)
+Two. Respiration and burning have the same equation for glucose. So what's different? (3)
+Respiration happens slowly, in small steps controlled by enzymes, and the cell catches a good part of the energy. Burning lets it all go at once, as heat and light. (0.5)
+And three. A snack has {ten|10} grams of fat, and {ten|10} grams of carbohydrate. How much energy is that? (5)
+{Three hundred and seventy|370}, plus {one hundred and sixty|160}, which is {five hundred and thirty|530} {kilojoules|kJ}. (0.7)
+
+If you got those, you're in great shape. And if one was a bit shaky, just go back to that part and watch it again.
+So, one last look at our runner. The sun shone on a field. A plant caught the light, and packed it into sugar. She ate it, and her cells took it apart, one small step at a time. And now she's at the top of the hill. (0.5)
+Next time, we'll put a proper number on all that uphill and downhill. It's called delta H, and once it makes sense, every energy question this year gets easier. (1.6)

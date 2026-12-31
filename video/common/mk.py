@@ -1,0 +1,8 @@
+"""Run in a lesson folder, after voice.py: timings.json + assets/scenes*.js -> index.html. The film's title is the first line of script.txt."""
+import json, glob, os, sys
+T = json.load(open("timings.json")); end = float(sys.argv[1]) if len(sys.argv) > 1 else T["duration"]
+s = open(os.path.join(os.path.dirname(__file__), "film.html.tpl")).read()
+if not os.path.exists("common"): os.symlink("../common/assets", "common")
+scripts = ["common/art.js", *sorted(glob.glob("assets/scenes*.js"))]
+for k, v in {"TITLE": open("script.txt").readline()[2:].strip(), "DURATION": f"{end:.3f}", "TIMINGS": json.dumps(T, ensure_ascii=False), "SCENES": "".join(f'<script src="{f}"></script>\n' for f in scripts)}.items(): s = s.replace("{{" + k + "}}", v)
+open("index.html", "w").write(s)
