@@ -8,7 +8,8 @@ let c = main;                      // the context every helper draws on
 let boxes = {};                    // name -> screen rectangle, refilled every frame
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, x) => a + (b - a) * x;
 const E = { lin: x => x, io: x => x < .5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2, out: x => 1 - (1 - x) ** 4, in: x => x ** 3, sine: x => (1 - Math.cos(Math.PI * x)) / 2,
-  back: x => 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2, spring: x => x >= 1 ? 1 : 1 - Math.exp(-6.5 * x) * Math.cos(11 * x) };
+  back: x => x <= 0 ? 0 : 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2, // exactly 0 at the start: rounding gives a tiny negative size, which the canvas rejects
+  spring: x => x >= 1 ? 1 : 1 - Math.exp(-6.5 * x) * Math.cos(11 * x) };
 const seg = (t, a, d, e = E.io) => e(clamp((t - a) / d));               // 0 -> 1 over [a, a + d]
 const span = (t, a, b, f = .35) => clamp((t - a) / f) * clamp((b - t) / f); // on between a and b, with soft ends
 const rnd = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
