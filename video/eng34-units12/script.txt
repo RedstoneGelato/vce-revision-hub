@@ -143,7 +143,7 @@ Broadening is when a meaning gets wider. A holiday used to be a holy day. Narrow
 Elevation is when it gets nicer. Nice itself used to mean foolish. Deterioration is when it gets worse. Silly once meant blessed. And shift is when it moves somewhere new, like the mouse on your desk. (0.4)
 Denotation is what a word literally points to. Connotation is the feeling that comes with it, and that can change as well. Slim and skinny. Same denotation, more or less. Very different feeling. (0.4)
 
-Then there are sense relations. That's synonymy, antonymy, hyponymy and hypernymy again. And idiom, where the whole means something the parts don't. Spill the beans. (0.3)
+Then there are sense relations. That's synonymy, antonymy, {hypo-nymy|hyponymy} and {hyper-nymy|hypernymy} again. And idiom, where the whole means something the parts don't. Spill the beans. (0.3)
 Semantic patterning is playing with meaning. Most of it is figurative language.
 A metaphor says one thing is another. A simile says it's like another. Personification makes something act like a person. Animation makes something lifeless seem alive. Hyperbole exaggerates. An oxymoron puts two opposites together, like deafening silence. Irony says one thing, and means another. And puns play on lexical ambiguity, where one word has two meanings. (0.4)
 Euphemism makes something sound softer. Passed away. Dysphemism makes it sound harsher. Australia's Macquarie Dictionary picked pervert glasses as its word for {twenty twenty-six|2026}. That's a compound for smart glasses with a camera, and nobody has to tell you what the speaker thinks of them. (0.4)
