@@ -11,7 +11,7 @@ Second, two big stories. How children learn language, and how English became Eng
 And third, the part I care about most. What those stories are really telling us, and how you turn that into an essay. (0.5)
 The first part moves quickly, so treat it like a tour. You'll see each term land on the wall as we go. Gold ones are listed for Units Three and Four. Blue ones are only listed for Units One and Two, and those are the ones that turn into ideas later on.
 And we'll take one sentence with us the whole way. It's a voice message from a friend. (0.3)
-Yeah nah, I'm gonna duck down the servo this arvo, ay. (0.5)
+Yeah nah, I'm gonna duck down the servo this arvo, {eh|ay}. (0.5)
 It sounds like nothing. By the end, you'll see how much is packed inside it. (0.7)
 
 ## phon
@@ -60,7 +60,7 @@ And a contraction squeezes words together. I am becomes I'm. (0.5)
 
 Then there's the very Australian one. The hypocoristic use of suffixes. You shorten a word, add an ending, and suddenly it's friendly. Arvo. Servo. Tradie.
 The meaning hasn't changed at all. The relationship has. (0.4)
-And one more, from Unit One. Morphological over-generalisation. That's when a little kid says goed, or mouses. Hold on to that one. It's worth more than it looks. (0.7)
+And one more, from Unit One. Morphological over-generalisation. That's when a little kid says {go-ed|goed}, or mouses. Hold on to that one. It's worth more than it looks. (0.7)
 
 ## lex
 Floor three. Lexicology. This is the study of words themselves, and it starts with word classes.
@@ -103,7 +103,7 @@ And last, syntactic patterning. Listing stacks things up. Parallelism repeats th
 ## cohere
 Floor five is the biggest, so we'll take it in two halves. Discourse and pragmatics. How whole texts hang together, and what people really mean in context.
 First, two words that always get mixed up. Cohesion is the links you can point to. Coherence is whether the whole thing makes sense. (0.4)
-So what creates cohesion? Start with lexical choice. Synonymy is similar meanings. Antonymy is opposites. Hyponymy is a member of a group, and hypernymy is the name of the whole group. So corgi is a hyponym, and dog is its hypernym.
+So what creates cohesion? Start with lexical choice. Synonymy is similar meanings. Antonymy is opposites. Hyponymy is a member of a group, and hypernymy is the name of the whole group. Hypo means under. Hyper means over. So corgi is a hyponym, and dog is its hypernym.
 Collocation is words that keep each other company. Fish and chips. Heavy rain.
 Then there's reference. Anaphoric reference points back. Mia's here, and she's early. Cataphoric reference points forward. Listen to this.
 Deictics only make sense if you know the situation. Here. Now. You. That one.
@@ -150,12 +150,12 @@ Euphemism makes something sound softer. Passed away. Dysphemism makes it sound h
 And last, one more from Unit One. Semantic over-generalisation. When a toddler points at a horse, and says dog. (0.7)
 
 ## tools
-So let's go back to our friend. Yeah nah, I'm gonna duck down the servo this arvo, ay. Six floors, one sentence.
+So let's go back to our friend. Yeah nah, I'm gonna duck down the servo this arvo, {eh|ay}. Six floors, one sentence.
 Phonology. Gonna is reduced and squashed, the way relaxed speech always is.
 Morphology. Servo and arvo both have that hypocoristic suffix.
 Lexicology. Everyday words, and not one of them is formal.
 Syntax. It's a declarative, with an adverbial at the end that tells us when.
-Discourse. Yeah nah is a discourse marker that softens a no, so nobody loses face. And ay invites you to agree.
+Discourse. Yeah nah is a discourse marker that softens a no, so nobody loses face. And {eh|ay} invites you to agree.
 Semantics. Nobody's a duck. It's a playful way to say, I'll be quick. (0.4)
 And every one of those is pointing at the same thing. We're close. We're relaxed. We're Australian.
 That's the move, right there. Don't just name a feature. Say what it does to the relationship. (0.8)
@@ -166,8 +166,8 @@ Part two. The stories. And the first one begins with a baby.
 Around their first birthday, most children say a word. Within a few years, they're chatting away in whole sentences. And nobody ever sat them down for a grammar lesson. (0.3)
 It happens in stages. First there's babbling. Then the one-word stage, where juice can mean I want some, or I spilled some. Then two words. Daddy gone. Then telegraphic speech, which is just the content words, like a telegram. Me want that one. And after that, the function words fill in. (0.4)
 
-But here's the clue. A child says, I goed to the park, and I saw two mouses.
-Where did they get that from? No adult says goed. So they can't just be copying. They've worked out a rule, all by themselves, and they've used it a little too widely.
+But here's the clue. A child says, I {go-ed|goed} to the park, and I saw two mouses.
+Where did they get that from? No adult says {go-ed|goed}. So they can't just be copying. They've worked out a rule, all by themselves, and they've used it a little too widely.
 That's over-generalisation. It looks like a mistake. It's really proof that there's a system. (0.5)
 
 So how do they do it? There are two explanations you need to know.
@@ -223,7 +223,7 @@ But don't push it too far. The standard does a real job. It lets strangers under
 
 ## rules
 Idea two. Every variety follows rules.
-This is the goed idea. If a three year old is following a system, then so is every adult on earth.
+This is the {go-ed|goed} idea. If a three year old is following a system, then so is every adult on earth.
 So when a speaker of an Aboriginal Australian English says, he tall, without the is, that isn't a mistake. It's a pattern, and it's used consistently. The same goes for the features of a migrant ethnolect.
 And it isn't only grammar. In many communities, silence is a comfortable part of a conversation. In a courtroom, somebody might read that silence as guilt. That's what's at stake when people don't recognise a system.
 Use this for Aboriginal Australian Englishes, for ethnolects, and for anything about attitudes.
@@ -306,7 +306,7 @@ Terminated comes from the Latin layer, so it sounds official. And the agentless 
 And three. What does the because step do in a paragraph? (4)
 It explains why the example matters, using an idea about how language works. (0.7)
 
-So, one last time. Yeah nah, I'm gonna duck down the servo this arvo, ay.
+So, one last time. Yeah nah, I'm gonna duck down the servo this arvo, {eh|ay}.
 Eleven words. In there, you've got sounds that shrink by rule, a suffix that turns strangers into mates, and a tiny act of kindness that saves somebody's face.
 None of it is lazy, and none of it is wrong. It's a system, and it's a choice, and it says who we are to each other.
 That's what Units One and Two were teaching you the whole time. Now go and use it. (1.6)
