@@ -13,3 +13,6 @@ voice-cache
 # link to common/assets, made by mk.py
 /*/common
 /*/pv/
+# renderer working folders
+.raw.hf-*/
+work-*/
