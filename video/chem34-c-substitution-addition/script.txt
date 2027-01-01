@@ -1,0 +1,75 @@
+# Substitution and addition reactions
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Swap it, or add it
+## hook
+Imagine you've got a full car. Every seat's taken. If someone else wants to get in, then somebody has to get out.
+Now imagine a car with empty seats. Somebody can just hop in. Nobody has to leave. (0.4)
+Carbon molecules are just like that. And those are the two reactions we're doing today. Swapping is called substitution. And hopping in is called addition.
+And if you can tell whether the seats are full, you'll always know which one it's going to be. (0.6)
+
+# 2. Full, or not full?
+## seats
+An alkane is full. Every carbon's already got four single bonds. There's no room. So the only thing it can do is swap.
+But an {al keen|alkene} has a double bond. Two carbons are holding on to each other with two hands. If they let go with one hand each, then suddenly each of them has a free hand. So two new atoms can hop on. (0.4)
+So single bonds means substitution. A double bond means addition. (0.8)
+
+# 3. Swapping onto an alkane
+## alkane
+Let's do a swap. Take ethane, and mix it with chlorine gas. In the dark, nothing happens.
+But shine ultraviolet light on it, and off it goes. One hydrogen comes off, and one chlorine goes on.
+So now you've got {chloro ethane|chloroethane}. And the hydrogen that came off joins the other chlorine, and makes {H C L|HCl}. (0.3)
+But there's a problem. It doesn't always stop there. Another hydrogen might get swapped. And then another. So you end up with a mixture, and that's annoying to separate. (0.8)
+
+# 4. Swapping the chlorine
+## halo
+But {chloro ethane|chloroethane} is really useful, because that chlorine is easy to swap for something else.
+Heat it up with sodium hydroxide, dissolved in water. The {O H|OH} comes in, and the chlorine goes out. Now it's ethanol. So that's how you turn it into an alcohol.
+Or, use ammonia instead. The {N H two|NH₂} comes in, and the chlorine goes out. Now it's an amine. (0.4)
+So think of a {halo alkane|haloalkane} as a halfway house. You don't usually want it for itself. You want what you can turn it into. (0.8)
+
+# 5. Hopping onto a double bond
+## alkene
+Now for addition. Let's take {eth een|ethene}. It's two carbons, with a double bond. And there are four things that you can add.
+Add hydrogen, with a nickel catalyst, and you get ethane. One hydrogen on each side.
+Add bromine, and you get a bromine on each side. And this one's very handy. Bromine is orange, and the product has no colour. So if the orange disappears, you know there was a double bond. (0.3)
+Add {H C L|HCl}. Hydrogen goes on one side, and chlorine on the other. And you get {chloro ethane|chloroethane}. But this time, there's no mixture.
+And add water. You need steam, a high pressure, and phosphoric acid as a catalyst. An {H|H} goes on one side, and an {O H|OH} on the other. And it's ethanol again. (0.8)
+
+# 6. Which side?
+## sides
+{Eth een|Ethene} is the same on both sides, so it doesn't matter which way round things go on. But what about {prop een|propene}?
+Say you add water. The {O H|OH} could go on the end carbon. That's {propane one ol|propan-1-ol}. Or it could go on the middle carbon. That's {propane two ol|propan-2-ol}.
+So you can get two products. They're isomers. And if an exam asks you what could form, you need to give both. (0.4)
+How can you tell? Look at the two carbons in the double bond. If they've got the same things attached, there's only one product. If they're different, there are two. (0.8)
+
+# 7. Nothing wasted
+## waste
+So you've just seen two ways to make ethanol. Which one would a factory choose?
+If you swap the chlorine, you get ethanol, and you also get salt. And you've got to get rid of that.
+But if you add water to {eth een|ethene}, every single atom ends up in the product. There's nothing left over. (0.3)
+We call that a hundred percent atom economy. And it's true for every addition reaction. So if you get to choose, adding is greener than swapping. (0.8)
+
+# 8. An exam question
+## exam
+Your turn. In the style of an exam.
+Part {A|(a)}. {But two een|But-2-ene} reacts with hydrogen bromide. Name the product. Part {B|(b)}. {One, bromo propane|1-bromopropane} is heated with sodium hydroxide solution. Name the organic product, and the type of reaction. Part {C|(c)}. You have two bottles. One's hexane, and the other's {hex one een|hex-1-ene}. How could you tell which is which?
+Pause it, and draw them. (4)
+
+Part {A|(a)}. It's got a double bond, so it's addition. Hydrogen on one side, and bromine on the other. Both sides are the same, so there's only one product. {Two, bromo butane|2-bromobutane}.
+Part {B|(b)}. The {O H|OH} swaps with the bromine. So it's {propane one ol|propan-1-ol}, and it's substitution. (0.3)
+Part {C|(c)}. Add a few drops of bromine to each one, and shake. The {hex one een|hex-1-ene} makes the orange colour disappear straight away. The hexane stays orange. (0.3)
+And say what you'd see in both of them. If you only describe one, you'll lose half of the marks. (0.8)
+
+# 9. Three quick questions
+## recap
+Three quick questions.
+One. Which one leaves a by-product? Addition, or substitution? (3)
+Substitution. Something always has to get out. (0.5)
+Two. What do you need, to turn {eth een|ethene} into ethane? (4)
+Hydrogen, and a nickel catalyst. (0.5)
+And three. {Chloro ethane|Chloroethane} reacts with ammonia. What do you get? (4)
+An amine. {Ethane one amine|Ethan-1-amine}. (0.7)
+
+So look for the double bond. If it's there, things hop on. If it's not, things have to swap.
+And we keep on ending up with alcohols. So what can you do with an alcohol? You can turn it into an acid, and then you can turn that into something that smells like bananas. That's next. (1.6)

@@ -1,0 +1,85 @@
+# Naming organic compounds
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. A name is an address
+## hook
+If I wanted to send you a letter, I'd need your address. And an address is a clever thing. It's got a country, and a street, and a number. Anyone in the world could use it, and they'd find exactly one house.
+The name of a molecule works the same way. It looks like nonsense at first. {Two, methyl, butane one, ol|2-methylbutan-1-ol}. But every bit of it is telling you something. (0.4)
+And if you know how to read it, you can draw the molecule. And if you've got the molecule, you can write the name.
+So let's learn how the address works. (0.6)
+
+# 2. The middle: how long is it?
+## stem
+Start with the middle of the name. That tells you how many carbons are in the main chain.
+One is meth. Two is eth. Three is prop. Four is {byoot|but}. (0.3)
+Those first four are just history, so you have to learn them. But after that, it's easy. Five is pent, like a pentagon. Six is hex. Seven is hept. And eight is oct, like an octopus. (0.8)
+
+# 3. The end: what family is it in?
+## family
+Now the end of the name. That tells you which family it belongs to.
+If it ends in ane, it's an alkane. Only single bonds. If it ends in {een|ene}, it's got a double bond.
+Oll, O L, is an alcohol. That's an {O H|OH}. {Oh ick acid|Oic acid} is a carboxylic acid. That's a carbon with a double bond to one oxygen, and an {O H|OH} as well. (0.3)
+And these two look very similar. {Al|-al}, A L, is an aldehyde. It's got a {C double bond O|C=O}, at the very end of the chain. And {own|-one}, O N E, is a ketone. It's got a {C double bond O|C=O} as well, but it's somewhere in the middle.
+An amine has nitrogen on it. And an amide has nitrogen, right next to a {C double bond O|C=O}. (0.8)
+
+# 4. The numbers
+## numbers
+So we know how long it is, and what family it's in. But where's the group?
+That's what the numbers are for. You number the carbons along the chain. And you start from the end that gives the group the smallest number.
+So look at this one. Three carbons, with an {O H|OH}. If it's on the end, it's {propane one ol|propan-1-ol}. And if it's in the middle, it's {propane two ol|propan-2-ol}. (0.4)
+And some groups don't need a number. A carboxylic acid is always at the end. It can't be anywhere else, because it uses up too many bonds. So it's always on carbon one, and you don't have to say so. (0.8)
+
+# 5. The front: what's hanging off it?
+## branches
+And the front of the name tells you about the branches.
+A little one carbon branch is called methyl. Two carbons, and it's ethyl. And chlorine is chloro, and bromine is bromo.
+So put it all together. Two, methyl, butane. Four carbons in a row. Only single bonds. And a one carbon branch, on carbon number two. (0.3)
+If you've got two of the same thing, say di. Three is tri. And if they're different, put them in alphabetical order. (0.8)
+
+# 6. A whole one
+## example
+Let's name this one, from the start.
+First, find the longest chain that has the functional group in it. Watch out, because it might go around a corner. So trace every path. Here, it's four carbons. So it's {byoot|but}.
+Second, the family. It's an {O H|OH}. So it ends in ol. (0.3)
+Third, number it. Start from the end that's closest to the {O H|OH}. So that's carbon one.
+And last, the branches. There's a methyl, on carbon two.
+So it's {two, methyl, butane one ol|2-methylbutan-1-ol}. There's our address from the start. (0.8)
+
+# 7. One, two or three?
+## alcohols
+Alcohols have one more label, and it'll be really useful later on. Primary, secondary, or tertiary.
+Find the carbon that's holding the {O H|OH}. Then ask, how many other carbons is it joined to?
+If it's one, it's primary. If it's two, it's secondary. If it's three, it's tertiary. (0.4)
+Don't count the hydrogens. And don't count how many {O H|OH}s there are. It's only about that one carbon, and its neighbours. (0.8)
+
+# 8. Esters
+## esters
+And there's one family that's a bit backwards. Esters.
+An ester is made from an alcohol, and an acid. And its name has two words, one from each.
+The alcohol part comes first, and it ends in {ill|-yl}. Then the acid part, and it ends in {oh eight|-oate}. So methanol and butanoic acid make methyl {beauty no eight|butanoate}. (0.3)
+To work out which part is which, look for the {C double bond O|C=O}. Everything on that side came from the acid. And everything on the other side of the oxygen came from the alcohol. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Name these three molecules. Part {A|(a)}. {C H three, C H two, C H two, C O O H|CH₃CH₂CH₂COOH}. Part {B|(b)}. A four carbon chain, with a chlorine on the second carbon. Part {C|(c)}. {C H three, C H two, C O O, C H three|CH₃CH₂COOCH₃}. And part {D|(d)}. Is {propane two ol|propan-2-ol} primary, secondary, or tertiary?
+Pause it, and write down all four. (5)
+
+Part {A|(a)}. Count the carbons, and don't forget the one in the acid group. That's four. So it's butanoic acid. No number needed.
+Part {B|(b)}. Four carbons, all single bonds. So it's {two, chloro, butane|2-chlorobutane}. Not three. You always use the smaller number. (0.3)
+Part {C|(c)}. It's an ester. On the side with the {C double bond O|C=O}, there are three carbons. So that's {propane oh eight|propanoate}. And there's one on the other side. So methyl {propane oh eight|propanoate}.
+Part {D|(d)}. The carbon with the {O H|OH} is joined to two other carbons. So it's secondary. (0.3)
+And if it asks for a name, give a name. Lots of people wrote a formula, and they didn't get the mark. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. How many carbons does hex mean? (3)
+Six. (0.5)
+Two. A molecule ends in {een|ene}. What's it got? (4)
+A carbon carbon double bond. (0.5)
+And three. An ester is made from ethanol, and ethanoic acid. What's its name? (5)
+Ethyl {ethane oh eight|ethanoate}. Alcohol first, then acid. (0.7)
+
+So it's an address. The middle is how long. The end is which family. The front is what's hanging off it. And the numbers tell you where.
+And the name tells you more than the shape. It can tell you if something will be a gas, or a liquid, or as thick as honey. How? That's next. (1.6)

@@ -1,0 +1,78 @@
+# Physical properties of organic compounds
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Why isn't wine a gas?
+## hook
+Here are two molecules. They're nearly the same weight. This one's propane. It's the gas in a barbecue bottle. And this one's ethanol. It's the alcohol in wine.
+Propane boils at minus forty-two degrees. And ethanol boils at plus seventy-eight. That's a difference of a hundred and twenty degrees. And they weigh almost exactly the same. (0.5)
+So what's going on? It can't be the weight.
+It's about how much the molecules like each other. And once you can see that, you can look at any molecule, and guess how it's going to behave. (0.6)
+
+# 2. What boiling really is
+## boil
+First, what actually happens when something boils?
+A lot of people think that the molecules break apart. They don't. Boil water, and it's still {H two O|H₂O}. The bonds inside each molecule don't break at all.
+What breaks is the pull between one molecule and the next one. In a liquid, they're all holding on to each other. And when it boils, they let go, and they fly off. (0.4)
+So the boiling point tells you how tightly they were holding on. A strong grip means you need a lot of energy. So it boils at a high temperature. (0.8)
+
+# 3. Three kinds of grip
+## forces
+There are three kinds of grip, and it goes from weak to strong.
+The weakest is called dispersion forces. Every molecule has them. Electrons slosh around, and for a tiny moment, one side's a bit negative. And that pulls on the molecule next to it.
+In the middle, there's {dipole dipole|dipole–dipole} attraction. Some molecules have one end that's always a bit positive, and one end that's always a bit negative. Like little magnets. You get that with a {C double bond O|C=O}, or with chlorine.
+And the strongest one is hydrogen bonding. That only happens when a hydrogen is joined straight to an oxygen, or a nitrogen. (0.4)
+So look for {O H|OH}, or {N H|NH}. That's how you spot it. (0.8)
+
+# 4. Back to the two molecules
+## compare
+So let's go back to our two.
+Propane is just carbon and hydrogen. So it's only got dispersion forces. That's a weak grip. It lets go at minus forty-two.
+Ethanol has an {O H|OH}. So its molecules can hydrogen bond to each other. That's a much stronger grip. So you need a lot more energy to pull them apart. (0.4)
+And that's the sentence they want. Name the force in each one. Say which one's stronger. And then say that it takes more energy to overcome. (0.8)
+
+# 5. Longer chains
+## length
+Now what if you make the chain longer?
+Every extra carbon brings more electrons, and more surface to touch. So the dispersion forces get stronger.
+Methane, with one carbon, boils at minus a hundred and sixty-two. Butane, with four, is at minus one. And hexane, with six, is at sixty-nine. That's a liquid. (0.3)
+And keep going, and it gets thick. Petrol has about eight carbons, and it runs like water. Engine oil has about thirty, and it pours slowly. And candle wax is solid.
+That's viscosity. Long molecules grip each other more, and they get tangled up, like spaghetti. So they don't flow as easily. (0.8)
+
+# 6. Branches
+## branch
+And what about the shape? Here are three molecules, and they've all got the same formula. {C five H twelve|C₅H₁₂}.
+The first one's a long, straight chain. It boils at thirty-six degrees. The second has one branch. Twenty-eight. And the third's almost a ball. It boils at only ten.
+It's the same atoms, and the same weight. So why? (0.3)
+Think about pencils, and ping pong balls. Pencils can lie right next to each other, and touch all the way along. But balls only touch at one little spot.
+Less contact means weaker dispersion forces. So more branches means a lower boiling point. (0.8)
+
+# 7. The strongest grip
+## acids
+So who wins? It's the carboxylic acids.
+They've got an {O H|OH}, and they've got a {C double bond O|C=O} right next to it. So two acid molecules can turn and face each other, and make two hydrogen bonds at once. It's like shaking hands with both hands.
+So an alcohol with three carbons boils at ninety-seven. And an acid that weighs the same boils at a hundred and eighteen. (0.4)
+So if they ask you to put some molecules in order, do it in two steps. First, sort them by their strongest force. And then, if there's a tie, the longer chain wins. (0.8)
+
+# 8. An exam question
+## exam
+Your turn. In the style of an exam.
+Here are four compounds. Butane. {Propane one ol|Propan-1-ol}. {Propane own|Propanone}. And ethanoic acid. They all have nearly the same molar mass. Part {A|(a)}. Put them in order, from the lowest boiling point to the highest. Part {B|(b)}. Explain why {propane one ol|propan-1-ol} boils higher than butane. Part {C|(c)}. Would {two methyl propane|2-methylpropane} boil higher, or lower, than butane?
+Pause it, and look for the strongest force in each one. (4)
+
+Part {A|(a)}. Butane only has dispersion forces. {Propane own|Propanone} has a {C double bond O|C=O}, so it's {dipole dipole|dipole–dipole}. {Propane one ol|Propan-1-ol} has hydrogen bonds. And ethanoic acid can make two. So that's the order.
+Part {B|(b)}. Butane's molecules are only held together by weak dispersion forces. {Propane one ol|Propan-1-ol} also has hydrogen bonds between its {O H|OH} groups, and they're stronger. So more energy is needed to separate them. (0.3)
+Part {C|(c)}. Lower. It's branched, so it's more compact. There's less contact between the molecules, so the dispersion forces are weaker. (0.3)
+And never say that the bonds in the molecule break. It's the forces between the molecules. That one costs marks every year. (0.8)
+
+# 9. Three quick questions
+## recap
+Three quick questions.
+One. When ethanol boils, which bonds inside the molecule break? (4)
+None of them. Only the attractions between the molecules. (0.5)
+Two. What do you need for a hydrogen bond? (4)
+A hydrogen that's joined to an oxygen, or a nitrogen. (0.5)
+And three. Which boils higher? Pentane, or hexane? (3)
+Hexane. It's a longer chain, so it's got stronger dispersion forces. (0.7)
+
+So it's all about grip. More surface is more grip. An {O H|OH} is a lot more grip. And an acid has the most of all.
+So now we can name them, and we know how they behave. It's time to change them. How do you turn one molecule into a completely different one? That's next. (1.6)

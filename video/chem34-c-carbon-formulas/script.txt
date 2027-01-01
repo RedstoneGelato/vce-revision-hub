@@ -1,0 +1,87 @@
+# Carbon compounds: why so many, and how we draw them
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The building block
+## hook
+Nylon, and sugar. Petrol, and perfume. The caffeine in your coffee, and the skin on your hands. They've got almost nothing in common.
+Except for one thing. They're all built around the same kind of atom. Carbon.
+There are more than ten million different carbon compounds that we know about. That's far more than all the compounds without carbon put together. (0.4)
+So what's so special about it? And when there are that many, how on earth do you write them all down? That's what today is about. (0.6)
+
+# 2. Four hands
+## hands
+Think of atoms as people who like to hold hands. Hydrogen only has one hand. So once it's holding on to something, it's finished.
+Oxygen has two hands. Nitrogen has three. And carbon has four. (0.3)
+That's because carbon has four electrons in its outer shell, and it's looking for four more. So it makes four bonds. Always four. Never three, and never five.
+And that's the first thing to check in any drawing. Count the bonds around every carbon. If one of them doesn't have four, something's wrong. (0.8)
+
+# 3. It loves itself
+## chains
+But silicon has four hands as well. And there aren't ten million silicon compounds. So there's got to be something else.
+Carbon is really good at holding hands with itself. The bond between two carbons is very strong. So you can join them up in a long line, hundreds of them, and the line doesn't fall apart.
+You can make branches. You can make rings. It's like having a box of building blocks that clip together in every direction. (0.3)
+And it can hold on with two hands at once. That's a double bond. If a molecule's got one of those between its carbons, we call it unsaturated. It means there's room for more hydrogen. (0.8)
+
+# 4. Where the action is
+## groups
+Now, a plain chain of carbon and hydrogen is a bit boring. It doesn't react with much.
+But swap one of the hydrogens for something else, and everything changes. Put an oxygen and a hydrogen on the end, and it's an alcohol. Put a nitrogen on, and it's an amine.
+Those little groups are called functional groups. They're where the reactions happen. (0.3)
+So think of it like a tool. The chain's the handle. And the functional group is the bit on the end that does the work. (0.8)
+
+# 5. Writing it down
+## four
+So how do you write one down? There are four ways, and you need all of them. Let's use the same molecule each time. It's an alcohol, with four carbons.
+First, the molecular formula. {C four, H ten, O|C₄H₁₀O}. It just counts the atoms. It doesn't tell you how they're joined. (0.3)
+Second, the structural formula. You draw every atom, and every bond. It shows you everything. But it takes forever.
+Third, the semi-structural formula. You write it out in a line, one carbon at a time. {C H three, C H two, C H two, C H two, O H|CH₃CH₂CH₂CH₂OH}. It's quick to write, and you can still see how it's joined. (0.4)
+And the fourth one is the strange one. (0.8)
+
+# 6. The zigzag
+## zigzag
+It's called a skeletal structure, and it's just a zigzag line. So where did all the atoms go?
+Every corner is a carbon. And every end is a carbon. So count them. One, two, three, four.
+And the hydrogens aren't drawn, because you can work them out. Every carbon has four bonds. So if you can only see two of them, then the other two must be hydrogens. (0.4)
+But anything that isn't carbon or hydrogen has to be written in. And so do the hydrogens that are attached to it. So you have to write the {O H|OH}.
+It looks odd at first. But once you're used to it, you'll never want to go back. (0.8)
+
+# 7. Same atoms, different molecule
+## isomers
+Here's something that surprises people. You can have two molecules with exactly the same atoms, and they're completely different things.
+Take {C four H ten|C₄H₁₀}. You can join all four carbons in a straight line. Or you can put three in a line, and hang the other one off the middle. It's the same formula, but they're different molecules. They even boil at different temperatures.
+They're called structural isomers. Same molecular formula, different structure. (0.4)
+You can change the chain, like that. You can change the position of a group. Put the {O H|OH} on the end, or put it in the middle.
+Or you can change the group itself. And then they're not even in the same family.
+But be careful. If you just bend it, or turn it around, that's not an isomer. Trace along the carbons with your finger. If it's the same path, then it's the same molecule. (0.8)
+
+# 8. Working out a formula
+## percent
+One more skill. Somebody gives you a mystery liquid. It's {fifty-four point five|54.5} percent carbon, {nine point one|9.1} percent hydrogen, and {thirty-six point four|36.4} percent oxygen. What's its formula?
+Pretend you've got a hundred grams of it. So those percentages are just grams.
+Now turn each one into moles. Divide by twelve, and by one, and by sixteen. That gives you {four point five four|4.54}, {nine point one|9.1}, and {two point two eight|2.28}. (0.3)
+Divide them all by the smallest one. And you get two, to four, to one. So the simplest formula is {C two, H four, O|C₂H₄O}. That's the empirical formula.
+One of those weighs forty-four. But the real molecule weighs eighty-eight. So it must be two of them. {C four, H eight, O two|C₄H₈O₂}. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Here's a skeletal structure. It's a zigzag with five corners and ends, and an {O H|OH} on the second carbon. Part {A|(a)}. Write its semi-structural formula. Part {B|(b)}. Write its molecular formula. Part {C|(c)}. Draw, or describe, one isomer that's also an alcohol.
+Pause it, and have a go. (4)
+
+Part {A|(a)}. Start at one end. {C H three|CH₃}. Then the carbon with the {O H|OH} on it. It's already got three bonds, so it only has one hydrogen. Then two more {C H two|CH₂}'s, and a {C H three|CH₃}. (0.4)
+Part {B|(b)}. Count them up. Five carbons, twelve hydrogens, and one oxygen. {C five, H twelve, O|C₅H₁₂O}.
+Part {C|(c)}. Just move the {O H|OH}. Put it on the end, or put it on the middle carbon. (0.3)
+And check every carbon. Four bonds each. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. How many bonds does carbon always make? (3)
+Four. (0.5)
+Two. In a skeletal structure, what's at every corner? (3)
+A carbon. And enough hydrogens to give it four bonds. (0.5)
+And three. Two molecules have the same molecular formula, but a different structure. What are they called? (4)
+Structural isomers. (0.7)
+
+So carbon makes four bonds, and it's happy to make them with itself. And that's why there are millions of them.
+But millions of molecules need millions of names. You can't just make them up. So chemists invented a system. Once you know the rules, you can name nearly anything. That's next. (1.6)
