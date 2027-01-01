@@ -29,7 +29,7 @@ So we need something to even out the charge. And that's the salt bridge.
 It can be as simple as a strip of filter paper, soaked in potassium nitrate. It's full of ions that are free to move. Potassium ions, which are positive, and nitrate ions, which are negative.
 The first beaker is too positive, so the negative nitrate ions go there. And the second beaker is too negative, so the positive potassium ions go there. (0.4)
 Both sides stay balanced, and the electrons can keep on flowing. And the light comes on. (0.5)
-So be careful with this. Electrons go through the wire. Ions go through the salt bridge. Electrons never swim through the water. (0.8)
+So be careful with this. Electrons go through the wire. Ions go through the salt bridge. No electrons ever swim through the water. (0.8)
 
 # 5. A battery from the kitchen
 ## lemon
@@ -75,7 +75,7 @@ If an exam asks what you'd observe, that's what they want. Something you could s
 ## weigh
 You can even work out how much it changes. And it's just moles again.
 Say the zinc electrode loses {nought point six five four|0.654} grams. One mole of zinc is {sixty-five point four|65.4} grams. So that's {nought point nought one|0.0100} moles of zinc gone.
-For every zinc that leaves, one copper arrives. So {nought point nought one|0.0100} moles of copper has built up on the other side. Times {sixty-three point five|63.5}, and that's {nought point six three five|0.635} grams. (0.4)
+For every zinc that leaves, one copper arrives. So {nought point nought one|0.0100} moles of copper has built up over there. Times {sixty-three point five|63.5}, and that's {nought point six three five|0.635} grams. (0.4)
 So they aren't the same number of grams. The atoms don't weigh the same. But it's the same number of atoms.
 And what's happened in the liquids? In the zinc beaker, there are more zinc ions now. So that concentration's gone up. And in the copper beaker, the copper ions are getting used. So that one's gone down. (0.5)
 And as that keeps going, the push gets weaker and weaker. There's less and less left to react. So the voltage slowly drops, until it gets to zero. And that's what a flat battery is.
@@ -103,7 +103,7 @@ So there are three rules. It has to have ions. It can't react. And it can't make
 # 12. When there's no metal
 ## inert
 Sometimes a half cell doesn't have any metal in it. Say it's iron three plus, turning into iron two plus. They're both dissolved. So what do you connect the wire to?
-You put in something that conducts, but won't join in. Usually that's platinum, or graphite. We call it an inert electrode.
+You put in something that conducts, but won't join in. Usually that's platinum, or graphite. We call that kind of electrode inert.
 It's like a table at a swap meet. It doesn't buy anything, and it doesn't sell anything. It just gives the electrons somewhere to change hands. (0.8)
 
 # 13. What would you see?
@@ -120,7 +120,7 @@ So if they ask you, why use graphite? You need two reasons. It conducts electric
 ## primary
 So why does a battery go flat? Because one of its chemicals runs out. When the zinc's gone, or the copper ions are gone, there's nobody left to pass electrons.
 Batteries like the ones in a torch are called primary cells. Everything they'll ever have is sealed inside on the day they're made. They use a paste, instead of beakers of liquid, so you can carry them about.
-And you can't recharge them. By the time they're flat, the products have drifted away, or changed form, so you can't push the reaction back again. (0.8)
+And you can't recharge them. By the time they're flat, the products have drifted away, or changed form, so it's impossible to push the reaction backwards. (0.8)
 
 # 15. Drawing it in an exam
 ## sketch

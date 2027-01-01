@@ -5,9 +5,11 @@ import speaker
 SAY = {"+": " plus ", "%": " percent ", "=": " equals ", "×": " times ", "÷": " over ", "°": " degrees ", "→": " ", "&": " and "}
 SAME = [("isation", "ization"), ("ise", "ize"), ("ising", "izing"), ("our", "or"), ("practise", "practice"), ("litre", "liter"), ("metre", "meter"), ("grey", "gray"), ("millilitres", "ml"), ("mils", "ml"), ("anymore", "any more"), ("setup", "set up")]
 DIGIT = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), range(13)))
+NEG = set("not never no cant dont wont isnt doesnt didnt arent wasnt couldnt wouldnt havent hasnt without".split())
 def norm(s):
     s = re.sub(r"[-−](?=\d)", " minus ", s.lower())
     for a, b in SAY.items(): s = s.replace(a, b)
+    s = re.sub(r"\bnumber (?=(one|two|three|four|five|six|seven|eight|nine|ten)\b)", "", s)  # heard as "1."
     return [str(DIGIT.get(x, x)) for x in re.sub(r"[^a-z0-9 ]", "", re.sub(r"[-–—/]", " ", s)).split()]
 def flat(s):
     s = s.replace(" ", "")
@@ -18,6 +20,7 @@ def score(text, heard):
     A, B, v = norm(text), norm(heard), 0
     for op, i, j, k, m in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
         a, b = " ".join(A[i:j]), " ".join(B[k:m])
+        if op != "equal" and len(NEG & set(A[i:j])) != len(NEG & set(B[k:m])): v += 9  # a lost or added "not" turns the sentence round
         if op == "equal" or re.search(r"\d", b) or flat(a) == flat(b) or (not b and not set(A[i:j]) - {"plus", "minus", "equals", "over", "times", "percent"}): continue
         r = difflib.SequenceMatcher(None, flat(a), flat(b)).ratio(); v += 0 if r > .84 else max(len(flat(a)), len(flat(b))) * (1 - r)
         if r < .7 and len(flat(b)) > 3 and set(B[k:m]) <= set(A): v += 8  # it said other words of the same line: "reduction is loss" for "reduction is gain", or a phrase twice
