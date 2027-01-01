@@ -1,0 +1,86 @@
+# The equilibrium constant Kc and the reaction quotient Q
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The number that doesn't change
+## hook
+Let's run an experiment three times. Same reaction, same temperature. But each time, we'll start with completely different amounts.
+And each time, we wait for equilibrium, and we measure what's in there. And the answers are all different. It looks like a mess. (0.4)
+But then somebody tried multiplying them, and dividing them, in just the right way. And out came the same number. Every single time.
+It's as if the reaction knows where it wants to end up. That number is called the equilibrium constant. {K C|Kc}. (0.6)
+
+# 2. Building the fraction
+## build
+So how do you work it out? It's a fraction. Products on the top, and reactants on the bottom.
+Let's do this one. Hydrogen, plus iodine, makes two hydrogen iodide.
+Hydrogen iodide is the product, so it goes on the top. Hydrogen and iodine go on the bottom, multiplied together.
+And the big number in front of each one becomes a power. There's a two in front of hydrogen iodide. So it's hydrogen iodide, squared. (0.4)
+And the square brackets mean concentration, in moles per litre. So it's never moles, and it's never grams. And they have to be the concentrations at equilibrium. (0.8)
+
+# 3. A bigger one
+## bigger
+Let's try the famous one. Nitrogen, plus three hydrogen, makes two ammonia.
+Ammonia on the top, and it's squared. Nitrogen on the bottom. And hydrogen on the bottom too, to the power of three.
+Notice that they're multiplied. Never add them. If you see a plus sign in a {K C|Kc} expression, something's gone wrong. (0.8)
+
+# 4. The units
+## units
+{K C|Kc} can have units, and they change from one reaction to the next. So here's how to find them.
+Just replace every bracket with an M, for moles per litre, and cancel.
+For ammonia, the top is M squared. The bottom is M, times M cubed. That's M to the four. Two on the top, and four on the bottom, leaves M to the minus two. (0.3)
+For hydrogen iodide, it's two on the top, and two on the bottom. They cancel, so there aren't any units at all.
+The quick way is to add up the numbers on the product side, and take away the numbers on the reactant side. (0.8)
+
+# 5. What the number tells you
+## size
+So what does the number mean? It tells you how far the reaction goes.
+If {K C|Kc} is huge, the top of the fraction is much bigger than the bottom. So at equilibrium, it's nearly all products.
+If {K C|Kc} is tiny, it's nearly all reactants. The reaction has hardly moved.
+And if it's somewhere around one, you've got a good mix of both. (0.4)
+Here's one that should make you glad. You're surrounded by nitrogen and oxygen right now. They could react, and make a poisonous gas. But {K C|Kc} for that is about {nought point, thirty zeros, four|4 × 10⁻³¹}. So it basically doesn't happen. (0.3)
+But be careful. {K C|Kc} tells you how far. It doesn't tell you how fast. (0.8)
+
+# 6. Flip it, double it
+## flip
+Now, {K C|Kc} belongs to one equation, at one temperature. Change the equation, and the number changes too.
+If you write the reaction backwards, then the top and the bottom swap over. So it's one, over {K C|Kc}. If it was four, now it's a quarter.
+And if you double all the numbers in front, then every power doubles. So you square it. Four becomes sixteen. (0.4)
+It's the same gases, in the same tube. You just described them differently. So always write the equation next to the number. (0.8)
+
+# 7. What changes it
+## change
+So what can really change {K C|Kc}? Only one thing. Temperature.
+Add more of something? It doesn't change. Squash it into a smaller space? It doesn't change. Add a catalyst? It doesn't change.
+All of those might push the reaction around for a while. But it always settles back to the same {K C|Kc}. (0.4)
+When you do change the temperature, which way does it go? That depends on {delta H|ΔH}. If the forward reaction takes in heat, then heating it helps it along, and {K C|Kc} goes up. If the forward reaction gives out heat, then heating it holds it back, and {K C|Kc} goes down. (0.8)
+
+# 8. Are we there yet?
+## quotient
+But what if you haven't got to equilibrium yet? You can still put your numbers into the fraction. We just give it a different name. We call it Q, the reaction quotient.
+It's like checking a map while you're driving. {K C|Kc} is the place you're going. Q is where you are now. (0.3)
+Say {K C|Kc} is fifty. You measure what's in there, and Q comes out as twenty-five. It's too small. That means there isn't enough product yet. So the reaction goes forward, and makes more.
+If Q comes out bigger than {K C|Kc}, there's too much product. So it goes backwards.
+And if Q equals {K C|Kc}, you've arrived. That's equilibrium. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Two {S O two|SO₂}, plus oxygen, makes two {S O three|SO₃}. At a certain temperature, {K C|Kc} is {twenty-five|25}. Part {A|(a)}. Write the expression for {K C|Kc}, and work out its units. Part {B|(b)}. At one moment, the concentrations are {nought point two|0.20} of {S O two|SO₂}, {nought point one|0.10} of oxygen, and {nought point four|0.40} of {S O three|SO₃}. Which way will the reaction go? Part {C|(c)}. What's {K C|Kc} for the reverse reaction?
+Pause it, and try all three. (5)
+
+Part {A|(a)}. {S O three|SO₃} squared, on the top. {S O two|SO₂} squared, times oxygen, on the bottom. The top is M squared, and the bottom is M cubed. So the units are M to the minus one.
+Part {B|(b)}. Work out Q. {Nought point four|0.40} squared is {nought point one six|0.16}. {Nought point two|0.20} squared, times {nought point one|0.10}, is {nought point nought nought four|0.0040}. Divide, and you get {forty|40}. (0.3)
+That's bigger than {twenty-five|25}. So there's too much product, and it goes backwards, until Q comes down to {twenty-five|25}.
+Part {C|(c)}. Flip it. One, over {twenty-five|25}, is {nought point nought four|0.040}. And the units flip too, so it's just M. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. {K C|Kc} is ten to the minus eight. Is there much product? (4)
+Hardly any. It's nearly all reactants. (0.5)
+Two. Q is smaller than {K C|Kc}. Which way does it go? (4)
+Forward. It needs to make more product. (0.5)
+And three. Name the only thing that can change {K C|Kc}, for a given equation. (4)
+Temperature. (0.7)
+
+So {K C|Kc} is the destination, and Q is where you are right now.
+But to use it, you need to know the concentrations at equilibrium. And usually, you only know what you started with. So how do you get from one to the other? With a little table, called an ice table. That's next. (1.6)

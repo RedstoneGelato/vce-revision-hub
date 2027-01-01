@@ -1,0 +1,82 @@
+# Collision theory and the rate of reaction
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Fast and slow
+## hook
+A firework is over in a second. An old iron gate takes twenty years to rust away. They're both chemical reactions. So why is one so fast, and the other so slow?
+And why does milk last a week in the fridge, but only a day on the bench? It's the same milk. (0.4)
+It turns out you can explain nearly all of it with one simple picture. Little particles, flying around, and bumping into each other.
+Once you've got that picture in your head, you can make a reaction go faster or slower whenever you like. And that's what factories do all day long. (0.6)
+
+# 2. The three rules
+## collide
+For two particles to react, three things have to happen.
+First, they have to hit each other. That sounds obvious, but it's where everything starts. If they never meet, nothing happens.
+Second, they have to hit hard enough. Most of the time they just bounce off, like two bumper cars. You need enough energy to start breaking the old bonds. And that's the activation energy. (0.3)
+And third, they have to hit the right way round. The parts that are going to join need to be facing each other. It's like a key going into a lock. It doesn't matter how hard you push it, if it's backwards. (0.4)
+Most collisions fail at least one of those. Only a tiny few actually work. We call those the successful collisions. And the rate of a reaction is just how many of those you get, every second. (0.8)
+
+# 3. More collisions
+## more
+So how do you get more of them? Well, one way is to have more collisions altogether. Picture a dance floor.
+If there are only ten people on it, they hardly ever bump into each other. If there are a hundred, they can't stop bumping into each other. That's concentration. More particles in the same space, so they collide more often. (0.3)
+Or keep the same people, and push the walls in. That's pressure, for a gas. It's the same particles, in less space. (0.3)
+And then there's surface area. If you've got a big lump of something, only the outside can react. All the particles in the middle are just sitting there, waiting. So crush it up, and now there's outside everywhere. That's why you start a campfire with little sticks, and not with a log. (0.4)
+All three of those do the same job. They make collisions more frequent. Learn that word. Frequent. It's the word the examiners are looking for. (0.8)
+
+# 4. Better collisions
+## temp
+Now temperature is different. Let's warm it up, and see why.
+The particles move faster. So yes, they do hit each other a little bit more often. But that's not the main thing. The main thing is that they hit harder. (0.3)
+Think about a class of students trying to jump over a bar. On a normal day, maybe two of them can do it. Now give everyone slightly bouncier shoes. Everyone only jumps a little bit higher. But suddenly ten of them get over. (0.4)
+That's why warming something by just ten degrees can nearly double the rate. You didn't double the energy. You got a lot more of them over the bar. (0.8)
+
+# 5. The energy graph
+## curve
+There's a graph that shows this, and it comes up all the time. It has a long name. The {Maxwell Boltzmann|Maxwell–Boltzmann} distribution.
+Along the bottom is energy. Up the side is the number of particles. So it's a hill. A few particles are slow, over here. Most of them are in the middle. And a few are really fast, out in the tail. (0.3)
+Now draw a line for the activation energy. That's our bar. Only the particles past that line have enough energy to react. So look at the area under the curve, past the line. It's tiny.
+Now heat it up. The hill gets lower, and it stretches out to the right. And the area past the line gets a lot bigger. (0.4)
+Notice the bar didn't move. The activation energy is the same. It's the particles that changed.
+So in an exam, you'd say this. At the higher temperature, a greater proportion of collisions have energy greater than the activation energy. So there are more successful collisions, every second. (0.8)
+
+# 6. Measuring a rate
+## measure
+So how do you actually measure how fast something's going? You watch something that changes.
+If it makes a gas, you can catch it in a syringe, and read the volume. Or leave it open on a balance, and watch the mass go down as the gas floats away. Or you could watch a colour fade, or the {P H|pH} change. (0.4)
+Let's do one. Drop a strip of magnesium into acid, and catch the hydrogen.
+At first, the line goes up steeply. That's the fastest part. There's lots of acid, and lots of magnesium, so there are lots of collisions.
+Then it starts to bend over. The particles are getting used up, so they meet less often.
+And then it goes flat. Something has run out. In this case, it's the magnesium. So it's finished. (0.4)
+How steep the line is tells you how fast. And how high it ends up tells you how much. Keep those two apart. (0.8)
+
+# 7. Changing the graph
+## change
+And that's what they love to test. Change something, and ask what the new line looks like.
+Let's crush the magnesium into powder, but use the same mass. It's got more surface, so it's faster. The line is steeper. But there's still the same amount of magnesium. So it ends up at the same height. (0.3)
+What if we warm the acid instead? It's the same answer. Steeper, and the same height.
+Now what if we use half as much magnesium? Now there's less to react. So it ends up at half the height. (0.4)
+So always ask yourself two questions. Did I change how often, or how hard, they hit? That's the steepness. And did I change the amount of the thing that runs out? That's the height. (0.8)
+
+# 8. An exam question
+## exam
+Your turn. In the style of an exam.
+One gram of marble chips is dropped into plenty of acid. The carbon dioxide is collected, and its volume is graphed. Part {A|(a)}. Explain why the graph is steepest at the start. Part {B|(b)}. The same mass of marble is used again, but as a powder. Describe how the graph would be different. Part {C|(c)}. Explain, using collisions, why warming the acid makes the reaction faster.
+Pause it, and have a try. (4)
+
+Part {A|(a)}. At the start, the acid is at its most concentrated, and the chips are at their biggest. So collisions are the most frequent. As they get used up, collisions get less frequent, and it slows down.
+Part {B|(b)}. It'd be steeper at the start, because powder has a bigger surface area. But it would level off at the same volume, because the amount of marble is the same. Say both halves. (0.3)
+Part {C|(c)}. At the higher temperature, a greater proportion of collisions have energy above the activation energy. So there are more successful collisions per second. And they're a bit more frequent, too. (0.8)
+
+# 9. Three quick questions
+## recap
+Three quick questions.
+One. What three things does a successful collision need? (4)
+They have to hit. Hard enough. And the right way round. (0.5)
+Two. You double the concentration of the acid, and there was already plenty of it. Does the final volume of gas change? (5)
+No. It gets there sooner, but the other reactant decides how much. (0.5)
+And three. When you heat something up, what happens to the activation energy? (4)
+Nothing. It stays the same. More particles can get over it. (0.7)
+
+So that's rates. Make them hit more often, or make them hit harder.
+But heating things up costs money, and it burns fuel. What if, instead of making everybody jump higher, you could just lower the bar? You can. It's called a catalyst, and it's next. (1.6)

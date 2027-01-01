@@ -1,0 +1,84 @@
+# Reversible reactions and dynamic equilibrium
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The bottle that isn't doing anything
+## hook
+Here's a bottle of soft drink, with the lid on. It looks like nothing is happening in there. No bubbles. Nothing.
+But if you could see the carbon dioxide, you'd see that it's crazy in there. Every second, billions of molecules jump out of the drink, into the gas at the top. And every second, billions of them dive back in. (0.4)
+They're going both ways, at exactly the same speed. So nothing seems to change.
+That's called dynamic equilibrium. And it's hiding in your blood, and in the ocean, and in most of the chemical factories in the world. (0.6)
+
+# 2. There and back
+## both
+Most of the reactions you've met so far only go one way. Burn a piece of paper, and you can't unburn it. We call that irreversible.
+But a lot of reactions can go backwards. Here's a famous one. {N two O four|N₂O₄} is a gas with no colour. And it can split in half, and make two {N O two|NO₂}. And that one's brown.
+But if two of the brown ones bump into each other, they can join up again. So it goes both ways. (0.3)
+And we show that with a special arrow. Two half arrows, pointing in opposite directions. It means this reaction is reversible. (0.8)
+
+# 3. Watching it settle
+## settle
+Let's watch one from the very start. We'll put the clear gas in a sealed tube.
+At first, there's lots of it, so the forward reaction is fast. And there's no brown gas at all, so the reverse reaction can't even start.
+But as the brown gas builds up, they start to meet, and join back together. So the reverse reaction gets faster. And the clear gas is getting used up, so the forward reaction gets slower. (0.4)
+One's slowing down, and the other's speeding up. So sooner or later, they have to meet. And when they do, for every one that splits, another one joins up.
+So from then on, the colour stops changing. That's equilibrium. (0.8)
+
+# 4. What dynamic means
+## dynamic
+Now, this is where people get caught. The reaction hasn't stopped.
+Think of a shop that's full. There's a person at the door. Every time somebody walks out, they let one more person in. If you count the people inside, it's always fifty. But they're not the same fifty. They're coming and going all day. (0.4)
+That's why it's called dynamic. Both reactions are still going. They just cancel each other out.
+So there are two things to say about equilibrium. The forward rate equals the reverse rate. And the concentrations stay constant. (0.4)
+And constant doesn't mean equal. You might have ten of one, and a thousand of the other. They don't have to match. They just have to stay the same. (0.8)
+
+# 5. It has to be closed
+## closed
+There's one rule. It only works if nothing can get in, or get out. A closed system.
+Open the bottle, and the gas escapes. Now there's nothing left to dive back in. So the carbon dioxide keeps leaving, and leaving, until your drink is flat.
+It was trying to get to equilibrium the whole time. It just never got the chance. (0.8)
+
+# 6. Reading the graph
+## graph
+You'll often see this as a graph. Time goes along the bottom, and concentration goes up the side.
+The reactant starts high, and it falls. The product starts at zero, and it climbs. And then both lines go flat. Flat means equilibrium. (0.3)
+But look at how much each one changed. Here, the clear gas went down by {nought point four|0.40}. And the brown gas went up by {nought point eight|0.80}. Twice as much. Why?
+Because that's what the equation says. One {N two O four|N₂O₄} makes two {N O two|NO₂}. So the changes always follow the numbers in the equation. (0.4)
+The changes do. The amounts at the end don't have to. (0.8)
+
+# 7. The graph gets poked
+## poke
+Now what if the lines are flat, and then something suddenly happens?
+If one line jumps straight up, then somebody's added more of that one. You can't make a chemical that quickly with a reaction. Somebody must have tipped it in.
+Then all the lines start to curve. The system's been knocked off balance, and it's finding a new one. And then they go flat again. (0.3)
+So a straight jump means, someone did something. A curve means, the reaction's catching up. And flat means equilibrium. You can read the whole story from that. (0.8)
+
+# 8. Fast isn't far
+## extent
+There are two words here that sound alike, and they're not. Rate, and extent.
+Rate is how fast you get there. Extent is how far you go. (0.3)
+Think of two people walking to the shops. One runs, and the other one strolls. They go at different rates. But they both end up at the same shop.
+A catalyst is like running. It speeds up the forward reaction and the reverse reaction, by the same amount. So you get to equilibrium sooner. But it's the same equilibrium. You don't get any more product. (0.4)
+If you want to change where you end up, you need to do something else. And that's coming soon. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Carbon monoxide and hydrogen react to make methanol, and it's reversible. One carbon monoxide, plus two hydrogen, makes one methanol. In a one litre vessel, there's one mole of carbon monoxide, and two moles of hydrogen. At equilibrium, there's {nought point four|0.40} moles of methanol. Part {A|(a)}. How much carbon monoxide, and how much hydrogen, is left? Part {B|(b)}. Describe what happens to the forward and reverse rates, from the start, until equilibrium. Part {C|(c)}. A student says, the reaction has stopped. Is that right?
+Pause it, and have a go. (4)
+
+Part {A|(a)}. To make {nought point four|0.40} of methanol, you use {nought point four|0.40} of carbon monoxide. So {nought point six|0.60} is left. And you use twice as much hydrogen. That's {nought point eight|0.80}. So {one point two|1.20} is left.
+Part {B|(b)}. The forward rate starts high, and falls, as the reactants get used up. The reverse rate starts at zero, and rises, as the methanol builds up. At equilibrium, they're equal. (0.3)
+Part {C|(c)}. No. Both reactions are still happening, at the same rate. So the concentrations stay constant. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. At equilibrium, what's equal? (4)
+The rates. Forward, and reverse. Not the concentrations. (0.5)
+Two. On a graph, one line jumps straight up. What happened? (4)
+Somebody added more of it. (0.5)
+And three. What does a catalyst do to the amount of product at equilibrium? (4)
+Nothing. You just get there sooner. (0.7)
+
+So equilibrium isn't a reaction that's stopped. It's two reactions, running flat out, in opposite directions, and cancelling out.
+And you can put a number on where it settles. One number tells you if you'll get a lot of product, or hardly any. It's called {K C|Kc}, and it's next. (1.6)

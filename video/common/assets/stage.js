@@ -39,7 +39,7 @@ const glow = (x, y, r, col, a = 1) => { c.save(); c.globalCompositeOperation = "
 const box = (name, x, y, w, h) => { const m = c.getTransform(), P = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([a, b]) => [m.a * a + m.c * b + m.e, m.b * a + m.d * b + m.f]), X = P.map(p => p[0]), Y = P.map(p => p[1]); boxes[name] = { x: Math.min(...X), y: Math.min(...Y), w: Math.max(...X) - Math.min(...X), h: Math.max(...Y) - Math.min(...Y) }; };
 // text with _4_ subscripts and ^-1^ superscripts; pop: words arrive one by one from time `from`
 const runs = s => s.split(/(_[^_]+_|\^[^^]+\^)/).filter(Boolean).map(p => /^_/.test(p) ? [p.slice(1, -1), .72, .2] : /^\^/.test(p) ? [p.slice(1, -1), .72, -.36] : [p, 1, 0]);
-const font = (o, k = 1) => `${o.weight || 600} ${(o.size || 48) * k}px "${o.face || "Space Grotesk"}", sans-serif`;
+const font = (o, k = 1) => `${o.weight || 600} ${(o.size || 48) * k}px "${o.face || "Space Grotesk"}", "Space Grotesk", sans-serif`;
 const measure = (s, o) => runs(s).reduce((w, [p, k]) => { c.font = font(o, k); return w + c.measureText(p).width; }, 0);
 function text(s, x, y, o = {}) {
   const w = measure(s, o), size = o.size || 48; let X = x - (o.align === "mid" ? w / 2 : o.align === "end" ? w : 0);
