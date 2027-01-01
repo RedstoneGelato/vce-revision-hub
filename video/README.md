@@ -50,6 +50,7 @@ Animated, narrated videos, made with [HyperFrames](https://github.com/heygen-com
 | `chem34-c-exam-energy` | Chemistry 3/4: Exam practice: energy, fuels and cells (multi-part) |
 | `chem34-c-exam-rate` | Chemistry 3/4: Exam practice: rate, equilibrium and electrolysis (multi-part) |
 | `chem34-c-exam-organic` | Chemistry 3/4: Exam practice: synthesis and analysis (multi-part) |
+| `chem34-overview` | Chemistry 3/4: The whole course, joined up (about 2½ hours, all of Units 3 and 4) |
 | `eng34-units12` | English Language: Units 1 and 2 for Units 3 and 4 |
 
 Run these inside a lesson folder:

@@ -33,449 +33,758 @@ So let's start with a recipe.
 00:00:30.009 --> 00:00:33.640
 A cheese toastie takes two slices of bread, and one slice of cheese.
 
-00:00:33.940 --> 00:00:37.150
+00:00:33.940 --> 00:00:38.010
 If I've got ten slices of bread, how many toasties can I make? Five.
 
-00:00:37.730 --> 00:00:39.800
+00:00:38.460 --> 00:00:40.490
 You didn't need a formula for that.
 
-00:00:40.260 --> 00:00:42.349
+00:00:40.530 --> 00:00:42.353
 You looked at the recipe, and you used the ratio.
 
-00:00:43.049 --> 00:00:45.599
+00:00:43.053 --> 00:00:45.603
 A chemical equation is exactly the same thing.
 
-00:00:46.159 --> 00:00:51.469
+00:00:46.163 --> 00:00:51.473
 One methane, plus two oxygen, makes one carbon dioxide, plus two water.
 
-00:00:52.169 --> 00:00:53.863
+00:00:52.173 --> 00:00:53.867
 That's the recipe for burning methane.
 
-00:00:54.163 --> 00:00:55.943
+00:00:54.166 --> 00:00:55.947
 The big numbers in front are the amounts.
 
-00:00:56.403 --> 00:00:59.183
+00:00:56.407 --> 00:00:59.186
 So if you've got five methanes, you'll need ten oxygens.
 
-00:00:59.533 --> 00:01:00.834
+00:00:59.536 --> 00:01:00.838
 Same idea as the bread.
 
-00:01:02.284 --> 00:01:05.554
+00:01:02.288 --> 00:01:05.558
 There's just one problem. You can count slices of bread.
 
-00:01:05.594 --> 00:01:06.684
+00:01:05.598 --> 00:01:06.688
 You can't count molecules.
 
-00:01:07.034 --> 00:01:09.403
+00:01:07.038 --> 00:01:09.406
 They're far too small, and there are far too many of them.
 
-00:01:09.703 --> 00:01:12.983
+00:01:09.706 --> 00:01:12.986
 So chemists do what a bank does with coins. They don't count them.
 
-00:01:13.023 --> 00:01:14.113
+00:01:13.026 --> 00:01:14.116
 They weigh them.
 
-00:01:14.533 --> 00:01:16.557
+00:01:14.536 --> 00:01:16.560
 If you know what one coin weighs, you can weigh
 
-00:01:16.557 --> 00:01:18.581
+00:01:16.560 --> 00:01:18.584
 the whole bag, and work out how many there are.
 
-00:01:19.281 --> 00:01:21.241
+00:01:19.284 --> 00:01:21.244
 The size of bag that chemists use is called a mole.
 
-00:01:21.881 --> 00:01:24.211
+00:01:21.884 --> 00:01:24.214
 And the mass of one mole is called the molar mass.
 
-00:01:24.461 --> 00:01:26.824
+00:01:24.464 --> 00:01:26.827
 You get it by adding up the masses on the periodic table.
 
-00:01:27.124 --> 00:01:31.164
+00:01:27.127 --> 00:01:31.167
 Methane is one carbon, which is twelve, and four hydrogens, which is four.
 
-00:01:31.814 --> 00:01:34.666
+00:01:31.817 --> 00:01:34.669
 So one mole of methane weighs sixteen grams.
 
-00:01:34.966 --> 00:01:37.136
+00:01:34.969 --> 00:01:37.139
 Then the rule is easy.
 
-00:01:37.186 --> 00:01:40.966
+00:01:37.189 --> 00:01:40.969
 Number of moles is the mass you've got, divided by the mass of one mole.
 
-00:01:41.016 --> 00:01:46.080
+00:01:41.019 --> 00:01:46.083
 n = m/M. So 80 grams of methane, divided by sixteen, is five moles.
 
-00:01:47.630 --> 00:01:48.680
+00:01:47.633 --> 00:01:51.233
+Let's practise that, because you'll do it in nearly every question this year.
+
+00:01:51.883 --> 00:01:53.872
+And you need to be able to go both ways.
+
+00:01:54.172 --> 00:01:58.372
+First, grams to moles. What's the molar mass of carbon dioxide?
+
+00:01:59.012 --> 00:02:05.512
+One carbon is twelve. And two oxygens, at sixteen each, is 32. So it's 44.
+
+00:02:06.222 --> 00:02:09.148
+Now if I've got 88 grams of it, how many moles is that?
+
+00:02:12.448 --> 00:02:15.221
+Two. 88, divided by 44.
+
+00:02:15.921 --> 00:02:20.241
+Now backwards. I've got three moles of oxygen gas. What does it weigh?
+
+00:02:20.271 --> 00:02:24.231
+Be careful here. Oxygen gas goes around in pairs. So it isn't sixteen.
+
+00:02:24.321 --> 00:02:27.987
+It's 32. Three times 32 is 96 grams.
+
+00:02:28.287 --> 00:02:30.667
+So here's how to remember which way to go.
+
+00:02:30.677 --> 00:02:33.087
+Grams are big numbers, and moles are usually small numbers.
+
+00:02:33.377 --> 00:02:36.771
+Going to moles, divide. Coming back to grams, multiply.
+
+00:02:37.471 --> 00:02:40.001
+And always work out the molar mass from the formula only.
+
+00:02:40.911 --> 00:02:43.781
+People see two CO₂ in the equation, and they write 88.
+
+00:02:44.611 --> 00:02:47.634
+But the two in front isn't part of the molecule. It just says how many.
+
+00:02:48.384 --> 00:02:49.434
 Gases are even nicer.
 
-00:01:49.340 --> 00:01:53.174
+00:02:50.094 --> 00:02:53.927
 Weighing a gas is a pain, but measuring how much space it takes up is easy.
 
-00:01:53.474 --> 00:01:54.624
+00:02:54.227 --> 00:02:55.377
 And here's a lovely fact.
 
-00:01:55.494 --> 00:01:57.759
+00:02:56.247 --> 00:02:58.512
 At the same temperature and pressure, one mole
 
-00:01:57.759 --> 00:01:59.974
+00:02:58.512 --> 00:03:00.727
 of any gas takes up the same amount of space.
 
-00:02:00.724 --> 00:02:02.967
+00:03:01.477 --> 00:03:03.720
 It doesn't matter if the molecules are big or small,
 
-00:02:02.967 --> 00:02:04.994
+00:03:03.720 --> 00:03:05.748
 because a gas is nearly all empty space anyway.
 
-00:02:05.694 --> 00:02:09.460
+00:03:06.447 --> 00:03:10.214
 At 25 degrees and 100 kilopascals, which we
 
-00:02:09.460 --> 00:02:12.964
+00:03:10.214 --> 00:03:13.718
 call SLC, one mole takes up 24.8 litres.
 
-00:02:13.364 --> 00:02:14.944
+00:03:14.117 --> 00:03:15.698
 That's about the size of a big esky.
 
-00:02:15.244 --> 00:02:20.955
+00:03:15.998 --> 00:03:21.709
 So for a gas, number of moles is the volume, divided by 24.8.
 
-00:02:22.505 --> 00:02:25.151
+00:03:23.259 --> 00:03:26.829
+Why would every gas take up the same space? It feels wrong.
+
+00:03:27.359 --> 00:03:29.354
+Surely big molecules need more room?
+
+00:03:29.654 --> 00:03:32.194
+Think of ten people, spread out across a football field.
+
+00:03:32.654 --> 00:03:36.874
+Now swap them for ten children. Does the field get any smaller? No.
+
+00:03:37.904 --> 00:03:42.024
+The people are tiny, next to the gaps between them. Gases are like that.
+
+00:03:42.034 --> 00:03:44.251
+It's the gaps that fill the space, not the molecules.
+
+00:03:45.051 --> 00:03:48.591
+Now, watch the units. 24.8 is in litres.
+
+00:03:48.961 --> 00:03:51.930
+But sometimes they'll give you millilitres, or cubic metres.
+
+00:03:52.230 --> 00:03:54.050
+There are a thousand millilitres in a litre.
+
+00:03:54.420 --> 00:03:58.510
+So 248 millilitres is 0.248 litres.
+
+00:03:58.850 --> 00:04:00.147
+And that's a hundredth of a mole.
+
+00:04:00.447 --> 00:04:03.367
+And a cubic metre's a box that's a metre on every side.
+
+00:04:03.397 --> 00:04:06.340
+You could sit inside it. That's a thousand litres.
+
+00:04:07.040 --> 00:04:11.000
+So before you divide by 24.8, stop, and ask yourself one thing.
+
+00:04:11.330 --> 00:04:12.220
+Is this in litres?
+
+00:04:12.890 --> 00:04:15.937
+In a recent exam, that's exactly where a lot of marks went missing.
+
+00:04:16.687 --> 00:04:19.332
 Now you've got everything you need, and every question
 
-00:02:25.151 --> 00:02:27.258
+00:04:19.332 --> 00:04:21.439
 in this topic follows the same three steps.
 
-00:02:27.558 --> 00:02:30.529
+00:04:21.739 --> 00:04:24.710
 Step one. Turn what you've been given into moles.
 
-00:02:30.829 --> 00:02:31.439
+00:04:25.010 --> 00:04:25.620
 Step two.
 
-00:02:31.939 --> 00:02:35.477
+00:04:26.120 --> 00:04:29.658
 Use the ratio from the equation, to hop across to the thing you want.
 
-00:02:35.777 --> 00:02:39.097
+00:04:29.958 --> 00:04:33.278
 Step three. Turn those moles into whatever the question asked for.
 
-00:02:39.507 --> 00:02:42.049
+00:04:33.688 --> 00:04:36.231
 Grams, or litres, or kJ.
 
-00:02:42.749 --> 00:02:43.989
+00:04:36.931 --> 00:04:38.171
 Think of moles as the bridge.
 
-00:02:44.359 --> 00:02:47.219
+00:04:38.541 --> 00:04:41.401
 You can't walk straight from grams of petrol to litres of oxygen.
 
-00:02:47.609 --> 00:02:51.112
+00:04:41.791 --> 00:04:45.294
 You have to go up onto the bridge, across, and back down the other side.
 
-00:02:52.662 --> 00:02:53.782
+00:04:46.844 --> 00:04:49.254
+Let's walk across that bridge with an easy one.
+
+00:04:49.264 --> 00:04:53.380
+We burn 32 grams of methane. What mass of carbon dioxide do we get?
+
+00:04:53.680 --> 00:04:55.990
+Here's the equation.
+
+00:04:56.210 --> 00:04:59.755
+One methane, plus two oxygen, makes one carbon dioxide, plus two water.
+
+00:05:00.055 --> 00:05:01.845
+Step one. Up onto the bridge.
+
+00:05:02.115 --> 00:05:05.812
+32 grams, divided by sixteen, is two moles of methane.
+
+00:05:06.412 --> 00:05:10.612
+Step two. Walk across. Look at the numbers in front.
+
+00:05:10.632 --> 00:05:13.545
+One methane makes one carbon dioxide. So two moles makes two moles.
+
+00:05:13.845 --> 00:05:16.175
+Step three. Back down the other side.
+
+00:05:16.695 --> 00:05:19.808
+Two moles, times 44, is 88 grams.
+
+00:05:20.508 --> 00:05:22.908
+Now, what if they'd asked about the water instead?
+
+00:05:23.288 --> 00:05:24.708
+Steps one and three are the same.
+
+00:05:25.038 --> 00:05:28.728
+It's only the middle that changes. One methane makes two waters.
+
+00:05:28.978 --> 00:05:31.608
+So two moles of methane makes four moles of water.
+
+00:05:32.518 --> 00:05:34.752
+Times eighteen is 72 grams.
+
+00:05:35.052 --> 00:05:39.872
+And let's check that it all adds up. 88, plus 72, is 160.
+
+00:05:40.332 --> 00:05:45.072
+We burned 32 grams of methane, and the four moles of oxygen weigh 128.
+
+00:05:45.472 --> 00:05:48.053
+That's 160 too. Nothing's gone missing.
+
+00:05:48.803 --> 00:05:49.923
 Let's try it.
 
-00:02:53.812 --> 00:02:56.815
+00:05:49.953 --> 00:05:52.956
 We'll burn 100 grams of octane, which would fit in a small glass.
 
-00:02:57.115 --> 00:02:59.125
+00:05:53.256 --> 00:05:55.266
 Here's the recipe.
 
-00:02:59.395 --> 00:03:04.126
+00:05:55.536 --> 00:06:00.267
 Two octanes, plus 25 oxygen, makes sixteen carbon dioxide, plus eighteen water.
 
-00:03:04.426 --> 00:03:08.166
+00:06:00.567 --> 00:06:04.307
 Step one. One mole of octane weighs 114 grams.
 
-00:03:08.586 --> 00:03:13.058
+00:06:04.727 --> 00:06:09.199
 So 100 divided by 114 is 0.877 moles.
 
-00:03:13.758 --> 00:03:20.528
+00:06:09.899 --> 00:06:16.159
 First question. How much energy? One mole gives out 5470 kJ.
 
-00:03:20.928 --> 00:03:24.407
+00:06:16.919 --> 00:06:20.284
 So 0.877 of a mole gives about 4800.
 
-00:03:24.707 --> 00:03:27.387
+00:06:20.584 --> 00:06:23.264
 Second question. How much oxygen does it need?
 
-00:03:27.977 --> 00:03:30.567
+00:06:23.854 --> 00:06:26.444
 For every two octanes, you need 25 oxygens.
 
-00:03:30.997 --> 00:03:34.877
+00:06:26.874 --> 00:06:30.754
 So take the moles of octane, divide by two, and multiply by 25.
 
-00:03:35.577 --> 00:03:36.746
+00:06:31.454 --> 00:06:32.623
 That's 11.0 moles.
 
-00:03:37.046 --> 00:03:40.136
+00:06:32.923 --> 00:06:36.013
 Times 24.8, and it's 272 litres.
 
-00:03:40.566 --> 00:03:44.039
+00:06:36.443 --> 00:06:39.916
 More than a bathtub full of pure oxygen, for one small glass of petrol.
 
-00:03:44.839 --> 00:03:47.809
+00:06:40.716 --> 00:06:43.686
 Third question. How much carbon dioxide comes out?
 
-00:03:48.259 --> 00:03:52.129
+00:06:44.136 --> 00:06:48.006
 Divide by two, and multiply by sixteen. That's about seven moles.
 
-00:03:52.549 --> 00:03:56.190
+00:06:48.426 --> 00:06:52.067
 And each one weighs 44 grams, so it's 309 grams.
 
-00:03:56.890 --> 00:04:01.639
+00:06:52.767 --> 00:06:57.516
 100 grams in. 309 grams out. So there's your answer, from the start.
 
-00:04:01.939 --> 00:04:05.619
+00:06:57.816 --> 00:07:01.496
 Nothing was made from nothing. The extra mass is oxygen.
 
-00:04:06.319 --> 00:04:09.262
+00:07:02.196 --> 00:07:05.139
 It came out of the air, and it left in the carbon dioxide.
 
-00:04:10.812 --> 00:04:13.635
+00:07:06.689 --> 00:07:09.512
 If everything in the question is a gas, there's a shortcut.
 
-00:04:13.935 --> 00:04:16.145
+00:07:09.812 --> 00:07:12.022
 A mole of any gas takes up the same space.
 
-00:04:16.425 --> 00:04:19.095
+00:07:12.302 --> 00:07:14.972
 So the ratio of moles is the same as the ratio of volumes.
 
-00:04:19.375 --> 00:04:20.779
+00:07:15.252 --> 00:07:16.656
 You can skip the moles completely.
 
-00:04:21.079 --> 00:04:25.079
+00:07:16.956 --> 00:07:20.956
 Propane burns with five oxygens, and makes three carbon dioxides.
 
-00:04:25.449 --> 00:04:28.585
+00:07:21.326 --> 00:07:24.462
 So five litres of propane needs 25 litres of oxygen,
 
-00:04:28.585 --> 00:04:31.179
+00:07:24.462 --> 00:07:27.056
 and makes fifteen litres of carbon dioxide.
 
-00:04:31.869 --> 00:04:32.215
+00:07:27.746 --> 00:07:28.092
 Done.
 
-00:04:32.515 --> 00:04:36.315
+00:07:28.392 --> 00:07:32.192
 But only if they're all at the same temperature and pressure.
 
-00:04:36.535 --> 00:04:38.548
+00:07:32.412 --> 00:07:34.425
 And water doesn't count, because at SLC it's a liquid.
 
-00:04:40.098 --> 00:04:41.448
+00:07:35.975 --> 00:07:37.325
 Back to the kitchen.
 
-00:04:41.488 --> 00:04:44.008
+00:07:37.365 --> 00:07:39.885
 I've got ten slices of bread, and three slices of cheese.
 
-00:04:44.338 --> 00:04:45.326
+00:07:40.215 --> 00:07:41.203
 How many toasties?
 
-00:04:45.626 --> 00:04:48.206
+00:07:41.503 --> 00:07:44.083
 Three. I've still got bread left, but I've run out of cheese.
 
-00:04:48.746 --> 00:04:49.763
+00:07:44.623 --> 00:07:45.640
 The cheese decided it.
 
-00:04:50.363 --> 00:04:54.023
+00:07:46.240 --> 00:07:49.900
 In chemistry, the one that runs out first is called the limiting reactant.
 
-00:04:54.693 --> 00:04:55.823
+00:07:50.570 --> 00:07:51.700
 The other one is in excess.
 
-00:04:56.393 --> 00:04:58.665
+00:07:52.270 --> 00:07:54.542
 And it's the limiting one that decides how much you can make.
 
-00:04:59.465 --> 00:05:03.515
+00:07:55.342 --> 00:07:59.392
 Now try this one. We light ten grams of methane, in 30 grams of oxygen.
 
-00:05:03.845 --> 00:05:04.646
+00:07:59.722 --> 00:08:00.523
 Which one runs out?
 
-00:05:04.946 --> 00:05:08.856
+00:08:00.823 --> 00:08:04.733
 It's very tempting to say the methane, because ten is smaller than 30.
 
-00:05:09.406 --> 00:05:12.401
+00:08:05.283 --> 00:08:08.278
 But you can't compare grams. You have to compare moles.
 
-00:05:12.701 --> 00:05:16.391
+00:08:08.578 --> 00:08:12.268
 Ten divided by sixteen is 0.625 moles of methane.
 
-00:05:17.001 --> 00:05:20.901
+00:08:12.878 --> 00:08:16.778
 30 divided by 32 is 0.938 moles of oxygen.
 
-00:05:21.501 --> 00:05:23.651
+00:08:17.378 --> 00:08:19.528
 Now, each methane needs two oxygens.
 
-00:05:24.201 --> 00:05:27.491
+00:08:20.078 --> 00:08:23.368
 So to burn all of it, we'd need 1.25 moles of oxygen.
 
-00:05:27.821 --> 00:05:29.901
+00:08:23.698 --> 00:08:25.778
 And we've only got 0.938.
 
-00:05:30.201 --> 00:05:31.661
+00:08:26.078 --> 00:08:27.538
 So the oxygen runs out first.
 
-00:05:32.281 --> 00:05:35.698
+00:08:28.158 --> 00:08:31.575
 Oxygen is the limiting reactant, even though there were more grams of it.
 
-00:05:37.248 --> 00:05:39.417
+00:08:33.125 --> 00:08:35.294
 So from here on, use the oxygen for all of your
 
-00:05:39.417 --> 00:05:41.401
+00:08:35.294 --> 00:08:37.278
 working, and forget about the other number.
 
-00:05:41.701 --> 00:05:45.311
+00:08:37.578 --> 00:08:41.188
 0.938 moles of oxygen can only burn half that much methane.
 
-00:05:45.991 --> 00:05:48.590
+00:08:41.868 --> 00:08:44.467
 So 0.469 moles of methane react.
 
-00:05:48.890 --> 00:05:55.804
+00:08:44.767 --> 00:08:51.681
 The energy is 0.469, times 890. That's 417 kJ.
 
-00:05:56.404 --> 00:05:57.304
+00:08:52.281 --> 00:08:53.181
 And what's left over?
 
-00:05:58.244 --> 00:06:05.554
+00:08:54.121 --> 00:09:01.431
 We started with 0.625 moles of methane, and used 0.469. So 0.156 is left.
 
-00:06:06.244 --> 00:06:09.829
+00:09:02.121 --> 00:09:05.706
 Times sixteen, and that's two and a half grams of methane that never burnt.
 
-00:06:10.129 --> 00:06:12.539
+00:09:06.006 --> 00:09:08.416
 This is why real burners are given extra air.
 
-00:06:13.219 --> 00:06:15.666
+00:09:09.096 --> 00:09:11.543
 If oxygen is the one that runs out, you waste
 
-00:06:15.666 --> 00:06:18.005
+00:09:11.543 --> 00:09:13.882
 fuel, and you start making carbon monoxide.
 
-00:06:19.555 --> 00:06:22.612
-You can use this same recipe to compare fuels fairly.
+00:09:15.432 --> 00:09:17.090
+Here's another way to find the limiting
 
-00:06:22.912 --> 00:06:28.622
-Burn a mole of methane, and you get 44 grams of carbon dioxide, and 890 kJ.
+00:09:17.090 --> 00:09:18.832
+one, and it's the one I'd use in an exam.
 
-00:06:29.232 --> 00:06:33.813
-Divide one by the other, and that's about 0.049 grams for every kJ.
+00:09:19.452 --> 00:09:20.812
+Turn both of them into moles.
 
-00:06:34.113 --> 00:06:37.154
-Do the same for octane, and it's about 0.064.
+00:09:21.442 --> 00:09:23.832
+Then divide each one by its number in the equation.
 
-00:06:37.754 --> 00:06:40.402
-So for the same amount of energy, natural gas makes
-
-00:06:40.402 --> 00:06:42.894
-about a quarter less carbon dioxide than petrol.
-
-00:06:43.224 --> 00:06:45.384
-It isn't clean. But it's less dirty.
-
-00:06:45.754 --> 00:06:47.419
-And now you can prove it with numbers.
-
-00:06:48.969 --> 00:06:51.555
-Your turn now. Here's one in the style of an exam.
-
-00:06:51.855 --> 00:06:57.215
-A heater burns two cubic metres of methane, measured at SLC. Part (a).
-
-00:06:57.825 --> 00:07:00.695
-How much energy does it release? Part (b).
-
-00:07:01.525 --> 00:07:05.125
-What mass of carbon dioxide does it make? Part (c).
-
-00:07:05.725 --> 00:07:07.806
-If it's only given three and a half cubic
-
-00:07:07.806 --> 00:07:10.089
-metres of oxygen, which reactant is limiting?
-
-00:07:10.389 --> 00:07:13.656
-Pause the video, and work through it. Watch the units.
-
-00:07:17.956 --> 00:07:23.556
-First, the trap. 24.8 is in litres, and this is in cubic metres.
-
-00:07:23.916 --> 00:07:26.146
-One cubic metre is a thousand litres.
-
-00:07:26.206 --> 00:07:29.277
-So we've got two thousand litres of methane.
-
-00:07:29.577 --> 00:07:35.097
-Two thousand, divided by 24.8, is 80.6 moles.
-
-00:07:35.397 --> 00:07:41.967
-Part (a). Times 890, and that's about 71 800 kJ.
-
-00:07:42.367 --> 00:07:45.026
-Or 7.18, times ten to the four.
-
-00:07:45.626 --> 00:07:46.446
-Part (b).
-
-00:07:46.506 --> 00:07:50.626
-One methane makes one carbon dioxide, so there are 80.6 moles of that too.
-
-00:07:51.276 --> 00:07:57.154
-Times 44, and it's about 3550 grams. That's 3.55 kilograms.
-
-00:07:57.754 --> 00:08:00.734
-Part (c). They're both gases, so use the shortcut.
-
-00:08:01.304 --> 00:08:03.694
-Two cubic metres of methane needs four of oxygen.
-
-00:08:03.714 --> 00:08:07.084
-We've only got three and a half. So oxygen is limiting.
-
-00:08:07.884 --> 00:08:11.084
-You can use moles for that, and you'll get the same answer.
-
-00:08:11.154 --> 00:08:12.314
-But the shortcut takes ten seconds.
-
-00:08:13.864 --> 00:08:16.000
-Three quick questions, then you're done.
-
-00:08:16.300 --> 00:08:21.094
-One. How many moles are in 49.6 litres of gas at SLC?
-
-00:08:25.394 --> 00:08:29.467
-Two. 49.6, divided by 24.8.
-
-00:08:30.267 --> 00:08:33.241
-Two. How do you find the limiting reactant?
-
-00:08:37.541 --> 00:08:41.441
-Turn both of them into moles, and divide each one by its number in the equation.
-
-00:08:41.931 --> 00:08:43.722
+00:09:24.512 --> 00:09:26.217
 The smallest answer runs out first.
 
-00:08:44.522 --> 00:08:47.252
+00:09:26.517 --> 00:09:30.817
+Try it on this. We've got eleven grams of propane, and 32 grams of oxygen.
+
+00:09:31.637 --> 00:09:35.937
+Propane takes five oxygens. And one mole of propane weighs 44 grams.
+
+00:09:36.327 --> 00:09:37.223
+Which one's limiting?
+
+00:09:44.523 --> 00:09:51.213
+Propane. Eleven over 44 is 0.25 moles. Divide by one. 0.25.
+
+00:09:51.513 --> 00:09:57.051
+Oxygen. 32 over 32 is one mole. Divide by five. 0.20.
+
+00:09:57.651 --> 00:10:01.081
+0.20 is smaller. So the oxygen runs out first.
+
+00:10:01.131 --> 00:10:03.941
+There was four times as much of it, if you count the moles.
+
+00:10:03.981 --> 00:10:05.405
+But it gets used up five times as fast.
+
+00:10:05.705 --> 00:10:07.835
+And that little number's useful.
+
+00:10:07.925 --> 00:10:10.395
+0.20 is how many times the whole recipe can run.
+
+00:10:10.775 --> 00:10:12.955
+So 0.20 moles of propane get burnt.
+
+00:10:13.435 --> 00:10:17.305
+And three times that, which is 0.60 moles of carbon dioxide, comes out.
+
+00:10:17.815 --> 00:10:19.624
+That's 26.4 grams.
+
+00:10:19.924 --> 00:10:24.330
+And 0.05 moles of propane is left over. It's just sitting there.
+
+00:10:25.080 --> 00:10:28.137
+You can use this same recipe to compare fuels fairly.
+
+00:10:28.437 --> 00:10:34.147
+Burn a mole of methane, and you get 44 grams of carbon dioxide, and 890 kJ.
+
+00:10:34.757 --> 00:10:39.337
+Divide one by the other, and that's about 0.049 grams for every kJ.
+
+00:10:39.637 --> 00:10:42.678
+Do the same for octane, and it's about 0.064.
+
+00:10:43.278 --> 00:10:45.926
+So for the same amount of energy, natural gas makes
+
+00:10:45.926 --> 00:10:48.418
+about a quarter less carbon dioxide than petrol.
+
+00:10:48.748 --> 00:10:50.908
+It isn't clean. But it's less dirty.
+
+00:10:51.278 --> 00:10:52.944
+And now you can prove it with numbers.
+
+00:10:54.494 --> 00:10:57.534
+So what about ethanol? Lots of petrol stations mix it in.
+
+00:10:57.924 --> 00:10:58.791
+Is it any cleaner?
+
+00:10:59.091 --> 00:11:00.071
+Let's do the same sum.
+
+00:11:01.261 --> 00:11:05.841
+One mole of ethanol makes two moles of carbon dioxide. That's 88 grams.
+
+00:11:06.301 --> 00:11:14.763
+And it gives 1367 kJ. So 88, over 1367, is 0.064.
+
+00:11:15.463 --> 00:11:17.493
+That's exactly the same as petrol.
+
+00:11:17.793 --> 00:11:20.393
+So out of the exhaust pipe, there's no difference at all.
+
+00:11:20.693 --> 00:11:22.683
+But that isn't the whole story.
+
+00:11:22.703 --> 00:11:26.004
+If the ethanol was made from sugar cane, then the plant took that carbon
+
+00:11:26.004 --> 00:11:28.893
+dioxide out of the air, a few months ago, while it was growing.
+
+00:11:29.463 --> 00:11:30.913
+So it's going around in a circle.
+
+00:11:31.383 --> 00:11:34.033
+Petrol's carbon has been underground for millions of years.
+
+00:11:34.493 --> 00:11:35.713
+So that's all extra.
+
+00:11:36.513 --> 00:11:38.913
+And hydrogen makes none. It only makes water.
+
+00:11:39.563 --> 00:11:41.683
+But then you have to ask how they made the hydrogen.
+
+00:11:41.983 --> 00:11:43.663
+So numbers like this are really useful.
+
+00:11:44.313 --> 00:11:46.643
+But they only answer the question that you asked.
+
+00:11:46.723 --> 00:11:48.644
+So always think about where the fuel came from.
+
+00:11:49.394 --> 00:11:51.979
+Your turn now. Here's one in the style of an exam.
+
+00:11:52.279 --> 00:11:57.639
+A heater burns two cubic metres of methane, measured at SLC. Part (a).
+
+00:11:58.249 --> 00:12:01.119
+How much energy does it release? Part (b).
+
+00:12:01.949 --> 00:12:05.549
+What mass of carbon dioxide does it make? Part (c).
+
+00:12:06.149 --> 00:12:08.230
+If it's only given three and a half cubic
+
+00:12:08.230 --> 00:12:10.513
+metres of oxygen, which reactant is limiting?
+
+00:12:10.813 --> 00:12:14.081
+Pause the video, and work through it. Watch the units.
+
+00:12:18.381 --> 00:12:22.901
+First, the trap. 24.8 is in litres, and this is in cubic metres.
+
+00:12:23.251 --> 00:12:25.041
+One cubic metre is a thousand litres.
+
+00:12:25.271 --> 00:12:27.159
+So we've got two thousand litres of methane.
+
+00:12:27.459 --> 00:12:32.979
+Two thousand, divided by 24.8, is 80.6 moles.
+
+00:12:33.279 --> 00:12:39.849
+Part (a). Times 890, and that's about 71 800 kJ.
+
+00:12:40.249 --> 00:12:42.908
+Or 7.18, times ten to the four.
+
+00:12:43.508 --> 00:12:44.658
+Part (b).
+
+00:12:44.688 --> 00:12:48.178
+One methane makes one carbon dioxide, so there are 80.6 moles of that too.
+
+00:12:48.878 --> 00:12:55.122
+Times 44, and it's about 3550 grams. That's 3.55 kilograms.
+
+00:12:55.722 --> 00:12:58.702
+Part (c). They're both gases, so use the shortcut.
+
+00:12:59.272 --> 00:13:01.662
+Two cubic metres of methane needs four of oxygen.
+
+00:13:01.682 --> 00:13:05.053
+We've only got three and a half. So oxygen is limiting.
+
+00:13:05.853 --> 00:13:09.053
+You can use moles for that, and you'll get the same answer.
+
+00:13:09.123 --> 00:13:10.283
+But the shortcut takes ten seconds.
+
+00:13:11.833 --> 00:13:14.573
+And here's a part that catches people, because they stop too early.
+
+00:13:14.763 --> 00:13:17.620
+Part (d). How much of the other reactant is left over?
+
+00:13:22.920 --> 00:13:26.750
+We said the oxygen runs out. So the methane's the one that's left.
+
+00:13:26.770 --> 00:13:27.624
+How much of it got used?
+
+00:13:27.924 --> 00:13:29.764
+Two oxygens for every methane.
+
+00:13:30.194 --> 00:13:32.404
+And we had three and a half cubic metres of oxygen.
+
+00:13:32.514 --> 00:13:35.448
+So it can burn half of that. One point seven five.
+
+00:13:35.748 --> 00:13:36.688
+We started with two.
+
+00:13:37.148 --> 00:13:42.058
+So two, take away one point seven five, leaves 0.25 of a cubic metre.
+
+00:13:42.778 --> 00:13:45.704
+That's 250 litres of gas, that never got burnt.
+
+00:13:46.504 --> 00:13:48.594
+And now look back at part (a).
+
+00:13:49.174 --> 00:13:52.824
+If the oxygen really did run out, was that much energy released? No.
+
+00:13:53.244 --> 00:13:56.764
+Only one point seven five cubic metres burned. So it'd be less.
+
+00:13:57.034 --> 00:13:59.858
+About 62 800 kJ.
+
+00:14:00.158 --> 00:14:02.143
+So once you know what's limiting, everything
+
+00:14:02.143 --> 00:14:03.948
+else has to be worked out from that one.
+
+00:14:04.008 --> 00:14:04.306
+Everything.
+
+00:14:05.056 --> 00:14:07.192
+Three quick questions, then you're done.
+
+00:14:07.492 --> 00:14:12.285
+One. How many moles are in 49.6 litres of gas at SLC?
+
+00:14:16.585 --> 00:14:20.659
+Two. 49.6, divided by 24.8.
+
+00:14:21.459 --> 00:14:24.433
+Two. How do you find the limiting reactant?
+
+00:14:28.733 --> 00:14:32.713
+Turn both of them into moles, and divide each one by its number in the equation.
+
+00:14:33.293 --> 00:14:35.063
+The smallest answer runs out first.
+
+00:14:35.863 --> 00:14:38.593
 And three. Ten litres of methane burns completely.
 
-00:08:47.872 --> 00:08:49.925
+00:14:39.213 --> 00:14:41.266
 What volume of carbon dioxide does it make,
 
-00:08:49.925 --> 00:08:51.692
+00:14:41.266 --> 00:14:43.032
 at the same temperature and pressure?
 
-00:08:55.992 --> 00:08:59.500
+00:14:47.332 --> 00:14:50.841
 Ten litres. It's one to one, and they're both gases.
 
-00:09:00.500 --> 00:09:01.640
+00:14:51.841 --> 00:14:53.031
 So that's stoichiometry.
 
-00:09:02.150 --> 00:09:04.870
+00:14:53.691 --> 00:14:56.411
 Get to moles, use the recipe, and get back out again.
 
-00:09:05.380 --> 00:09:08.772
+00:14:56.831 --> 00:15:00.066
 It's the same three steps every time, whether it's petrol, or a toastie.
 
-00:09:09.072 --> 00:09:12.832
+00:15:00.366 --> 00:15:03.606
 Next time, we'll look at how much of that energy you actually get to use.
 
-00:09:13.112 --> 00:09:14.482
+00:15:04.206 --> 00:15:05.603
 Because a car wastes most of it.
