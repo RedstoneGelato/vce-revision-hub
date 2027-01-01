@@ -21,34 +21,86 @@ So what makes a good solvent? There are four things.
 It has to dissolve the thing you want. It shouldn't mix with water, or you can't separate them. It shouldn't react with it. And it should boil at a low temperature, so that it's easy to get rid of. (0.4)
 So if the chemical's not very polar, then you choose a solvent that's not very polar either. Like dissolves like. (0.8)
 
-# 4. Steam distillation
+# 4. Pick one
+## pick
+Let's try choosing. You've got an oily chemical from a leaf, and it's sitting in water. Here are four liquids. Which one would you use? (6)
+Ethanol. It would dissolve it. But ethanol mixes with water. So you'd never get them apart. No. (0.4)
+Dodecane. It doesn't mix with water. But it boils at more than two hundred degrees. You'd have to cook your medicine to get rid of it. No.
+Dilute hydrochloric acid. It's mostly water. And it might react with what you've got. No. (0.3)
+Hexane. It's not polar, so it'll dissolve something oily. It doesn't mix with water. It doesn't react. And it boils at {sixty-nine|69}. Yes. (0.5)
+And when you write your answer, don't just say, hexane's a good solvent. Go through the list. And say how each thing helps. Because it boils at a low temperature, it can be removed easily, without damaging the product.
+And in real life, there's one more question. Is it safe? If people are going to swallow it, you don't want any poison left in there. So companies like to use safer ones, when they can. That's green chemistry again.
+
+# 5. Steam distillation
 ## steam
 But some of these chemicals are really delicate. Eucalyptus oil boils at about {a hundred and seventy-five|175} degrees. But if you get it that hot, it starts to break down.
 So there's a clever trick. You blow steam through the leaves. And the oil comes off with the steam, at just under a hundred degrees. (0.3)
 Then you cool it down. And oil and water don't mix. So the oil just floats on the top, and you can pour it off. (0.8)
 
-# 5. Spot the groups
+# 6. Spot the groups
 ## groups
 Now, let's look at some medicines. They look really scary. But you know all of these pieces already.
 Here's aspirin. That's a benzene ring. And here's a {C O O H|COOH}. So that's a carboxylic acid. And over here, there's a {C double bond O|C=O}, and then an oxygen, and it joins on to something else. That's an ester. (0.3)
 And here's paracetamol. There's a benzene ring. There's an {O H|OH}. So that's a hydroxyl. And there's a {C double bond O|C=O}, that's right next to an {N H|NH}. That's an amide. (0.3)
 So look at the {C double bond O|C=O} first. And then see what's next to it. An {O H|OH} is an acid. An {O|O} is an ester. An {N|N} is an amide. (0.8)
 
-# 6. Left hands and right hands
+# 7. Two more medicines
+## twomore
+Now here are two more. And this time, you spot the groups before I do.
+This is ibuprofen. What can you see? (6)
+There's a benzene ring. There's a {C O O H|COOH} on the right, so that's a carboxylic acid. And on the left, there's just a branched bit of carbon chain. So it's an acid, like aspirin is. But there's no ester. (0.5)
+And this is salbutamol. It's in the blue puffer that people use for asthma. What can you see? (6)
+A benzene ring. And there are three {O H|OH} groups. And there's a nitrogen, with carbons on both sides of it, and an {H|H}. There's no {C double bond O|C=O} next to it. So it's an amine. Not an amide. (0.5)
+And be careful with the word, alcohol. When an {O H|OH} is stuck straight onto a benzene ring, it doesn't behave like a normal alcohol. So the safest thing to write is hydroxyl. That's always right.
+And be exact. Don't write, carbonyl, if you can write ester. Don't write, acid, if you can write carboxyl. The more exact one's worth the mark.
+
+# 8. How aspirin gets made
+## makeit
+Let's actually make one. You start with salicylic acid. It's got a {C O O H|COOH}, and it's got an {O H|OH} on the ring. And that one's very rough on your stomach.
+So you swap that {O H|OH} for an ester. You mix it with something called ethanoic anhydride. And you get aspirin, and ethanoic acid on the side. (0.5)
+So what's the atom economy? Salicylic acid's {a hundred and thirty-eight|138}. The anhydride's {a hundred and two|102}. Together, that's {two hundred and forty|240}. And aspirin's {a hundred and eighty|180}. (4)
+{A hundred and eighty|180}, over {two hundred and forty|240}. {Seventy-five percent|75.0%}. The other quarter is the ethanoic acid. (0.4)
+Now, here's something that you can test at home. Find a really old bottle of aspirin, and smell it. It smells like vinegar. Why? (5)
+Because there's an ester in there. And there's a bit of water in the air. So very slowly, it hydrolyses. It turns back into salicylic acid, and ethanoic acid. And ethanoic acid's vinegar. (0.5)
+So that's the reason that it says, keep in a dry place, on the label. And it's the reason that medicines go out of date.
+
+# 9. Is it pure enough to swallow?
+## pure
+And before anybody takes it, you've got to check it. You've got lots of ways to do that now. Let's line them up.
+Melting point. Pure aspirin melts sharply, at about {a hundred and thirty-five|135}. If it's lower, and it's spread out, there's something else in there. (0.4)
+Infrared. Salicylic acid's got that extra {O H|OH} on the ring. So if the reaction worked, that should be gone. And there should be two {C double bond O|C=O} groups, and not one.
+HPLC. If it's pure, you'll see one peak. If there's any salicylic acid left over, there'll be two. And the area tells you how much is left. (0.5)
+And NMR. You'd see a new {C H three|CH₃}, as a singlet, near two. That's the one that got added.
+So which one would you choose? It depends what they ask. Is it pure? Melting point, or HPLC. What is it? NMR, or infrared, or a mass spectrum. How much of something's in there? HPLC.
+
+# 10. Left hands and right hands
 ## chiral
 Now hold out both of your hands. They've got the same parts. Four fingers and a thumb. And they're mirror images. But you can't put your left hand into a right-handed glove. It just doesn't fit.
 And some molecules are like that too. (0.3)
 It happens when a carbon's holding four different things. And they all have to be different. Then you can build it in two ways. And they're mirror images, and you can't turn one into the other, no matter how you twist it.
 We call that carbon a chiral centre. And the two versions are called enantiomers. (0.8)
 
-# 7. Finding the chiral carbon
+# 11. Finding the chiral carbon
 ## find
 So how do you find it? Go along the chain, and check each carbon. Is it holding four different things?
 Here's {butane two ol|butan-2-ol}. The first carbon has three hydrogens. They're all the same, so no. What about the second one? It's got a hydrogen. And an {O H|OH}. And a {C H three|CH₃}. And an ethyl group. That's four different things. So yes. (0.3)
 The third one's got two hydrogens. So no. And a {C double bond O|C=O} can't ever be one, because it's only got three things around it.
 So look for the carbon with just one hydrogen, or none. That's nearly always where it is. (0.8)
 
-# 8. Why it matters
+# 12. Chiral, or not?
+## quizc
+Let's practise. Is there a chiral carbon in each of these?
+{Two chloro butane|2-chlorobutane}. (5)
+Carbon two has a hydrogen, a chlorine, a {C H three|CH₃}, and an ethyl group. Four different things. Yes. (0.3)
+{Two methyl butane|2-methylbutane}. (5)
+Carbon two has a hydrogen, and an ethyl group. And two {C H three|CH₃} groups. They're the same. No.
+Glycine, the smallest amino acid. (5)
+The middle carbon has an {N H two|NH₂}, a {C O O H|COOH}, and two hydrogens. No. (0.3)
+Alanine, the next one up. (4)
+Now one of those hydrogens is a {C H three|CH₃}. So there are four different things. Yes. And that's true for every amino acid, except for glycine. (0.5)
+And here's the trap. Don't just look at the atom that's touching the carbon. Look at the whole group. In {three methyl hexane|3-methylhexane}, carbon three's joined to three other carbons, and a hydrogen. They all start with a carbon. But one's a {C H three|CH₃}, and one's two carbons long, and one's three. So they're all different. Yes, it's chiral.
+
+# 13. Why it matters
 ## matters
 So does it matter which hand you've got?
 Well, your body's full of chiral things. Enzymes are like gloves. So one hand fits, and the other one doesn't.
@@ -56,7 +108,17 @@ Take ibuprofen. One of them stops the pain. The other one doesn't do very much. 
 And sometimes, it's much worse than that. In the nineteen fifties, there was a medicine called thalidomide. It helped people to sleep, and it helped with morning sickness. But one of the two hands caused terrible harm to babies before they were born. (0.5)
 So now, chemists check both hands. And if they can, they only make the one that helps. (0.8)
 
-# 9. An exam question
+# 14. Drawing the two of them
+## drawit
+If they ask you to draw both enantiomers, here's how to do it.
+Start with the chiral carbon in the middle. Draw two bonds as ordinary lines. They're flat on the page. Then draw one as a solid wedge. That one's coming out towards you. And one as a dashed wedge. That one's going away from you. (0.5)
+Put the four groups on the ends. And then draw a dotted line next to it. That's your mirror. And draw the reflection on the other side. Whatever was close to the mirror stays close to the mirror.
+And that's it. You've drawn both of them. (0.4)
+And how are they different? They melt at the same temperature. They boil at the same temperature. They dissolve the same amount. If you put them in most machines, you can't tell them apart.
+They're only different when they meet something else that's chiral. Your left hand and your right hand can both pick up a ball. But only one of them fits the glove. (0.4)
+So that's the sentence to remember. They have the same physical properties. But they can behave differently in the body, because the active site's chiral too.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Salicylic acid is turned into aspirin. Part {A|(a)}. The {O H|OH} on the ring is changed into something else. What's the new functional group? Part {B|(b)}. A student uses {two|2.00} grams of salicylic acid. Its molar mass is {a hundred and thirty-eight|138}. The molar mass of aspirin is a hundred and eighty. They get {two point nought five|2.05} grams of aspirin. What's the percentage yield? Part {C|(c)}. Is {propane two ol|propan-2-ol} chiral? Explain.
@@ -66,7 +128,7 @@ Part {A|(a)}. It's an ester.
 Part {B|(b)}. {Two|2.00}, over {a hundred and thirty-eight|138}, is {nought point nought one four five|0.0145} moles. Times a hundred and eighty is {two point six one|2.61} grams. That's the most you could get. So {two point nought five|2.05}, over {two point six one|2.61}, is about {seventy-nine|78.6} percent. (0.3)
 Part {C|(c)}. No. The middle carbon has a hydrogen, and an {O H|OH}, and two {C H threes|CH₃s}. Two of them are the same. So it's not four different groups. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. Why should the solvent boil at a low temperature? (4)

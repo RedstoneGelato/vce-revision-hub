@@ -23,14 +23,38 @@ Level two is secondary. Parts of the string curl up into a spiral, or fold back 
 Level three is tertiary. Now the whole thing folds up into a ball. And this time, it's the side chains that hold it together.
 And level four is quaternary. That's when a few of those balls stick together, and work as a team. Not every protein has this one. (0.8)
 
-# 4. What holds the ball together?
+# 4. Which bond, which level?
+## whichbond
+People mix up those levels all the time, so let's test it.
+An amide link, between two amino acids. Which level? (4)
+Primary. It's what makes the chain. And it's covalent, so it's strong. (0.3)
+A hydrogen bond, from the {C double bond O|C=O} of one amide, to the {N H|N–H} of another one, further along. (5)
+Secondary. That's the spiral, or the fan. And it's the backbone talking to the backbone. The side chains aren't involved. (0.4)
+A hydrogen bond, between two side chains. (4)
+Tertiary. It's the same kind of bond. But it's in a different place.
+So it isn't enough to say, hydrogen bonds. You have to say, between what, and what. (0.5)
+And if the spiral got bigger, would the primary structure change? (4)
+No. The order of the beads is still the same. In fact, the order of the beads decides everything else. Change one bead, and the whole thing might fold up differently. That's what happens in some diseases. One wrong amino acid, out of hundreds.
+
+# 5. What holds the ball together?
 ## tertiary
 Let's look at level three, because that's the one that makes the pocket.
 There are four different things holding it. Hydrogen bonds. Ionic bonds, between a side chain that's positive, and one that's negative. Dispersion forces, between the oily ones. And sometimes, two sulfur atoms join up, and make a real covalent bond. That's a disulfide bridge. (0.3)
 And most of those are quite weak. One on its own is nothing. But there are hundreds of them. So it's like velcro.
 And that's the important part. Because weak things can be undone. (0.8)
 
-# 5. Too hot, too cold
+# 6. What's on the end?
+## sidec
+So how do you know which kind of grip two side chains will have? You look at what's on the end of them. They're all in your Data Book.
+If it ends in an {O H|OH}, or an {N H two|NH₂}, it can hydrogen bond.
+If it ends in a {C O O minus|COO⁻}, it's negative. If it ends in an {N H three plus|NH₃⁺}, it's positive. And those two stick together. That's ionic. (0.5)
+If it's just carbon and hydrogen, it's oily. It can't do anything but dispersion forces. So they all hide together in the middle, away from the water.
+And if it ends in {S H|SH}, it can join up with another one, and make a disulfide bridge. That's the only strong one on the list. (0.4)
+So try this. Serine ends in {C H two O H|CH₂OH}. And valine's side chain is just a little branch of carbons. What would two serines do? And what would two valines do? (6)
+The serines can hydrogen bond. And the valines have only got dispersion forces.
+And this is why your hair goes curly in a perm. They break the sulfur bridges, and they bend your hair around a roller. And then they make the bridges again, in new places.
+
+# 7. Too hot, too cold
 ## heat
 So what happens when you warm it up?
 At first, it works better. Everything's moving faster. So there are more collisions between the enzyme and the substrate, and they've got more energy. So the rate goes up. (0.3)
@@ -38,7 +62,19 @@ But if you keep going, the whole chain starts to shake. And those weak bonds bre
 But notice. The chain itself isn't broken. The order of the beads is still the same. It's only the folding that's gone. (0.3)
 And what about the cold? That's different. It just slows down. The shape's still fine. So when you warm it up again, it works again. (0.8)
 
-# 6. The pH
+# 8. Ruined, or taken apart?
+## twoways
+Here's a difference that they really like to ask about. Denaturing a protein, and hydrolysing a protein. They sound similar. They're not.
+When you denature it, you unfold it. The weak attractions break. But it's still one long chain. Nothing's been added. (0.4)
+When you hydrolyse it, you cut the chain itself. Water goes in, and the amide links break. And you end up with separate amino acids. That's digestion.
+So let me test you. You fry an egg. Which one is it? (4)
+Denaturing. The chain's still there. It's just unfolded, and tangled up. (0.3)
+You eat the egg, and it goes into your stomach. (4)
+Both. The acid denatures it first. That opens it up. And then the enzymes can get in, and cut it into pieces. That's hydrolysis.
+And that's why cooked food's easier to digest. You've already done the unfolding. (0.5)
+So denaturing changes the secondary, and the tertiary, and the quaternary structure. Hydrolysis changes the primary structure. If you remember that, you'll never mix them up.
+
+# 9. The pH
 ## acidity
 And {P H|pH} can ruin it as well.
 Remember those ionic bonds? They need a plus, and a minus. But if you add acid, there are lots of {H|H} plus ions around. And they stick on to the negative ones. So now it isn't negative any more. And the bond's gone.
@@ -46,7 +82,19 @@ And if you add a base, it takes {H|H} plus away from the positive ones. And that
 So the shape changes. And the key doesn't fit. It's denatured, in a different way.
 So every enzyme has a {P H|pH} that it likes the best. In your stomach, it's about two. And in your blood, it's about {seven point four|7.4}. (0.8)
 
-# 7. Blocking the lock
+# 10. An acid and a base in one
+## zwitter
+So where do those plus and minus signs come from? Let's look at just one amino acid. It's a bit of a strange creature.
+It's got a {C O O H|COOH} on one end, which likes to give away an {H plus|H⁺}. And it's got an {N H two|NH₂} on the other end, which likes to pick one up. So it gives one to itself. (0.5)
+Now one end's {C O O minus|COO⁻}, and the other end's {N H three plus|NH₃⁺}. It's got a plus, and a minus, at the same time. And overall, it's neutral. It's called a zwitterion. That's German. It means, something in between.
+Now add some acid. There are lots of {H plus|H⁺} around. Which end grabs one? (5)
+The negative end. {C O O minus|COO⁻} turns back into {C O O H|COOH}. So now only the plus is left. Overall, it's positive. (0.4)
+And add a base? (5)
+It pulls an {H plus|H⁺} off the other end. {N H three plus|NH₃⁺} turns into {N H two|NH₂}. And now only the minus is left. Overall, it's negative.
+So in acid, it's positive. In base, it's negative. And side chains do the same thing. And that's exactly why p H breaks those ionic bonds. (0.5)
+If they ask you to draw one, draw the whole thing, and get both ends right. Lots of people only change one end, and forget about the other.
+
+# 11. Blocking the lock
 ## inhibitor
 So now, here's a clever idea. What if you want to stop an enzyme?
 Maybe it belongs to a germ. Or maybe it's the one that's making you feel pain. So you make a fake key. It's nearly the same shape as the real one. So it fits into the lock. But it doesn't turn. It just sits there. (0.3)
@@ -54,14 +102,35 @@ And while it's in there, the real key can't get in.
 We call that a competitive inhibitor, because they're both competing for the same spot. And lots of medicines work exactly like that. (0.3)
 And if you add a lot more of the real one, it wins more often. So it's all about how many there are of each. (0.8)
 
-# 8. Saying it properly
+# 12. Reading the graph
+## compete
+You might see that as a graph. Along the bottom is how much substrate there is. And up the side is how fast the reaction goes.
+Without the medicine, it climbs quickly. And then it goes flat. Why does it go flat? (5)
+Because every active site's busy. You can add more substrate, but there's nowhere for it to go. It's like a shop with only four checkouts. (0.5)
+Now add the medicine. At the start, the line's much lower. Lots of the active sites have a fake key in them.
+But keep adding substrate, and it slowly catches up. In the end, there's so much of the real thing that the fake one hardly ever gets a turn. So it reaches the same height. It just takes longer to get there. (0.5)
+And that's the sign of a competitive one.
+And it tells you something useful. The medicine wears off. Your body slowly gets rid of it, and the real substrate takes over again. That's why you have to take another tablet, in six hours.
+
+# 13. Saying it properly
 ## words
 And there are some words to be careful with.
 Enzymes aren't alive. So they don't die, and you can't kill them. They're denatured.
 And don't just say, it stops working. Say why. The bonds that hold the tertiary structure are broken. So the active site changes shape. So the substrate doesn't fit any more. (0.3)
 Bonds, and shape, and fit. If you've got all three, you've got the marks. (0.8)
 
-# 9. An exam question
+# 14. Fix these three
+## fix
+Let's fix some answers. The question was, why does yeast stop making ethanol at {sixty|60} degrees?
+Answer one. The heat kills the yeast. (4)
+In a recent exam, that got nothing. It might be true. But it isn't the chemistry. They want to know what happened to the enzyme. (0.4)
+Answer two. The enzymes are denatured. (4)
+That's a good start. But it's only the name for it. What does it mean? What's changed? That's one mark, out of three.
+Answer three. At {sixty|60} degrees, the hydrogen bonds and other attractions that hold the tertiary structure are disrupted. So the active site changes shape, and the glucose can't fit. So the enzyme no longer catalyses the reaction. (0.5)
+That's the one. And notice that it says glucose. It didn't just say, the substrate. It used the name of the thing in the question.
+So always bring it back to the question that they asked you. If it's about yeast, and glucose, and ethanol, then those words should be in your answer.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Here's a graph of an enzyme. It gets faster, up to thirty-seven degrees. And above forty-five, it drops very quickly. Part {A|(a)}. Explain why it goes up. Part {B|(b)}. Explain why it drops. Part {C|(c)}. Does the primary structure change at fifty degrees?
@@ -71,7 +140,7 @@ Part {A|(a)}. As it gets warmer, the particles move faster. So there are more fr
 Part {B|(b)}. The hydrogen bonds, and the other attractions that hold the tertiary structure, are broken. So the active site changes shape. So the substrate doesn't fit. The enzyme is denatured. (0.3)
 Part {C|(c)}. No. That's held by covalent bonds, and they're much stronger. They don't break at fifty degrees. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. What holds the secondary structure together? (3)

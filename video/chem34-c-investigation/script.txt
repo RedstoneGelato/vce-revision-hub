@@ -16,7 +16,18 @@ The thing you measure is the dependent variable. It depends on the other one. Th
 And everything else has to stay the same. Those are the controlled variables. The temperature. How much sugar there is. How long you leave it.
 And don't just say that you'll keep the temperature the same. Say how. In a water bath, at thirty-five degrees. (0.8)
 
-# 3. Accurate, or precise?
+# 3. Write a hypothesis
+## hypo
+So before you start, you have to write down what you think will happen. That's your hypothesis. And there's an easy way to build one.
+If I do this, then this will happen, because of this. (0.3)
+So for the yeast. If the mass of yeast is increased, then the rate of carbon dioxide production will increase, because there are more enzymes, so there are more active sites for the glucose. (0.5)
+It's got the thing you change. It's got the thing you measure. And it's got the chemistry. And that last part's the one that people leave out.
+Now you try. Here's the question. Does the temperature affect how much current a fuel cell makes? Find the two variables, and write the hypothesis. (8)
+You change the temperature. That's the independent one. You measure the current. That's the dependent one. And you keep the same cell, and the same fuel, and the same flow of gas. (0.4)
+If the temperature's increased, then the current will increase, because the reactions at the electrodes are faster, so more electrons are released every second.
+And it's fine if it turns out to be wrong. A good hypothesis is one that you can test. It doesn't have to be right.
+
+# 4. Accurate, or precise?
 ## target
 Now, there are two words that everybody mixes up. So picture a dartboard.
 Accurate means that you're close to the bullseye. That's the true value.
@@ -24,7 +35,20 @@ Precise means that your darts are all close to each other. It doesn't matter whe
 So you could have three darts, all touching, right in the corner. That's very precise. But it's not accurate at all.
 And in the lab, it's easy to see if you're precise. You just look at how close your results are. But to know if you're accurate, you have to know the real answer. (0.8)
 
-# 4. Two kinds of error
+# 5. Four sets of results
+## sets
+Let's practise with real numbers. The true value's {fifty|50.0}. Here are four students. For each one, are they accurate? Are they precise?
+Student A. {Forty-nine point nine|49.9}, {fifty|50.0}, {fifty point one|50.1}. (5)
+Close together, and close to the true value. Both. (0.3)
+Student B. {Fifty-four point one|54.1}, {fifty-four|54.0}, {fifty-four point one|54.1}. (5)
+Very close together. But they're all four too high. Precise, but not accurate.
+Student C. {Forty-six|46.0}, {fifty-three point five|53.5}, {fifty point six|50.6}. (5)
+They're all over the place. So they're not precise. But if you take the average, it's {fifty|50.0}. So the average is accurate. They got a bit lucky. (0.5)
+And student D. {Forty-one|41.0}, {forty-seven|47.0}, {forty-four|44.0}. (5)
+Spread out, and too low. Neither.
+And how do you say it in an exam? Don't just write, it's precise. Write, the results are precise, because they're all within {nought point one|0.1} of each other. Use the numbers.
+
+# 6. Two kinds of error
 ## errors
 So why do we miss? There are two kinds of error.
 A random error goes either way. Sometimes you read it a bit too high, and sometimes a bit too low. So your results are scattered. If you repeat it, and take an average, they mostly cancel out.
@@ -32,7 +56,23 @@ A systematic error always goes the same way. Maybe your balance wasn't set to ze
 So a random error hurts your precision. And a systematic one hurts your accuracy.
 And what if you spill it? That's not an error. That's a mistake. You don't write about it. You just do it again. (0.8)
 
-# 5. Again, and by someone else
+# 7. Which kind is it?
+## sortit
+I'll give you something that went wrong, and you tell me what kind it is.
+The balance wasn't set to zero. (4)
+Systematic. Every mass is wrong by the same amount. (0.3)
+You read the burette with your head at a slightly different height each time. (5)
+Random. Sometimes it's a bit high, and sometimes it's a bit low.
+Little gusts of wind make the flame wobble. (4)
+Random again.
+You knocked some of it onto the floor. (4)
+That's a mistake. Do it again. (0.3)
+The burette was rinsed with water, and not with the solution. (5)
+Systematic. There's water left inside, so it's always a bit too weak. So every titre's too big. (0.5)
+So here's the test. If I did it again tomorrow, would it go wrong in the same direction? If it would, it's systematic. If it could go either way, it's random.
+And then say how to fix it. Random. Repeat it, and take the average. Systematic. Change the method, or check your equipment against something that you know.
+
+# 8. Again, and by someone else
 ## repeat
 There are two more words that sound the same.
 Repeatable means that you did it again, with the same things, and you got the same answer.
@@ -40,21 +80,55 @@ Reproducible means that somebody else did it, in a different lab, with different
 So the second one's harder. And it's much more convincing.
 And then there's valid. That means, did you actually test what you said you were going to test? If you changed two things at once, then no. It isn't valid. (0.8)
 
-# 6. How small can you see?
+# 9. Drawing the graph
+## graph
+Once you've got your numbers, you draw a graph. And there are easy marks here, if you're careful.
+The thing you changed goes along the bottom. The thing you measured goes up the side. Every time. (0.4)
+Both of them need a name, and a unit. Not just, time. Time, in minutes.
+Spread your numbers out, so the graph fills up most of the space. And the gaps have to be even. Ten, twenty, thirty. Not ten, twenty, fifty.
+Put a small cross for each result. And then draw a line of best fit. It might be straight, or it might be a smooth curve. But don't just join up the dots. It isn't a puzzle. (0.5)
+And what if one of them's way off the line? Like this one. (4)
+It's called an outlier. Don't rub it out, and don't pretend that it isn't there. Put a circle around it, and leave it out of the line. And then write about it. Say what might have happened. And if you've got time, do that one again.
+Being honest about a strange result is worth more than a perfect looking graph.
+
+# 10. How small can you see?
 ## resolution
 And this one caught a lot of people out in a recent exam. Resolution.
 It's the smallest change that your instrument can show you. So if a balance says {twelve point three|12.3} grams, then the smallest thing it can show is {nought point one|0.1} of a gram. And that's its resolution. (0.3)
 And it has to have a unit. {Nought point one|0.1} doesn't mean anything. {Nought point one|0.1} grams does.
 So before you start, look at everything you're using, and write it down. (0.8)
 
-# 7. What can you say at the end?
+# 11. Reading the scale
+## scale
+Let's try a few of those. What's the resolution?
+A digital balance, that says {two point three four five|2.345} grams. (4)
+The last digit's a thousandth. So it's {nought point nought nought one|0.001} grams. (0.3)
+A thermometer, with a little line for every degree. (4)
+One degree.
+A burette. There's a big number at every {millilitre|mL}, and there are ten little gaps in between. (5)
+Each little gap is {nought point one|0.1} of a {millilitre|mL}. So that's what it can show. (0.5)
+And which one would you rather have? A balance that goes to {nought point one|0.1}, or a balance that goes to {nought point nought nought one|0.001}? (4)
+It depends. If you're weighing {five hundred|500} grams of sugar, it doesn't matter. But if you're weighing {nought point two|0.2} of a gram of magnesium, then {nought point one|0.1} is half of it. So you need the better one. (0.4)
+So a good answer says, this instrument had a resolution of {nought point one|0.1} grams, and that's large, compared with what I was weighing. That's a real limitation. And you can suggest a better one.
+
+# 12. What can you say at the end?
 ## evidence
 So you've finished. And it worked. Can you say that you've proved it?
 No. Never say proved. One experiment can't prove something forever. What you can say is, the evidence supports my hypothesis. Or, it doesn't support it. (0.3)
 And if it doesn't, that's completely fine. You haven't failed. You've found something out. So say what happened, and say why you think it happened.
 And keep a logbook the whole way through. Write down the date, and every result, even the ugly ones. It's how you show that the work's really yours. (0.8)
 
-# 8. The poster
+# 13. Staying safe, and staying honest
+## safe
+And there's one part that people forget to write about. Safety, and ethics.
+Before you touch anything, you do a risk assessment. What could hurt somebody? How likely is it? And what will you do about it? (0.4)
+And be specific. Don't write, wear safety glasses, and be careful. Everybody writes that. Write, ethanol's flammable, so keep the bottle closed, and away from the flame.
+And where do you find that out? Every chemical's got a safety data sheet. It tells you what it does, and how to store it, and what to do if it goes on your skin, and how to throw it away. (0.5)
+And then there's ethics. And in chemistry, that mostly means, be honest. Write down every result. Don't change one, because it doesn't fit. And if you use somebody else's idea, or their data, then say whose it was. That's what references are for.
+And it means, think about what you're using up, and where it goes. Use small amounts. Don't pour metal ions down the sink. (0.4)
+So that's another good link to sustainability, if you need one.
+
+# 14. The poster
 ## poster
 And at the end, you put it all on one poster.
 At the top, there's the question. Then, why it matters, and the chemistry behind it. Then what you did. Then your results, in a table or a graph, with units.
@@ -62,7 +136,17 @@ And then the most important part. The discussion. What does it mean? What went w
 And then a short conclusion, that answers the question.
 People are going to read it standing up. So keep it short. If one graph can say it, you don't need a paragraph. (0.8)
 
-# 9. An exam question
+# 15. The discussion
+## discuss
+Most of the marks are in the discussion. And it's the part that people rush. So let's see what good looks like.
+Here's a weak one. Our results were good. But there might have been some human error. Next time, we'd be more careful. (4)
+What's wrong with it? It doesn't say anything. What results? What error? Careful about what? And never write human error. It doesn't mean anything. (0.4)
+Here's a strong one. As the mass of yeast doubled, from two grams to four, the rate rose from six {millilitres|mL} a minute, to eleven. This supports the hypothesis. More yeast means more enzyme, so there are more active sites. (0.5)
+The rate didn't quite double. That's probably because some carbon dioxide dissolved in the water, and that's a systematic error, so it makes every volume too small. Collecting the gas in a syringe would avoid that.
+Did you hear it? A pattern, with numbers. The chemistry behind it. What went wrong, and which way it pushed the results. And how to fix that exact problem. (0.5)
+If you can write those four things, you've written a good discussion.
+
+# 16. An exam question
 ## exam
 Your turn. In the style of an exam.
 A student burns ethanol under a can of water. They do it three times, and they get {one thousand and forty|1040}, {one thousand and fifty|1050}, and {one thousand and sixty|1060} kilojoules per mole. The data book says {one thousand three hundred and sixty-seven|1367}. Part {A|(a)}. Are the results precise? Are they accurate? Part {B|(b)}. Calculate the percentage difference, using the average. Part {C|(c)}. What kind of error is it, and would repeating it help?
@@ -72,7 +156,7 @@ Part {A|(a)}. They're all close together. So they're precise. But they're a long
 Part {B|(b)}. The average is {one thousand and fifty|1050}. The difference is three hundred and seventeen. Divide it by {one thousand three hundred and sixty-seven|1367}, and it's about {twenty-three|23.2} percent. (0.3)
 Part {C|(c)}. They're all too low. So it's a systematic error. Heat's escaping into the air, every time. So repeating it won't help. You need to change the method. Put in some insulation, or a lid. (0.8)
 
-# 10. Three quick questions
+# 17. Three quick questions
 ## recap
 Three quick questions.
 One. What do you call the thing that you change on purpose? (3)
