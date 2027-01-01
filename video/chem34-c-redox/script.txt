@@ -29,7 +29,7 @@ Exams love that. They'll say, describe what you'd see, and explain it. So say wh
 # 4. Two words
 ## words
 Losing electrons is called oxidation. Gaining electrons is called reduction.
-The usual way of remembering it is oil rig. Oxidation is loss. Reduction is gain. (0.4)
+The usual way of remembering it is oil rig. The oil half. Oxidation is loss. And the rig half. Reduction is gain, because it gets some electrons. (0.4)
 Now, reduction sounds like something's getting smaller. So how can it mean gaining? Because electrons are negative. If you gain something negative, your charge goes down. The copper went from two plus, down to zero. That's what got reduced. (0.5)
 And you never get one without the other. If something loses an electron, something else has to be there to catch it. So we join the words up, and call it a redox reaction. (0.8)
 
@@ -126,7 +126,7 @@ And notice how that works. If the number goes up, it's oxidation. If it goes dow
 Not every reaction is redox. So how can you tell? Check the numbers. If even one of them changes, it's redox. If none of them do, it isn't.
 Hydrochloric acid, and sodium hydroxide. That makes salt and water. Sodium's plus one before, and plus one after. Chlorine's minus one, both times. Hydrogen's plus one. Oxygen's minus two. Nothing's changed. So it isn't redox. They only swapped partners. (0.5)
 Now, magnesium, and hydrochloric acid. It fizzes. Magnesium goes from zero, to plus two. And hydrogen goes from plus one, down to zero, because it turns into hydrogen gas. They've both changed. So it's redox. (0.4)
-So here's a shortcut. If you can see an element on its own, on one side, and it's in a compound on the other side, then it has to be redox. Because it was zero, and now it isn't.
+So here's a shortcut. If you can see an element on its own, go and find it again, across the arrow. If it's in a compound now, then it has to be redox. Because it was zero, and now it isn't.
 Look at burning. There's oxygen on its own, on the left. And by the end, it's stuck inside something. Redox. Every time.
 
 # 16. One that does both

@@ -116,7 +116,7 @@ So {delta H|ΔH} belongs to the whole line. Every number in that equation is a f
 ## short
 You can be asked for an incomplete equation too. They'll tell you what it makes, and you balance it in just the same way.
 Here's methane, making carbon monoxide. One carbon, so one carbon monoxide. Four hydrogens, so two waters. And that's three oxygens, so one and a half {O two|O₂}. Double it. Two methane, plus three oxygen, makes two carbon monoxide, plus four water.
-And here's methane, making carbon. Solid carbon, plus two waters. That only needs one oxygen. (0.4)
+And here's methane, making carbon. You get a solid black powder, and two waters. That only needs one oxygen. (0.4)
 Now line up all three, for one methane. It takes two oxygens to burn it properly. One and a half, if you make carbon monoxide. And just one, if you make solid carbon. The less oxygen there is, the less finished the carbon is. (0.8)
 
 # 14. How much do you lose?

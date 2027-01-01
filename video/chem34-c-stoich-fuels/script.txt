@@ -166,4 +166,4 @@ And three. Ten litres of methane burns completely. What volume of carbon dioxide
 Ten litres. It's one to one, and they're both gases. (0.7)
 
 So that's stoichiometry. Get to moles, use the recipe, and get back out again. It's the same three steps every time, whether it's petrol, or a toastie.
-Next time, we'll look at how much of that energy you actually get to use. Because a car wastes most of it. (1.6)
+Next time, we'll look at how much energy you actually get to use. Because a car wastes most of it. (1.6)

@@ -20,6 +20,7 @@ def score(text, heard):
         a, b = " ".join(A[i:j]), " ".join(B[k:m])
         if op == "equal" or re.search(r"\d", b) or flat(a) == flat(b) or (not b and not set(A[i:j]) - {"plus", "minus", "equals", "over", "times", "percent"}): continue
         r = difflib.SequenceMatcher(None, flat(a), flat(b)).ratio(); v += 0 if r > .84 else max(len(flat(a)), len(flat(b))) * (1 - r)
+        if r < .7 and len(flat(b)) > 3 and set(B[k:m]) <= set(A): v += 8  # it said other words of the same line: "reduction is loss" for "reduction is gain", or a phrase twice
     return v
 def listen(files): subprocess.run([os.environ["WHISPER"], "-m", os.environ["MODEL"], "-t", "4", "-nt", "-np", "-otxt", *files], capture_output=True); return [open(f + ".txt").read().replace("\n", " ") for f in files]
 def rate(lines, seed, tmp):
