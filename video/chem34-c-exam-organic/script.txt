@@ -14,7 +14,17 @@ Here's what we want. And here's what we've got to start with. {eth een|Ethene}, 
 Before we do anything, let's look at the name. Ethyl, propanoate. The first bit comes from the alcohol. So that's ethanol. And the second bit comes from the acid. That's propanoic acid. (0.3)
 So it's an ester. And now we know the two pieces that we need. And look. One of our starting things has two carbons. And the other one has three. That's not an accident. (0.8)
 
-# 3. Part A. The pathway
+# 3. Cut it in the right place
+## cut
+Let's draw it, and find the cut. {C H three C H two C O O C H two C H three|CH₃CH₂COOCH₂CH₃}. Where would you snap it, to get the two pieces back? (5)
+Between the {C double bond O|C=O}, and the single oxygen. That's the bond that got made, so that's the one that you undo. (0.3)
+On the left, there are three carbons. Count the one in the {C double bond O|C=O}. That's the acid. Propanoic.
+On the right, there are two carbons. That's the alcohol. Ethanol. (0.5)
+Now, what if you'd cut it in the wrong place, or you'd read the name the wrong way around? You might have made propyl ethanoate. And that's got the same formula. And it weighs the same. But it smells like pears, and not pineapples. And you'd have zero for the whole question.
+So spend the extra ten seconds here. If the first step's wrong, everything after it's wrong. (0.4)
+And look at your starting molecules again. Ethene has two carbons. Propan one ol has three. It fits. That's how you know that you've cut it in the right place.
+
+# 4. Part A. The pathway
 ## parta
 Part {A|(a)}. Give a pathway, with all of the reagents and conditions. Draw it out. (6)
 
@@ -23,7 +33,17 @@ And I need propanoic acid. And I've got {propane one ol|propan-1-ol}. It's a pri
 And then join them together. Concentrated sulfuric acid as the catalyst, and heat it under reflux. And you get the ester, and water.
 That's three arrows. And every arrow needs something written on it. If there's an empty arrow, there's a missing mark. (0.8)
 
-# 4. Part B. How well did we do?
+# 5. Now write the equations
+## eqs
+They might ask for the equations as well. So let's do all three.
+Ethene, and steam. {C H two double bond C H two|CH₂=CH₂}, plus {H two O|H₂O}, makes {C H three C H two O H|CH₃CH₂OH}. Everything ends up in the product. It's an addition. (0.4)
+The oxidation. You can do that one as a half equation. {C H three C H two C H two O H|CH₃CH₂CH₂OH}, plus {H two O|H₂O}, makes {C H three C H two C O O H|CH₃CH₂COOH}, plus four {H plus|H⁺}, plus four electrons. And what would you see? (4)
+Orange, going to green. (0.3)
+And the ester. Propanoic acid, plus ethanol, with a two way arrow, makes ethyl propanoate, plus water. Don't forget the water. And don't use an ordinary arrow.
+And if they say, name the type of reaction, here are your three. Addition. Oxidation. And condensation. You can also call the last one esterification. (0.5)
+So that's nine or ten marks, and all of it's from one little map that you drew in part A.
+
+# 6. Part B. How well did we do?
 ## partb
 Part {B|(b)}. {Seven point four|7.40} grams of propanoic acid reacts with plenty of ethanol. And you get {six point one two|6.12} grams of ester. What's the percentage yield? The molar masses are {seventy-four|74.0}, and a hundred and two. (5)
 
@@ -31,7 +51,17 @@ What's the most we could get? {Seven point four|7.40}, over {seventy-four|74.0},
 And we got {six point one two|6.12}. So that's {sixty|60.0} percent. (0.3)
 And notice, you can't just divide the two masses that they gave you. They're different chemicals. You have to go through moles. (0.8)
 
-# 5. Part C. How good's the recipe?
+# 7. The whole journey
+## overall
+So that was just the last step. But there was another step before it. What if the oxidation only gave you seventy-five percent? What's the overall yield, from propan one ol to the ester? (5)
+Multiply them. {Nought point seven five|0.75}, times {nought point six|0.60}. {Forty-five percent|45%}. (0.4)
+So how many grams of propan one ol would you need, to make {ten point two|10.2} grams of ester? Its molar mass is sixty. (7)
+{Ten point two|10.2} grams, over {a hundred and two|102}, is {nought point one|0.100} moles of ester. That's only {forty-five percent|45%} of what you start with. So divide by {nought point four five|0.45}. {Nought point two two two|0.222} moles. Times sixty. {Thirteen point three|13.3} grams. (0.5)
+Check it. You start with more moles than you finish with. That's right. You always lose some on the way.
+And how would you get more out of it? Use extra ethanol, to push the equilibrium to the right. Or take the water out. Or catch the unreacted acid, and put it through again. (0.4)
+Three good answers. And each of them comes from Unit 3.
+
+# 8. Part C. How good's the recipe?
 ## partc
 Part {C|(c)}. Find the atom economy of that last step. The molar mass of ethanol is {forty-six|46.0}. And give one reason why the yield wasn't a hundred percent. (5)
 
@@ -39,7 +69,7 @@ Atom economy's the one you wanted, over everything you put in. A hundred and two
 And why wasn't the yield a hundred? It's a reversible reaction. So some of it's always going back the other way. (0.3)
 Be careful with that one. The water isn't the reason. The water's why the atom economy isn't a hundred. The yield's about what happened in the flask. (0.8)
 
-# 6. Part D. Did it work?
+# 9. Part D. Did it work?
 ## partd
 Part {D|(d)}. How could you use infrared, to show that the acid's turned into an ester? (5)
 
@@ -47,7 +77,17 @@ What does an acid have, that an ester doesn't? An {O H|OH}. That big, messy tong
 And they've both got a {C double bond O|C=O}. So just saying that there's a {C double bond O|C=O} doesn't prove anything. But it does move a bit. In the ester, it's between seventeen twenty, and seventeen fifty.
 So say what disappears, and say what you'd still see. (0.8)
 
-# 7. Part E. Draw it from its name
+# 10. What would carbon NMR say?
+## c13
+They didn't ask about carbon NMR. But they could have. So how many peaks would ethyl propanoate have? (5)
+Five carbons. Is there a mirror? No. One side's an acid, and the other side's an alcohol. So all five are different. Five peaks. (0.4)
+And where would they be? There's one {C double bond O|C=O}, in an ester. So that's somewhere near {a hundred and seventy-four|174}. There's one that's holding an oxygen. That's near sixty. And the other three are only next to carbons. So they're all below thirty. (0.5)
+And could carbon NMR tell you that the acid's gone? (5)
+Not as easily. The acid has a {C double bond O|C=O} in nearly the same place. But the acid doesn't have a carbon that's holding a single oxygen. So the new peak near sixty is your proof. That only appears when the ester's been made.
+So for every machine, ask the same question. What's in the product, that wasn't there before? And what's gone? (0.4)
+And if you can't think of anything, choose a different machine.
+
+# 11. Part E. Draw it from its name
 ## parte
 Part {E|(e)}. Predict the proton {N M R|NMR}. How many signals are there, and how big, and how are they split? And where's the molecular ion? (7)
 
@@ -57,7 +97,18 @@ Two of them are {C H threes|CH₃s}. They're each next to a {C H two|CH₂}. So 
 And two of them are {C H twos|CH₂s}. They're each next to a {C H three|CH₃}. So they're both quartets, and they're worth two. But one's on an oxygen, so it's further left. It's around four. And the other one's next to the {C double bond O|C=O}. It's around {two point three|2.3}. (0.3)
 And the molecular ion's just the molar mass. It's at a hundred and two. (0.8)
 
-# 8. Part F. Is it pure?
+# 12. What would it break into?
+## frag
+And what about the rest of the mass spectrum? We said that the molecular ion's at {a hundred and two|102}. Where would the tall ones be? (6)
+Esters like to break right next to the {C double bond O|C=O}. So snap it there.
+You'd lose the {O C H two C H three|OCH₂CH₃}. That's sixteen, and twenty-nine. {Forty-five|45}. And {a hundred and two|102}, take away {forty-five|45}, is {fifty-seven|57}. That's {C H three C H two C O|CH₃CH₂CO}, with a plus on it. (0.5)
+And there'd be one at twenty-nine. There are two ethyl groups in there, so that's no surprise.
+And now the other one. Propyl ethanoate, the one that we nearly made by mistake. Where would that break? (5)
+It'd snap in the same place. But now the piece is {C H three C O|CH₃CO}. {Forty-three|43}. (0.4)
+So they both weigh {a hundred and two|102}. But one's got a tall line at {fifty-seven|57}, and the other one's at {forty-three|43}.
+And proton NMR would tell you straight away, too. Propyl ethanoate has a {C H three|CH₃} that's all alone, next to the {C double bond O|C=O}. So it's got a singlet at two. And ours hasn't got any singlets at all.
+
+# 13. Part F. Is it pure?
 ## partf
 Part {F|(f)}. Give two ways to check that it's pure. (5)
 
@@ -65,14 +116,25 @@ It's a liquid. So don't say melting point. Say, distil it, and check that it boi
 And what would be left over? Some acid. So test for it. Add sodium carbonate. If it doesn't fizz, there's no acid left. (0.3)
 Or you could put it through {H P L C|HPLC}, and look for just one peak. There are lots of right answers. Just make sure you say what you'd do, and what you'd see. (0.8)
 
-# 9. The mistakes
+# 14. The mistakes
 ## mistakes
 So let's look at where people lose marks on a question like this.
 They leave an arrow empty. They divide two masses, without going through moles. They mix up yield, and atom economy. They say there's a {C double bond O|C=O}, when both of them have one. And they say melting point, for a liquid. (0.4)
 None of those are hard. They're just easy to do when you're in a hurry.
 So slow down for the first thirty seconds. And then check for the last thirty. (0.8)
 
-# 10. The end of the road
+# 15. How to use your time
+## time
+And since this is the last video, let's talk about the exam itself.
+Divide your time by the marks. It works out at a bit more than one minute for every mark. So a five mark question gets about six minutes. If you've been on it for ten, leave it. Draw a star next to it, and come back. (0.5)
+Use the reading time. Don't read every word. Flick through, and find the long questions. And for each one, just think, which topic is this?
+Do the ones that you like first. Nobody says that you have to start at the beginning. (0.4)
+In the multiple choice, never leave one blank. There's no penalty. Cross out the ones that can't be right, and then guess.
+Write the units, every time. And round off at the end, to the same number of significant figures as the numbers they gave you.
+And when you finish, don't sit there. Go back to the calculations, and ask, is that a sensible size? (0.5)
+And the night before? Go to sleep. Nobody ever remembered more, by being tired.
+
+# 16. The end of the road
 ## recap
 So that's it. That's the last one.
 Think about where you started. In the first video, you asked what a fuel was. And now, you can take two simple chemicals, and plan how to make a brand new one. And you can work out how much you'll get. And you can prove that you made it. (0.5)

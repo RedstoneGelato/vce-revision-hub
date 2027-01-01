@@ -14,7 +14,16 @@ Here's the reaction. Carbon monoxide, and two hydrogens, make methanol. And it g
 So what do I notice, before I've even read the questions? It's exothermic. So it gives out heat. And there are three gas particles on the left, and only one on the right. (0.3)
 Write those two things down, right now. Exothermic. Three to one. I promise you, they'll ask about both of them. (0.8)
 
-# 3. Part A. The expression
+# 3. Why those two things?
+## notice
+Let me show you why I wrote those two things down.
+Exothermic tells you what happens when you change the temperature. Heat it, and it goes backwards. It also tells you what happens to {K C|Kc}. It goes down. And it tells you that there's going to be a conflict, between the yield and the speed. That's three answers, out of one word. (0.5)
+Three to one tells you what happens when you change the pressure. Squash it, and it goes forwards. And it tells you about the units of {K C|Kc}. And it tells you why the real factory runs at fifty to a hundred times normal pressure.
+So you've nearly answered parts A, D, and E, and you haven't even read them yet. (0.4)
+So do that with every equilibrium question. Is it exothermic, or endothermic? How many gas particles on each side? Is there a solid in there, that doesn't count?
+Write the answers in the corner of the page. It takes ten seconds. And then you won't have to work it out again, when you're tired, and in a hurry.
+
+# 4. Part A. The expression
 ## parta
 Part {A|(a)}. Write the expression for {K C|Kc}, and give the units. (5)
 
@@ -22,7 +31,7 @@ It's products on the top, and reactants on the bottom. So it's methanol, over ca
 And the units. On the top, there's one M. On the bottom, there are three. So you're left with M to the minus two. (0.3)
 And use square brackets. Square means concentration. Round ones don't count. (0.8)
 
-# 4. Part B. The table
+# 5. Part B. The table
 ## partb
 Part {B|(b)}. You put one mole of carbon monoxide, and two moles of hydrogen, into a two litre tank. And at equilibrium, there's {nought point four|0.40} of a mole of methanol. Calculate {K C|Kc}. (6)
 
@@ -32,7 +41,18 @@ So at the end, there's {nought point six|0.60}, and {one point two|1.20}, and {n
 And now the trap. Those are moles. It's a two litre tank. So halve them all. {Nought point three|0.30}, {nought point six|0.60}, and {nought point two|0.20}.
 And put them in. {Nought point two|0.20}, over {nought point three|0.30}, times {nought point six|0.60} squared. It's {one point eight five|1.85}. (0.8)
 
-# 5. Part C. Which way?
+# 6. Check this table
+## markb
+Here's somebody else's table for the same question. There are two mistakes in it. Can you find them?
+Start. One, two, and zero. Change. Minus {nought point four|0.40}, minus {nought point four|0.40}, plus {nought point four|0.40}. End. {Nought point six|0.60}, {one point six|1.60}, and {nought point four|0.40}. And then they wrote, {K C|Kc} equals {nought point four|0.40}, over {nought point six|0.60} times {one point six|1.60} squared. (8)
+The first mistake. Hydrogen's got a two in front of it. So it should've gone down by {nought point eight|0.80}. (0.4)
+The second mistake. They used moles. It's a two litre tank, and they never divided by two.
+So what would you have got, if you'd done everything right, except for the volume? (5)
+{Nought point four|0.40}, over {nought point six|0.60}, times {one point two|1.20} squared. That's {nought point four six|0.46}. And the right answer's {one point eight five|1.85}. That's four times as big. (0.5)
+And that's because there's volume on the top once, and on the bottom three times. They don't cancel. So it really does matter.
+And how do you check it? Put your three concentrations back into the fraction, one last time, and see if you get the same number.
+
+# 7. Part C. Which way?
 ## partc
 Part {C|(c)}. At another moment, the concentrations are {nought point five|0.50} of carbon monoxide, one of hydrogen, and {nought point five|0.50} of methanol. Which way will it go? (5)
 
@@ -41,7 +61,16 @@ It says another moment. So it might not be at equilibrium. So I use {Q|Q}. It's 
 And {K C|Kc} is {one point eight five|1.85}. So {Q|Q}'s too small. There's not enough methanol yet. So it goes forwards, until {Q|Q} catches up. (0.3)
 And write down both of the numbers, and compare them. That's where the mark is. (0.8)
 
-# 6. Part D. Heat it, squash it
+# 8. Do another one
+## otherq
+Let's do one more, so you're sure. At another time, it's {nought point three|0.30} of carbon monoxide, {nought point three|0.30} of hydrogen, and {nought point two|0.20} of methanol. All in moles per litre. Which way? (7)
+{Nought point three|0.30} squared is {nought point nought nine|0.090}. Times {nought point three|0.30} is {nought point nought two seven|0.027}. And {nought point two|0.20}, over {nought point nought two seven|0.027}, is {seven point four|7.4}. (0.4)
+That's bigger than {one point eight five|1.85}. There's too much methanol. So it goes backwards.
+And here's how you'd write it, for full marks. {Q|Q} equals {seven point four|7.4}, which is greater than {K C|Kc}. So there's a net reverse reaction, until {Q|Q} equals {K C|Kc}. (0.5)
+Notice the word, net. Both directions are still going. It's just that backwards is winning. If you write, the reverse reaction happens, it sounds like the forward one's stopped. It hasn't.
+One little word, and it shows that you understand what equilibrium is.
+
+# 9. Part D. Heat it, squash it
 ## partd
 Part {D|(d)}. What happens to the yield, if you raise the temperature? And what if you halve the volume? Explain. (6)
 
@@ -50,7 +79,16 @@ First, it's exothermic. So if you heat it, it tries to get rid of the heat. It g
 Second, three to one. If you halve the volume, the pressure goes up. And it tries to bring it back down. So it goes to the side with fewer particles. That's forwards. The yield goes up. But {K C|Kc} doesn't change, because the temperature didn't.
 Say what you changed, and which way it goes, and why, and what happens to the yield. Those four, every time. (0.8)
 
-# 7. Part E. Pick two
+# 10. Draw what happened
+## drawd
+They might ask you to draw it instead. Say it's at equilibrium, and then you suddenly halve the volume. What does the graph look like? Try it. Three lines. (8)
+First, everything's flat. Then, at the moment that you squash it, every line jumps straight up. They all double. Because it's the same amount, in half the space. (0.5)
+So carbon monoxide goes from {nought point three|0.30} to {nought point six|0.60}. Hydrogen goes from {nought point six|0.60} to {one point two|1.20}. And methanol goes from {nought point two|0.20} to {nought point four|0.40}.
+And then it shifts. It goes forwards. So the two reactants come down, and hydrogen comes down twice as much as carbon monoxide. And methanol keeps going up. And then they all go flat again. (0.5)
+And where do they end up? Hydrogen and carbon monoxide are lower than the top of the jump. But they're still higher than where they started. It only partly undoes it. That's the mark that most people lose.
+So jump. Curve. Flat. And make sure that the curves match the numbers in the equation.
+
+# 11. Part E. Pick two
 ## parte
 Part {E|(e)}. If low temperature gives you more methanol, why do they use two hundred and fifty degrees? And what's the catalyst for? (5)
 
@@ -58,7 +96,17 @@ Because it'd take forever. At a low temperature, you'd get a great yield, but so
 And the catalyst gives it an easier way over the hill. A lower activation energy. So it can go fast, without having to be really hot. That saves energy, and it's green. (0.3)
 But don't say that a catalyst gives you more methanol. It doesn't change the yield. It only gets you there sooner. (0.8)
 
-# 8. Part F. Making hydrogen
+# 12. The word they want
+## marke
+Let's look at how two people answered that one.
+Student one. They use {two hundred and fifty|250} degrees, because it makes it faster, and the catalyst helps as well. (5)
+It's true. But it only talks about speed. The question told you that low temperature gives more methanol. So you have to talk about both sides. (0.4)
+Student two. The reaction's exothermic, so a lower temperature would give a higher yield. But the rate would be too slow. This is a conflict, so {two hundred and fifty|250} degrees is a compromise, which gives a reasonable yield at a reasonable rate. The catalyst provides an alternative pathway, with a lower activation energy, so the rate's fast enough without needing a higher temperature. (0.6)
+That's got everything. Exothermic. Yield. Rate. Conflict. Compromise. And what the catalyst does, in the right words.
+In a recent report, the examiners said exactly that. If it's a conflict, say so. People describe one side, and they stop. So when you've finished, count them. Did I say yield? Did I say rate? (0.4)
+And if you've got the word conflict in there, you can't have forgotten one.
+
+# 13. Part F. Making hydrogen
 ## partf
 Part {F|(f)}. The hydrogen comes from splitting water, in a {P E M|PEM} electrolyser. Write the two half equations. (5)
 
@@ -67,7 +115,7 @@ At the anode, water loses electrons, and makes oxygen. Two water, makes oxygen, 
 Those {H plus|H⁺} go across to the cathode. And there, they pick up the electrons, and make hydrogen. Four {H plus|H⁺}, and four electrons, makes two hydrogens. (0.3)
 And anode is always oxidation. That never changes. (0.8)
 
-# 9. Part G. How long?
+# 14. Part G. How long?
 ## partg
 Last one. Part {G|(g)}. How long would it take to make one kilogram of hydrogen, with a current of a thousand amps? (6)
 
@@ -76,7 +124,17 @@ A kilogram is a thousand grams. Over two, is five hundred moles of hydrogen. Eac
 Times {ninety-six thousand five hundred|96 500}. That's {ninety-six point five million|96.5 million} coulombs. And time is charge, over current. So divide by a thousand. {Ninety-six thousand five hundred|96 500} seconds. (0.3)
 That's about {twenty-seven|26.8} hours. So more than a day, for one kilogram. And now you know why green hydrogen's expensive. (0.8)
 
-# 10. What did we learn?
+# 15. And how much methanol?
+## howmuch
+Let's finish the story. You've got your kilogram of hydrogen. How much methanol can you make with it, if {forty percent|40%} of it gets turned into product? (7)
+{Five hundred|500} moles of hydrogen. Each methanol needs two of them. So the most you could make is {two hundred and fifty|250} moles. (0.4)
+But you only get {forty percent|40%}. So that's a hundred moles. Times {thirty-two|32.0} grams. {Three point two|3.20} kilograms of methanol.
+So it takes more than a day, and a thousand amps, to make about four litres. (0.5)
+And what happens to the other {sixty percent|60%}? It doesn't get thrown away. It goes back around, and it gets another try.
+And how much oxygen did the electrolyser make, on the side? It's half as many moles as the hydrogen. {Two hundred and fifty|250} moles. Times {twenty-four point eight|24.8}. {Sixty-two hundred|6200} litres. And you could sell that to a hospital. (0.4)
+So everything in this course joins up. Equilibrium. Electrolysis. Yield. Green chemistry. It's all one factory.
+
+# 16. What did we learn?
 ## recap
 So where were the traps?
 Moles aren't concentrations. So always look for the volume. If it says another moment, use {Q|Q}. A catalyst doesn't change the yield. And only temperature changes {K C|Kc}.
