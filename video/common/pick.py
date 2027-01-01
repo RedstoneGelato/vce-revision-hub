@@ -25,7 +25,17 @@ def score(text, heard):
         r = difflib.SequenceMatcher(None, flat(a), flat(b)).ratio(); v += 0 if r > .84 else max(len(flat(a)), len(flat(b))) * (1 - r)
         if r < .7 and len(flat(b)) > 3 and set(B[k:m]) <= set(A): v += 8  # it said other words of the same line: "reduction is loss" for "reduction is gain", or a phrase twice
     return v
-def listen(files): subprocess.run([os.environ["WHISPER"], "-m", os.environ["MODEL"], "-t", "4", "-nt", "-np", "-otxt", *files], capture_output=True); return [open(f + ".txt").read().replace("\n", " ") for f in files]
+def halves(f):
+    """Whisper hears 30 seconds at most, so a longer clip is cut at its quietest moment near the middle."""
+    import numpy as np, soundfile as sf
+    w, sr = sf.read(f, dtype="float32")
+    if len(w) < 29 * sr: return [f]
+    k = sr // 5; mid = range(len(w) * 2 // 5, len(w) * 3 // 5, sr // 50); c = min(mid, key=lambda i: float(np.abs(w[i - k:i + k]).sum())); pad = np.zeros(sr, np.float32); out = [f + ".a.wav", f + ".b.wav"]
+    for o, x in zip(out, (w[:c], w[c:])): sf.write(o, np.concatenate([pad[:sr // 2], x, pad]), sr)
+    return out
+def listen(files):
+    parts = [halves(f) for f in files]; subprocess.run([os.environ["WHISPER"], "-m", os.environ["MODEL"], "-t", "4", "-nt", "-np", "-otxt", *sum(parts, [])], capture_output=True)
+    return [" ".join(open(p + ".txt").read().replace("\n", " ").strip() for p in P) for P in parts]
 def rate(lines, seed, tmp):
     F = []
     for i, t in enumerate(lines): f = f"{tmp}/{seed}-{i}.wav"; F.append(f); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", speaker.cached(t, seed), "-af", "adelay=500,apad=pad_dur=1", "-ar", "16000", "-ac", "1", f], check=True)
