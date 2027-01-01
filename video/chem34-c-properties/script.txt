@@ -23,14 +23,35 @@ In the middle, there's {dipole dipole|dipole–dipole} attraction. Some molecule
 And the strongest one is hydrogen bonding. That only happens when a hydrogen is joined straight to an oxygen, or a nitrogen. (0.4)
 So look for {O H|OH}, or {N H|NH}. That's how you spot it. (0.8)
 
-# 4. Back to the two molecules
+# 4. How to draw a hydrogen bond
+## hbond
+They might ask you to draw a hydrogen bond. So let's do that carefully, because there are marks for the details.
+Start with one molecule of ethanol. Look at the {O H|OH}. Oxygen's greedy. It pulls the shared electrons towards itself. So the oxygen's a bit negative, and the hydrogen's a bit positive. We write that with a little symbol, called delta. (0.5)
+And the oxygen's also got two pairs of electrons that it isn't using. They're called lone pairs.
+Now bring in another molecule. The slightly positive hydrogen on this one gets pulled towards a lone pair on the oxygen of that one. And we draw that as a dotted line. Not a solid line. A solid line's a real bond. (0.4)
+So where does the dotted line go? From a hydrogen, to an oxygen. Never from hydrogen to hydrogen. And it has to be a hydrogen that's joined to an oxygen or a nitrogen. The ones on the carbons don't count.
+And for full marks, put the delta plus, and the delta minus, and the lone pair.
+
+# 5. Back to the two molecules
 ## compare
 So let's go back to our two.
 Propane is just carbon and hydrogen. So it's only got dispersion forces. That's a weak grip. It lets go at minus forty-two.
 Ethanol has an {O H|OH}. So its molecules can hydrogen bond to each other. That's a much stronger grip. So you need a lot more energy to pull them apart. (0.4)
 And that's the sentence they want. Name the force in each one. Say which one's stronger. And then say that it takes more energy to overcome. (0.8)
 
-# 5. Longer chains
+# 6. Spot what's missing
+## missing
+Let's look at some real sounding answers, and see why they don't get full marks.
+Number one. Ethanol has a higher boiling point because it has hydrogen bonds. (4)
+It's true. But it only talks about ethanol. Propane's not even in the sentence. If the question has two molecules in it, your answer needs two molecules in it.
+Number two. Ethanol has stronger bonds than propane. (4)
+What kind of bonds? It sounds like you mean the ones inside the molecule. And those don't break. Say, stronger intermolecular forces. Inter means, between. (0.4)
+Number three. Ethanol has hydrogen bonds, and propane has dispersion forces. (4)
+That's closer. But so what? It doesn't say which one's stronger, and it doesn't say anything about energy.
+So here's one that has it all. Propane molecules are attracted only by dispersion forces. Ethanol molecules also have hydrogen bonds between them, which are stronger. So more energy's needed to separate ethanol molecules, and its boiling point is higher. (0.5)
+Both molecules. Both forces. Which is stronger. And energy.
+
+# 7. Longer chains
 ## length
 Now what if you make the chain longer?
 Every extra carbon brings more electrons, and more surface to touch. So the dispersion forces get stronger.
@@ -38,7 +59,16 @@ Methane, with one carbon, boils at minus a hundred and sixty-two. Butane, with f
 And keep going, and it gets thick. Petrol has about eight carbons, and it runs like water. Engine oil has about thirty, and it pours slowly. And candle wax is solid.
 That's viscosity. Long molecules grip each other more, and they get tangled up, like spaghetti. So they don't flow as easily. (0.8)
 
-# 6. Branches
+# 8. Does an OH always win?
+## always
+So here's a question. Does an {O H|OH} always win? What boils higher? Ethanol, or octane? (5)
+It's octane. Ethanol boils at {seventy-eight|78}. Octane boils at about {a hundred and twenty-six|126}. And octane hasn't got an {O H|OH} on it at all. (0.5)
+How can that be? Because dispersion forces add up. Each one's tiny. But octane's four times as long as ethanol, so there are lots and lots of them.
+It's like Velcro. One little hook's got no grip at all. But if you've got a thousand of them, you can't pull it apart.
+So when I say that hydrogen bonding is the strongest, I mean when the molecules are about the same size. That's why exam questions always pick molecules with a similar molar mass. They want the size to be fair, so that only the force is different. (0.5)
+So check that first. If they're about the same size, compare the forces. If they're in the same family, compare the length. And if they're different in both, be careful.
+
+# 9. Branches
 ## branch
 And what about the shape? Here are three molecules, and they've all got the same formula. {C five H twelve|C₅H₁₂}.
 The first one's a long, straight chain. It boils at thirty-six degrees. The second has one branch. Twenty-eight. And the third's almost a ball. It boils at only ten.
@@ -46,14 +76,33 @@ It's the same atoms, and the same weight. So why? (0.3)
 Think about pencils, and ping pong balls. Pencils can lie right next to each other, and touch all the way along. But balls only touch at one little spot.
 Less contact means weaker dispersion forces. So more branches means a lower boiling point. (0.8)
 
-# 7. The strongest grip
+# 10. The strongest grip
 ## acids
 So who wins? It's the carboxylic acids.
 They've got an {O H|OH}, and they've got a {C double bond O|C=O} right next to it. So two acid molecules can turn and face each other, and make two hydrogen bonds at once. It's like shaking hands with both hands.
 So an alcohol with three carbons boils at ninety-seven. And an acid that weighs the same boils at a hundred and eighteen. (0.4)
 So if they ask you to put some molecules in order, do it in two steps. First, sort them by their strongest force. And then, if there's a tie, the longer chain wins. (0.8)
 
-# 8. An exam question
+# 11. Where do amines fit in?
+## amine
+And what about nitrogen? An amine's got {N H|NH} bonds. So it can make hydrogen bonds as well. But are they as strong?
+Let's compare three that weigh about the same. Propane, at minus {forty-two|42}. Ethanamine, at about {seventeen|17}. And ethanol, at {seventy-eight|78}. (0.4)
+So the amine's in the middle. It's much higher than propane, so there must be hydrogen bonds. But it's a lot lower than ethanol.
+Why? Because nitrogen isn't as greedy as oxygen. It doesn't pull on the electrons as hard. So the hydrogen isn't quite as positive, and the grip isn't quite as strong.
+And amides? They've got the nitrogen, and a {C double bond O|C=O} as well. So they can hold on in lots of places. They're usually solids. (0.5)
+So if you want a rough order, for molecules that are about the same size, it goes like this. Alkane. Then ketone, or aldehyde. Then amine. Then alcohol. Then carboxylic acid. And amide at the top.
+
+# 12. Put them in order
+## rank
+Let's practise. Three molecules. Butan one ol. Pentane. And butanoic acid. Lowest first. (6)
+Pentane's only got dispersion forces. So it's the lowest. Butan one ol has one {O H|OH}. And the acid can hold on with both hands. So it's pentane, butan one ol, butanoic acid. (0.4)
+Now four. Propan one ol. Butane. Propanoic acid. And ethanol. (7)
+Sort them by force first. Butane, dispersion. So that's the bottom. The acid's at the top. And then there are two alcohols in the middle. It's a tie. (0.4)
+So now look at the length. Ethanol has two carbons, and propan one ol has three. So ethanol's lower.
+Butane, ethanol, propan one ol, propanoic acid. And the real numbers are minus one, {seventy-eight|78}, {ninety-seven|97}, and {a hundred and forty-one|141}. (0.5)
+And be careful that you've read which way around they want it. Increasing means, start with the smallest. I've seen people get the chemistry completely right, and then write the list upside down.
+
+# 13. An exam question
 ## exam
 Your turn. In the style of an exam.
 Here are four compounds. Butane. {Propane one ol|Propan-1-ol}. {Propane own|Propanone}. And ethanoic acid. They all have nearly the same molar mass. Part {A|(a)}. Put them in order, from the lowest boiling point to the highest. Part {B|(b)}. Explain why {propane one ol|propan-1-ol} boils higher than butane. Part {C|(c)}. Would {two methyl propane|2-methylpropane} boil higher, or lower, than butane?
@@ -64,7 +113,7 @@ Part {B|(b)}. Butane's molecules are only held together by weak dispersion force
 Part {C|(c)}. Lower. It's branched, so it's more compact. There's less contact between the molecules, so the dispersion forces are weaker. (0.3)
 And never say that the bonds in the molecule break. It's the forces between the molecules. That one costs marks every year. (0.8)
 
-# 9. Three quick questions
+# 14. Three quick questions
 ## recap
 Three quick questions.
 One. When ethanol boils, which bonds inside the molecule break? (4)

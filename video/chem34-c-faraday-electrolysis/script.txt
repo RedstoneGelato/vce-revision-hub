@@ -21,28 +21,58 @@ Divide by {ninety-six thousand, five hundred|96 500}. {Nought point nought two e
 Nickel two plus needs two electrons. So halve it. {Nought point nought one four|0.0140} moles of nickel.
 Times {fifty-eight point seven|58.7}. That's {nought point eight two|0.821} grams of nickel, all over your spoon. (0.8)
 
-# 4. Different ions, different prices
+# 4. Try these two
+## twoquick
+Now you do two, and I'll only give you the numbers at the end.
+First one. Copper, from copper two plus. {Two point five|2.50} amps, for twenty minutes. What mass? (7)
+Twenty minutes is {twelve hundred|1200} seconds. Times {two point five|2.50} is three thousand coulombs. Divide by {ninety-six thousand, five hundred|96 500}. {Nought point nought three one one|0.0311} moles of electrons. (0.3)
+Two each. So {nought point nought one five five|0.0155} moles of copper. Times {sixty-three point five|63.5}. That's {nought point nine eight seven|0.987} grams.
+Second one. Chlorine gas, from melted salt. Five amps, for one hour. What volume? (7)
+{Thirty-six hundred|3600} seconds, times five. {Eighteen thousand|18 000} coulombs. That's {nought point one eight seven|0.187} moles of electrons. (0.3)
+Two chloride makes one chlorine, and it gives up two electrons. So halve it. {Nought point nought nine three three|0.0933}. Times {twenty-four point eight|24.8}. {Two point three one|2.31} litres.
+The trap in that one is the two chlorides. People see the two, and they double it. But the question's about {C L two|Cl₂}. It's one molecule, for two electrons.
+
+# 5. Different ions, different prices
 ## charge
 Now here's something worth noticing. Different metals cost a different number of electrons.
 Silver is one plus. So each atom costs one electron. Copper is two plus, so it costs two. Aluminium is three plus, and it costs three.
 So if you've got six electrons to spend, you could buy six silver atoms. Or three coppers. Or only two aluminiums. (0.4)
 It's like shopping. Same money, different prices. (0.8)
 
-# 5. Cells in a row
+# 6. Spend the electrons
+## shop
+Let's turn that into grams, because that's where it gets interesting. Say I give you one mole of electrons to spend. What would you get?
+Silver costs one each. So you get a whole mole of it. {A hundred and eight|108} grams. That's a big lump. (0.3)
+Copper costs two. So it's half a mole. About {thirty-two|32} grams.
+Aluminium costs three. So it's a third of a mole. And aluminium's very light as well. So it's only nine grams. (0.5)
+It's the same electricity, and the same electricity bill. And you get twelve times as much silver as aluminium.
+So when somebody asks why aluminium used to be more expensive than gold, that's why. There's a famous story about an emperor of France, in the eighteen fifties. He had plates made of aluminium, for his most important guests. And everybody else had to eat off gold.
+
+# 7. Cells in a row
 ## series
 And there's a neat way to see that. Connect three cells in a row, one after the other. One with silver, one with copper, and one with aluminium.
 Every electron that goes through the first one has to go through the second one, and the third one. There's nowhere else for it to go. So they all get exactly the same charge.
 Say that's {nought point nought six|0.0600} moles of electrons. You'd get {nought point nought six|0.0600} moles of silver. {Nought point nought three|0.0300} moles of copper. And {nought point nought two|0.0200} of aluminium. (0.4)
 So for cells in a row, you only need to work out the electrons once. (0.8)
 
-# 6. When you make a gas
+# 8. When you make a gas
 ## gas
 What about splitting water? Let's run two amps, for {nine hundred and sixty-five|965} seconds. And I've picked that number to be nice. That's exactly {nought point nought two|0.0200} moles of electrons.
 Hydrogen takes two electrons for each molecule. So that's {nought point nought one|0.0100} moles. Times {twenty-four point eight|24.8}. {Nought point two four eight|0.248} litres.
 Oxygen takes four. So that's {nought point nought nought five|0.00500} moles. {Nought point one two four|0.124} litres. (0.4)
 It's exactly half. And look at the formula for water. Two hydrogens, for every oxygen. The electrons worked it out for you. (0.8)
 
-# 7. How long will it take?
+# 9. How much current do you need?
+## amps
+There's one more thing they can hide. The current.
+Say you've only got ten minutes, and you need half a gram of zinc. What current do you set? (6)
+Start with the zinc. {Nought point five|0.500}, over {sixty-five point four|65.4}, is {nought point nought nought seven six five|0.00765} moles. Zinc two plus needs two. So double it. {Nought point nought one five three|0.0153} moles of electrons. (0.4)
+Times {ninety-six thousand, five hundred|96 500}. {Fourteen hundred and seventy-five|1475} coulombs.
+And now, charge equals current, times time. So current is charge, over time. Ten minutes is six hundred seconds. {Two point four six|2.46} amps.
+So it's always the same chain. You just walk along it until you find the gap. If the gap's the mass, you go forwards. If the gap's the time, or the current, you start at the mass, and you come back. (0.5)
+And a good habit is to check it at the end. Put your answer back in at the start, and see if you get half a gram.
+
+# 10. How long will it take?
 ## time
 In a real factory, you ask it the other way round. I want this much metal. So how long do I have to leave it on?
 Let's say we need {two point six seven|2.67} grams of nickel, to cover a steel bracket. And we've got {two and a half|2.50} amps.
@@ -52,13 +82,41 @@ Times {ninety-six thousand, five hundred|96 500}. That's about {eighty-eight hun
 Divide by the current, and it's about {thirty-five hundred|3510} seconds. Nearly an hour. (0.4)
 And sometimes they'll tell you that the cell is only ninety percent efficient. That means some of the electrons got wasted, usually making hydrogen. So it'll take longer. Divide by {nought point nine|0.90}. (0.8)
 
-# 8. Why aluminium is so expensive
+# 11. From thickness to time
+## thick
+And where did that {two point six seven|2.67} grams come from? In a real exam question, they might make you find it yourself. So let's do that part as well.
+The bracket has an area of {a hundred and fifty|150} square centimetres. And they want a layer of nickel that's {nought point nought two|0.020} of a millimetre thick. (0.5)
+So first, get the units the same. {Nought point nought two|0.020} millimetres is {nought point nought nought two|0.0020} centimetres. Divide by ten.
+The volume is just the area, times the thickness. {A hundred and fifty|150}, times {nought point nought nought two|0.0020}. {Nought point three|0.300} of a cubic centimetre. (0.4)
+Now, nickel's density is {eight point nine|8.90} grams for every cubic centimetre. So times that. {Two point six seven|2.67} grams. And from there, it's the same chain.
+And if it's only ninety percent efficient? It was {thirty-five hundred and ten|3510} seconds. Divide by {nought point nine|0.90}. {Thirty-nine hundred|3900}. (0.4)
+Don't multiply by it. If some of the electrons are being wasted, it has to take longer, not shorter. If your answer came out smaller, you went the wrong way.
+
+# 12. Why aluminium is so expensive
 ## aluminium
 Here's why this matters in real life. One aluminium cell runs at a hundred and fifty thousand amps. All day, and all night. And in one day, it makes just over one tonne.
 Three electrons for every atom. And they're very light atoms. So it takes a huge amount of electricity.
 But if you melt down an old can, you don't have to do any of that. The electrons are already in there. Recycling a can saves about ninety-five percent of the energy. (0.8)
 
-# 9. An exam question
+# 13. Check the big number
+## bignum
+Let's check that, because it's a good chance to practise with really big numbers.
+{A hundred and fifty thousand|150 000} amps. And a day is {twenty-four|24} hours, times {thirty-six hundred|3600}. That's {eighty-six thousand, four hundred|86 400} seconds. Multiply them, and you get about thirteen billion coulombs. (0.4)
+Divide by {ninety-six thousand, five hundred|96 500}. A hundred and thirty-four thousand moles of electrons.
+Divide by three. About forty-five thousand moles of aluminium. And times {twenty-seven|27}. {One point two million|1.21 million} grams. And that's {one point two|1.21} tonnes. (0.5)
+So it's the same chain that we used for a spoon. The numbers just have more zeros on the end.
+And when the numbers are that big, use powers of ten, and do it in your calculator in one go. Every time you round it off in the middle, you lose a bit. So keep all the digits until the end, and then round it once.
+
+# 14. Where it goes wrong
+## slips
+Before the exam question, here are four places where people slip.
+One. Leaving the time in minutes. You know that one. (0.3)
+Two. Using the wrong number of electrons. Iron can be iron two plus, or iron three plus. Look at what's in the solution. Don't guess.
+Three. Dividing when you should multiply. So use some sense. To get moles of metal, you should have fewer than you have of electrons, or the same. Never more. (0.5)
+And four. Not writing the steps down. Examiners say it every year. If you write one number, and it's wrong, you get nothing. But if you write all four lines, and the last one's wrong, you still get most of the marks.
+So write {Q equals I t|Q = It}. Write {n e equals Q over F|n(e⁻) = Q/F}. Write the half equation. And write the last line with its units.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 A bracelet is plated with copper, from copper two plus. The current is two amps, for forty minutes. Part {A|(a)}. What mass of copper is deposited? Part {B|(b)}. How long would it take to deposit five grams? Part {C|(c)}. A silver plating cell is connected in series for the same forty minutes. What mass of silver forms?
@@ -69,7 +127,7 @@ Halve it, for the copper. And times {sixty-three point five|63.5}. That's {one p
 Part {B|(b)}. Five grams is {nought point nought seven eight seven|0.0787} moles of copper. Twice that many electrons. Times {ninety-six thousand, five hundred|96 500}, and then divide by two amps. It's about {seventy-six hundred|7600} seconds. That's about two hours.
 Part {C|(c)}. It's in series, so it's the same electrons. {Nought point nought four nine seven|0.0497} moles. Silver only needs one each. So that's {nought point nought four nine seven|0.0497} moles of silver. Times {one hundred and seven point nine|107.9}. {Five point three seven|5.37} grams. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. How many moles of electrons do you need, to make one mole of aluminium? (3)

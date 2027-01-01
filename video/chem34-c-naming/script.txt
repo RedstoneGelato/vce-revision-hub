@@ -14,7 +14,16 @@ Start with the middle of the name. That tells you how many carbons are in the ma
 One is meth. Two is eth. Three is prop. Four is {byoot|but}. (0.3)
 Those first four are just history, so you have to learn them. But after that, it's easy. Five is pent, like a pentagon. Six is hex. Seven is hept. And eight is oct, like an octopus. (0.8)
 
-# 3. The end: what family is it in?
+# 3. Snakes around corners
+## longest
+Now, the main chain isn't always drawn in a straight line. That's the first trap. So let's practise finding it.
+Here's one. It looks like three carbons across, with one hanging down. How long is the chain? (5)
+Don't just look across. Put your finger on any end, and try every path. Go across, and then turn the corner. One, two, three, four. So it's four. It's a but, not a prop. (0.5)
+It's like a snake. It can bend as much as it likes, and it's still the same snake. (0.3)
+And there's one more rule. If there's a functional group, the chain has to include it. So look at this one. There's an {O H|OH} on this carbon. So the chain has to go through that carbon, even if there's a longer path that misses it.
+So two questions. Does my path go through the functional group? And out of all the paths that do, which one's the longest?
+
+# 4. The end: what family is it in?
 ## family
 Now the end of the name. That tells you which family it belongs to.
 If it ends in ane, it's an alkane. Only single bonds. If it ends in {een|ene}, it's got a double bond.
@@ -22,21 +31,44 @@ Oll, O L, is an alcohol. That's an {O H|OH}. {Oh ick acid|Oic acid} is a carboxy
 And these two look very similar. {Al|-al}, A L, is an aldehyde. It's got a {C double bond O|C=O}, at the very end of the chain. And {own|-one}, O N E, is a ketone. It's got a {C double bond O|C=O} as well, but it's somewhere in the middle.
 An amine has nitrogen on it. And an amide has nitrogen, right next to a {C double bond O|C=O}. (0.8)
 
-# 4. The numbers
+# 5. Which family?
+## spot
+Let's see if you've got them. I'll draw it, and you tell me the ending.
+This one. A carbon with a double bonded oxygen, and an {O H|OH} on the same carbon. (4)
+Oic acid. A carboxylic acid. (0.3)
+This one. A double bonded oxygen, in the middle of the chain. (4)
+One. It's a ketone.
+This one. A nitrogen, and there's no double bonded oxygen anywhere. (4)
+Amine. And if I put a double bonded oxygen next to it? (4)
+Now it's an amide. Just one letter different in the name, and it's a completely different family. (0.4)
+And this one. A double bonded oxygen, right at the end, with a hydrogen. (4)
+It's an aldehyde. So it ends in al.
+So whenever you see a {C double bond O|C=O}, don't answer yet. Look at what's sitting next to it. That's what decides. An {O H|OH}, a nitrogen, a hydrogen, or just more carbon.
+
+# 6. The numbers
 ## numbers
 So we know how long it is, and what family it's in. But where's the group?
 That's what the numbers are for. You number the carbons along the chain. And you start from the end that gives the group the smallest number.
 So look at this one. Three carbons, with an {O H|OH}. If it's on the end, it's {propane one ol|propan-1-ol}. And if it's in the middle, it's {propane two ol|propan-2-ol}. (0.4)
 And some groups don't need a number. A carboxylic acid is always at the end. It can't be anywhere else, because it uses up too many bonds. So it's always on carbon one, and you don't have to say so. (0.8)
 
-# 5. The front: what's hanging off it?
+# 7. The front: what's hanging off it?
 ## branches
 And the front of the name tells you about the branches.
 A little one carbon branch is called methyl. Two carbons, and it's ethyl. And chlorine is chloro, and bromine is bromo.
 So put it all together. Two, methyl, butane. Four carbons in a row. Only single bonds. And a one carbon branch, on carbon number two. (0.3)
 If you've got two of the same thing, say di. Three is tri. And if they're different, put them in alphabetical order. (0.8)
 
-# 6. A whole one
+# 8. When it's a tie
+## ties
+What if there isn't an {O H|OH}, or anything important, and there are two things hanging off the chain? Which end do you start from?
+Here's one. Four carbons. There's a chlorine on one of the middle carbons, and a methyl on the other. Count from the left, and they're on two and three. Count from the right, and they're on two and three as well. It's a tie. (0.5)
+So you use the alphabet. C comes before M. So chloro gets the smaller number. It's {two chloro, three methyl butane|2-chloro-3-methylbutane}.
+And what about this one? Two methyls, both on carbon two. (5)
+It's {two two dimethyl propane|2,2-dimethylpropane}. You have to say a number for each of them, even if it's the same number twice. Two branches, two numbers. (0.5)
+And the commas and dashes matter as well. Put a comma between two numbers. Put a dash between a number and a word. And it's all one word. There aren't any spaces. That's different from an ester, which has two words.
+
+# 9. A whole one
 ## example
 Let's name this one, from the start.
 First, find the longest chain that has the functional group in it. Watch out, because it might go around a corner. So trace every path. Here, it's four carbons. So it's {byoot|but}.
@@ -45,21 +77,50 @@ Third, number it. Start from the end that's closest to the {O H|OH}. So that's c
 And last, the branches. There's a methyl, on carbon two.
 So it's {two, methyl, butane one ol|2-methylbutan-1-ol}. There's our address from the start. (0.8)
 
-# 7. One, two or three?
+# 10. Now go backwards
+## draw
+You should be able to do it the other way around too. I'll give you a name, and you draw it. {Three methyl butanoic acid|3-methylbutanoic acid}. Pause it, and have a go. (7)
+Start from the end of the name. Butanoic acid. So that's four carbons, and the last one's a {C O O H|COOH}. And that's carbon number one. (0.4)
+Now count along. Two, three. And on number three, hang a methyl.
+And then fill in the hydrogens, so that every carbon has four bonds. (0.5)
+And then check it, by naming it again. Four carbons, acid, methyl on three. It works.
+Most people start at the front of the name, because that's how we read. But the end's the most important part. So always read a chemical name from right to left.
+
+# 11. One, two or three?
 ## alcohols
 Alcohols have one more label, and it'll be really useful later on. Primary, secondary, or tertiary.
 Find the carbon that's holding the {O H|OH}. Then ask, how many other carbons is it joined to?
 If it's one, it's primary. If it's two, it's secondary. If it's three, it's tertiary. (0.4)
 Don't count the hydrogens. And don't count how many {O H|OH}s there are. It's only about that one carbon, and its neighbours. (0.8)
 
-# 8. Esters
+# 12. Two groups at once
+## two
+In this course, you might get a molecule with two functional groups on it. So who wins?
+There's a pecking order. The carboxylic acid is nearly always the boss. So it gets carbon number one, and it gets the ending. And the other one has to go at the front, like a branch. (0.4)
+And an {O H|OH}, when it's at the front, is called hydroxy. So here's one. Four carbons, a carboxylic acid at one end, and an {O H|OH} on carbon three. What's it called? (6)
+{Three hydroxy butanoic acid|3-hydroxybutanoic acid}. (0.4)
+And {N H two|NH₂}, when it's at the front, is called amino. You'll meet lots of those when we get to proteins. That's where the name amino acid comes from. It's an amine, and it's an acid.
+And here's one more. Three carbons, with a double bond, and an {O H|OH}. The {O H|OH} is more important than the double bond. So you start from the {O H|OH} end. It's {prop two en one ol|prop-2-en-1-ol}. Not {prop one en three ol|prop-1-en-3-ol}. (0.5)
+So if there are two groups, find the boss first. It gets the smallest number, and the last word.
+
+# 13. Esters
 ## esters
 And there's one family that's a bit backwards. Esters.
 An ester is made from an alcohol, and an acid. And its name has two words, one from each.
 The alcohol part comes first, and it ends in {ill|-yl}. Then the acid part, and it ends in {oh eight|-oate}. So methanol and butanoic acid make methyl {beauty no eight|butanoate}. (0.3)
 To work out which part is which, look for the {C double bond O|C=O}. Everything on that side came from the acid. And everything on the other side of the oxygen came from the alcohol. (0.8)
 
-# 9. An exam question
+# 14. Which half is which?
+## halves
+That's the one that gets mixed up the most. So let's do two that are easy to confuse.
+Here's the first one. {C H three, C O O, C H two C H two C H three|CH₃COOCH₂CH₂CH₃}. (6)
+Find the {C double bond O|C=O}. On that side, counting the carbon in the {C double bond O|C=O}, there are two carbons. So that's ethanoate. And on the other side, past the oxygen, there are three. So that's propyl. {Propyl ethanoate|propyl ethanoate}. (0.5)
+And the second one. {C H three C H two, C O O, C H two C H three|CH₃CH₂COOCH₂CH₃}. (6)
+On the {C double bond O|C=O} side, there are three. Propanoate. On the other side, there are two. Ethyl. {Ethyl propanoate|ethyl propanoate}.
+They've both got five carbons, and they're both esters. {C five H ten O two|C₅H₁₀O₂}. So they're isomers. And if you swap the two halves, you've named the wrong molecule. (0.5)
+The mistake is always the same. People forget to count the carbon that's in the {C double bond O|C=O}. It belongs to the acid half. So count that one first.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Name these three molecules. Part {A|(a)}. {C H three, C H two, C H two, C O O H|CH₃CH₂CH₂COOH}. Part {B|(b)}. A four carbon chain, with a chlorine on the second carbon. Part {C|(c)}. {C H three, C H two, C O O, C H three|CH₃CH₂COOCH₃}. And part {D|(d)}. Is {propane two ol|propan-2-ol} primary, secondary, or tertiary?
@@ -71,7 +132,7 @@ Part {C|(c)}. It's an ester. On the side with the {C double bond O|C=O}, there a
 Part {D|(d)}. The carbon with the {O H|OH} is joined to two other carbons. So it's secondary. (0.3)
 And if it asks for a name, give a name. Lots of people wrote a formula, and they didn't get the mark. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. How many carbons does hex mean? (3)

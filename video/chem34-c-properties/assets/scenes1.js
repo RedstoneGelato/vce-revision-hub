@@ -39,3 +39,4 @@ shot(Rp("7") - .1, t => { const nx = Rp("8"), tn = Rp("8:How do you"); deck(t, [
 say("recap", "7:all about grip", "grp", { kind: "under", hold: 1.2 }); say("recap", "8:time to change", "ttc", { kind: "under", hold: 1.2 });
 // short phrases over openings that would otherwise be empty
 opener(Ac("3"), Ac("3:First, sort"), "putting them in order", { y: 200 });
+opener(Br("0"), Br("0:C five"), "what about the shape?");

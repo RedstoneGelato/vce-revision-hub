@@ -21,14 +21,32 @@ But shine ultraviolet light on it, and off it goes. One hydrogen comes off, and 
 So now you've got {chloro ethane|chloroethane}. And the hydrogen that came off joins the other chlorine, and makes {H C L|HCl}. (0.3)
 But there's a problem. It doesn't always stop there. Another hydrogen might get swapped. And then another. So you end up with a mixture, and that's annoying to separate. (0.8)
 
-# 4. Swapping the chlorine
+# 4. Why the light? And what a mess
+## light
+Two questions about that one. Why do you need the light? And how bad is the mess?
+The light first. Chlorine's two atoms, holding on to each other. Ultraviolet light has enough energy to break that bond, and now you've got two chlorine atoms on their own. And a chlorine atom by itself is desperate. It'll pull a hydrogen off nearly anything. (0.5)
+And then it keeps on going. Start with methane. Swap one hydrogen, and you've got chloromethane. Swap another one. Dichloromethane. Then trichloromethane. And then tetrachloromethane.
+So you get all four of them in the same flask. And then you've got to separate them, by boiling. (0.4)
+So if an exam asks you for a disadvantage of this method, that's it. It gives a mixture of products.
+And there's a second one. For every hydrogen that comes off, you make one {H Cl|HCl}. So half of your chlorine ends up in something that you didn't want.
+
+# 5. Swapping the chlorine
 ## halo
 But {chloro ethane|chloroethane} is really useful, because that chlorine is easy to swap for something else.
 Heat it up with sodium hydroxide, dissolved in water. The {O H|OH} comes in, and the chlorine goes out. Now it's ethanol. So that's how you turn it into an alcohol.
 Or, use ammonia instead. The {N H two|NH₂} comes in, and the chlorine goes out. Now it's an amine. (0.4)
 So think of a {halo alkane|haloalkane} as a halfway house. You don't usually want it for itself. You want what you can turn it into. (0.8)
 
-# 5. Hopping onto a double bond
+# 6. Write the equations
+## balance
+Let's write those two properly, because they're both favourites.
+One bromo propane, and sodium hydroxide. {C H three C H two C H two B R|CH₃CH₂CH₂Br}, plus hydroxide, makes {C H three C H two C H two O H|CH₃CH₂CH₂OH}, plus bromide. (0.5)
+Notice that I wrote the hydroxide ion, and not the whole sodium hydroxide. The sodium just watches. You can write it either way, as long as it balances. But if you start with an ion, you need to finish with an ion. The charge has to match.
+And now the ammonia one. Chloroethane, plus ammonia, makes ethanamine, plus {H Cl|HCl}. Count the hydrogens. Ammonia's got three. One of them leaves with the chlorine. And that leaves {N H two|NH₂} behind. (0.4)
+So why can't you do this with an alkane? Why not just mix ethane and sodium hydroxide? (4)
+Because carbon and hydrogen share their electrons almost equally. There's nothing for the hydroxide to go after. But chlorine pulls the electrons away from the carbon, so that carbon's a bit positive. And hydroxide's negative. So it knows exactly where to go.
+
+# 7. Hopping onto a double bond
 ## alkene
 Now for addition. Let's take {eth een|ethene}. It's two carbons, with a double bond. And there are four things that you can add.
 Add hydrogen, with a nickel catalyst, and you get ethane. One hydrogen on each side.
@@ -36,21 +54,64 @@ Add bromine, and you get a bromine on each side. And this one's very handy. Brom
 Add {H C L|HCl}. Hydrogen goes on one side, and chlorine on the other. And you get {chloro ethane|chloroethane}. But this time, there's no mixture.
 And add water. You need steam, a high pressure, and phosphoric acid as a catalyst. An {H|H} goes on one side, and an {O H|OH} on the other. And it's ethanol again. (0.8)
 
-# 6. Which side?
+# 8. Name what you get
+## nameit
+Let's see if you can name the products. Ethene, plus chlorine. (5)
+The double bond opens, and there's a chlorine on each carbon. So it's {one two dichloro ethane|1,2-dichloroethane}. One and two, because they're on different carbons. (0.4)
+Propene, plus hydrogen, with a nickel catalyst. (4)
+Propane. It's just filled up the empty seats.
+But two ene, plus bromine. (5)
+Look at where the double bond is. It's between carbon two, and carbon three. So that's where the bromines go. {Two three dibromo butane|2,3-dibromobutane}. (0.5)
+So the new atoms always land on the two carbons that had the double bond. Nowhere else. If you've put one on the end of the chain, and the double bond was in the middle, go back and check.
+And the chain never gets longer or shorter. Count your carbons before, and count them after. They have to be the same.
+
+# 9. Which side?
 ## sides
 {Eth een|Ethene} is the same on both sides, so it doesn't matter which way round things go on. But what about {prop een|propene}?
 Say you add water. The {O H|OH} could go on the end carbon. That's {propane one ol|propan-1-ol}. Or it could go on the middle carbon. That's {propane two ol|propan-2-ol}.
 So you can get two products. They're isomers. And if an exam asks you what could form, you need to give both. (0.4)
 How can you tell? Look at the two carbons in the double bond. If they've got the same things attached, there's only one product. If they're different, there are two. (0.8)
 
-# 7. Nothing wasted
+# 10. One product, or two?
+## onetwo
+So for each of these, tell me if you get one product, or two.
+But one ene, plus hydrogen chloride. (5)
+The double bond's between carbon one and carbon two. Carbon one's got two hydrogens. Carbon two's got a hydrogen, and a chain. They're different. So it's two products. {One chloro butane|1-chlorobutane}, and {two chloro butane|2-chlorobutane}. (0.5)
+But two ene, plus hydrogen chloride. (5)
+It's the same on both sides. So it doesn't matter which way around it goes on. Just one. {Two chloro butane|2-chlorobutane}. (0.3)
+Propene, plus bromine. (5)
+That's a trick. Both of the things that you're adding are the same. A bromine on each side. So there's only one way to do it. {One two dibromo propane|1,2-dibromopropane}.
+So you only get two products if both things are true. The two carbons are different. And the two bits you're adding are different. (0.5)
+If either one's the same, there's only one.
+
+# 11. Nothing wasted
 ## waste
 So you've just seen two ways to make ethanol. Which one would a factory choose?
 If you swap the chlorine, you get ethanol, and you also get salt. And you've got to get rid of that.
 But if you add water to {eth een|ethene}, every single atom ends up in the product. There's nothing left over. (0.3)
 We call that a hundred percent atom economy. And it's true for every addition reaction. So if you get to choose, adding is greener than swapping. (0.8)
 
-# 8. An exam question
+# 12. How much gets wasted?
+## economy
+Let's put a number on that. Here's making ethanol by swapping. Chloroethane, plus sodium hydroxide, makes ethanol, plus sodium chloride.
+Atom economy is the mass of what you want, over the mass of everything you put in. Times a hundred. (0.4)
+Ethanol's {forty-six|46}. Chloroethane is {sixty-four point five|64.5}, and sodium hydroxide is {forty|40}. That's {a hundred and four point five|104.5}. So it's {forty-six|46} over {a hundred and four point five|104.5}. {Forty-four percent|44%}.
+So more than half of what you bought goes out as salty water. (0.5)
+And adding water to ethene? {Twenty-eight|28}, plus {eighteen|18}, is {forty-six|46}. And ethanol's {forty-six|46}. A hundred percent.
+So be careful with the words. Atom economy isn't the same as yield. Yield's about how much you actually got, compared with how much you could have got. Atom economy's about how good the plan was, before you even started. (0.4)
+You can have a perfect plan, and then spill half of it on the floor.
+
+# 13. Two steps
+## route
+Now let's join them together. I want to make ethanamine. And all I've got is ethene. How would you do it? (6)
+Work backwards. How do you make an amine? From a haloalkane, and ammonia. So I need chloroethane. (0.3)
+And how do I make chloroethane from ethene? Add {H Cl|HCl}.
+So it's two steps. Ethene, plus {H Cl|HCl}, makes chloroethane. Then chloroethane, plus ammonia, makes ethanamine. (0.4)
+And what if I'd started with ethane, and not ethene? (4)
+Then the first step would be chlorine, and ultraviolet light. You'd still get chloroethane. But you'd get a mixture as well. So ethene's the better place to start.
+So the haloalkane really is a halfway house. Nearly everything goes through it. And when you get stuck, start from the end, and ask, what could this have been, one step ago?
+
+# 14. An exam question
 ## exam
 Your turn. In the style of an exam.
 Part {A|(a)}. {But two een|But-2-ene} reacts with hydrogen bromide. Name the product. Part {B|(b)}. {One, bromo propane|1-bromopropane} is heated with sodium hydroxide solution. Name the organic product, and the type of reaction. Part {C|(c)}. You have two bottles. One's hexane, and the other's {hex one een|hex-1-ene}. How could you tell which is which?
@@ -61,7 +122,7 @@ Part {B|(b)}. The {O H|OH} swaps with the bromine. So it's {propane one ol|propa
 Part {C|(c)}. Add a few drops of bromine to each one, and shake. The {hex one een|hex-1-ene} makes the orange colour disappear straight away. The hexane stays orange. (0.3)
 And say what you'd see in both of them. If you only describe one, you'll lose half of the marks. (0.8)
 
-# 9. Three quick questions
+# 15. Three quick questions
 ## recap
 Three quick questions.
 One. Which one leaves a by-product? Addition, or substitution? (3)

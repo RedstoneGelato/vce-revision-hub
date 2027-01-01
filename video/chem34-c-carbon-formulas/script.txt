@@ -29,7 +29,16 @@ But swap one of the hydrogens for something else, and everything changes. Put an
 Those little groups are called functional groups. They're where the reactions happen. (0.3)
 So think of it like a tool. The chain's the handle. And the functional group is the bit on the end that does the work. (0.8)
 
-# 5. Writing it down
+# 5. Rings
+## rings
+Chains don't have to have ends, either. The two ends can join up, and make a ring.
+Take six carbons, and join them in a circle. That's cyclohexane. Each carbon's holding on to two other carbons, and two hydrogens. So that's four bonds. And as a drawing, it's just a hexagon. Six corners, six carbons. (0.4)
+Now here's a special one. It's got six carbons as well, but only six hydrogens. One each. So each carbon has only used up three of its bonds. What about the fourth one?
+Those spare electrons don't belong to any one carbon. They're shared around the whole ring, like a doughnut. And that makes it unusually stable. It's called benzene. (0.5)
+So we draw it as a hexagon, with a circle in it. The circle's the shared electrons. Or you might see it with three double bonds, going around. It means the same thing.
+And you'll find a benzene ring inside aspirin, and in the smell of vanilla, and in a lot of plastics. So when you see that circle, remember. Six carbons, and one hydrogen on each. Not two.
+
+# 6. Writing it down
 ## four
 So how do you write one down? There are four ways, and you need all of them. Let's use the same molecule each time. It's an alcohol, with four carbons.
 First, the molecular formula. {C four, H ten, O|C₄H₁₀O}. It just counts the atoms. It doesn't tell you how they're joined. (0.3)
@@ -37,7 +46,16 @@ Second, the structural formula. You draw every atom, and every bond. It shows yo
 Third, the semi-structural formula. You write it out in a line, one carbon at a time. {C H three, C H two, C H two, C H two, O H|CH₃CH₂CH₂CH₂OH}. It's quick to write, and you can still see how it's joined. (0.4)
 And the fourth one is the strange one. (0.8)
 
-# 6. The zigzag
+# 7. What the brackets mean
+## brackets
+Let's stay with that third one for a minute, because it's the one you'll write the most, and people get stuck when there's a branch.
+Here's propan two ol. Three carbons, and there's an {O H|OH} on the middle one. You can't write it in a straight line, because it's hanging off the side. So you put it in brackets. {C H three, C H, O H, C H three|CH₃CH(OH)CH₃}. (0.5)
+The brackets mean, this is attached to the carbon that I just wrote. It isn't part of the chain.
+It's the same with a carbon branch. {C H three, C H, C H three, C H two, C H three|CH₃CH(CH₃)CH₂CH₃}. So how many carbons are there in that one? (5)
+Five. Four in the chain, and one in the brackets. (0.4)
+And here's something that the examiners pointed out. If there's an {O H|OH} at the left hand end, you have to turn it around. {H O, C H two|HOCH₂}. Not {O H, C H two|OHCH₂}. Because it's the oxygen that's holding on to the carbon. If you write it the other way, it looks like the hydrogen's in the middle, and hydrogen's only got one hand.
+
+# 8. The zigzag
 ## zigzag
 It's called a skeletal structure, and it's just a zigzag line. So where did all the atoms go?
 Every corner is a carbon. And every end is a carbon. So count them. One, two, three, four.
@@ -45,7 +63,17 @@ And the hydrogens aren't drawn, because you can work them out. Every carbon has 
 But anything that isn't carbon or hydrogen has to be written in. And so do the hydrogens that are attached to it. So you have to write the {O H|OH}.
 It looks odd at first. But once you're used to it, you'll never want to go back. (0.8)
 
-# 7. Same atoms, different molecule
+# 9. Read these two
+## readskel
+Let's practise reading them. Here's the first one. What's its molecular formula? (7)
+Count the corners and the ends. One, two, three, four, five. Five carbons. There are no other atoms. So now the hydrogens. The two ends have three each. The three in the middle have two each. Six, and six. Twelve. So it's {C five H twelve|C₅H₁₂}. (0.4)
+Now a harder one. This one's got a double bond in it, and an {O H|OH} on the end. (7)
+Four carbons. Start from the left. The first one's got a double bond, so that's two bonds used up. It needs two hydrogens. The second one's got the double bond, and a single bond. Three used up. So it needs one. (0.4)
+The third one's in the middle of the chain. Two. And the last one's holding a carbon, and the {O H|OH}. So two.
+Two, one, two, two. That's seven. And don't forget the one on the oxygen. Eight. So it's {C four H eight O|C₄H₈O}. (0.5)
+So don't try to count the hydrogens all at once. Go along one carbon at a time, and ask, how many bonds has this one got already? And then take that away from four.
+
+# 10. Same atoms, different molecule
 ## isomers
 Here's something that surprises people. You can have two molecules with exactly the same atoms, and they're completely different things.
 Take {C four H ten|C₄H₁₀}. You can join all four carbons in a straight line. Or you can put three in a line, and hang the other one off the middle. It's the same formula, but they're different molecules. They even boil at different temperatures.
@@ -54,7 +82,27 @@ You can change the chain, like that. You can change the position of a group. Put
 Or you can change the group itself. And then they're not even in the same family.
 But be careful. If you just bend it, or turn it around, that's not an isomer. Trace along the carbons with your finger. If it's the same path, then it's the same molecule. (0.8)
 
-# 8. Working out a formula
+# 11. Isomer, or the same thing?
+## sameor
+Let's play a game with that. I'll show you two drawings, and you tell me if they're isomers, or if they're the same molecule.
+Number one. Four carbons in a row. And four carbons, with a bend in it. (5)
+The same. I've only turned a corner. Put your finger on one end, and trace along. Four in a row, both times. (0.4)
+Number two. An {O H|OH} on the first carbon. And an {O H|OH} on the last carbon. (5)
+The same again. Turn the page around, and the last one becomes the first. So you haven't made anything new. (0.3)
+Number three. Three carbons, with the double bonded oxygen on the end. And three carbons, with the double bonded oxygen in the middle. (5)
+Those are isomers. They're both {C three H six O|C₃H₆O}. But one's an aldehyde, and the other one's a ketone. They're even in different families. (0.5)
+So here's the test. Write the name of each one. If they've got the same name, they're the same molecule. If they've got different names, but the same formula, they're isomers.
+
+# 12. Find them all
+## findall
+Sometimes they'll say, draw all of the isomers. So you need a system, or you'll miss one.
+Let's find all the ones with the formula {C four H ten O|C₄H₁₀O} that are alcohols. (4)
+Step one. Start with the longest chain. Four carbons. Put the {O H|OH} on the end. That's one. Move it along to the second carbon. That's two. Move it again, and it's just the same as number two, from the other side. So stop. (0.5)
+Step two. Make the chain shorter. Three carbons, and hang the other one off the middle. Now put the {O H|OH} on the end. That's three. And put it on the middle carbon, next to the branch. That's four.
+Step three. Could the chain be two carbons? No. You'd just end up drawing the same ones again. (0.4)
+So there are four. Longest chain first, and slide the group along. Then shorten the chain, and slide it again. Don't draw them at random, and hope.
+
+# 13. Working out a formula
 ## percent
 One more skill. Somebody gives you a mystery liquid. It's {fifty-four point five|54.5} percent carbon, {nine point one|9.1} percent hydrogen, and {thirty-six point four|36.4} percent oxygen. What's its formula?
 Pretend you've got a hundred grams of it. So those percentages are just grams.
@@ -62,7 +110,15 @@ Now turn each one into moles. Divide by twelve, and by one, and by sixteen. That
 Divide them all by the smallest one. And you get two, to four, to one. So the simplest formula is {C two, H four, O|C₂H₄O}. That's the empirical formula.
 One of those weighs forty-four. But the real molecule weighs eighty-eight. So it must be two of them. {C four, H eight, O two|C₄H₈O₂}. (0.8)
 
-# 9. An exam question
+# 14. One more formula
+## formula2
+Let's do one more of those, because it's a really reliable question. {Forty percent|40.0%} carbon, {six point seven|6.7%} hydrogen, and {fifty-three point three|53.3%} oxygen. And the molar mass is {a hundred and eighty|180}. Pause it, and have a go. (7)
+In a hundred grams. {Forty|40.0} over twelve is {three point three three|3.33}. {Six point seven|6.7} over one is {six point seven|6.7}. And {fifty-three point three|53.3} over sixteen is {three point three three|3.33}. (0.4)
+Divide by the smallest. One, to two, to one. So it's {C H two O|CH₂O}.
+That weighs thirty. And the real one weighs {a hundred and eighty|180}. So how many of them? Six. {C six H twelve O six|C₆H₁₂O₆}. That's glucose. (0.5)
+And two quick tips. If you get something like one point five, don't round it. Double everything. One point five becomes three. And if the percentages don't add up to a hundred, then the missing bit's usually oxygen. They love to leave that for you to spot.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Here's a skeletal structure. It's a zigzag with five corners and ends, and an {O H|OH} on the second carbon. Part {A|(a)}. Write its semi-structural formula. Part {B|(b)}. Write its molecular formula. Part {C|(c)}. Draw, or describe, one isomer that's also an alcohol.
@@ -73,7 +129,7 @@ Part {B|(b)}. Count them up. Five carbons, twelve hydrogens, and one oxygen. {C 
 Part {C|(c)}. Just move the {O H|OH}. Put it on the end, or put it on the middle carbon. (0.3)
 And check every carbon. Four bonds each. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. How many bonds does carbon always make? (3)
