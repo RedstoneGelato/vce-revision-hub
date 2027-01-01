@@ -14,7 +14,7 @@ For two particles to react, three things have to happen.
 First, they have to hit each other. That sounds obvious, but it's where everything starts. If they never meet, nothing happens.
 Second, they have to hit hard enough. Most of the time they just bounce off, like two bumper cars. You need enough energy to start breaking the old bonds. And that's the activation energy. (0.3)
 And third, they have to hit the right way round. The parts that are going to join need to be facing each other. It's like a key going into a lock. It doesn't matter how hard you push it, if it's backwards. (0.4)
-Most collisions fail at least one of those. Only a tiny few actually work. We call those the successful collisions. And the rate of a reaction is just how many of those you get, every second. (0.8)
+Most collisions fail at least one of those. Only a tiny few actually work. Those ones have a name. They're successful collisions. And the rate of a reaction is just how many of those you get, every second. (0.8)
 
 # 3. More collisions
 ## more
@@ -113,8 +113,8 @@ So always ask yourself two questions. Did I change how often, or how hard, they 
 # 13. Draw the new line
 ## draw
 Let's do some more of those, and this time, you draw it in the air with your finger.
-Here's our line. Number one. Use the same magnesium, but the acid's half as concentrated. There's still plenty of acid. (5)
-It's not as steep. And it ends at the same height. It just takes longer to get there.
+Here's our line. Number one. Use the same magnesium, but the acid's half as concentrated. There's still more acid than you need. (5)
+It's not as steep. But it finishes at the same level. It just takes longer to get there.
 Number two. Use twice as much magnesium ribbon. There's still plenty of acid. (5)
 It's steeper, because there's more surface for the acid to hit. And it ends twice as high. (0.4)
 Number three. Use a bigger beaker of acid, at the same concentration. (5)
@@ -124,7 +124,7 @@ That last one catches everybody. More of something isn't the same as more concen
 # 14. An exam question
 ## exam
 Your turn. In the style of an exam.
-One gram of marble chips is dropped into plenty of acid. The carbon dioxide is collected, and its volume is graphed. Part {A|(a)}. Explain why the graph is steepest at the start. Part {B|(b)}. The same mass of marble is used again, but as a powder. Describe how the graph would be different. Part {C|(c)}. Explain, using collisions, why warming the acid makes the reaction faster.
+One gram of marble chips is dropped into plenty of acid. The carbon dioxide is collected, and you draw a graph of its volume. Part {A|(a)}. Explain why the graph is steepest at the start. Part {B|(b)}. The same mass of marble is used again, but as a powder. Describe how the graph would be different. Part {C|(c)}. Explain, using collisions, why the reaction is faster in warm acid.
 Pause it, and have a try. (4)
 
 Part {A|(a)}. At the start, the acid is at its most concentrated, and the chips are at their biggest. So collisions are the most frequent. As they get used up, collisions get less frequent, and it slows down.
