@@ -132,230 +132,230 @@ It's 1500 joules for each degree, and it went up 1.90.
 00:02:18.280 --> 00:02:22.685
 So that's 2850 joules, or 2.85 kJ.
 
-00:02:23.385 --> 00:02:29.139
+00:02:23.385 --> 00:02:29.161
 How many moles reacted? 0.0500 of a litre, times one, is 0.0500 moles.
 
-00:02:29.439 --> 00:02:36.324
+00:02:29.461 --> 00:02:36.346
 So for one whole mole, it's 2.85, divided by 0.0500. 57.0 kJ.
 
-00:02:37.874 --> 00:02:42.669
+00:02:37.896 --> 00:02:42.691
 We're not finished. Is ΔH plus 57.0, or minus 57.0?
 
-00:02:42.969 --> 00:02:44.719
+00:02:42.991 --> 00:02:44.741
 The calorimeter can't tell you that.
 
-00:02:45.509 --> 00:02:47.789
+00:02:45.531 --> 00:02:47.811
 You have to look at the thermometer. It went up.
 
-00:02:48.519 --> 00:02:50.109
+00:02:48.541 --> 00:02:50.131
 So the reaction gave energy out.
 
-00:02:50.399 --> 00:02:56.130
+00:02:50.421 --> 00:02:56.153
 So it's exothermic, and ΔH is negative. Minus 57.0 kJ per mole.
 
-00:02:56.430 --> 00:02:59.317
+00:02:56.453 --> 00:02:59.340
 And if you dissolved ammonium nitrate instead, which is
 
-00:02:59.317 --> 00:03:02.310
+00:02:59.340 --> 00:03:02.333
 what's in some cold packs, the temperature would go down.
 
-00:03:03.070 --> 00:03:04.751
+00:03:03.093 --> 00:03:04.773
 Then ΔH would be positive.
 
-00:03:05.451 --> 00:03:10.789
+00:03:05.473 --> 00:03:10.811
 So that's the last step, every time. Up means minus. Down means plus.
 
-00:03:12.339 --> 00:03:13.709
+00:03:12.361 --> 00:03:13.731
 There's one rule you can't break.
 
-00:03:13.959 --> 00:03:16.618
+00:03:13.981 --> 00:03:16.640
 The calibration factor only works for that exact set-up.
 
-00:03:16.918 --> 00:03:19.947
+00:03:16.940 --> 00:03:19.969
 If you calibrate it with 100 mils inside, and then run the
 
-00:03:19.947 --> 00:03:23.028
+00:03:19.969 --> 00:03:23.050
 reaction with 200, there's twice as much liquid to warm up.
 
-00:03:23.488 --> 00:03:24.942
+00:03:23.510 --> 00:03:24.964
 So your number isn't true any more.
 
-00:03:25.242 --> 00:03:29.742
+00:03:25.264 --> 00:03:29.764
 Same cup, same volume. If an exam asks why, that's your answer.
 
-00:03:30.022 --> 00:03:32.077
+00:03:30.044 --> 00:03:32.099
 The factor depends on everything that's being
 
-00:03:32.077 --> 00:03:33.950
+00:03:32.099 --> 00:03:33.972
 heated, including the amount of solution.
 
-00:03:35.500 --> 00:03:39.970
+00:03:35.522 --> 00:03:39.992
 There's one more problem. Even the best insulation leaks a bit.
 
-00:03:40.020 --> 00:03:41.828
+00:03:40.042 --> 00:03:41.850
 So while the reaction is heating things up,
 
-00:03:41.828 --> 00:03:43.593
+00:03:41.850 --> 00:03:43.615
 some of that heat is already sneaking out.
 
-00:03:43.893 --> 00:03:45.652
+00:03:43.915 --> 00:03:45.674
 Let's look at the temperature on a graph.
 
-00:03:45.952 --> 00:03:50.322
+00:03:45.974 --> 00:03:50.344
 It sits flat at 20.0 degrees. At two minutes, we mix them, and up it goes.
 
-00:03:50.842 --> 00:03:55.336
+00:03:50.864 --> 00:03:55.358
 It reaches 27.4. And then it slowly slides back down, as it cools.
 
-00:03:56.036 --> 00:03:58.886
+00:03:56.058 --> 00:03:58.908
 So is the change 7.4 degrees? Not quite.
 
-00:03:59.316 --> 00:04:02.030
+00:03:59.338 --> 00:04:02.052
 It would have gone higher, if nothing had leaked on the way up.
 
-00:04:02.330 --> 00:04:05.000
+00:04:02.352 --> 00:04:05.022
 But look at that cooling line. It's straight.
 
-00:04:05.050 --> 00:04:06.900
+00:04:05.072 --> 00:04:06.922
 So it's telling us how fast the heat leaks.
 
-00:04:06.920 --> 00:04:07.894
+00:04:06.942 --> 00:04:07.916
 And if we know that, we can run it backwards.
 
-00:04:08.494 --> 00:04:11.934
+00:04:08.516 --> 00:04:11.956
 Put a ruler on the cooling line, and draw it back to the moment they were mixed.
 
-00:04:12.234 --> 00:04:15.703
+00:04:12.256 --> 00:04:15.725
 That's called extrapolating. It hits 27.8 degrees.
 
-00:04:16.003 --> 00:04:18.223
+00:04:16.025 --> 00:04:18.245
 So that's where it would have got to, with no leaks.
 
-00:04:18.443 --> 00:04:20.548
+00:04:18.465 --> 00:04:20.570
 And the real change is 7.8 degrees.
 
-00:04:22.098 --> 00:04:23.298
+00:04:22.120 --> 00:04:23.320
 Let's practise with numbers.
 
-00:04:24.028 --> 00:04:26.910
+00:04:24.050 --> 00:04:26.932
 We mix at three minutes, and it starts at 20.0 degrees.
 
-00:04:27.210 --> 00:04:33.311
+00:04:27.232 --> 00:04:33.333
 At four minutes it's 28.2. At five, 27.6. And at six, 27.0.
 
-00:04:33.611 --> 00:04:37.736
+00:04:33.633 --> 00:04:37.758
 How fast is it cooling? It drops by 0.6 every minute.
 
-00:04:38.036 --> 00:04:43.796
+00:04:38.058 --> 00:04:43.818
 So go back one minute, from four to three, and add 0.6 on. That's 28.8.
 
-00:04:43.826 --> 00:04:46.737
+00:04:43.848 --> 00:04:46.759
 Take away the 20.0, and ΔT is 8.8 degrees.
 
-00:04:48.287 --> 00:04:49.857
+00:04:48.309 --> 00:04:49.879
 You don't have to use electricity.
 
-00:04:50.267 --> 00:04:54.011
+00:04:50.289 --> 00:04:54.033
 You can calibrate with a reaction, as long as you already know its ΔH.
 
-00:04:54.311 --> 00:04:57.683
+00:04:54.333 --> 00:04:57.705
 Say you run a reaction that you know gives out exactly
 
-00:04:57.683 --> 00:05:00.931
+00:04:57.705 --> 00:05:00.953
 two kJ, and the temperature goes up by 1.60 degrees.
 
-00:05:01.871 --> 00:05:07.043
+00:05:01.893 --> 00:05:07.065
 Two thousand, divided by 1.60, is 1250 joules for each degree.
 
-00:05:07.343 --> 00:05:11.513
+00:05:07.365 --> 00:05:11.535
 It's the same idea. Known energy, over the change in temperature.
 
-00:05:12.323 --> 00:05:14.110
+00:05:12.345 --> 00:05:14.132
 It doesn't matter where the energy came from.
 
-00:05:15.660 --> 00:05:18.502
+00:05:15.682 --> 00:05:18.524
 Your turn, and this one's a full exam-style question.
 
-00:05:18.802 --> 00:05:24.552
+00:05:18.824 --> 00:05:24.574
 A calorimeter is calibrated with 5.50 volts, and 3.20 amps, for 150 seconds.
 
-00:05:24.962 --> 00:05:27.812
+00:05:24.984 --> 00:05:27.834
 The temperature rises by 1.85 degrees.
 
-00:05:28.502 --> 00:05:31.409
+00:05:28.524 --> 00:05:31.431
 Then 2.00 grams of calcium chloride is dissolved
 
-00:05:31.409 --> 00:05:33.892
+00:05:31.431 --> 00:05:33.914
 in it, and the temperature rises by 1.52.
 
-00:05:34.712 --> 00:05:40.553
+00:05:34.734 --> 00:05:40.575
 The molar mass is 111.1. Find ΔH, in kJ per mole.
 
-00:05:40.853 --> 00:05:42.784
+00:05:40.875 --> 00:05:42.806
 Take your time. Pause it here.
 
-00:05:47.084 --> 00:05:48.864
+00:05:47.106 --> 00:05:48.886
 Step one is the calibration factor.
 
-00:05:49.474 --> 00:05:55.444
+00:05:49.496 --> 00:05:55.466
 5.50, times 3.20, times 150, is 2640 joules.
 
-00:05:56.024 --> 00:06:00.381
+00:05:56.046 --> 00:06:00.403
 Divide by 1.85, and it's 1427 joules per degree.
 
-00:06:00.681 --> 00:06:11.404
+00:06:00.703 --> 00:06:11.427
 Step two is the energy. 1427, times 1.52, is about 2170 joules. 2.17 kJ.
 
-00:06:11.704 --> 00:06:17.707
+00:06:11.727 --> 00:06:17.729
 Step three is the moles. 2.00, divided by 111.1, is 0.0180.
 
-00:06:18.007 --> 00:06:22.787
+00:06:18.029 --> 00:06:22.809
 Step four. Divide, and it's 120 kJ per mole.
 
-00:06:23.117 --> 00:06:25.793
+00:06:23.139 --> 00:06:25.815
 And the temperature went up, so it's minus 120.
 
-00:06:26.593 --> 00:06:33.115
+00:06:26.615 --> 00:06:33.137
 Four steps, in that order, every single time. Factor, energy, moles, ΔH.
 
-00:06:34.665 --> 00:06:36.214
+00:06:34.687 --> 00:06:36.236
 Three quick questions.
 
-00:06:36.514 --> 00:06:39.315
+00:06:36.536 --> 00:06:39.458
 One. What does a calibration factor tell you?
 
-00:06:42.615 --> 00:06:44.842
+00:06:42.758 --> 00:06:44.985
 How much energy it takes to warm the whole
 
-00:06:44.842 --> 00:06:47.441
+00:06:44.985 --> 00:06:47.584
 calorimeter, and everything in it, by one degree.
 
-00:06:48.241 --> 00:06:53.554
+00:06:48.384 --> 00:06:53.698
 Two. 5.00 volts, 2.00 amps, for three minutes. How much energy is that?
 
-00:06:57.854 --> 00:07:01.984
+00:06:57.998 --> 00:07:02.127
 Three minutes is 180 seconds. So it's 1800 joules.
 
-00:07:02.784 --> 00:07:07.011
+00:07:02.927 --> 00:07:07.154
 And three. Why do you draw the cooling line back to the time of mixing?
 
-00:07:11.311 --> 00:07:12.780
+00:07:11.454 --> 00:07:12.923
 To correct for the heat that leaked out
 
-00:07:12.780 --> 00:07:14.324
+00:07:12.923 --> 00:07:14.467
 while the temperature was still going up.
 
-00:07:15.324 --> 00:07:16.974
+00:07:15.467 --> 00:07:17.117
 So the cup still steals some heat.
 
-00:07:17.574 --> 00:07:20.812
+00:07:17.717 --> 00:07:20.955
 But now you know exactly how much, and that's as good as not stealing at all.
 
-00:07:21.112 --> 00:07:22.822
+00:07:21.255 --> 00:07:22.965
 And that's the end of measuring heat.
 
-00:07:23.022 --> 00:07:26.822
+00:07:23.165 --> 00:07:26.965
 Next, we'll look at a way to get energy out of chemicals with no flame at all.
 
-00:07:27.112 --> 00:07:28.480
+00:07:27.255 --> 00:07:28.623
 We're going to steal their electrons.
