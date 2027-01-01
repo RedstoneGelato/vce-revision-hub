@@ -10,4 +10,6 @@ for (const f of ["common/stage.js", "common/art.js", ...(chem ? ["common/chem.js
 const chk = (id, c) => { const [, n, w = ""] = c.match(/^(\d+):?(.*)$/), s = T.scenes.find(x => x.id === id), l = s && T.lines[s.line + +n]; if (!l || !l.text.includes(w)) { bad++; console.log(id, c, "|", l?.text); } };
 for (const [, k, id] of src.matchAll(/([A-Z]\w*) = (?:q|\(q[^)]*\)) => at\("(\w+)", q\)/g)) for (const m of src.matchAll(new RegExp(`(?<![\\w.])${k}\\("(\\d[^"]*)"`, "g"))) chk(id, m[1]);
 for (const [, id, c, name] of src.matchAll(/say\("(\w+)", "([^"]*)", "([^"]*)"/g)) { chk(id, c); if ((src + art).split(`"${name}"`).length < 3 && !/\d$|^[a-z][A-Z]$/.test(name)) console.log("never drawn?", name); }
+// cues inside the drawings of deep("id", ...) chapters only run when they are drawn, so look them up in the text here
+for (const b of src.split(/(?=\bdeep\("\w+")/).slice(1)) { const id = b.match(/^deep\("(\w+)"/)[1]; for (const m of b.split(/\n(?=[{\s]*(?:const|shot|opener)\b)/)[0].matchAll(/"(\d+:[^\s"][^"]*)"/g)) chk(id, m[1]); }
 console.log("bad", bad);

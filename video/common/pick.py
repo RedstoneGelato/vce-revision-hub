@@ -1,4 +1,4 @@
-"""Run in a lesson folder after hear.py: for each line the transcription doubts, records other takes (seeds 5, 21, 33), keeps the one whose words match the script best and writes retakes.json.
+"""Run in a lesson folder after hear.py: for each line the transcription doubts, records other takes (seeds 5, 21, 33, then 47, 58, 71), keeps the one whose words match the script best and writes retakes.json.
 Same WHISPER and MODEL settings as hear.py. Run voice.py and hear.py again afterwards."""
 import difflib, json, os, re, subprocess, sys, tempfile
 import speaker
@@ -40,8 +40,8 @@ if __name__ == "__main__":
     doubt = [t for t in now if seen.get(f"{next((v for k, v in R.items() if t.startswith(k)), '')}|{t}")]
     with tempfile.TemporaryDirectory() as tmp:
         best = {t: (s, speaker.seed_for(t, R)) for t in doubt for s in rate([t], speaker.seed_for(t, R), tmp)}
-        for seed in (5, 21, 33):
-            L = [t for t in doubt if best[t][0] > 1]; record([(t, seed) for t in L])
+        for seed in (5, 21, 33, 47, 58, 71):  # the last three only for lines that still sound clearly wrong
+            L = [t for t in doubt if best[t][0] > (1 if seed < 40 else 4)]; record([(t, seed) for t in L])
             for t, s in zip(L, rate(L, seed, tmp)): best[t] = min(best[t], (s, seed), key=lambda x: x[0])
     for t, (s, seed) in best.items():
         if seed != speaker.seed_for(t, R): k = next((t[:n] for n in range(24, len(t) + 1) if sum(x.startswith(t[:n]) for x in now) == 1), t); R = {p: v for p, v in R.items() if not t.startswith(p)}; R[k] = seed; print("take", seed, k)

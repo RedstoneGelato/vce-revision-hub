@@ -72,7 +72,7 @@ So always check which one's limiting, before you divide.
 We're not finished. Is {delta H|ΔH} plus {fifty-seven|57.0}, or minus {fifty-seven|57.0}?
 The calorimeter can't tell you that. You have to look at the thermometer. It went up. So the reaction gave energy out. So it's exothermic, and {delta H|ΔH} is negative. Minus {fifty-seven|57.0} {kilojoules per mole|kJ per mole}.
 And if you dissolved ammonium nitrate instead, which is what's in some cold packs, the temperature would go down. Then {delta H|ΔH} would be positive. (0.4)
-So that's the last step, every time. Up means minus. Down means plus. (0.8)
+So that's the last step, every time. If it got warmer, put a minus. If it got colder, put a plus. (0.8)
 
 # 10. A cold one
 ## cold
