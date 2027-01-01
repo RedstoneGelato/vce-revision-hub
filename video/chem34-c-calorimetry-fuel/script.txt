@@ -88,7 +88,7 @@ It looks like they burned more fuel than they did. So they're sharing the same e
 Number two. They measure out {two hundred|200} mils of water, but they spill a bit. So there's really only {one hundred and ninety|190} in there. But they still use {two hundred|200} in the sum. (4)
 With less water, it heats up more. And then they multiply by a mass that's too big. So the answer's too high.
 Number three. The thermometer always reads one degree too high. (4)
-That's a sneaky one. It's too high at the start, and it's too high at the end. So when you take them away, it cancels out. There's no effect at all. (0.5)
+That's a sneaky one. The first reading's one degree too high. And so is the last one. So when you subtract, that extra degree cancels out. There's no effect at all. (0.5)
 So how do you do these? Follow the number through the sum. Does it make q bigger, or smaller? Does it make the mass bigger, or smaller? Don't guess. Walk it through.
 
 # 12. Doing it better
