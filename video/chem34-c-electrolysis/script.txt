@@ -23,21 +23,46 @@ But the signs have swapped. In a battery, the anode was negative. Here, the anod
 It makes sense, if you think about it. Oxidation means losing electrons. And where are they being pulled out? At the positive electrode. So that's the anode.
 So don't learn the signs. Work them out. Ask yourself, where are the electrons going? (0.8)
 
-# 4. An easy one
+# 4. Battery, or electrolysis?
+## versus
+Let's put the two of them next to each other. I'll say something, and you tell me if it's true for a battery, for electrolysis, or for both of them.
+Oxidation happens at the anode. (4)
+Both. Always. (0.3)
+The anode is negative. (4)
+Only the battery. In electrolysis, it's positive.
+It turns electrical energy into chemical energy. (4)
+Electrolysis. You're putting electricity in, and you're storing it in chemicals. (0.3)
+The reaction happens by itself. (4)
+Only the battery. The word for that is spontaneous. Electrolysis is not spontaneous.
+Electrons go from the anode to the cathode, through the wire. (5)
+Both. That one catches people. It's always out of the anode, and into the cathode. (0.5)
+And one more thing that's different. In electrolysis, you often don't need two beakers, or a salt bridge. Both of the electrodes can sit in the same beaker. You had to keep them apart in a battery, or the reaction would just happen by itself. But here, it doesn't want to happen anyway. So there's nothing to stop.
+
+# 5. An easy one
 ## molten
 Let's start with the easiest one. Melted salt. Sodium chloride, at about eight hundred degrees. There's no water. So the only things in there are sodium ions, and chloride ions.
 At the negative electrode, sodium ions come over, and they pick up an electron. And they turn into shiny sodium metal.
 At the positive electrode, chloride ions give up their electrons, and they pair up, and they bubble off as chlorine gas. (0.4)
 So you've taken ordinary salt, and pulled it apart into a metal that explodes in water, and a poisonous gas. That's how hard you had to push. (0.8)
 
-# 5. But add water
+# 6. Why melt it?
+## whymelt
+Why do you have to melt it? Salt's full of ions already. Why can't you just clip a battery onto a lump of it?
+Because in a solid, the ions are locked in place. They can wobble, but they can't go anywhere. And if they can't get to the electrodes, nothing can happen. Melt it, and they're free to move. (0.4)
+So now you try one. Melted lead bromide. That's {P B two plus|Pb²⁺}, and {B R minus|Br⁻}. What do you get at each electrode? (6)
+Lead two plus is positive. So it goes to the negative one, the cathode, and it picks up two electrons. You get lead. It's a liquid at that temperature, so it sinks to the bottom, as a shiny puddle.
+And bromide goes to the anode. Two bromide, makes bromine, plus two electrons. And you'd see an orange brown gas. (0.5)
+And the electrons match. Two, and two. So the overall equation is lead two plus, plus two bromide, makes lead, plus bromine.
+With a melted salt, it's always that simple. The metal at the cathode. The non-metal at the anode. There's nobody else in the room.
+
+# 7. But add water
 ## water
 Now try the same thing with salt dissolved in water. And you'd expect to get sodium again. But you don't. You get hydrogen.
 Why? Because now there's water in there as well. And water can join in. (0.3)
 So now there's a competition. At each electrode, there's more than one thing that could react. And only the easiest one does.
 And how do you know which is the easiest? You've already got a table for that. The electrochemical series. (0.8)
 
-# 6. How to decide
+# 8. How to decide
 ## rule
 So here's how to do it. First, write down everything that's in the beaker. The ions, the water, and what the electrodes are made of.
 At the cathode, something has to take electrons. So look down the left side of the table, and find the strongest taker that you've got. The highest one wins.
@@ -45,14 +70,35 @@ At the anode, something has to give electrons. So look on the right side, and fi
 Let's do our salt water. At the cathode, it's sodium ions, or water. Sodium's down at minus {two point seven one|2.71}. Water's at minus {nought point eight three|0.83}. Water is higher. So water wins, and you get hydrogen gas, and hydroxide.
 That's why you'll never get a very reactive metal out of water. The water always gets there first. (0.8)
 
-# 7. The awkward one
+# 9. The awkward one
 ## chloride
 And at the anode, it's chloride, or water. Water's at {one point two three|1.23}, and chloride's at {one point three six|1.36}. Water is lower. So water should win, and you should get oxygen.
 And if the solution is very dilute, you do. But if it's concentrated, you get chlorine instead. (0.3)
 Why? Because those two numbers are so close together. And the table is only for one mole per litre. If you pack in lots of chloride, it tips the other way.
 So that's a limit of the table. And it's a favourite question. Concentrated salt water makes chlorine. (0.8)
 
-# 8. When the electrode joins in
+# 10. Three to practise
+## three
+Now let's practise with water in there. I'll give you the solution, with graphite electrodes, and you tell me what forms on each side.
+Copper sulfate. At the cathode, is it copper ions, or water? (5)
+Copper's at {nought point three four|0.34}, and water's at minus {nought point eight three|0.83}. Copper's higher. So copper metal builds up. And at the anode, it's water, or sulfate. Sulfate isn't on the table, so it doesn't give. It's water. Oxygen bubbles off. (0.5)
+Sodium sulfate. (5)
+Sodium's far too low. So water gets reduced, and it's hydrogen. And at the anode, it's water again. Oxygen. So you started with sodium sulfate, and all that you did was split the water. (0.4)
+Silver nitrate. (5)
+Silver's really high up, at {nought point eight|0.80}. So you get silver. And nitrate doesn't give. So it's oxygen again.
+So did you spot a pattern? At the cathode, if the metal's low in the table, you get hydrogen. If it's high, you get the metal. And at the anode, if there isn't a chloride, a bromide, or an iodide, it's going to be oxygen.
+
+# 11. More than one metal
+## mixture
+Let's make it harder. A beaker has copper ions, and zinc ions in it, both at one mole per litre. And graphite electrodes. What forms first at the cathode? (5)
+Make the list. Copper, at {nought point three four|0.34}. Zinc, at minus {nought point seven six|0.76}. And water, at minus {nought point eight three|0.83}. The highest one goes first. So it's copper. (0.4)
+But what happens when the copper runs out? (4)
+You go to the next one on the list. Zinc's at minus {nought point seven six|0.76}, and water's at minus {nought point eight three|0.83}. So zinc's just a little bit higher. So zinc comes next.
+But those two are really close together. So in real life, you'd probably get some hydrogen bubbles at the same time. (0.5)
+And what's happening at the other end, all this time? It's water, being oxidised. Oxygen comes off, and {H plus|H⁺} gets left behind. So the solution slowly turns acidic.
+So that's a good thing to check in any question. Look at the whole half equation, not just the product. If there's an {H plus|H⁺}, or a hydroxide in there, then the p H is changing.
+
+# 12. When the electrode joins in
 ## electrode
 There's one more thing that can join in. The electrode itself.
 If it's made of graphite, or platinum, it just sits there. But say it's made of copper, and it's dipped in copper sulfate. (0.3)
@@ -60,7 +106,26 @@ Now at the anode, there's water, and there's copper metal. And copper is much lo
 And at the other electrode, copper ions are turning back into copper metal. So copper leaves one side, and it lands on the other. (0.4)
 That's how you plate one metal with another. And it's how you turn impure copper into very pure copper. (0.8)
 
-# 9. An exam question
+# 13. Plating a spoon
+## plating
+Let's use that to plate a spoon with silver. Where does the spoon go? The anode, or the cathode? (4)
+You want silver metal to land on it. So silver ions have to turn into silver. That's gaining electrons. That's reduction. So the spoon has to be the cathode, and you connect it to the negative side. (0.4)
+And the anode should be a piece of silver. And the liquid needs silver ions in it.
+Now, why use silver for the anode, and not graphite? This came up in a recent exam, and lots of people missed it. (5)
+Every time one silver ion lands on the spoon, one silver atom dissolves off the anode, and replaces it. So the concentration of silver ions stays the same. (0.5)
+If you used graphite, the silver ions would slowly run out. And the plating would get thin, and patchy.
+And here's how you get a smoother coat. Use a small current, and take your time. And turn the spoon around, so that every side gets its share.
+
+# 14. How hard do you have to push?
+## push
+One last idea. How many volts do you need?
+Let's use the potassium iodide that's coming up in the exam question. Iodide gives, at {nought point five four|0.54}. Water takes, at minus {nought point eight three|0.83}.
+If you tried to use that as a battery, it'd be minus {nought point eight three|0.83}, take away {nought point five four|0.54}. That's minus {one point three seven|1.37} volts. It's negative. So it won't go by itself. (0.5)
+So that's the size of the hill. You need to push with more than {one point three seven|1.37} volts, to get it over.
+And in real life, you need a bit more than that. Some of it gets lost as heat, and some of it's needed to get the gas bubbles going.
+So that gives you a check, as well. If you work out the voltage, and it's positive, then it isn't electrolysis. It's a battery. It would've gone without you.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 A solution of potassium iodide, at one mole per litre, is electrolysed with graphite electrodes. Part {A|(a)}. Write the half equation at the cathode. Part {B|(b)}. Write the half equation at the anode. Part {C|(c)}. What would you see at each electrode?
@@ -71,7 +136,7 @@ Part {A|(a)}. Cathode. It's potassium ions, or water. Water is much higher. So t
 Part {B|(b)}. Anode. It's iodide, at {nought point five four|0.54}, or water, at {one point two three|1.23}. Iodide is lower, so iodide gives. Two iodide, makes iodine, plus two electrons.
 Part {C|(c)}. At the cathode, bubbles of gas. And at the anode, the solution turns brown, because that's the colour of iodine in water. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. In electrolysis, which electrode is the anode? Positive, or negative? (4)

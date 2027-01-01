@@ -22,7 +22,18 @@ Let's try the famous one. Nitrogen, plus three hydrogen, makes two ammonia.
 Ammonia on the top, and it's squared. Nitrogen on the bottom. And hydrogen on the bottom too, to the power of three.
 Notice that they're multiplied. Never add them. If you see a plus sign in a {K C|Kc} expression, something's gone wrong. (0.8)
 
-# 4. The units
+# 4. Put real numbers in
+## numbers
+Let's do one with real numbers, and I want you to spot the trap.
+A five litre tank is at equilibrium. It's got one mole of nitrogen, two moles of hydrogen, and {nought point five|0.500} of a mole of ammonia. What's {K C|Kc}? (5)
+Did you put one, and two, and {nought point five|0.500} straight into the fraction? That's the trap. Those are moles. And the brackets want moles per litre. So we've got to divide every one of them by five first. (0.4)
+Nitrogen. One over five is {nought point two|0.200}. Hydrogen. Two over five is {nought point four|0.400}. And ammonia is {nought point one|0.100}.
+Now the top. {Nought point one|0.100} squared is {nought point nought one|0.0100}.
+The bottom. {Nought point four|0.400} cubed is {nought point nought six four|0.0640}. Times {nought point two|0.200} is {nought point nought one two eight|0.0128}. (0.4)
+Divide them. {Nought point seven eight|0.781}.
+If you'd used the moles, you'd have got {nought point nought three one|0.0313}. That's about twenty-five times too small. So as soon as you see a volume in the question, stop, and divide.
+
+# 5. The units
 ## units
 {K C|Kc} can have units, and they change from one reaction to the next. So here's how to find them.
 Just replace every bracket with an M, for moles per litre, and cancel.
@@ -30,7 +41,18 @@ For ammonia, the top is M squared. The bottom is M, times M cubed. That's M to t
 For hydrogen iodide, it's two on the top, and two on the bottom. They cancel, so there aren't any units at all.
 The quick way is to add up the numbers on the product side, and take away the numbers on the reactant side. (0.8)
 
-# 5. What the number tells you
+# 6. Three quick ones
+## unitquiz
+Let's make that automatic. I'll show you an equation, and you tell me the units.
+Two {S O two|SO₂}, plus {O two|O₂}, makes two {S O three|SO₃}. (4)
+Two on the product side. Three on the reactant side. Two take away three is minus one. So it's {M to the minus one|M⁻¹}. (0.3)
+One {N two O four|N₂O₄}, makes two {N O two|NO₂}. (4)
+Two, take away one, is one. So it's just {M|M}.
+And iron three plus, plus thiocyanate, makes one red ion. (4)
+One, take away two, is minus one. {M to the minus one|M⁻¹} again. (0.5)
+And if the answer's zero, then there are no units. Write, no units. Don't just leave it blank, or they might think that you forgot.
+
+# 7. What the number tells you
 ## size
 So what does the number mean? It tells you how far the reaction goes.
 If {K C|Kc} is huge, the top of the fraction is much bigger than the bottom. So at equilibrium, it's nearly all products.
@@ -39,21 +61,53 @@ And if it's somewhere around one, you've got a good mix of both. (0.4)
 Here's one that should make you glad. You're surrounded by nitrogen and oxygen right now. They could react, and make a poisonous gas. But {K C|Kc} for that is about {nought point, thirty zeros, four|4 × 10⁻³¹}. So it basically doesn't happen. (0.3)
 But be careful. {K C|Kc} tells you how far. It doesn't tell you how fast. (0.8)
 
-# 6. Flip it, double it
+# 8. The gas in a car engine
+## engine
+So let me show you how a tiny number can turn into a real problem.
+At room temperature, {K C|Kc} for nitrogen and oxygen is almost nothing. So the air around you is safe. (0.3)
+But inside a car engine, it's about {two thousand|2000} degrees. That reaction takes in heat. So when it gets hot, {K C|Kc} goes up by a huge amount. And now a little bit of nitrogen really does react with the oxygen. It makes nitrogen monoxide.
+And then it shoots out of the exhaust, into the cold air. So why doesn't it just turn back? (4)
+{K C|Kc} says that it should. But it's cold now, so the reverse reaction is incredibly slow. So it gets stuck. And it floats around over the city, and it helps to make smog. (0.5)
+So that's both ideas in one story. {K C|Kc} told us how far it wants to go. And the rate told us if it would ever get there. And that's the reason that cars need a catalytic converter.
+
+# 9. Flip it, double it
 ## flip
 Now, {K C|Kc} belongs to one equation, at one temperature. Change the equation, and the number changes too.
 If you write the reaction backwards, then the top and the bottom swap over. So it's one, over {K C|Kc}. If it was four, now it's a quarter.
 And if you double all the numbers in front, then every power doubles. So you square it. Four becomes sixteen. (0.4)
 It's the same gases, in the same tube. You just described them differently. So always write the equation next to the number. (0.8)
 
-# 7. What changes it
+# 10. A bit of practice
+## flipquiz
+Let's practise that. {N two|N₂}, plus three {H two|H₂}, makes two {N H three|NH₃}. At some temperature, {K C|Kc} is {sixteen|16}.
+What's {K C|Kc} for the reverse? (4)
+One over {sixteen|16}. That's {nought point nought six two five|0.0625}. (0.3)
+What if you double everything? Two {N two|N₂}, plus six {H two|H₂}, makes four {N H three|NH₃}. (4)
+{Sixteen|16} squared. {Two hundred and fifty-six|256}.
+And what if you halve everything, so that it only makes one ammonia? (5)
+Halving is the opposite of doubling. So instead of squaring, you take the square root. Four. (0.5)
+And here's a harder one. Halve it, and turn it backwards. Do it one step at a time. Halve it. That's four. Flip it. That's a quarter.
+It looks scary in an exam. But it's only ever those three moves. Flip it, and it's one over. Double it, and it's squared. Halve it, and it's the square root.
+
+# 11. What changes it
 ## change
 So what can really change {K C|Kc}? Only one thing. Temperature.
 Add more of something? It doesn't change. Squash it into a smaller space? It doesn't change. Add a catalyst? It doesn't change.
 All of those might push the reaction around for a while. But it always settles back to the same {K C|Kc}. (0.4)
 When you do change the temperature, which way does it go? That depends on {delta H|ΔH}. If the forward reaction takes in heat, then heating it helps it along, and {K C|Kc} goes up. If the forward reaction gives out heat, then heating it holds it back, and {K C|Kc} goes down. (0.8)
 
-# 8. Are we there yet?
+# 12. Why doesn't adding more change it?
+## holds
+I want to prove that to you, because it sounds a bit like magic.
+Here's the simplest reaction there is. A turns into B, and back again. And {K C|Kc} is four. So at equilibrium, there's always four times as much B as A.
+Say there's one of A, and four of B. Four over one is four. It's happy. (0.4)
+Now I come along, and I tip in five more of B. So now there's nine of B, and one of A. Nine over one is nine. That's too much B. So it goes backwards. Some of the B turns into A.
+How much? Well, there are ten altogether. It needs four times as much B as A. So it ends up with two of A, and eight of B. (0.5)
+Eight over two. It's four again.
+So the amounts are all different from what we started with. There's more A, and there's more B. But the number came back to exactly where it was.
+That's why I like to call it the destination. You can push the car off the road. But it's still going to drive to the same place.
+
+# 13. Are we there yet?
 ## quotient
 But what if you haven't got to equilibrium yet? You can still put your numbers into the fraction. We just give it a different name. We call it Q, the reaction quotient.
 It's like checking a map while you're driving. {K C|Kc} is the place you're going. Q is where you are now. (0.3)
@@ -61,7 +115,18 @@ Say {K C|Kc} is fifty. You measure what's in there, and Q comes out as twenty-fi
 If Q comes out bigger than {K C|Kc}, there's too much product. So it goes backwards.
 And if Q equals {K C|Kc}, you've arrived. That's equilibrium. (0.8)
 
-# 9. An exam question
+# 14. Which way will it go?
+## qquiz
+Let's practise a few, because this is worth easy marks. Hydrogen and iodine again, with {K C|Kc} equal to fifty.
+First one. You've just put the hydrogen and the iodine in. There isn't any hydrogen iodide yet. What's {Q|Q}? (4)
+Zero. The top of the fraction is zero. And zero's always smaller than {K C|Kc}. So it has to go forward. That makes sense. There's nothing there to go backwards with. (0.4)
+Second one. There's {nought point one|0.10} of hydrogen, {nought point one|0.10} of iodine, and one of hydrogen iodide. All in moles per litre. (6)
+One squared is one. On the bottom, {nought point one|0.10} times {nought point one|0.10} is {nought point nought one|0.010}. So {Q|Q} is a hundred. That's bigger than fifty. It goes backwards. (0.4)
+And when you write it down, there are three things to say. The value of {Q|Q}. How it compares with {K C|Kc}. And which way it goes, until they're equal.
+Don't just write, it goes to the left. Say, {Q|Q} is a hundred, which is greater than {K C|Kc}, so there's a net reverse reaction, until {Q|Q} equals {K C|Kc}.
+And if you get mixed up, just ask yourself one thing. Have I got too much on the top? If I have, then the top needs to shrink, so it goes backwards. And if I haven't got enough, it needs to grow. So it goes forwards.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Two {S O two|SO₂}, plus oxygen, makes two {S O three|SO₃}. At a certain temperature, {K C|Kc} is {twenty-five|25}. Part {A|(a)}. Write the expression for {K C|Kc}, and work out its units. Part {B|(b)}. At one moment, the concentrations are {nought point two|0.20} of {S O two|SO₂}, {nought point one|0.10} of oxygen, and {nought point four|0.40} of {S O three|SO₃}. Which way will the reaction go? Part {C|(c)}. What's {K C|Kc} for the reverse reaction?
@@ -72,7 +137,7 @@ Part {B|(b)}. Work out Q. {Nought point four|0.40} squared is {nought point one 
 That's bigger than {twenty-five|25}. So there's too much product, and it goes backwards, until Q comes down to {twenty-five|25}.
 Part {C|(c)}. Flip it. One, over {twenty-five|25}, is {nought point nought four|0.040}. And the units flip too, so it's just M. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. {K C|Kc} is ten to the minus eight. Is there much product? (4)

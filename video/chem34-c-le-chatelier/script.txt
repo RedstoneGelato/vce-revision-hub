@@ -22,7 +22,16 @@ Now let's take some ammonia away. What would undo that? Making more of it. So it
 So it moves away from whatever you add. And it moves towards whatever you take out.
 And that's a trick that factories use all the time. If you keep taking the product away, the reaction keeps making more, trying to replace it. (0.8)
 
-# 4. Squashing it
+# 4. Yellow to orange
+## chromate
+Let's watch that happen with your own eyes. Here's a beaker of yellow chromate ions. If they meet {H plus|H⁺}, they turn into dichromate, and that's orange. And it can go back again.
+Two chromate, plus two {H plus|H⁺}, makes one dichromate, plus water. (0.3)
+Now, add a few drops of acid. What did I do? I added {H plus|H⁺}. So what would use some of it up? Going right. So there's more orange, and less yellow. And the beaker turns orange. (0.4)
+Now add some sodium hydroxide. There's no hydroxide in that equation. So does anything happen? (4)
+It does. Hydroxide grabs the {H plus|H⁺}, and turns it into water. So it's like you've taken {H plus|H⁺} away. And now it shifts left, to make some more. And it goes back to yellow. (0.5)
+That's the sneaky kind. They add something that isn't in the equation. So always ask, does this react with something that is?
+
+# 5. Squashing it
 ## pressure
 Now let's push the walls in. That makes the pressure go up. So how could a reaction bring the pressure back down?
 By having fewer particles. Pressure comes from gas particles hitting the walls. So fewer of them means less pressure.
@@ -30,7 +39,20 @@ So count them. On the left, there's one nitrogen and three hydrogens. That's fou
 So squash it, and it shifts to the right, towards the side with fewer gas particles. And if you let it expand, it goes the other way. (0.4)
 But watch out for this one. Hydrogen and iodine, making two hydrogen iodide. That's two on the left, and two on the right. So it doesn't matter which way it goes. There's no shift at all. (0.8)
 
-# 5. Heating it up
+# 6. Count the gases
+## count
+So it's all about counting. Let's do four quick ones. I'll squash it, and you tell me which way it goes.
+Two {S O two|SO₂}, plus {O two|O₂}, makes two {S O three|SO₃}. (4)
+Three on the left. Two on the right. It goes right. (0.3)
+{N two O four|N₂O₄}, makes two {N O two|NO₂}. (4)
+One, and two. It goes left.
+Carbon monoxide, plus water vapour, makes carbon dioxide, plus hydrogen. (4)
+Two, and two. It doesn't shift. (0.3)
+And this one. Calcium carbonate, which is a solid, makes calcium oxide, which is a solid, and carbon dioxide gas. (5)
+Did you count one on the left, and two on the right? Look at the states. The solids don't count, because they aren't flying around, hitting the walls. So it's really zero, and one. It goes left. (0.5)
+So only count the gases. And if the question's about a solution, with no gases at all, then squashing it does nothing. You can't really squash a liquid.
+
+# 7. Heating it up
 ## temp
 Temperature is the one that people find hardest. So here's a trick. Pretend that heat is one of the chemicals.
 Making ammonia gives out heat. So write heat on the right, like a product.
@@ -39,13 +61,32 @@ Cool it down, and it's as if you've taken heat away. So it shifts to the right, 
 And if a reaction takes in heat, then heat goes on the left. And everything swaps over. (0.4)
 And remember this from before. Temperature is the only one that changes {K C|Kc}. For all the others, {K C|Kc} stays exactly the same. (0.8)
 
-# 6. The ones that do nothing
+# 8. Practise with heat
+## heatquiz
+Let's make sure that one's solid. For each of these, where does the heat go? And then, which way does it shift?
+Making {S O three|SO₃}. {delta H|ΔH} is negative. We heat it up. (5)
+Negative means that it gives out heat. So heat's on the right. You added some. So it runs away from it. Left. There's less {S O three|SO₃}, and {K C|Kc} goes down. (0.4)
+{N two O four|N₂O₄}, making {N O two|NO₂}. {delta H|ΔH} is positive. We put it in ice. (5)
+Positive means it takes in heat. So heat's on the left. And you took some away. So it moves towards the left, to make some more. There's less brown gas. It gets paler. And {K C|Kc} goes down. (0.5)
+Now, be careful with the words. People write, heating favours the exothermic reaction. And that's backwards. Heating always favours the one that takes heat in. Every single time. Heat it, and the endothermic direction wins. Cool it, and the exothermic direction wins.
+If you only remember one sentence from this part, make it that one.
+
+# 9. The ones that do nothing
 ## nothing
 And there are two things that don't shift it at all. And they love to put these in multiple choice.
 A catalyst. It speeds up both directions by the same amount. So it doesn't move.
 And adding a gas that doesn't react, like argon, into a container that can't grow. The total pressure goes up. But the nitrogen, and the hydrogen, and the ammonia, are all just as spread out as they were before. They don't even notice. (0.8)
 
-# 7. Seeing it on a graph
+# 10. Why it really happens
+## whyq
+Now, Le Chatelier's principle tells you which way. But it doesn't really tell you why. It sounds like the reaction's got feelings. So let's look at what's really going on. And we'll use {Q|Q}.
+Ammonia's at equilibrium. So {Q|Q} equals {K C|Kc}. Now pump in some nitrogen. Nitrogen's on the bottom of the fraction. So the bottom gets bigger, and {Q|Q} gets smaller. (0.4)
+Now {Q|Q} is less than {K C|Kc}. And we know what happens then. It goes forward, until they match again. So it shifts right.
+And you can think about collisions, too. More nitrogen means more frequent collisions between nitrogen and hydrogen. So the forward reaction speeds up. And the reverse one hasn't changed yet. So for a while, forward is winning. (0.5)
+And for temperature, it's the other way around. When you heat it up, {Q|Q} doesn't change at all. It's {K C|Kc} that moves. And then {Q|Q} has to chase after it.
+So if a question says, explain it using the reaction quotient, that's what they're after. Say what happened to {Q|Q}. Compare it with {K C|Kc}. And then say which way it goes.
+
+# 11. Seeing it on a graph
 ## graph
 So what does each one look like on a graph?
 Add something, and that one line jumps straight up. Then it comes down a bit, while the others adjust. (0.3)
@@ -53,14 +94,33 @@ Squash it, and every line jumps at the same moment. They're all more crowded. Th
 Heat it, and nothing jumps. Nobody added anything. All the lines just start to curve, and settle somewhere new. (0.4)
 One jump, somebody added something. All of them jump, the volume changed. No jumps, it was the temperature. (0.8)
 
-# 8. In a beaker
+# 12. In a beaker
 ## aqueous
 It works in water too, and here's a beautiful one. Pale yellow iron ions, and a thiocyanate ion that has no colour. When they join up, they're blood red.
 Add more iron. It shifts right, and the red gets deeper. (0.3)
 Now add plain water. Everything gets more spread out. So it shifts towards the side with more particles. That's the left. Two ions, instead of one.
 So the red fades. And it fades by more than you'd expect from just watering it down. (0.8)
 
-# 9. An exam question
+# 13. It's keeping you alive
+## blood
+And right now, this is happening inside you.
+Your blood has a protein in it, called haemoglobin. It grabs oxygen, and it lets it go again. It's an equilibrium.
+In your lungs, there's lots of oxygen. So it shifts right, and your blood fills up with it. (0.3)
+Then it travels down to your legs. Your muscles have been using up the oxygen, so there isn't much there. So it shifts left. And the haemoglobin lets go of its oxygen, exactly where you need it. Nobody has to tell it. It just happens, because of the concentrations. (0.5)
+And this is why carbon monoxide's so dangerous. It sticks to haemoglobin, more than two hundred times as strongly as oxygen does. So it fills up all the seats, and oxygen can't get on.
+And what's the treatment? They give you pure oxygen to breathe. Lots of it. So what does that do? (4)
+It pushes the equilibrium back. There's so much oxygen that it slowly knocks the carbon monoxide off. So somebody's life gets saved by Le Chatelier's principle.
+
+# 14. How to write it
+## writeit
+So how do you write this down, so that you get every mark? Here's an answer that got one mark out of three.
+Le Chatelier's principle says that the system opposes the change. So it shifts right. (0.4)
+What's wrong with it? It's true. But it could've been written for any question in the world. It doesn't say what the change was. It doesn't say why right helps.
+Here's the good one. Adding {H Cl|HCl} increases the concentration of {H plus|H⁺}. The system partially opposes this, by shifting to the right, which uses up some of the added {H plus|H⁺}. So more dichromate forms, and the solution turns more orange. (0.5)
+So it's four things. What changed. Which way it shifts. How that helps. And what you'd see.
+And don't use the word balance. And don't say that it wants to. It's not trying to do anything. It's just a lot of particles, bumping into each other.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 A gas syringe holds {N two O four|N₂O₄}, which has no colour, and {N O two|NO₂}, which is brown, at equilibrium. {N two O four|N₂O₄}, makes two {N O two|NO₂}, and {delta H|ΔH} is plus {fifty-seven|57}. Part {A|(a)}. The plunger is pushed in. Which way does it shift, and why? Part {B|(b)}. The syringe is put in hot water. What happens to the colour? Part {C|(c)}. Which one of those changes {K C|Kc}?
@@ -71,7 +131,7 @@ Part {B|(b)}. {Delta H|ΔH} is positive, so the forward reaction takes in heat. 
 Part {C|(c)}. Only the heating. {K C|Kc} goes up. (0.4)
 See how each answer has three parts? What changed, which way it goes, and why that helps. If you leave one out, you lose a mark. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. {S O two|SO₂} and oxygen make {S O three|SO₃}, and it gives out heat. You cool it down. Which way does it go? (5)

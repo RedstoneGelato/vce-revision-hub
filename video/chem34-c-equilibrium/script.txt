@@ -23,7 +23,16 @@ But as the brown gas builds up, they start to meet, and join back together. So t
 One's slowing down, and the other's speeding up. So sooner or later, they have to meet. And when they do, for every one that splits, another one joins up.
 So from then on, the colour stops changing. That's equilibrium. (0.8)
 
-# 4. What dynamic means
+# 4. Watch the two speeds
+## speeds
+Let's draw those two speeds on a graph. Be careful here. This isn't a graph of how much there is. It's a graph of how fast.
+The forward rate starts up high. All that clear gas is there, and it's all splitting. Then it comes down, as the clear gas gets used up. (0.3)
+The reverse rate starts at zero. There's nothing to join up yet. Then it climbs, as the brown gas builds up.
+And they meet. And from there, they run along together, as one flat line. That meeting point is equilibrium. (0.5)
+Notice where that flat line is. It isn't at zero. If the reaction had stopped, both of those lines would've dropped down to nothing. But they're still up here. Everything's still going.
+So if an exam gives you a graph, look at the side first. If it says rate, the two lines join up. If it says concentration, they go flat, but usually at different heights. People mix those two up all the time.
+
+# 5. What dynamic means
 ## dynamic
 Now, this is where people get caught. The reaction hasn't stopped.
 Think of a shop that's full. There's a person at the door. Every time somebody walks out, they let one more person in. If you count the people inside, it's always fifty. But they're not the same fifty. They're coming and going all day. (0.4)
@@ -31,13 +40,22 @@ That's why it's called dynamic. Both reactions are still going. They just cancel
 So there are two things to say about equilibrium. The forward rate equals the reverse rate. And the concentrations stay constant. (0.4)
 And constant doesn't mean equal. You might have ten of one, and a thousand of the other. They don't have to match. They just have to stay the same. (0.8)
 
-# 5. It has to be closed
+# 6. How do we know?
+## proof
+You might be thinking, hang on. If nothing changes, how does anybody know that it's still going? Maybe it did just stop. That's a really good question, and somebody came up with a clever way to find out.
+Let's go back to our bottle of soft drink. It's at equilibrium. Now, swap the gas at the top for carbon dioxide that's made with a slightly heavier kind of carbon. It behaves in exactly the same way. But we can spot it, like it's wearing a red hat. (0.5)
+At the start, all of the red hats are up in the gas. And there are none in the drink.
+If everything had really stopped, they'd stay up there forever. But they don't. Wait for a while, and test the drink. And there are red hats in it. And there are ordinary ones up in the gas. (0.4)
+But the total in the gas never changed. And the total in the drink never changed. So they must have been swapping places the whole time.
+So that's the proof. And it's a nice way to picture it, if you ever need to explain it.
+
+# 7. It has to be closed
 ## closed
 There's one rule. It only works if nothing can get in, or get out. A closed system.
 Open the bottle, and the gas escapes. Now there's nothing left to dive back in. So the carbon dioxide keeps leaving, and leaving, until your drink is flat.
 It was trying to get to equilibrium the whole time. It just never got the chance. (0.8)
 
-# 6. Reading the graph
+# 8. Reading the graph
 ## graph
 You'll often see this as a graph. Time goes along the bottom, and concentration goes up the side.
 The reactant starts high, and it falls. The product starts at zero, and it climbs. And then both lines go flat. Flat means equilibrium. (0.3)
@@ -45,14 +63,35 @@ But look at how much each one changed. Here, the clear gas went down by {nought 
 Because that's what the equation says. One {N two O four|N₂O₄} makes two {N O two|NO₂}. So the changes always follow the numbers in the equation. (0.4)
 The changes do. The amounts at the end don't have to. (0.8)
 
-# 7. The graph gets poked
+# 9. Try one yourself
+## changes
+Your turn. Sulfur dioxide and oxygen make sulfur trioxide. Two sulfur dioxide, plus one oxygen, makes two sulfur trioxide. And it's reversible.
+In a one litre box, we put two moles of sulfur dioxide, and one mole of oxygen. And when it settles, there's {one point two|1.2} moles of sulfur trioxide. How much of the others is left? (7)
+Start with the one you know. Sulfur trioxide went from zero, up to {one point two|1.2}. So it changed by {one point two|1.2}. (0.3)
+Sulfur dioxide has the same number in front of it. So it changed by {one point two|1.2} as well. But it went down. Two, take away {one point two|1.2}, is {nought point eight|0.8}.
+And oxygen has half the number. So it changed by half as much. {Nought point six|0.6}. One, take away {nought point six|0.6}, is {nought point four|0.4}. (0.5)
+So at the end, it's {nought point eight|0.8}, and {nought point four|0.4}, and {one point two|1.2}. Are they equal? No. Are they staying the same? Yes.
+And did you notice that we didn't get two moles? We had enough to make two, and we only got {one point two|1.2}. That's what it means to be reversible. It never goes all the way.
+
+# 10. The graph gets poked
 ## poke
 Now what if the lines are flat, and then something suddenly happens?
 If one line jumps straight up, then somebody's added more of that one. You can't make a chemical that quickly with a reaction. Somebody must have tipped it in.
 Then all the lines start to curve. The system's been knocked off balance, and it's finding a new one. And then they go flat again. (0.3)
 So a straight jump means, someone did something. A curve means, the reaction's catching up. And flat means equilibrium. You can read the whole story from that. (0.8)
 
-# 8. Fast isn't far
+# 11. Four different pokes
+## pokes
+Let's look at the four things that somebody could do, because each one leaves a different clue on the graph.
+Number one. Add some of one chemical. That line jumps up, by itself. And then everything curves.
+Number two. Take some of one away. That line drops straight down, by itself. And then everything curves. (0.4)
+Number three. Squash it into a smaller box. Now everything gets more concentrated, at the same moment. So every line jumps up, all together. That's how you can tell. If all of them jump, somebody changed the volume.
+Number four. Change the temperature. Does anything jump? (4)
+No. You didn't add anything, and you didn't squash anything. So there's no jump at all. The lines just start to curve, out of nowhere. (0.5)
+So it's like being a detective. One line jumps. Somebody added it, or took it away. All of them jump. It was the volume. None of them jump. It was the temperature.
+And what about a catalyst? If it's already at equilibrium, and you add a catalyst, you'd see nothing at all. The lines just stay flat.
+
+# 12. Fast isn't far
 ## extent
 There are two words here that sound alike, and they're not. Rate, and extent.
 Rate is how fast you get there. Extent is how far you go. (0.3)
@@ -60,7 +99,26 @@ Think of two people walking to the shops. One runs, and the other one strolls. T
 A catalyst is like running. It speeds up the forward reaction and the reverse reaction, by the same amount. So you get to equilibrium sooner. But it's the same equilibrium. You don't get any more product. (0.4)
 If you want to change where you end up, you need to do something else. And that's coming soon. (0.8)
 
-# 9. An exam question
+# 13. Starting from the other side
+## fromright
+Here's something that surprised me when I first learnt it. What if you start with the products?
+Take two tubes. In the first one, put only the clear gas. In the second one, put only the brown gas. Put in the matching amount, so they've both got the same number of atoms. And keep them at the same temperature. (0.4)
+The first one starts clear, and it gets darker. The second one starts really dark, and it gets paler.
+And they end up exactly the same colour. (0.5)
+It doesn't matter which side you start from. They meet at the same place. It's like two people who start at opposite ends of a valley, and they both walk downhill. They'll end up at the same spot.
+So where it settles doesn't depend on how you started. It depends on the reaction, and on the temperature. And that's the reason that we can give it a number.
+
+# 14. Words that lose marks
+## wording
+One last thing, before the exam question. There are a few sentences that look nearly right, and they get nothing. Let's fix them.
+At equilibrium, the reaction has stopped. No. Say, the forward and reverse reactions are happening at equal rates. (0.3)
+At equilibrium, the amounts are equal. No. Say, the concentrations are constant.
+The concentrations of the reactants and the products are constant, so the rates are constant. Well, that's true. But it isn't enough. You've got to say that the two rates are equal to each other. (0.4)
+And, it was an open system, but it reached equilibrium. No. If something's getting out, it can't.
+So here's a whole answer, and you can use it every time. In a closed system, the forward and reverse reactions continue at equal rates. So the concentrations of all the species stay constant.
+Closed. Equal rates. Constant concentrations. Three ideas, in two sentences.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Carbon monoxide and hydrogen react to make methanol, and it's reversible. One carbon monoxide, plus two hydrogen, makes one methanol. In a one litre vessel, there's one mole of carbon monoxide, and two moles of hydrogen. At equilibrium, there's {nought point four|0.40} moles of methanol. Part {A|(a)}. How much carbon monoxide, and how much hydrogen, is left? Part {B|(b)}. Describe what happens to the forward and reverse rates, from the start, until equilibrium. Part {C|(c)}. A student says, the reaction has stopped. Is that right?
@@ -70,7 +128,7 @@ Part {A|(a)}. To make {nought point four|0.40} of methanol, you use {nought poin
 Part {B|(b)}. The forward rate starts high, and falls, as the reactants get used up. The reverse rate starts at zero, and rises, as the methanol builds up. At equilibrium, they're equal. (0.3)
 Part {C|(c)}. No. Both reactions are still happening, at the same rate. So the concentrations stay constant. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. At equilibrium, what's equal? (4)
