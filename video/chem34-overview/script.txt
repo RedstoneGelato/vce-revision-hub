@@ -217,7 +217,7 @@ And carbon? In ethanol, it averages minus two. In carbon dioxide, it's plus four
 
 # 21. Half of the story
 ## halves
-To catch them, you need to write the two halves separately. One half loses. And one half gains. And there's a recipe. KOHES.
+To catch them, you need to write the two halves separately. One half loses. And one half gains. And there's a recipe. It's called {koh hess|KOHES}.
 K. Balance the key atoms. O. Balance oxygen, with water. H. Balance hydrogen, with {H plus|H⁺}. E. Balance the charge, with electrons. And S. Put in the states. (0.4)
 So let's do our ethanol, turning into carbon dioxide, in acid. You try it first. {C two H five O H|C₂H₅OH}, to {C O two|CO₂}. (9)
 Two carbons. So two carbon dioxides. Four oxygens on the right, and one on the left. So add three waters. Six hydrogens in the ethanol, and six in the waters. Twelve {H plus|H⁺}, on the right. And that's plus twelve. So twelve electrons, on the right. (0.5)

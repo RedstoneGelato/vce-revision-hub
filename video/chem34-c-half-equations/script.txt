@@ -9,7 +9,7 @@ You don't. There are five small steps, and every one of them is easy. By the end
 
 # 2. KOHES
 ## kohes
-The five steps spell a word. {Koh hess|KOHES}. K, O, H, E, S.
+The five steps spell a funny little word. It's {koh hess|KOHES}.
 K is for the key atoms. O is for oxygen. H is for hydrogen. E is for electrons. And S is for states.
 You do them in that order, and you never go back. Each step fixes one thing, and leaves the earlier ones alone. (0.5)
 And you only ever add three things. Water, {H plus|H⁺}, and electrons. That's the whole toolbox. (0.7)
@@ -114,7 +114,7 @@ Aluminium gives up three electrons. And each copper two plus takes two. What's t
 So double the aluminium. That's six given. And triple the copper. That's six taken. (0.4)
 Now add them up. Two aluminium, plus three copper two plus, makes two aluminium three plus, plus three copper. And the electrons are gone.
 Check the charge. Three lots of two plus, on the left. That's plus six. Two lots of three plus, on the right. Plus six. Good. (0.5)
-And when you multiply, multiply everything in the line. Not just the electrons. If the permanganate line gets doubled, then the eight {H plus|H⁺} turns into sixteen. That's the bit that gets forgotten.
+And when you multiply, multiply the whole line, and not only the electrons. If the first line gets doubled, then the eight {H plus|H⁺} turns into sixteen. That's the bit that gets forgotten.
 And after you've added them together, look for anything that's on both sides. It might be water, or {H plus|H⁺}. Cancel those as well. If you leave them in, it isn't the simplest equation.
 
 # 14. Two ways to lose every mark
