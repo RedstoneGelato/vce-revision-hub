@@ -1,0 +1,1209 @@
+# The whole course, joined up
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. One little molecule
+## hook
+Here's a tiny molecule. Two carbons, six hydrogens, and one oxygen. It's called ethanol. And it might be the busiest molecule in the whole of Units 3 and 4. (0.4)
+You can grow it from sugar cane. You can burn it in a car. You can use it to heat a can of water, and work out how much energy was in it. You can put it in a fuel cell, and it'll light up a lamp.
+A factory can make it, and it has to fight with equilibrium to do it. You can turn it into vinegar. You can turn it into something that smells like fruit. And then you can put it in four different machines, and prove that you did. (0.5)
+So that's what we're going to do. We're going to follow this one molecule, all the way through the course. And everywhere it goes, we'll stop, and pick up everything there is to know.
+It's a long trip. So don't try to do it in one go. Every part has a title, so you can stop, and come back. And when I ask you something, pause it, and say the answer out loud. That's the bit that makes it stick. (0.8)
+
+# 2. Five big ideas
+## ideas
+People think that this course is forty different topics. It isn't. It's about five ideas, and they keep coming back in different clothes.
+Idea one. Energy is in the bonds. Breaking a bond costs energy, and making one pays it back. That's fuels, and food, and calorimetry. (0.3)
+Idea two. Electrons can be passed around. One thing loses them, and another thing gains them. That's batteries, and fuel cells, and electrolysis. And it's also how you turn an alcohol into an acid.
+Idea three. Particles have to bump into each other. How often, and how hard, decides how fast it goes. And if they can go backwards as well, you get a balance. That's rates, and equilibrium. And it's how an enzyme works, too. (0.4)
+Idea four. Shape and stickiness decide everything. What a molecule looks like, and how it holds on to its neighbours, tells you when it boils, and what it dissolves in, and whether it'll fit into a protein.
+And idea five. You can't see any of it. So you have to count. Everything you measure, a mass, a volume, a voltage, a peak on a graph, you turn into moles. (0.5)
+Energy. Electrons. Collisions. Shape. And counting. I'll keep coming back to those five. And by the end, you'll see them everywhere.
+
+# 3. The counting machine
+## moles
+Let's start with the counting, because we'll need it in every single part.
+A mole is just a number. It's a very big one. {Six point nought two, times ten to the twenty-three|6.02 × 10²³}. It's like a dozen, but for atoms. And the clever thing is, there are lots of doors into it. (0.4)
+If you've got a mass, divide by the molar mass. {n equals m over M|n = m ÷ M}.
+If you've got a solution, multiply the concentration by the volume, in litres. {n equals c V|n = cV}.
+If you've got a gas, at {twenty-five|25} degrees and {a hundred|100} {kilopascals|kPa}, divide the volume by {twenty-four point eight|24.8}. And if it isn't at those conditions, use {p V equals n R T|pV = nRT}, with kilopascals, and litres, and kelvin. (0.4)
+If you've got an electric current, multiply it by the time in seconds, and divide by {ninety-six thousand five hundred|96 500}. That's moles of electrons.
+And if you've got an amount of energy, divide it by the energy for one mole. (0.3)
+So it's like a room with five doors. And whatever they give you, you go in through one door, you use the equation to get across the room, and you come out of another one. Nearly every calculation in this course is that. In. Across. Out.
+Four habits will save you marks. Turn your units first. Write down every step. Don't round until the end. And then give your answer to the same number of significant figures as the numbers that they gave you. (0.6)
+
+# 4. Part one. Energy
+## sun
+So where does our ethanol start? It starts with the sun.
+A plant takes in carbon dioxide, and water. And it uses light to turn them into glucose, and oxygen. {Six C O two, plus six H two O|6CO₂ + 6H₂O}, makes {C six H twelve O six, plus six O two|C₆H₁₂O₆ + 6O₂}. That's photosynthesis. (0.4)
+It takes energy in. So it's endothermic. The sunlight's been tucked away in the bonds, and the arrangement, of the glucose.
+Now turn that equation around. Glucose, plus oxygen, makes carbon dioxide, and water. And the energy comes back out. That's cellular respiration, and you're doing it right now. It's exothermic. (0.4)
+And if you threw that glucose into a fire, you'd get exactly the same equation. And exactly the same amount of energy. {Twenty-eight hundred and three|2803} {kilojoules per mole|kJ mol⁻¹}. Your body just does it slowly, in lots of little steps, with enzymes, so that you don't burst into flames.
+So that's the first thing to tie together. Photosynthesis, respiration, and combustion are the same set of atoms, going around in a circle. (0.5)
+And plants join their glucose together, to store it. They make starch. And when you eat it, you break it down to glucose again. Glucose is your body's main carbohydrate fuel. Hold on to that. We'll do the joining and the breaking properly in Unit 4.
+
+# 5. Food is fuel
+## food
+So food is just fuel that you eat. And the Data Book tells you how much you get from each gram.
+Carbohydrates give {sixteen|16} {kilojoules|kJ}. Proteins give {seventeen|17}. And fats and oils give {thirty-seven|37}. That's more than double. (0.3)
+Why are fats so much better? Look at the molecules. Glucose has got lots of oxygen in it already. So it's partly used up. It's like a log that's half burnt. But a fat is nearly all carbon and hydrogen. It's got a long way to fall. (0.5)
+So how do you work out the energy in a meal? Take each part, multiply its mass by its energy per gram, and add them all up. Six grams of fat, three of protein, and twenty-five of carbohydrate. {Six times thirty-seven|6 × 37}, plus {three times seventeen|3 × 17}, plus {twenty-five times sixteen|25 × 16}. {Six hundred and seventy-three|673} {kilojoules|kJ}.
+And why isn't that the same as you'd get by burning it? Because you don't digest all of it. And your body doesn't burn protein completely. Some of it leaves as urea. So what your body gets is a bit less than what a flame would get. (0.6)
+
+# 6. Carbon, going round and round
+## cycle
+Let's join those up, because there's a loop here that ties the first few lessons together.
+A plant takes carbon dioxide out of the air, and builds glucose. An animal eats the plant, and breathes the carbon dioxide back out. Or yeast eats the glucose, and gives us ethanol, and we burn the ethanol, and the carbon dioxide goes back into the air. And then another plant picks it up. (0.4)
+So the carbon goes around. And the energy doesn't. The energy comes in from the sun, and it goes out as heat. That's why you have to keep eating, and the plant has to keep on growing.
+And fossil fuels break the loop. That carbon was locked away, for millions of years. We dig it up, and we add it to the air, and there's nothing taking it out again at the same speed. (0.5)
+And why does it matter? Because carbon dioxide, and methane, and water vapour are greenhouse gases. They let the sunlight in. And then they soak up the infrared coming back off the ground, and they send some of it back down. So the more there is, the warmer it gets.
+And methane's a lot stronger than carbon dioxide, for the same amount. So if you've got a rubbish dump that's leaking methane, it's actually better to catch it, and burn it, than to let it go. You turn a strong greenhouse gas into a weaker one, and you get some energy as well. That's the best argument there is for biogas. (0.6)
+
+# 7. Turning sugar into fuel
+## ferment
+Now let's make our ethanol. Take that glucose, and give it to some yeast, in warm water, with no oxygen.
+{C six H twelve O six|C₆H₁₂O₆}, makes two {C two H five O H|C₂H₅OH}, plus two {C O two|CO₂}. That's fermentation. It works best at about thirty-five degrees. And now you can already say why. Any colder, and the collisions are too slow. Any hotter, and the enzymes lose their shape. That's two Unit 4 ideas, in one Unit 3 question. (0.5)
+But the yeast poisons itself. At about fifteen percent ethanol, it stops. So you've got mostly water. And you have to distil it, to get the ethanol out. Ethanol boils at {seventy-eight|78}, and water boils at {a hundred|100}. So it comes off first.
+And that's bioethanol. It's a biofuel. (0.4)
+There are two more biofuels you need. Biogas. Bacteria break down manure, or food scraps, without any oxygen. And you get a mixture of methane and carbon dioxide. And only the methane burns. So its energy isn't a fixed number. It's {fourteen to twenty-four|14 to 24} {kilojoules per gram|kJ g⁻¹}.
+And biodiesel. That's made from plant oil, or animal fat, by swapping its glycerol for methanol. It's a real piece of Unit 4 chemistry, so we'll come back to it. (0.6)
+
+# 8. Old carbon, new carbon
+## fossil
+So why bother? We've already got petrol.
+Fossil fuels are coal, and natural gas, and the fuels we get from crude oil, like petrol and diesel. They're made from living things as well. But those things died millions of years ago. And we're burning them in a couple of centuries. They can't be replaced at anything like the speed that we use them. So they're non-renewable. (0.4)
+Renewable has an exact meaning here. It can be replaced by natural processes, within a relatively short time. Sugar cane grows back in a year. So bioethanol's renewable.
+Now, here's where people get sloppy. They say that a biofuel doesn't make any carbon dioxide. Of course it does. It burns. The difference is where that carbon came from. The plant took it out of the air last year. So you're putting it back. With petrol, you're adding carbon that's been underground since the dinosaurs. (0.5)
+So is bioethanol carbon neutral? Not quite. You need tractors, and fertiliser, and trucks, and heat for the distilling. And a lot of that still comes from fossil fuels.
+So when you compare two fuels, go down a list. Is it renewable? How much energy does it give, per gram, or per litre? How much carbon dioxide, for the same energy? And what does it cost, in land, and water, and money? (0.4)
+And for every line in that list, talk about both of them. With a number, if you've got one. And then, at the end, decide.
+
+# 9. Answer it like this
+## comparefuel
+Let's do one properly. A town wants to heat its swimming pool. Should it use natural gas, or biogas from its own rubbish tip? Pause it, and plan your answer. (8)
+Here's mine. Natural gas is a fossil fuel, so it's non-renewable. It took millions of years to form. Biogas is renewable, because it's made all the time, by bacteria breaking down waste. (0.4)
+Natural gas gives about {fifty-four|54} {kilojoules per gram|kJ g⁻¹}. Biogas gives {fourteen to twenty-four|14 to 24}, because some of it's carbon dioxide, and that doesn't burn. So you'd need more of it, for the same heat.
+Both of them make carbon dioxide. But the carbon in the biogas was in the air not long ago. And if you catch the methane, it isn't leaking out of the tip. (0.5)
+So biogas is the more sustainable choice, as long as there's enough of it, all year round.
+Look at how that's built. One thing at a time. And both fuels, every time. Numbers from the Data Book. And then a decision, with a condition on it. You can use that same shape for any two fuels. Petrol and bioethanol. Diesel and biodiesel. Hydrogen and methane. (0.5)
+
+# 10. Where the energy comes from
+## bonds
+So you light the ethanol, and heat comes out. Where was it?
+Here's the mistake that nearly everybody makes. They think that breaking bonds lets the energy out. It doesn't. Breaking a bond always costs energy. You have to pull two things apart that want to be together. It's making new bonds that gives energy back. (0.5)
+So in every reaction, you pay, and then you get paid. If you get back more than you spent, heat comes out. That's exothermic. If you spend more than you get back, heat goes in. That's endothermic.
+We draw that as an energy profile. The reactants start at one height. The products finish at another one. And the difference is {delta H|ΔH}. (0.3)
+If it finishes lower, it's exothermic, and {delta H|ΔH} is negative. Combustion, and respiration. If it finishes higher, it's endothermic, and {delta H|ΔH} is positive. Photosynthesis. And cooking an egg.
+And in between, there's a hill. That's the activation energy. It's what you have to pay before anything happens at all. It's the spark, or the match. (0.4)
+And it's why a piece of wood can sit in a pile for a hundred years, surrounded by oxygen, and never catch fire. It'd be all downhill. But nobody's pushed it over the top yet.
+Remember this picture. We'll use it again for catalysts. And again for enzymes.
+
+# 11. Read the hill
+## hill
+Let's put some numbers on that hill, because they'll ask you to read one. The reactants are at {two hundred|200}. The top's at {three hundred and fifty|350}. And the products are at {a hundred and twenty|120}. All in {kilojoules|kJ}.
+What's the activation energy? (4)
+From the reactants, up to the top. {A hundred and fifty|150}. (0.3)
+What's {delta H|ΔH}? (4)
+Products, take away reactants. {A hundred and twenty|120}, take away {two hundred|200}. Minus {eighty|80}. It's exothermic. (0.4)
+Now turn it around. What's the activation energy, going backwards? (5)
+Start from the products. {Three hundred and fifty|350}, take away {a hundred and twenty|120}. {Two hundred and thirty|230}. And {delta H|ΔH} is plus {eighty|80}.
+And here's what's going to happen in part three. A catalyst brings that top down. Say, to {two hundred and seventy|270}. Then the forward one's {seventy|70}, and the reverse one's {a hundred and fifty|150}. They've both dropped by {eighty|80}. And {delta H|ΔH} hasn't moved. (0.5)
+Four numbers, out of one picture. And all of them are just subtraction. So the only way to go wrong is to start from the wrong place.
+
+# 12. Writing it properly
+## thermo
+Now we write it down. {C two H five O H|C₂H₅OH}, as a liquid, plus three {O two|O₂}, makes two {C O two|CO₂}, plus three {H two O|H₂O}. And {delta H|ΔH} is minus {thirteen hundred and sixty-seven|1367} {kilojoules per mole|kJ mol⁻¹}.
+That's a thermochemical equation. It's got to have four things. It has to balance. It needs states. It needs the sign. And it needs the units. (0.4)
+And did you remember the oxygen that's already in the ethanol? Lots of people balance it with three and a half. Count what's on the left, before you start adding more.
+Now, three rules for changing it. If you double the equation, you double {delta H|ΔH}. If you turn it backwards, you swap the sign. And if you change a state, the number changes too. If the water comes out as steam, you get less heat, because some of it was spent on keeping the water as a gas. The Data Book always uses liquid water. (0.5)
+And all of that's for complete combustion, with plenty of oxygen. If there isn't enough, you get incomplete combustion. Then it makes carbon monoxide, or carbon, which is soot. And there's always still water. (0.3)
+You get less energy, and you get a poison. Carbon monoxide sticks to the haemoglobin in your blood, a couple of hundred times more tightly than oxygen does. And when we get to equilibrium, you'll see how they cure it.
+
+# 13. When it doesn't burn cleanly
+## incomplete
+Let's write the two bad ones, for ethanol. If there isn't enough oxygen, you might get carbon monoxide.
+{C two H five O H|C₂H₅OH}, plus two {O two|O₂}, makes two {C O|CO}, plus three {H two O|H₂O}. Only two oxygens, and not three. (0.4)
+And with even less, you get carbon. {C two H five O H|C₂H₅OH}, plus one {O two|O₂}, makes two carbon, plus three {H two O|H₂O}. That's soot. It's what makes a flame yellow. And it's what gets into your lungs.
+So look at the pattern. The hydrogens always end up in water. It's the carbon that misses out. (0.5)
+And why do you get less energy? Because the carbon monoxide could still burn. There's energy left in there. It hasn't fallen all the way down yet. In redox words, the carbon's only got to plus two, and not to plus four.
+And that's why fuels with oxygen in them, like ethanol, burn a bit more cleanly than petrol does. They bring some of their own. So that's one more point, when you're comparing fuels. (0.5)
+And it's why you never run a generator in a garage.
+
+# 14. Per mole, per gram, per what?
+## permole
+So is {thirteen sixty-seven|1367} a lot? It depends what you compare it with.
+That's for one mole. And one mole of ethanol weighs {forty-six|46.0} grams. So divide. {Twenty-nine point seven|29.7} {kilojoules|kJ} for every gram. (0.3)
+Petrol gives about {forty-five|45}. So you need about one and a half grams of ethanol, to do the job of one gram of petrol. And now you can say why, too. The ethanol's already got an oxygen in it. It's partly oxidised. That's exactly the same reason that sugar gives less than fat. (0.5)
+And hydrogen? {A hundred and forty-three|143} {kilojoules|kJ} for every gram. It beats everything. But it's so light, that a litre of it has almost nothing in it. So always ask, per what?
+So here are the tools. If you've got moles, energy equals {n|n}, times {delta H|ΔH}. If you've got grams, energy equals the mass, times the {kilojoules per gram|kJ g⁻¹}. And you can swap between them with the molar mass. But only for a pure substance. Petrol's a mixture, so it hasn't got a molar mass. It only comes per gram, or per millilitre. (0.5)
+And no machine uses all of it. Efficiency is what you wanted, over what you put in, times a hundred. A petrol engine gets about a quarter. Most of the rest just warms up the street. So if you need a hundred {kilojoules|kJ}, and it's only twenty-five percent efficient, you have to put in four hundred. Divide by the efficiency. Don't multiply.
+
+# 15. How much of everything?
+## stoich
+Let's burn some. {Two hundred and thirty|230} grams of ethanol. How much carbon dioxide does that make, as a gas, at {S L C|SLC}? Have a go. (7)
+In through the mass door. {Two hundred and thirty|230}, over {forty-six|46.0}, is five moles. Across the room. One ethanol makes two carbon dioxides. So ten moles. And out through the gas door. Times {twenty-four point eight|24.8}. {Two hundred and forty-eight|248} litres. (0.5)
+And what if there isn't enough oxygen? Say there's only twelve moles. Five moles of ethanol needs fifteen. So the oxygen runs out first. It's the limiting reactant. And everything else in the question comes from that one. Twelve over three is four. So only four moles of ethanol can burn.
+How do you find it, every time? Divide each amount by its number in the equation. The smallest answer's the limiting one. (0.5)
+And then there's the other thing they ask. How much of the excess is left? You had five, and you used four. So one mole's left. Don't stop at, four was used. Finish it off.
+And one more trick, for gases only. If everything's at the same temperature and pressure, then the volumes follow the equation too. One litre of methane needs two litres of oxygen. You don't even need moles. (0.4)
+So now you can compare fuels properly. Work out the carbon dioxide for the same amount of energy. Not for the same number of grams. That's the fair test.
+
+# 16. A bigger one
+## bigfuel
+Now let's put the last three together, in the kind of question that's worth six marks. A camping stove burns propane. {delta H|ΔH} is minus {twenty-two twenty|2220} {kilojoules per mole|kJ mol⁻¹}. You want to boil two litres of water, from twenty degrees. And the stove's forty percent efficient. What mass of propane do you need? And how many litres of carbon dioxide will it make? (10)
+Start with what you want. The water. Two thousand grams, times {four point one eight|4.18}, times eighty. {Six hundred and sixty-nine thousand|668 800} joules. {Six hundred and sixty-nine|669} {kilojoules|kJ}. (0.4)
+But only forty percent gets there. So divide by {nought point four|0.40}. {Sixteen hundred and seventy-two|1672} {kilojoules|kJ}, from the gas.
+In through the energy door. {Sixteen seventy-two|1672}, over {twenty-two twenty|2220}. {Nought point seven five three|0.753} moles of propane. Out through the mass door. Times {forty-four|44.0}. {Thirty-three point one|33.1} grams. (0.5)
+And now across the room. One propane makes three carbon dioxides. {Two point two six|2.26} moles. Times {twenty-four point eight|24.8}. {Fifty-six|56.0} litres.
+So we used {m c delta T|mcΔT}, and efficiency, and moles, and an equation, and a gas volume. That's five lessons, and one question. And you never did anything hard. You just kept asking, what have I got, and which door is that? (0.5)
+
+# 17. Measuring it with water
+## water
+But who measured that {thirteen sixty-seven|1367}? And how? You can't put a thermometer on a bond. So you let the fuel heat up something that you understand. Water.
+It takes {four point one eight|4.18} joules, to warm one gram of water, by one degree. That's its specific heat capacity. So the energy is the mass of the water, times {four point one eight|4.18}, times the change in temperature. {q equals m c delta T|q = mcΔT}. (0.5)
+Let's do it. We burn {nought point nine two|0.92} grams of ethanol, under {two hundred|200} grams of water, and it warms up by twenty degrees.
+{Two hundred|200}, times {four point one eight|4.18}, times twenty. {Sixteen thousand seven hundred|16 720} joules. That's {sixteen point seven|16.7} {kilojoules|kJ}. And {nought point nine two|0.92} over {forty-six|46.0} is {nought point nought two|0.020} moles. So that's {eight hundred and thirty-six|836} {kilojoules per mole|kJ mol⁻¹}. (0.5)
+But the real answer's {thirteen sixty-seven|1367}. We only got about sixty percent of it. Where did the rest go? (4)
+Into the air. Into the can. And some of the fuel didn't burn completely. And all of those push the answer the same way. Too low. So it's a systematic error. You could do it a hundred times, and it'd still be too low. (0.4)
+So how would you do it better? Put a lid on. Wrap the can up. Keep the draughts out. Hold the flame close. And stir. Or spend some money, and use a bomb calorimeter. It burns the fuel in pure oxygen, in a sealed steel pot, with water all the way around it. (0.4)
+So two traps. {m|m} is the mass of the water, and one {millilitre|mL} of it is one gram. So it's the water, and not the fuel. And {q|q} comes out in joules, but {delta H|ΔH} is in {kilojoules|kJ}.
+And you can do the same with a corn chip. Food's just fuel, remember.
+
+# 18. Measuring it in a cup
+## cup
+Some reactions don't have a flame. They happen in a solution. So you do it in an insulated cup, and the water that it's dissolved in is the thing that warms up. Or cools down. That's solution calorimetry.
+And if the temperature drops, it's endothermic. It took the heat out of the water. So {delta H|ΔH} is positive. Watch that sign. The water's temperature goes one way, and {delta H|ΔH} goes the other. (0.5)
+But what about the cup, and the lid, and the thermometer? They soak up some heat as well. So instead of guessing, you calibrate it. You put in an amount of energy that you know exactly. And you see how far the temperature goes up.
+You can do it with electricity. Energy equals volts, times amps, times seconds. {V I t|VIt}. Or you can do it with a reaction where you already know {delta H|ΔH}. (0.4)
+Then divide the energy, by the temperature change. And you've got the calibration factor. Joules, for every degree. It's the price of one degree, in that calorimeter.
+Six volts, two amps, for a hundred seconds. {Twelve hundred|1200} joules. And it goes up by {two point four|2.40} degrees. So it's {five hundred|500} joules per degree. (0.3)
+So now do your real reaction. It goes up by three degrees. Three times {five hundred|500}. {Fifteen hundred|1500} joules. And divide by the moles that reacted. And because it got warmer, put a minus sign on the front.
+And if the heat leaks out while you're waiting, draw the graph, and run the cooling line backwards, to the moment that you mixed them. That tells you how high it would've gone. (0.4)
+So that's part one. Energy's in the bonds, and we count it with water. And our ethanol's been burnt. But burning's a bit of a waste, isn't it? All of that energy, just falling out as heat. What if you could catch it, as electricity?
+
+# 19. Part one. Check yourself
+## quiz1
+Before we go on, let's see what's stuck. I'll ask, and you answer out loud. Don't wait for me.
+What makes a fuel renewable? (4)
+It can be replaced by natural processes, in a relatively short time. (0.3)
+What's the equation for fermentation? (5)
+Glucose, makes two ethanol, and two carbon dioxide. No oxygen needed. (0.3)
+Breaking bonds. Does that take energy, or give it out? (3)
+It takes it. Always. (0.3)
+You double a thermochemical equation. What happens to {delta H|ΔH}? (3)
+It doubles. And if you reverse it, the sign flips. (0.3)
+Which one runs out first? How do you find it? (5)
+Divide the moles of each one by its number in the equation. The smallest is the limiting reactant. (0.3)
+A hundred grams of water goes up by ten degrees. How much energy's that? (6)
+{Four thousand one hundred and eighty|4180} joules. Or {four point one eight|4.18} {kilojoules|kJ}. (0.3)
+Your calorimetry result is too low. What kind of error is it, and would repeating it help? (5)
+Systematic. Heat's escaping. And no, it wouldn't. (0.3)
+And what's a calibration factor? (5)
+How many joules it takes, to warm up the whole calorimeter by one degree. (0.4)
+If you got six or more, keep going. If you didn't, that's fine. Now you know which one to go back to. (0.7)
+
+# 20. Part two. Electrons
+## electrons
+Look at that burning again. {C two H five O H|C₂H₅OH}, and oxygen. What really happened in there?
+Electrons moved. They left the ethanol, and they went to the oxygen. And that's the second big idea. When something loses electrons, it's been oxidised. When something gains them, it's been reduced. OIL RIG. Oxidation is loss. Reduction is gain. And they always happen together. You can't give something away if there's nobody to take it. (0.5)
+The one that loses electrons is called the reducing agent, because it helps the other one to get reduced. And the one that takes them is the oxidising agent. So in a fire, oxygen's the oxidising agent. And the fuel's the reducing agent. Every single time. (0.3)
+Say it slowly, because examiners keep seeing it backwards. The oxidising agent gets reduced. The reducing agent gets oxidised. It's named after what it does to the other one.
+And each one turns into its partner. Copper two plus takes two electrons, and it becomes copper. We call those two a conjugate redox pair. It's the same thing, before and after. (0.3)
+But how do you see it, when there aren't any charges? You use oxidation numbers. It's like a scorecard, for every atom. (0.5)
+An element by itself is zero. A simple ion is its charge. Hydrogen's usually plus one. Oxygen's usually minus two, except in a peroxide, where it's minus one. And they all add up to the total charge.
+So what's the chromium in dichromate? {C R two O seven, two minus|Cr₂O₇²⁻}. (5)
+Seven oxygens make minus fourteen. The total's minus two. So the two chromiums make plus twelve. Plus six each. (0.3)
+And if a number goes up, it's been oxidised. If it goes down, it's been reduced. And if nothing changes, it isn't redox at all. Acids and bases swap a hydrogen ion, and nobody's number moves.
+And carbon? In ethanol, it averages minus two. In carbon dioxide, it's plus four. So it's gone a long way up. That's a lot of electrons. And we're about to go and catch them.
+
+# 21. Half of the story
+## halves
+To catch them, you need to write the two halves separately. One half loses. And one half gains. And there's a recipe. KOHES.
+K. Balance the key atoms. O. Balance oxygen, with water. H. Balance hydrogen, with {H plus|H⁺}. E. Balance the charge, with electrons. And S. Put in the states. (0.4)
+So let's do our ethanol, turning into carbon dioxide, in acid. You try it first. {C two H five O H|C₂H₅OH}, to {C O two|CO₂}. (9)
+Two carbons. So two carbon dioxides. Four oxygens on the right, and one on the left. So add three waters. Six hydrogens in the ethanol, and six in the waters. Twelve {H plus|H⁺}, on the right. And that's plus twelve. So twelve electrons, on the right. (0.5)
+Twelve electrons, from one tiny molecule. And they're on the right, so they've been lost. It's an oxidation.
+And if it's alkaline? Do exactly the same thing. Then, for every {H plus|H⁺}, add a hydroxide to both sides. Join them up into water, and cancel. And check at the end. In acid, there should be no hydroxide anywhere. In alkali, there should be no {H plus|H⁺}. (0.5)
+To put two halves together, make the electrons match. Ethanol gives twelve. Oxygen takes four. So use three oxygens. Add them up, and cancel. And what do you get? {C two H five O H, plus three O two|C₂H₅OH + 3O₂}, makes {two C O two, plus three H two O|2CO₂ + 3H₂O}.
+It's the combustion equation. The one from part one. It was always redox. We just couldn't see the electrons, because they jumped straight across.
+
+# 22. When it's alkaline
+## alkaline
+The alkaline ones cause so much trouble that I want to do one slowly. Oxygen, in an alkaline fuel cell. It comes up all the time.
+First, pretend it's acidic. {O two|O₂}, makes two {H two O|H₂O}. That balances the oxygens. Now there are four hydrogens on the right. So add four {H plus|H⁺}, on the left. And that's plus four. So add four electrons, on the left. (0.5)
+Now fix it. There are four {H plus|H⁺}. So add four hydroxides, to both sides.
+On the left, they join up, and make four waters. On the right, there are two waters, and four hydroxides. Cancel two waters. (0.4)
+{O two, plus two H two O, plus four electrons|O₂ + 2H₂O + 4e⁻}, makes four {O H minus|OH⁻}.
+And it's in your Data Book. So you can check it. In fact, before you ever work one out, look for it in the electrochemical series. If it's there, copy it. And if it's the giver, turn it around. (0.5)
+And here's a full redox equation, done the same way. Permanganate, and iron two plus. Permanganate takes five electrons. Each iron gives one. So five irons, for every permanganate. That's the one to five, that you'll need for titrations in part five. It didn't come from nowhere. It came from here. (0.5)
+
+# 23. Take the long way round
+## battery
+So don't let them jump. Keep the two halves in different beakers, and join them with a wire. Now the electrons have to go the long way. And anything that you put in the way, like a lamp, or a phone, they have to push. That's a galvanic cell. It turns chemical energy into electrical energy. (0.4)
+Take zinc, and copper. The zinc loses electrons. So that's oxidation, and oxidation always happens at the anode. And here, the anode's negative, because electrons are piling up on it. The copper ions gain them. That's reduction, at the cathode, and it's positive. (0.4)
+Here's what never changes, in any cell, for the rest of the course. Anode, oxidation. Cathode, reduction. Two vowels, and two consonants. And electrons always go from the anode, to the cathode, through the wire.
+But the charge would build up, and it'd stop. So you need a salt bridge. Negative ions go to the anode. Positive ions go to the cathode. Anions to the anode. Cations to the cathode. And it can't make a solid with anything in there. That's why it's nearly always potassium nitrate. (0.5)
+And what would you see? The zinc gets thinner. The copper gets thicker. And the blue fades, because the copper ions are getting used up.
+And if a half cell hasn't got a metal in it? Like iron three plus, turning into iron two plus? Put in something that conducts, but doesn't react. Graphite, or platinum. (0.3)
+A battery that you throw away is called a primary cell. All of its chemicals are sealed inside. And when they've gone, it's flat.
+
+# 24. A whole cell, from one fact
+## wholecell
+Let's do a full one. I'll give you one fact, and you give me everything else. There's a magnesium half cell, and a silver half cell. And magnesium's the one that gives up its electrons.
+Which one's the anode? And what's its sign? (4)
+Magnesium. Negative. (0.3)
+The half equation at the anode? (4)
+{M G|Mg}, makes {M G two plus|Mg²⁺}, plus two electrons. (0.3)
+And at the cathode? (4)
+{A G plus|Ag⁺}, plus one electron, makes silver. (0.3)
+The overall equation? (6)
+Magnesium, plus two silver plus, makes magnesium two plus, plus two silver. (0.3)
+Which way do the nitrate ions go, in the salt bridge? (4)
+Towards the magnesium. Because positive ions are being made there. (0.3)
+And what would you see? (5)
+The magnesium gets thinner, and silver crystals grow on the other side. (0.5)
+One fact, and six answers. That's why this topic's such good value. And if they give you no facts at all, then you get that first one from the electrochemical series.
+And when you draw it, label everything. The metals. The ions, with their charges. The anode, and the cathode, and the signs. The arrow on the wire. What's in the bridge. And which way each ion goes. There's a mark hiding behind nearly every one of those. (0.5)
+
+# 25. Who gives to who?
+## series
+But how do you know that it's the zinc that gives? You've got a table. The electrochemical series.
+Every line's a reduction. On the left are the takers. On the right are the givers. And the number, {E nought|E°}, tells you how hard the taker pulls. So the best taker, the strongest oxidising agent, is at the top left. That's fluorine. And the best giver, the strongest reducing agent, is at the bottom right. That's lithium. (0.5)
+And the rule's just a slope. A taker on the left will react with a giver on the right, if the giver's lower down. If the line from one to the other goes downhill, it happens. If it's uphill, it doesn't.
+Will copper react with silver ions? Silver's at {plus nought point eight|+0.80}. Copper's at {plus nought point three four|+0.34}. (4)
+The taker's higher. Downhill. Yes. So the silver line goes forwards, and the copper line gets flipped. (0.3)
+And the voltage is the gap. The higher one, take away the lower one. {Nought point eight|0.80}, take away {nought point three four|0.34}. {Nought point four six|0.46} volts. And when you double a line to match the electrons, you never double its voltage. The voltage is how hard each electron's pulled. It doesn't matter how many there are. (0.5)
+Now, what doesn't it tell you? It's only for standard conditions. {Twenty-five|25} degrees, a hundred {kilopascals|kPa}, and one mole per litre. And it tells you whether something can happen. It doesn't tell you how fast.
+Does that sound familiar? It's the piece of wood again. It wants to burn. It just hasn't started. Whether, and how fast, are two different questions. That's going to be the whole of part three. (0.6)
+
+# 26. What's in the beaker?
+## beaker
+Here's how to use the table when there's a crowd. There's a beaker with silver ions in it, and copper ions. And you drop in a piece of zinc. What happens first? (6)
+Make a list. The takers are silver, and copper, and water. And the giver's the zinc. Silver's the highest, so it wins. Silver plates out on the zinc first. And when that's run out, it's copper's turn. (0.5)
+Strongest taker, with the strongest giver. Every time.
+And could you keep copper sulfate in an iron can? (4)
+No. Copper's higher than iron. So it's downhill. The iron would dissolve, and you'd get a hole in your can.
+And why do some metals fizz in acid, and others don't? {H plus|H⁺} is at zero. Any metal below zero can give it electrons. So zinc fizzes, and iron fizzes. And copper and silver just sit there. (0.5)
+And one for the detectives. A mystery metal's connected to a copper half cell. The voltage is {one point one|1.10}, and the mystery metal's the negative end. What is it? (6)
+Negative, so it's the anode. So it's below copper. {Nought point three four|0.34}, take away {one point one|1.10}, is minus {nought point seven six|0.76}. It's zinc.
+And if you ever work out a voltage, and it comes out negative, the table's telling you that it won't go by itself. You'd have to push it. (0.5)
+
+# 27. The cell that never goes flat
+## fuelcell
+So now, back to our ethanol. A normal battery's like a packed lunch. When it's gone, it's gone. But what if you kept on feeding it?
+That's a fuel cell. The fuel goes in at the anode, all the time. The oxygen goes in at the cathode, all the time. And the products get taken away. So as long as you keep feeding it, it never goes flat. (0.4)
+The simplest one's hydrogen. In acid, at the anode, hydrogen makes two {H plus|H⁺}, and two electrons. At the cathode, oxygen takes four {H plus|H⁺}, and four electrons, and makes two waters. And the {H plus|H⁺} goes through the middle, from the anode to the cathode.
+If it's alkaline, it's hydroxide that carries the charge. Hydrogen and two hydroxides make two waters, and two electrons. And it goes the other way. From the cathode, back to the anode. And the water comes out on the other side. But the overall equation's the same. Two hydrogen, plus oxygen, makes two water. (0.5)
+The electrodes are special. They're porous, like a sponge. So there's a huge surface, where the gas, and the liquid, and the metal all meet. And they've got a catalyst on them, to get it going.
+And you can put ethanol in there, instead. The anode half is the one that you wrote a few minutes ago. Twelve electrons. And the overall equation is exactly the same as burning it. (0.4)
+So why bother? Because in an engine, the energy goes from chemical, to heat, to movement. And you lose some at every step. A fuel cell goes straight from chemical to electrical. So it's about twice as efficient. So you make less carbon dioxide, for the same amount of work.
+But they're expensive, because of the platinum. And hydrogen's hard to store. And most hydrogen's made from natural gas. So is a hydrogen bus really clean? It depends where the hydrogen came from. Remember that question. Part three's going to answer it.
+
+# 28. Counting electrons
+## faraday
+And you can count them. Let's say that ethanol fuel cell gives out {one point five|1.50} amps, for two hours. How much ethanol does it use? Try it. It's the same room, with the five doors. (9)
+In through the electricity door. Charge is current, times time. And the time has to be in seconds. Two hours is {seventy-two hundred|7200}. Times {one point five|1.50}. {Ten thousand eight hundred|10 800} coulombs. Divide by {ninety-six thousand five hundred|96 500}. {Nought point one one two|0.112} moles of electrons. (0.4)
+Across the room. Each ethanol gives twelve. So divide by twelve. {Nought point nought nought nine three|0.00933} moles.
+And out through the mass door. Times {forty-six|46.0}. {Nought point four three|0.429} grams. (0.5)
+So less than half a gram, for two hours.
+And how much oxygen did it use? Same electrons. But oxygen takes four each. {Nought point nought two eight|0.0280} moles. Times {twenty-four point eight|24.8}. {Nought point six nine|0.694} litres. (0.4)
+Whatever's happening at one end of the wire, exactly the same number of electrons arrive at the other end. So you only ever work them out once.
+And sometimes you go backwards. You know how much fuel you've got, and you want to know how long it'll last. So walk the same road, in the other direction. Mass. Moles. Times the electrons. Times {ninety-six thousand five hundred|96 500}. And divide by the current.
+
+# 29. Three kinds of cell
+## threecells
+Let's put the three of them side by side, because they love a comparison.
+A primary cell. Everything's sealed inside. It runs until something's used up. And then you throw it away. (0.3)
+A fuel cell. The fuel and the oxygen come in from outside, all the time. So it runs for as long as you feed it. Its electrodes aren't used up. They're porous, with a catalyst.
+And a secondary cell. It's sealed, like the first one. But its products stay on the electrodes. So you can push the reaction backwards, and use it again. (0.4)
+What's the same? They all turn chemical energy into electrical energy. They all use a redox reaction that happens by itself. In all of them, oxidation's at the anode, and the anode's negative, while you're using it.
+And be careful with one thing. You don't recharge a fuel cell. You refill it. And it doesn't store energy, either. The tank does that. (0.4)
+And when it says compare, put the word, but, in the middle of every sentence. A primary cell has its reactants sealed inside, but a fuel cell has them supplied continuously. That's a comparison. Two separate paragraphs isn't.
+
+# 30. One reaction, four ways
+## fourways
+Let's stop for a minute, and look back. Because there's something beautiful hiding in here.
+Ethanol and oxygen, making carbon dioxide and water. How many times have we met that now?
+We burnt it in an engine. All heat and bang. We burnt it under a can of water, and we measured the heat. We put it in a fuel cell, and we got electricity. And if you drink it, your liver does the same thing, with enzymes. (0.5)
+It's four different places. But it's one equation. And it's the same {delta H|ΔH}. And it's the same twelve electrons, moving from the carbon to the oxygen.
+So what's different? Only two things. How fast it goes. And what shape the energy comes out in. Heat. Or electricity. Or something that your cells can use. (0.5)
+So an exam question about a fuel cell might suddenly ask you about combustion. And a question about respiration might ask you about calorimetry. They aren't jumping around. It's all the same reaction. They're just standing in a different place to look at it.
+So that's energy, and electrons. And there's a question that we keep on bumping into. The wood that doesn't burn. The cell that needs a catalyst. The table that can't tell you how fast. So let's go and find out what makes things fast. (0.8)
+
+# 31. Part two. Check yourself
+## quiz2
+Ready? Out loud.
+Chlorine turns into chloride. Has it been oxidised, or reduced? And which agent is it? (5)
+It gained electrons. So it's reduced. And it's the oxidising agent. (0.3)
+What's the oxidation number of manganese, in permanganate? {M N O four minus|MnO₄⁻}. (5)
+Plus seven. (0.3)
+In the recipe, what do you use to balance the oxygens? (3)
+You use water. (0.3)
+Which way do negative ions go, in the salt bridge? (3)
+Towards the anode. (0.3)
+Where's the strongest reducing agent, in the table? (4)
+Bottom right. Lithium. (0.3)
+Why might a predicted reaction not seem to happen? (5)
+It could be too slow. The table says nothing about the rate. (0.3)
+What goes through the middle of an alkaline fuel cell? And which way? (5)
+Hydroxide. From the cathode, to the anode. (0.3)
+And how many coulombs are there, in one mole of electrons? (4)
+{Ninety-six thousand five hundred|96 500}. (0.4)
+Good. Have a drink of water. And then we'll make things go fast. (0.7)
+
+# 32. Part three. Making it go
+## collide
+A reaction can only happen when two particles hit each other. That's collision theory. And it's three rules. They have to hit. They have to hit hard enough, with at least the activation energy. And they have to be facing the right way.
+So if you want it to go faster, there are only two things that you can do. Make them hit more often. Or make more of the hits count. (0.4)
+More often. Raise the concentration, and they're more crowded. Raise the pressure of a gas, and it's the same thing. Or break up a solid into powder, so there's more surface to hit. Those all make collisions more frequent. Use that word. Frequent. Not just, more. (0.4)
+And making more of them count? Heat it up. The particles do move faster, so they hit a bit more often. But that's only a small part of it. Mostly, a lot more of them now have enough energy to get over the hill.
+There's a graph for that. The Maxwell Boltzmann distribution. Along the bottom is energy, and up the side is how many particles have it. Draw a line at the activation energy. Only the ones to the right of it can react. (0.5)
+Heat it up, and the curve gets lower, and wider, and it slides to the right. The area under it stays the same, because it's the same number of particles. But now a much bigger slice is past the line.
+That's why warming something by just ten degrees can double its speed. It's why your fridge works. It's why your yeast likes thirty-five degrees, and not five. (0.6)
+
+# 33. Watching it happen
+## ratesgraph
+So how would you measure it? You pick something that changes, and you watch it. The volume of a gas. The mass going down, as the gas escapes. A colour. Or the p H.
+And you draw it. Time along the bottom. And it's steepest at the start. Why? Because that's when everything's the most concentrated. So that's when the collisions are the most frequent. Then it bends over, as the reactants get used up. And then it goes flat. Something's run out. (0.5)
+So the slope tells you how fast. And the height tells you how much. And those are two completely different things.
+Make it hotter, or use powder. It gets steeper. But it ends at the same height. Use half as much of the one that runs out, and it ends half as high. (0.4)
+And where have you seen that height before? It's the limiting reactant. From part one. The height of a rate graph is just stoichiometry.
+And when they ask you about a graph, use the numbers on it. Don't say, it slowed down. Say, it went from four {millilitres|mL} a second, in the first ten seconds, to one, after a minute. That's what gets the mark. (0.6)
+
+# 34. More isn't more crowded
+## crowded
+Here's a little trap that catches nearly everyone, so let's do it now.
+You're dropping magnesium into acid. You use a bigger beaker, with twice as much acid, at the same concentration. What happens to the rate? (5)
+Nothing. There's more acid. But it isn't any more crowded. So the collisions are just as frequent as they were. (0.4)
+Concentration changes the rate. Amount doesn't.
+And what about the final volume of gas? The magnesium was running out, not the acid. So that doesn't change either. It's exactly the same line on the graph. (0.4)
+Now use twice as much magnesium. And what happens? (5)
+There's more surface, so it's faster. And it's the limiting one, so there's twice as much gas. Steeper, and twice as high.
+So for any change, ask two things. Did I change how often they hit, or how hard? That's the slope. Did I change how much of the limiting one there is? That's the height. (0.5)
+And the same idea's waiting for us in equilibrium. Adding more of a solid doesn't shift anything. Because a solid isn't any more concentrated, just because there's a bigger lump.
+
+# 35. A tunnel through the hill
+## catalyst
+And there's a third way to go faster, and it's the clever one. Don't push harder. Dig a tunnel.
+A catalyst gives the reaction an alternative pathway, with a lower activation energy. It joins in, and then it comes out again at the end, so it doesn't get used up. (0.4)
+Go back to the energy profile. The hill's lower. But the start and the finish are in the same places. So {delta H|ΔH} doesn't change.
+Now go to the Maxwell Boltzmann graph. The curve doesn't move at all, because the temperature's the same. It's the line that moves. It slides to the left. And now more of the particles are past it. (0.5)
+So heat moves the curve. A catalyst moves the line. That's worth saying out loud.
+Most catalysts in a factory are solids, and the gases land on their surface. They stick, and their bonds get weaker, and they react, and they let go. And enzymes are catalysts as well. They're just made of protein, and they're very, very fussy. (0.4)
+And where have they turned up so far? In the yeast, making our ethanol. On the electrodes, in the fuel cell. And on the exhaust pipe of the car.
+And here's one thing to remember, because it's about to matter. It lowers the hill from both sides. So it speeds up the reverse reaction by exactly the same amount. (0.5)
+Hang on. What reverse reaction?
+
+# 36. Both ways at once
+## balance
+Some reactions only go one way. You can't unburn your toast. But lots of them can go backwards. And we show that with a double arrow.
+Put the reactants in a sealed box. At first, the forward reaction's fast, and there's no reverse reaction at all, because there are no products yet. Then the products build up, so the reverse speeds up. And the reactants get used up, so the forward slows down. And sooner or later, they meet. (0.5)
+That's dynamic equilibrium. The two rates are equal. So the concentrations stop changing. But nothing's stopped. It's still going, both ways, flat out.
+So say both halves. The rates are equal. And the concentrations are constant. They aren't equal to each other. They're just not changing. And it only works if the box is closed. (0.4)
+And in this course, everything in the box is in the same phase. All gases, or all dissolved in water. That's called homogeneous.
+And now the catalyst makes sense. It speeds up both directions by the same amount. So you get to equilibrium sooner. But it's the same equilibrium. You don't get any more.
+So now we've got two different words. Rate, which is how fast you get there. And extent, which is how far you go. That's the same two questions again. Does it happen? And how quickly? (0.5)
+
+# 37. How far does it go?
+## kc
+And there's a number that tells you how far. It's called {K C|Kc}. Products over reactants. And each one's raised to the power of its number in the equation. And they're all concentrations, in moles per litre, at equilibrium.
+Here's one that matters to us. Ethene, plus steam, makes ethanol. So that's another way to make our molecule, without any sugar cane at all. {K C|Kc} equals the concentration of ethanol, over ethene, times steam. And the units are one on the top, and two on the bottom. {M to the minus one|M⁻¹}. (0.5)
+A big {K C|Kc}, past ten thousand, means it's nearly all products. A tiny one, less than one ten thousandth, means it's nearly all reactants. In between, you've got some of each.
+And it belongs to one equation. Turn the equation around, and it's one over {K C|Kc}. Double the equation, and you square it. Halve it, and you take the square root. (0.4)
+And there's only one thing in the world that can change it. Temperature. Not concentration. Not pressure. Not a catalyst. Only temperature.
+If it's exothermic, heating it makes {K C|Kc} smaller. If it's endothermic, heating it makes {K C|Kc} bigger. So {K C|Kc} and {delta H|ΔH} are tied together. If they tell you how one moves, you can work out the other. (0.5)
+And what if you're not at equilibrium yet? Use the same fraction, with the numbers that you've got right now. And call it {Q|Q}. If {Q|Q}'s too small, it goes forwards. If {Q|Q}'s too big, it goes backwards. If they match, you're there.
+
+# 38. Q, for real
+## qpractice
+Let's use {Q|Q} on our ethanol reaction. Say {K C|Kc} is {two point two|2.2}. And you test the tank, and you find {nought point two|0.20} molar ethene, {nought point two|0.20} molar steam, and {nought point two|0.20} molar ethanol. Which way is it going? (7)
+{Nought point two|0.20}, over {nought point two|0.20}, times {nought point two|0.20}. That's five. (0.4)
+Five's bigger than {two point two|2.2}. So there's too much ethanol. So there's a net reverse reaction, until {Q|Q} comes down to {K C|Kc}.
+And write all three bits. The number. The comparison. And the direction. (0.4)
+And {Q|Q} gives you a better way to understand Le Chatelier, as well. Say you're at equilibrium, and you pump in more ethene. That's on the bottom of the fraction. So {Q|Q} gets smaller. Now it's less than {K C|Kc}. So it goes forwards. (0.5)
+Squash the tank to half the size. All of the concentrations double. But there are two of them on the bottom, and only one on the top. So {Q|Q} halves. And it goes forwards. To the side with fewer particles. That's why that rule works.
+And when you heat it, {Q|Q} doesn't move at all. It's {K C|Kc} that moves. And then {Q|Q} has to chase it. (0.5)
+
+# 39. The ice table
+## ice
+So let's use it. Put two moles of ethene, and two moles of steam, into a ten litre tank. At equilibrium, there's half a mole of ethanol. Find {K C|Kc}. Pause it, and make your table. (9)
+I, C, E. Initial, change, equilibrium. Ethanol went from nothing, up to {nought point five|0.50}. So the change is plus {nought point five|0.50}. It's one to one to one. So the other two went down by {nought point five|0.50}. They finish at {one point five|1.50} each. (0.5)
+Now, those are moles. And {K C|Kc} wants concentrations. So divide by ten litres. {Nought point one five|0.150}, {nought point one five|0.150}, and {nought point nought five|0.050}.
+Put them in. {Nought point nought five|0.050}, over {nought point one five|0.150}, times {nought point one five|0.150}. {Two point two|2.2}, {M to the minus one|M⁻¹}. (0.5)
+So the change row follows the equation. The equilibrium row's just adding up. And then divide by the volume. That's the step that gets forgotten, more than anything else in this topic.
+And sometimes you start with {K C|Kc}, and you don't know the change. So call it x. If both sides of the fraction are squares, take the square root, and it turns into something easy. (0.4)
+And at the end, read the question again. Did they want moles? Or moles per litre? People do all of the hard work, and then they give the wrong one.
+
+# 40. When you don't know x
+## solvex
+And here's the other direction. Hydrogen, plus iodine, makes two hydrogen iodide. {K C|Kc} is {sixty-four|64}. You put half a mole of each into a one litre flask. How much hydrogen iodide do you get? (9)
+Let the change be x. Hydrogen goes down by x. Iodine goes down by x. And hydrogen iodide goes up by two x. (0.4)
+So {two x, all squared|(2x)²}, over {nought point five take away x, all squared|(0.50 − x)²}, equals {sixty-four|64}. And both the top and the bottom are squares. So take the square root. Two x, over {nought point five take away x|0.50 − x}, equals eight.
+Multiply it out. Two x equals four, take away eight x. Ten x is four. So x is {nought point four|0.40}. (0.5)
+And hydrogen iodide's two x. So it's {nought point eight|0.80} moles. And then check it. {Nought point eight|0.80} squared, over {nought point one|0.10} squared. {Sixty-four|64}. It works.
+And why didn't the volume matter? It was one litre. But even if it wasn't, there are two particles on each side. So the volumes cancel. And that's the same reason that squashing this one doesn't shift it. And it's the reason that its {K C|Kc} has no units. (0.5)
+One fact. Two particles on each side. And it answers three different questions.
+
+# 41. Poke it, and it pushes back
+## push
+And now for the most famous idea in equilibrium. Le Chatelier's principle. If you change something, the system shifts, to partly undo what you did.
+Add more of something, and it shifts away from it, to use some of it up. Take something out, and it shifts towards it, to replace some of it. (0.4)
+Squash it, and the pressure goes up. So it shifts to the side with fewer gas particles, to bring the pressure back down a bit. And if there's the same number on both sides, it doesn't shift at all. And don't count solids, or liquids.
+Heat it up, and it shifts in the endothermic direction, to soak up some of that heat. And it's the only one that changes {K C|Kc}. (0.4)
+In a solution, adding water is like making the box bigger. It shifts to the side with more dissolved particles.
+And a catalyst? Nothing. And an extra gas that doesn't react, in a box that can't grow? Nothing. (0.3)
+And you can see all of this on a graph. Add one thing, and one line jumps. Squash it, and they all jump together. Heat it, and nothing jumps. They just start to bend. And then they all go flat again. (0.4)
+And don't forget the word, partly. It never gets all the way back.
+And when you write it, don't just say, it opposes the change. Say what the change was. Say which way it goes. And say why that helps. Every time.
+
+# 42. Say it like this
+## lcwrite
+Let's practise writing it, because this is where the marks leak out. Here's the question. Ammonia's made from nitrogen and hydrogen, and it's exothermic. What happens to the yield, if the temperature goes up? (6)
+Here's a weak answer. It shifts left, because of Le Chatelier's principle. (0.3)
+It's right. But it could be about any reaction in the world. Here's the strong one.
+Increasing the temperature favours the endothermic reaction, because that absorbs some of the added heat. The forward reaction is exothermic, so the endothermic direction's the reverse. So the position of equilibrium shifts to the left, and the yield of ammonia decreases. And {K C|Kc} decreases as well. (0.6)
+What changed. Which way it goes. Why that helps. And what happens to the thing that they asked about. Four pieces. Every time.
+And what about the rate? (4)
+It goes up. Both ways. Because heat always makes things faster. So hotter means you get less ammonia, and you get it sooner. And there's your conflict again. (0.5)
+So careful. Yield, and rate. If they ask about one, don't tell them about the other.
+
+# 43. It's keeping you alive
+## haemo
+You're using this right now. Your blood's full of haemoglobin. It picks up oxygen, and it's reversible.
+In your lungs, there's plenty of oxygen. So it shifts right, and it loads up. In your muscles, they've just used the oxygen up. So it shifts left, and it lets go. Nobody has to tell it to. It's just Le Chatelier. (0.5)
+And now, remember part one? When our fuel burned without enough oxygen, it made carbon monoxide. And that sticks to haemoglobin, much more strongly. Its {K C|Kc} is a couple of hundred times bigger. So even a tiny bit of it takes up most of the seats. And there's no room left for oxygen.
+So how do they save you? They give you pure oxygen to breathe. Lots and lots of it. And that pushes the equilibrium back the other way. It slowly knocks the carbon monoxide off. (0.5)
+So look at what just happened. Incomplete combustion, and {K C|Kc}, and Le Chatelier. From three different parts of the course. And they're all in one ambulance.
+
+# 44. Equilibrium in a beaker
+## colours
+It works with colours as well. And these are lovely, because you can watch it happen.
+Yellow iron three plus, and colourless thiocyanate. Together, they make a blood red ion. And it's reversible. (0.3)
+Add more iron. It shifts right, and it gets redder. Now add water. What happens? (6)
+Everything gets more spread out. So it shifts to the side with more particles. That's the left. Two ions, and not one. So the red fades. And it fades by more than you'd expect, just from watering it down. (0.5)
+And chromate. It's yellow. With acid, it turns into dichromate, and that's orange. Two chromate, plus two {H plus|H⁺}, makes one dichromate, plus water.
+Add acid, and it goes orange. Now add sodium hydroxide. There's no hydroxide in that equation. So does anything happen? (5)
+It does. Hydroxide removes the {H plus|H⁺}. So it's like you've taken a reactant away. It shifts left, and it goes yellow again. (0.5)
+So always ask, does the thing I added react with something that's in there?
+And did you notice who that was? It's dichromate. The same orange that we used to turn ethanol into vinegar. That's why you always have to add acid to it first. Without the acid, it'd be chromate. (0.5)
+
+# 45. Pick two
+## factory
+So now you can run a factory. You want to make ethanol, from ethene and steam. And it's exothermic. {delta H|ΔH} is about minus {forty-five|45}. What temperature would you choose? (5)
+Cold's good for the yield, because it's exothermic. But cold's slow. Hot's good for the rate. But hot shifts it backwards. So what's good for the rate is bad for the yield. That's called a conflict. Write that word. And you solve it with a compromise. They use about three hundred degrees. (0.5)
+And a catalyst. It's phosphoric acid. It doesn't change the yield. But it lets you go fast enough, without having to go even hotter.
+And the pressure? Two gas particles on the left. One on the right. So high pressure pushes it forwards. And it makes it faster, too. So there's no conflict there. But it costs a fortune, in steel, and in electricity. And it's dangerous, if something bursts. So they stop at about sixty or seventy times normal. (0.5)
+And even then, only about five percent of it turns into ethanol each time. So they take the ethanol out, and they send the rest back around. Again, and again. Until nearly all of it's used.
+And ammonia's exactly the same story. Nitrogen, and hydrogen. Exothermic. Four particles into two. An iron catalyst. About {four hundred and fifty|450} degrees, and two hundred times normal pressure. And then recycle. (0.4)
+So now we've got two ways of making ethanol. From sugar, with yeast. And from oil, with steam. Which one's better? We'll need atom economy for that. And it's in part four. Hold on to the question.
+
+# 46. Push it uphill
+## electrolysis
+Everything so far has wanted to happen. We've just been helping it along. But what about the ones that don't want to go at all?
+You can force them, with electricity. That's electrolysis. It's a battery, backwards. Electrical energy goes in, and it gets stored as chemical energy. And now the redox reaction isn't spontaneous. You're pushing it. (0.4)
+Anode's still oxidation. Cathode's still reduction. That never changes. But now the signs have swapped. The anode's positive, because the power supply's pulling electrons out of it. And the cathode's negative.
+So what will you make? Write down everything that's in there. The ions. The water. And what the electrodes are made of. Then go back to the electrochemical series. At the cathode, the strongest taker wins. That's the highest one, on the left. At the anode, the strongest giver wins. That's the lowest one, on the right. (0.5)
+If it's a melted salt, it's easy. There are only two things in there. You get the metal, and the non-metal.
+If it's dissolved in water, then the water can join in. Sodium ions are far too low. So at the cathode, you get hydrogen instead, and hydroxide. But copper, or silver, are higher than water. So they plate out. (0.4)
+At the anode, iodide and bromide go before water does. Chloride and water are really close. The table says that it's oxygen. But if the salt water's concentrated, you get chlorine. That's a limit of the table. It's only for one mole per litre.
+And if the anode's a metal like copper, then it dissolves. That's how you plate things. The object's the cathode. The anode's made of the plating metal. And as one atom lands, another one dissolves. So the concentration stays the same. (0.5)
+
+# 47. What will it make?
+## predict3
+Your turn to predict. All with graphite electrodes. What do you get at each end?
+Melted lead bromide. (6)
+Only two things in there. Lead at the cathode. Bromine at the anode. (0.3)
+Copper sulfate, in water. (6)
+Cathode. Copper's higher than water. So copper. Anode. Sulfate doesn't give. So it's water. Oxygen, and {H plus|H⁺}. And the solution slowly turns acidic. (0.4)
+Potassium iodide, in water. (6)
+Cathode. Potassium's far too low. So hydrogen, and hydroxide. Anode. Iodide's an easier giver than water. So iodine, and it goes brown.
+And sodium sulfate, in water. (6)
+Hydrogen, and oxygen. You've just split the water. The sodium and the sulfate only carried the charge. (0.5)
+So there's a pattern. Low metals give you hydrogen. Copper and silver plate out. And at the anode, it's oxygen, unless there's iodide, or bromide, or a lot of chloride. Or unless the anode's made of a metal that would rather dissolve.
+
+# 48. Big cells, and your phone
+## bigcells
+In a real factory, the details change. But the thinking's the same.
+If you want a reactive metal, like aluminium, you can't use water. So you melt it. And you add another salt, to bring the melting point down, and save energy. You choose electrodes that won't be eaten by the products. And you keep the products apart, with a membrane, because they'd react with each other. (0.5)
+And then there's the battery that does both. Your phone. When you're using it, it's a galvanic cell. When you plug it in, it's electrolysis.
+The signs on the battery never change. The negative side's always the negative side. But the names swap over. While you're using it, the negative one's the anode. While you're charging it, the negative one's the cathode. (0.5)
+And it only works if the products stay stuck to the electrodes, and the reactions can go backwards. That's what makes it a secondary cell. And every time you charge it, a tiny bit goes wrong. So it slowly wears out. And faster if it's hot. And you know why that is.
+So if you see a battery in an exam that you've never heard of, don't read the chemicals. Find the electrons. If they're on the right, it's oxidation. And that's the anode. And now you can answer everything else. (0.5)
+
+# 49. Green hydrogen
+## hydrogen
+And now we can answer that question about the bus. Where does the hydrogen come from?
+Most of it comes from methane, and steam. And that makes carbon dioxide. One for every four hydrogens.
+But you could split water instead. That's electrolysis. And if the electricity comes from the wind, or the sun, there's no carbon in there anywhere. That's green hydrogen. (0.4)
+In a PEM cell, there's a membrane that only lets {H plus|H⁺} through. At the anode, two water makes oxygen, four {H plus|H⁺}, and four electrons. The {H plus|H⁺} goes across. And at the cathode, it picks up the electrons, and makes hydrogen.
+Does that look familiar? It's the hydrogen fuel cell, running backwards. The same two half equations. Just turned around. So now you've got a circle. Sunshine splits the water. You store the hydrogen. And at night, the fuel cell turns it back into water, and electricity. (0.5)
+And there's an even shorter way. Copy a leaf. In artificial photosynthesis, something soaks up the light, and it drives two catalysts. One makes oxygen from water. And one makes hydrogen from {H plus|H⁺}. Straight from light to fuel, with no wires.
+And that takes us right back to the start of this film. A plant, and sunlight, and water. (0.5)
+It isn't easy. The catalysts are rare. The sun goes down. And hydrogen's hard to store. But if they ask you to evaluate it, you've got both sides.
+
+# 50. Counting, backwards
+## faraday2
+And Faraday works here too. It's the same road. Current, times time, over {ninety-six thousand five hundred|96 500}. Then the half equation.
+The only difference is that now, you're buying atoms with electrons. Silver costs one each. Copper costs two. Aluminium costs three. So for the same charge, you get more silver than aluminium. And if three cells are connected in a row, they all get exactly the same charge. (0.5)
+Try this one. You want one kilogram of hydrogen, and your electrolyser runs at a thousand amps. How long will it take? (8)
+A thousand grams, over two, is {five hundred|500} moles. Two electrons each. A thousand moles of electrons. Times {ninety-six thousand five hundred|96 500}, and divide by a thousand amps. {Ninety-six thousand five hundred|96 500} seconds. About twenty-seven hours. (0.5)
+And if only ninety percent of the current does the job that you want, it takes longer. Divide by {nought point nine|0.90}.
+So that's Unit 3. Let's look at it from above. (0.6)
+
+# 51. Plating a bracket
+## platecalc
+One more, because it's the exam's favourite. A steel bracket needs {two point six seven|2.67} grams of nickel on it. And you've got {two point five|2.50} amps. How long does it take? (9)
+It's the same room with the doors. In through the mass door. {Two point six seven|2.67}, over {fifty-eight point seven|58.7}. {Nought point nought four five five|0.0455} moles of nickel. Across. Two electrons each. {Nought point nought nine one|0.0910}. Out through the electricity door. Times {ninety-six thousand five hundred|96 500}. {Eighty-seven eighty|8780} coulombs. Divide by {two point five|2.50} amps. {Thirty-five ten|3510} seconds. About an hour. (0.6)
+And which electrode's the bracket? (4)
+The cathode. Because you want nickel ions to gain electrons, and land on it.
+And why's the anode made of nickel, and not graphite? (5)
+So that it dissolves, and replaces the nickel ions that get used up. So the concentration stays constant. (0.5)
+Predict, and then calculate, and then explain. That's how those questions go. And each bit comes from a different lesson.
+
+# 52. The whole of Unit 3, on one page
+## unit3
+There's energy in bonds. You can let it out as heat. That's combustion. You can let it out as electricity. That's a galvanic cell, or a fuel cell. And you can push it back in. That's electrolysis, or photosynthesis.
+So there's a mirror down the middle of Unit 3. On one side, downhill. Spontaneous. Energy comes out. On the other side, uphill. Forced. Energy goes in. (0.5)
+Respiration, and photosynthesis. Burning hydrogen, and splitting water. Using your phone, and charging it. Every one of those is the same equation, with the arrow turned around.
+And sitting over the top of all of it, there are two questions. Will it go? And how fast? (0.3)
+Will it go? You ask the electrochemical series. Or you ask {K C|Kc}. Those are both about how far.
+How fast? You ask collision theory. Temperature, and concentration, and surface, and catalysts.
+And they can pull in different directions. That's the conflict. And most of the cleverness in chemistry is about finding a way around it. (0.5)
+And in every one of those, you counted. Grams, and litres, and degrees, and amps. All of it into moles, and out again.
+So if somebody asks you what Unit 3's about, tell them that. Energy, and electrons, and a balance. And now we've got all this ethanol. What can we actually do with it? (0.8)
+
+# 53. Part three. Check yourself
+## quiz3
+Out loud again.
+Why does heating speed up a reaction? Give the main reason. (6)
+A greater proportion of the collisions have energy above the activation energy. (0.3)
+On the Maxwell Boltzmann graph, what does a catalyst change? (4)
+It moves the activation energy line to the left. The curve stays the same. (0.3)
+At equilibrium, what's equal? And what's constant? (5)
+The rates are equal. The concentrations are constant. (0.3)
+Name the only thing that changes {K C|Kc}. (3)
+It's temperature. (0.3)
+{Q|Q} is less than {K C|Kc}. Which way? (3)
+It goes forward. (0.3)
+You halve the volume. What does the graph do? (5)
+Every line jumps up at once. Then it shifts to the side with fewer gas particles. (0.3)
+In electrolysis, what sign's the anode? (3)
+It's positive. (0.3)
+When your phone's charging, is the negative electrode the anode, or the cathode? (4)
+The cathode. (0.3)
+And what goes through the membrane, in a PEM cell? (4)
+{H plus|H⁺}. From the anode, to the cathode. (0.4)
+That's Unit 3. If you're watching this in one go, this is a really good place to stop for the day. (0.8)
+
+# 54. Part four. The carbon world
+## carbon
+So let's put the energy away, and look at the molecule itself. {C two H five O H|C₂H₅OH}. Why carbon? Why are there millions of carbon compounds, and hardly any for most other elements?
+Carbon's got four electrons in its outer shell. So it makes four strong bonds. Always four. And it's very good at bonding to itself. So it can make long chains, and branches, and rings. And it can make double bonds. And it bonds happily to hydrogen, and oxygen, and nitrogen, and the halogens. (0.5)
+There's a ring that you need to know. Benzene. Six carbons, and six hydrogens, with some of its electrons shared around the whole ring. So we draw a hexagon, with a circle in it.
+And there are four ways to write a molecule down. The molecular formula just counts the atoms. {C two H six O|C₂H₆O}. The structural formula shows every bond. The semi structural one's in a line. {C H three C H two O H|CH₃CH₂OH}. And the skeletal one's a zigzag, where every corner's a carbon, and you don't draw the hydrogens that are on carbons. (0.5)
+And a molecule with a double bond between carbons is unsaturated. There's room for more. If it's only single bonds, it's saturated. It's full.
+And here's a check that you can use for the rest of the course. Count the bonds on every carbon. If it isn't four, you've made a mistake.
+
+# 55. Same atoms, different molecule
+## isomer
+Now, molecular formulas can fool you. {C four H ten O|C₄H₁₀O}. How many alcohols have that formula? (6)
+Four. Put the {O H|OH} on the end of a four carbon chain. Or on the second carbon. Then shorten the chain, with a branch, and do it again. Those are structural isomers. The same molecular formula, but the atoms are joined up in a different order. (0.5)
+You can change the chain. You can move the group along. Or you can have a completely different group. Propanal, and propanone, are both {C three H six O|C₃H₆O}. And one's an aldehyde, and one's a ketone.
+And there's one more kind. A double bond can't twist. So if there are two different things on each end, they can be on the same side, which is cis, or on opposite sides, which is trans.
+But bending a chain isn't an isomer. If you can trace the same path with your finger, it's the same molecule. (0.4)
+And how do you find a formula in the first place? Somebody burns it, or takes it apart, and tells you the percentages. {Fifty-two point two percent|52.2%} carbon, {thirteen percent|13.0%} hydrogen, and {thirty-four point eight|34.8%} oxygen. So pretend you've got a hundred grams. Divide by twelve, and one, and sixteen. {Four point three five|4.35}, thirteen, and {two point one seven five|2.175}. Divide by the smallest. Two, six, one. {C two H six O|C₂H₆O}. It's our ethanol. (0.5)
+That's the empirical formula. The simplest ratio. And if you know the molar mass, you can see how many times to multiply it. And where do you get the molar mass? From a mass spectrum. That's coming.
+
+# 56. What's in a name?
+## names
+Every one of those needs a name. And a name's like an address. Read it from the end.
+The ending tells you the family. Ane, single bonds. Ene, a double bond. Ol, an alcohol. Al, an aldehyde. One, a ketone. Oic acid, a carboxylic acid. Amine, and amide. (0.4)
+The middle tells you how many carbons are in the main chain. Meth, eth, prop, but, pent, hex, hept, oct.
+The front tells you what's hanging off it. Methyl. Ethyl. Fluoro, chloro, bromo, iodo. In alphabetical order. With a number for every one of them. And if there are two functional groups, the more important one gets the ending, and the other one goes to the front. Like hydroxy, or amino. (0.5)
+So how do you build one? Find the longest chain that has the functional group in it. Number it, so that the group gets the smallest number. Then name the branches.
+So what's this? {C H three C H two C H, C H three, C H two O H|CH₃CH₂CH(CH₃)CH₂OH}. (7)
+The longest chain with the {O H|OH} in it is four. So it's but. The {O H|OH}'s on carbon one. There's a methyl on carbon two. {Two methyl butan one ol|2-methylbutan-1-ol}. (0.4)
+Esters have two words. The alcohol part comes first, and it ends in yl. Then the acid part, and it ends in oate. Ethyl propanoate. Made from ethanol, and propanoic acid.
+And alcohols have one more label. Look at the carbon that's holding the {O H|OH}. Joined to one other carbon, it's primary. Two, secondary. Three, tertiary. Our ethanol's primary. And that's about to decide its whole future. (0.5)
+
+# 57. Name these four
+## namefour
+Let's do four quick ones.
+{C H three C H B R C H three|CH₃CHBrCH₃}. (5)
+Three carbons. A bromine on the second one. {Two bromo propane|2-bromopropane}. (0.3)
+{C H three C H two C H two C O O H|CH₃CH₂CH₂COOH}. (5)
+Four carbons. And don't forget the one in the acid group. Butanoic acid. No number, because an acid's always on carbon one. (0.3)
+{C H two double bond C H C H two C H three|CH₂=CHCH₂CH₃}. (5)
+Four carbons. The double bond starts at carbon one. {But one ene|but-1-ene}.
+And {C H three C H, O H, C H two C O O H|CH₃CH(OH)CH₂COOH}. (6)
+Two groups. The acid's the boss. So it's carbon one. And the {O H|OH}'s on carbon three. {Three hydroxy butanoic acid|3-hydroxybutanoic acid}. (0.5)
+And when they ask you for a name, give a name. And when they ask for a structure, give a structure. In a recent report, lots of people gave a formula instead, and they didn't get the mark.
+And if an {O H|OH} is on the left hand end, write it {H O C H two|HOCH₂}. It's the oxygen that holds on to the carbon. (0.5)
+
+# 58. Stickiness
+## sticky
+Ethanol boils at {seventy-eight|78} degrees. Propane weighs almost the same. And it boils at minus {forty-two|42}. Why? (5)
+When something boils, the bonds inside the molecules don't break. It's the attractions between the molecules. And there are three kinds.
+Dispersion forces. Everything has them. And they get stronger when the molecule's bigger, because there are more electrons, and more surface to touch. (0.4)
+Dipole dipole. That's when one end's always a bit positive, and the other end's a bit negative. Like in a {C double bond O|C=O}.
+And hydrogen bonds. They're the strongest of the three, for molecules of the same size. You need a hydrogen that's joined to an oxygen, or a nitrogen. (0.4)
+Ethanol has an {O H|OH}. Propane doesn't. That's the whole story.
+So now you can sort anything. Longer chain, higher boiling point, and higher viscosity. That just means it's thicker. More branches, lower boiling point, because they can't get as close together. And for the same size, it goes alkane, then aldehydes and ketones, then alcohols, then carboxylic acids. Acids win, because two of them can hold on with two hydrogen bonds. (0.5)
+And this idea just keeps coming back. It's why you can distil ethanol out of water. It's why oil's a liquid, and butter's a solid. It's why paper lets some things run, and holds other things back. And it's what holds a protein in its shape. So whenever it says, explain this property, think, who's holding on to who? (0.5)
+
+# 59. Put them in order
+## order
+Four molecules. Butane. Propan one ol. Ethanol. And propanoic acid. Lowest boiling point first. (8)
+Sort them by their strongest force. Butane's only got dispersion forces. So it's the lowest. The acid can hydrogen bond in two places. So it's the highest. And then there are two alcohols. (0.4)
+The same force. So look at the length. Propan one ol has one more carbon. So it's higher than ethanol.
+Butane. Ethanol. Propan one ol. Propanoic acid. (0.4)
+Now explain one of them, properly. Why does ethanol boil higher than butane? (7)
+Butane molecules are attracted to each other only by dispersion forces. Ethanol molecules can also form hydrogen bonds, which are stronger. So more energy's needed to separate ethanol molecules, and its boiling point's higher. (0.5)
+Both molecules. Both forces. Which is stronger. And energy.
+And did you see that I said, separate the molecules? I didn't say, break the bonds. If you ever write that the covalent bonds break when something boils, you lose the mark. Water's still water, when it's steam. (0.5)
+
+# 60. Swapping, and adding
+## swapadd
+So let's change some molecules. And there are two big moves.
+If it's full, you've got to swap. That's substitution. Take ethane, and chlorine, and ultraviolet light. One hydrogen comes off, and one chlorine goes on. You get chloroethane, and {H Cl|HCl}. But it doesn't stop at one. So you get a mixture. (0.4)
+And once you've got a chlorine on there, you can swap that for something more useful. Heat it with sodium hydroxide solution, and the {O H|OH} takes its place. There's our ethanol again. That's the third way to make it. Or use ammonia, and you get an amine.
+If it's got a double bond, you don't have to swap. You can add. One of the two bonds opens, and something joins on to each side. (0.5)
+Ethene, plus hydrogen, with a nickel catalyst, makes ethane. Plus bromine, makes {one two dibromo ethane|1,2-dibromoethane}. And the orange colour disappears, so that's a test for a double bond. Plus {H Cl|HCl}, makes chloroethane, with no mess. And plus steam, with phosphoric acid, makes ethanol.
+And if the alkene isn't the same on both sides, you can get two products. Propene and water gives you propan one ol, and propan two ol. (0.5)
+Swapping always leaves something behind. Adding never does. So adding's got a hundred percent atom economy. And that's why the factory chose it.
+
+# 61. Fill in the arrow
+## arrows
+Quick fire. I'll give you the start and the finish. You tell me what goes on the arrow.
+Ethene, to ethane. (4)
+Hydrogen, with a nickel catalyst. (0.3)
+Ethane, to chloroethane. (4)
+Chlorine, and ultraviolet light. (0.3)
+Ethene, to chloroethane. (4)
+{H Cl|HCl}. And this one's cleaner, because there's no mixture. (0.3)
+Chloroethane, to ethanamine. (4)
+Ammonia. (0.3)
+Bromoethane, to ethanol. (4)
+Sodium hydroxide solution, and heat. (0.3)
+Ethene, to ethanol. (4)
+Steam, phosphoric acid, heat, and high pressure. (0.3)
+Propan two ol, to propanone. (4)
+Acidified dichromate, and heat. And it goes orange to green. (0.3)
+And ethanoic acid, to ethyl ethanoate. (5)
+Ethanol, concentrated sulfuric acid, and heat, under reflux. (0.5)
+Eight arrows. If you can do those without looking, then you can do nearly any pathway question. Write them on a card, and stick it on your wall.
+
+# 62. Wine, vinegar, and pear drops
+## vinegar
+And now for what makes ethanol so useful. Leave a bottle of wine open, and it turns to vinegar. The ethanol's been oxidised. To ethanoic acid. (0.3)
+Yes. It's the same word as in part two. It's losing electrons. {C H three C H two O H, plus H two O|CH₃CH₂OH + H₂O}, makes {C H three C O O H|CH₃COOH}, plus four {H plus|H⁺}, plus four electrons. And in the lab, you'd use acidified dichromate. It's the oxidising agent. So it gets reduced, and it goes from orange, to green. You can use acidified permanganate as well. And that goes from purple, to colourless. You could find both of those lines in your half equation notes. (0.5)
+Primary alcohols go to an aldehyde first, and then to a carboxylic acid. Secondary alcohols go to a ketone, and stop. Tertiary alcohols don't react at all. Because the carbon that's holding the {O H|OH} needs to have a hydrogen to lose.
+And now take that acid, and some more ethanol. Add a few drops of concentrated sulfuric acid, and heat it under reflux. And you get an ester, and water. Ethyl ethanoate. It smells like pear drops, or nail polish remover. (0.5)
+It's a condensation reaction, because two molecules join, and a small one falls out. And look at the arrow. It goes both ways. So it's an equilibrium. And you already know how to push it. Add extra ethanol. Or take the water away. And the sulfuric acid does both of those jobs. It's the catalyst, and it soaks up the water.
+And to take it apart again, add the water back. That's hydrolysis. In acid, you get the acid and the alcohol. In sodium hydroxide, you get the alcohol, and the salt of the acid. (0.5)
+
+# 63. Drawing the map
+## route
+So now you've got a map. Alkane, to haloalkane. Haloalkane, to alcohol, or to amine. Alkene, to alcohol, or to haloalkane. Alcohol, to acid. And acid, plus alcohol, to ester.
+And when they ask you to make something, start at the end, and walk backwards. (0.4)
+So try this. Make ethyl ethanoate, and all you've got is ethene. Write every reagent, and every condition. (9)
+An ester. So I need ethanoic acid, and ethanol. Ethanoic acid comes from ethanol. And ethanol comes from ethene.
+So forwards. Ethene, plus steam, with phosphoric acid, at about three hundred degrees, and high pressure, makes ethanol. Take half of it, and heat it with acidified dichromate. That makes ethanoic acid. Then mix that with the other half, add concentrated sulfuric acid, and heat it under reflux. (0.6)
+So our molecule's in there twice. Once as itself. And once in disguise.
+Every arrow needs something written on it. An empty arrow's an empty mark.
+
+# 64. Big molecules, little links
+## biomol
+And now look at what your body does with those same two reactions. Condensation, to build. And hydrolysis, to take apart.
+Proteins. They're made from amino acids. Each one's got an amine at one end, and a carboxylic acid at the other. They join up with an amide link, {C O N H|CONH}, and water comes out. And because you can put them in any order, glycine then alanine isn't the same as alanine then glycine. (0.5)
+Carbohydrates. Glucose joins to glucose, through an oxygen. It's a glycosidic link. Plants make starch. You make glycogen. And cellulose is the same brick again, in plants' walls.
+And fats. One glycerol, and three fatty acids. So there are three ester links, and three waters come out. If the tails are full, they pack together, and it's solid. If they've got double bonds, they're bent, so it's an oil. Stickiness again. (0.5)
+And how many waters? In a chain, it's one less than the number of bricks. In a triglyceride, it's three. Just count the links.
+When you eat, enzymes hydrolyse all of that, back into the small pieces. And now you know where the glucose in part one came from. And when you take a fat, and swap its glycerol for three methanols, you get biodiesel. That's transesterification. An ester, turning into a different ester. It needs a catalyst, like sodium hydroxide. And it's renewable, and it breaks down in the soil. But it's thicker than diesel, and it can turn to jelly on a cold morning. So that's the promise from part one, kept. (0.6)
+
+# 65. Count the links
+## linkcount
+Let's do the counting questions, because they're quick marks.
+Two hundred amino acids, in one chain. How many waters came out? (4)
+A hundred and ninety-nine. (0.3)
+Ten glucose molecules join up. What's the molar mass of the chain? (7)
+Ten lots of {a hundred and eighty|180}. {Eighteen hundred|1800}. Take away nine waters, and that's {a hundred and sixty-two|162}. {Sixteen thirty-eight|1638} grams per mole. (0.4)
+One mole of a triglyceride, with methanol, to make biodiesel. How much methanol? And how many moles of biodiesel? (6)
+Three, and three. And one mole of glycerol on the side. (0.3)
+And name the links. Protein? (3)
+Amide. Or peptide. (0.3)
+Starch? (3)
+It's glycosidic. (0.3)
+Fat? (3)
+Ester. Three of them. (0.4)
+And for every one of those, condensation makes the link, and lets water out. Hydrolysis breaks the link, and puts water in. If you know those two words, you know all three topics.
+And here's what's nice. An ester link, in a fat, is the same as the ester link in our pear drop smell. And the amide link in a protein is the same as the one in paracetamol, and in nylon. Nature only has a few tricks. (0.5)
+
+# 66. Was it worth it?
+## worth
+So you've made something. How well did you do? There are two different questions.
+How much did I actually get, compared with the most I could've got? That's the percentage yield. Actual, over theoretical. And the theoretical comes from the limiting reactant. Everything falls short. It's reversible, or it's too slow, or some of it sticks to the glass. (0.4)
+And how good was the plan in the first place? That's atom economy. The molar mass of what you wanted, over the molar mass of everything that you put in.
+So now we can settle it. Three ways to make ethanol. Which has the best atom economy? (5)
+Ethene and steam. Everything ends up in the product. A hundred percent. Fermentation. {Ninety-two|92.0}, over {a hundred and eighty|180}. {Fifty-one percent|51.1%}, because of the carbon dioxide. And chloroethane with sodium hydroxide. {Forty-four percent|44.0%}. (0.5)
+So is the factory the winner? Not so fast. Ethene comes from crude oil. And it needs three hundred degrees. Sugar cane grows back every year, and yeast works in a warm bucket.
+So that's how you answer a question about sustainability. You don't pick one number. You weigh them up. Atom economy. Yield. Energy. Where it came from. What's left over. And then you decide, and you say why. (0.5)
+And if it takes more than one step, multiply the yields. Eighty percent, and then seventy, is fifty-six. So short paths are better.
+
+# 67. The green list
+## greenlist
+And behind all of that, there's a list, in your Data Book. The green chemistry principles. Let's hang each one on something that we've already met.
+Prevent waste. Recycling the gases, in the ammonia factory. Atom economy. Adding steam to ethene. (0.4)
+Renewable feedstocks. Sugar cane, instead of crude oil. Or water, instead of methane.
+Catalysis. Phosphoric acid, and iron, and enzymes. Design for energy efficiency. Using a fuel cell, instead of an engine. Or lowering the melting point, before you make aluminium. (0.5)
+Designing safer chemicals, and choosing safer solvents. And designing things that break down afterwards, like biodiesel does.
+And you never get a mark for just naming one. Name it. And then say, because. It uses a renewable feedstock, because the glucose comes from a crop that's replanted each year. That's the sentence. (0.5)
+So we've made our molecule. Three different ways. And we've turned it into other things. But how do you know that what's in the bottle is really ethanol? You can't see it. It's just a clear liquid.
+
+# 68. Part four. Check yourself
+## quiz4
+Out loud.
+How many bonds does carbon make? (2)
+It makes four. (0.3)
+What's the name for molecules with the same formula, but a different structure? (4)
+Structural isomers. (0.3)
+What do you need, for a hydrogen bond? (4)
+A hydrogen that's joined to an oxygen, or a nitrogen. (0.3)
+Which has the higher boiling point? Pentane, or {two two dimethyl propane|2,2-dimethylpropane}? (4)
+Pentane. It isn't branched, so there's more contact between the molecules. (0.3)
+What does a secondary alcohol turn into, when it's oxidised? (3)
+A ketone. (0.3)
+Which alcohols don't react with dichromate? (3)
+The tertiary ones. (0.3)
+What two things does sulfuric acid do, when you make an ester? (5)
+It's a catalyst. And it takes up water, so it pushes the equilibrium to the right. (0.3)
+What's the atom economy of an addition reaction? (3)
+A hundred percent. (0.3)
+Three steps, each with a fifty percent yield. Overall? (4)
+Twelve and a half percent. (0.3)
+And what's the difference between yield, and atom economy? (6)
+Yield is how much you got, compared with the most you could get. Atom economy is how much of your starting material could ever end up in the product. (0.5)
+
+# 69. Part five. Prove it
+## testtubes
+So there's a bottle on your desk. It's a clear liquid, and the label's fallen off. Is it ethanol? Let's start with a test tube.
+Add bromine water. If there's a {C double bond C|C=C}, the orange disappears. Ethanol stays orange. So it isn't an alkene. (0.4)
+Add sodium carbonate. If it's a carboxylic acid, it fizzes. Ours doesn't. And don't say that you test for an acid with limewater. Limewater tests for carbon dioxide. You need the carbonate first.
+Warm it with acidified dichromate. It goes from orange to green. So it's a primary or a secondary alcohol. (0.5)
+Good. But which one? And is it pure?
+If it was a solid, you'd measure the melting point. A pure solid melts sharply, at the right temperature. If it's impure, it melts lower, and over a wider range. And if it's sharp, but it's in the wrong place, then it's pure, but it's something else. And you'd clean a solid by recrystallising it. (0.5)
+But ours is a liquid. So you distil it. The one with the lowest boiling point comes over first. If they're far apart, simple distillation will do. If they're close, like ethanol and water, you need a fractionating column. It's full of glass beads, and the vapour condenses and boils again, over and over, on the way up. And a pure liquid boils at one steady temperature.
+
+# 70. Counting with a burette
+## titrate
+That tells you what it is. But how much is there? For that, you titrate.
+You measure out an exact amount of your sample, with a pipette. That's the aliquot. And you drip in something that you know the concentration of, from a burette, until the colour changes. Do it again, until you've got three that are within {nought point one|0.10} of a {millilitre|mL}. Those are concordant. And you average them. (0.5)
+In this course, they're mostly redox titrations. And permanganate's the favourite. It's purple, and it goes colourless as it reacts. So when one drop stays pink, you've finished. It's its own indicator.
+Let's do it with our ethanol, in a glass of wine. Dichromate reacts with ethanol. Two dichromate, for every three ethanol. You take ten {millilitres|mL} of wine, and you make it up to {two hundred and fifty|250.0}. And then you take {twenty|20.00} {millilitres|mL} of that. And it needs {sixteen|16.00} {millilitres|mL} of {nought point nought five|0.0500} molar dichromate. What's the concentration of ethanol in the wine? (10)
+In. {Nought point nought five|0.0500}, times {nought point nought one six|0.01600}. {Nought point nought nought nought eight|0.000800} moles of dichromate. Across. Times three, over two. {Nought point nought nought one two|0.00120} moles of ethanol. Out. Divide by {nought point nought two|0.02000} litres. {Nought point nought six|0.0600} molar. (0.5)
+And now the step that everybody forgets. It was watered down. Ten, up to {two hundred and fifty|250}. That's twenty-five times. So {one point five|1.50} molar. That's about nine percent alcohol. It's wine.
+So rinse the burette with its own solution. Rinse the flask with water. And circle the words, made up to.
+
+# 71. How unsaturated is it?
+## iodine
+And you can count double bonds the same way. Iodine adds on to a {C double bond C|C=C}, one molecule for each one. So if a mole of oil uses three moles of iodine, it's got three double bonds in each molecule.
+And the iodine number is the mass of iodine, in grams, that reacts with a hundred grams of a fat. Butter's low. Olive oil's in the middle. Sunflower oil's high. (0.5)
+And it all ties up. More double bonds, so the tails are bent. So they can't pack together. So there are weaker dispersion forces. So it's got a lower melting point, and it's an oil. And a higher iodine number. That's one sentence, that goes through four lessons. And if they ask you to explain why butter's solid, and olive oil isn't, that's the sentence. (0.5)
+And check how many double bonds a fatty acid has, from its formula. A full tail has twice as many hydrogens as carbons, plus one. {C seventeen H thirty-five|C₁₇H₃₅}'s full. {C seventeen H thirty-three|C₁₇H₃₃}'s two short. So it's got one.
+
+# 72. Smash it
+## massspec
+But a test tube can't tell you it's ethanol, and not propanol. For that, you need the machines. And there are four of them.
+Number one. The mass spectrometer. It knocks an electron off the molecule, and the molecule breaks up. And it weighs the pieces that have a charge. Along the bottom is {m over z|m/z}, and that's just the mass. And it hasn't got a unit. (0.4)
+The one on the far right's the molecular ion. It's the whole molecule. So that's your molar mass. And the tallest one's the base peak. It's the piece that's the most common, and we call it a hundred percent.
+So ethanol. What would you see? (5)
+The molecular ion, at {forty-six|46}. The tallest at thirty-one. That's {C H two O H|CH₂OH⁺}, with a plus. It snapped between the two carbons. And one at twenty-nine, and a little one at fifteen. (0.5)
+Look at the gaps, too. Lost fifteen, it's a {C H three|CH₃}. Seventeen, an {O H|OH}. Eighteen, that's a whole water. Twenty-nine, a {C two H five|C₂H₅}. Forty-five, a {C O O H|COOH}. And only the piece that you can see gets a plus.
+And if there are two at the end, two apart? Three to one, it's chlorine. One to one, it's bromine. Because of isotopes. And a tiny one, just one higher, is carbon thirteen. (0.5)
+And remember when we only had the empirical formula? This is where the molar mass comes from.
+
+# 73. Make it wobble
+## infra
+Number two. Infrared. Every bond's like a spring, and it soaks up infrared at its own frequency. So you get a dip, wherever there's a bond that matches.
+And you only look for two things. A sharp tooth, near {seventeen hundred|1700}. That's a {C double bond O|C=O}. And a wide tongue, on the left. That's an {O H|O–H}. (0.4)
+In an alcohol, the tongue's smooth, from {thirty-two hundred to thirty-six hundred|3200 to 3600}. In an acid, it's huge and messy, from {twenty-five hundred to thirty-five hundred|2500 to 3500}. And why's it so wide? Hydrogen bonding. That again. And the acid's the widest, because it hydrogen bonds the most. And it's got the highest boiling point, for exactly the same reason. (0.5)
+So our ethanol has a tongue, and no tooth. And if you oxidise it, you can watch the tooth grow.
+There are two little ones to know, as well. {C H|C–H} is just below {three thousand|3000}. Nearly everything has it. And {N H|N–H} is around {thirty-four hundred|3400}, and it's thinner than an {O H|O–H}.
+And below about {fifteen hundred|1500}, it's a mess. It's the fingerprint region. You can't read it, but it's different for every molecule. So you match it with a known one. (0.3)
+And where have you met infrared before? Carbon dioxide, and methane, and water. They've got bonds that wobble at the right frequency. So they soak up the heat coming off the ground. That's the greenhouse effect. And oxygen and nitrogen don't. So part one and part five are the same physics. (0.5)
+
+# 74. Ring up the carbons
+## carbon13
+Number three. Carbon NMR. It asks every carbon the same question. Who do you live next to?
+Each different environment gives you one peak. So look for a mirror. Ethanol has two carbons, and they're different. One's holding the {O H|OH}, and one isn't. Two peaks. Propan two ol has three carbons. But the two ends match. So that's two peaks as well. (0.5)
+And where it is, tells you what kind. The further left, the more the electrons are being pulled away. A plain {C H three|CH₃}'s near ten or twenty. A carbon that's holding an oxygen's at fifty to ninety. {C double bond C|C=C}, and benzene, are around {a hundred and ten to a hundred and fifty|110 to 150}. An acid or an ester's at {a hundred and sixty to a hundred and eighty-five|160 to 185}. And aldehydes and ketones are past {a hundred and ninety|190}. (0.5)
+So ours has one near {fifty-eight|58}, and one near {eighteen|18}. And ignore how tall they are. In carbon NMR, the height doesn't count anything.
+And everything's measured from TMS. That's zero.
+
+# 75. Listen to the hydrogens
+## proton
+And number four. Proton NMR. The hydrogens love to gossip. And there are four things that they tell you.
+How many signals? That's how many kinds of hydrogen. Where are they? That's what kind of place. How big's the area underneath? That's the integration. It gives you the ratio, of how many hydrogens are in each place. And how is it split? That's the neighbours. (0.5)
+Count the lines, and take away one. That's how many hydrogens are next door. So a singlet has none. A doublet has one. A triplet has two. And a quartet has three.
+So ethanol. Draw it, and predict it. (8)
+Three signals. The {C H three|CH₃} is worth three. It's got two neighbours, so it's a triplet, near {one point two|1.2}. The {C H two|CH₂} is worth two. It's got three neighbours, so it's a quartet. And it's holding the oxygen, so it's further left, near {three point seven|3.7}. And the {O H|OH} is worth one. It doesn't join in, so it's a singlet. And it can turn up in different places. (0.5)
+A triplet for three, and a quartet for two. That's an ethyl group. Whenever you see that pair, that's what it is.
+And check your ratio against the formula. Three, and two, and one, is six. And ethanol's got six. If it only added up to half, you'd have to double it. (0.4)
+
+# 76. Two alcohols, four machines
+## twoalc
+Let's see how well these work, on a hard one. Propan one ol, and propan two ol. The same formula. The same mass. They both have an {O H|OH}. Which machines can tell them apart? (7)
+Infrared? Not easily. They've both got the same tongue. You'd need to compare the fingerprint region. (0.3)
+Mass spectrum? The molecular ion's the same, at sixty. But they break differently. Propan one ol snaps off a {C H two O H|CH₂OH}, at thirty-one. Propan two ol loses a {C H three|CH₃}, and gives you {forty-five|45}. So yes. (0.5)
+Carbon NMR? Propan one ol has three peaks. Propan two ol has a mirror, so it has two. Yes. And that's the easiest one.
+And proton NMR? Propan two ol has a doublet, worth six, and a single hydrogen that's split into seven. Six neighbours, plus one. Propan one ol hasn't got anything like that. So yes, again. (0.5)
+So when a question says, which technique would you use, don't just pick your favourite. Ask, what's actually different about these two? And then choose the machine that can see that difference.
+And you could even do it in a test tube. Oxidise them both. One makes an acid, and the other one makes a ketone. Then add sodium carbonate, and only one of them fizzes. (0.5)
+
+# 77. Case closed
+## solved
+So let's put all four on the table.
+The mass spectrum says {forty-six|46}. And thirty-one's a {C H two O H|CH₂OH}. The infrared says there's an {O H|O–H}, and no {C double bond O|C=O}. The carbon NMR says there are two different carbons. And one's holding an oxygen. And the proton NMR says there's a {C H three|CH₃} next to a {C H two|CH₂}, and a hydrogen on its own. (0.5)
+There's only one molecule in the universe that fits all of that. It's ethanol.
+And there's always an order. Start with the formula. Compare the hydrogens with two times the carbons, plus two. If it's two short, there's a double bond, or a ring. Then the infrared, for the groups. Then the carbon NMR, for the skeleton. Then the proton NMR, for the neighbours. And then check your answer, against every clue. (0.5)
+And when you write it down, say who told you. This spectrum, at this number, shows this piece. In the reports, that's what people lose marks for. They know the answer. But they don't say how they know.
+Now you do one. {C four H eight O two|C₄H₈O₂}. Infrared, {seventeen forty|1740}, and no {O H|O–H}. Four carbons. And a quartet at {four point one|4.1}, a singlet at two, and a triplet at {one point two|1.2}. (9)
+It's two hydrogens short. And there's a {C double bond O|C=O}, and no {O H|OH}, and two oxygens. So it's an ester. The quartet and the triplet are an ethyl group, and it's on the oxygen. The singlet's a {C H three|CH₃}, next to the {C double bond O|C=O}. Ethyl ethanoate. It's our own ester. The one that smells like pear drops. (0.6)
+
+# 78. One more mystery
+## mystery3
+Let's do a harder one together. {C four H eight O|C₄H₈O}. The mass spectrum has its last peak at {seventy-two|72}, and its tallest at {forty-three|43}. The infrared has a strong dip at {seventeen fifteen|1715}, and nothing wide. The carbon NMR has four peaks, and one's at {two hundred and nine|209}. And the proton NMR has a singlet worth three, a quartet worth two, and a triplet worth three. Pause it. (10)
+Two times four, plus two, is ten. It's only got eight. So it's two short. One double bond. And the infrared says that it's a {C double bond O|C=O}. (0.4)
+No {O H|OH}. So it isn't an acid, or an alcohol. {Two hundred and nine|209}. That's a ketone. So the {C double bond O|C=O} is in the middle somewhere.
+The quartet and the triplet are an ethyl group. And the singlet's a {C H three|CH₃}, with no neighbours. So it's on the other side of the {C double bond O|C=O}. (0.5)
+{C H three C O C H two C H three|CH₃COCH₂CH₃}. Butanone. And {forty-three|43} is {C H three C O|CH₃CO}, with a plus. It all fits.
+And could you make it? Work backwards. A ketone comes from a secondary alcohol. So butan two ol, with acidified dichromate. And butan two ol comes from but two ene, and steam. Two steps. (0.5)
+So a question can start with a spectrum, and finish with a pathway. And it's all the same molecule.
+
+# 79. When it's a mixture
+## mixtures
+But what if there's more than one thing in the bottle? Wine isn't just ethanol. There are hundreds of things in there. So you need to separate them first.
+That's chromatography. Everything gets carried along by a mobile phase, past a stationary phase. If something sticks to the stationary phase, it's slow. If it likes the mobile phase, it's fast. And what makes it stick? The same forces as always. Polar with polar. (0.5)
+In HPLC, the stationary phase is tiny beads, packed into a tube. And a pump pushes the liquid through. And each thing comes out at its own time. The retention time tells you what it is, as long as you've run a pure sample under the same conditions. And the area under the peak tells you how much.
+But an area on its own means nothing. So you run some standards, where you know the concentration. And you plot a calibration curve. Then you go across, from your area, and down, to your concentration. (0.5)
+If it's off the end of the line, dilute it. And then multiply back at the end.
+And have you noticed how often that happens? You calibrate a calorimeter, because you don't know what the cup soaks up. And you calibrate an HPLC machine, because you don't know what an area means. It's the same idea. Measure something that you know. And then compare. (0.5)
+
+# 80. From the glass to the number
+## hplccalc
+Let's do the calculation that goes with it. Somebody wants to know how much caffeine's in an energy drink. A standard of {forty|40.0} {milligrams per litre|mg L⁻¹} gives an area of {twenty-four hundred|2400}. They dilute the drink, ten {millilitres|mL} up to a hundred. And that gives an area of {nineteen fifty|1950}. How much caffeine's in a {two hundred and fifty|250} {millilitre|mL} can? (9)
+{Twenty-four hundred|2400}, over {forty|40.0}, is sixty for every {milligram per litre|mg L⁻¹}. So {nineteen fifty|1950}, over sixty, is {thirty-two point five|32.5}. (0.4)
+That's the diluted one. So times ten. {Three hundred and twenty-five|325} {milligrams per litre|mg L⁻¹}.
+And the can's a quarter of a litre. So about {eighty-one|81.3} {milligrams|mg}. (0.5)
+It's exactly the same shape as the wine titration. Measure the weak one. Multiply back to the strong one. And then find the amount in the real thing. Every analysis question's like that. So draw the beakers, and put the numbers on the arrows.
+And is a matching retention time proof that it's caffeine? (4)
+No. Two things could take the same time. It's good evidence. If you want to be sure, put it through a mass spectrometer as well. (0.5)
+
+# 81. From a leaf to a tablet
+## leaf
+So now you can separate things, and test them, and prove what they are. What's that good for? Medicines.
+Lots of them started in plants. You crush up the plant, and you soak it in a solvent. A good solvent dissolves what you want. It doesn't mix with water. It doesn't react. And it boils at a low temperature, so it's easy to get rid of. Then you distil it. And if it's an oil that would break down if you got it too hot, you use steam distillation. (0.5)
+Then you look at the molecule. And you know all of the pieces. Aspirin's got a benzene ring, a carboxyl group, and an ester. Paracetamol's got a hydroxyl, and an amide. Look at the {C double bond O|C=O}, and see what's next to it.
+And aspirin's made the way that we made our ester. You take an {O H|OH}, and you turn it into an ester. And if you leave it somewhere damp, the ester gets hydrolysed. And the bottle smells of vinegar. That's ethanoic acid. We've met that before. (0.5)
+And then there's the shape. If a carbon's holding four different groups, it's chiral. There are two versions, and they're mirror images, like your hands. They're called enantiomers. They've got the same melting point, and the same boiling point. But only one of them fits into the glove.
+So one might be a medicine, and the other one might do nothing. Or it might do harm. (0.4)
+And is ethanol chiral? No. One carbon's got three hydrogens, and the other one's got two. You need four different things.
+
+# 82. Which carbon is it?
+## chiralq
+Let's find some chiral centres. Ready?
+Butan two ol. (4)
+Carbon two. It's got a hydrogen, an {O H|OH}, a methyl, and an ethyl. Four different things. Yes. (0.3)
+Propan two ol. (4)
+The middle carbon has two methyl groups. So no. (0.3)
+Alanine. {H two N C H, C H three, C O O H|H₂NCH(CH₃)COOH}. (5)
+The middle carbon has an {N H two|NH₂}, a {C O O H|COOH}, a {C H three|CH₃}, and a hydrogen. Yes. And so does every other amino acid, except for glycine. (0.4)
+And now you can see why the glove only fits one hand. Your proteins are made of hundreds of chiral pieces. So the active site's chiral as well. And the two versions of a medicine don't fit into it in the same way.
+And a {C double bond O|C=O} carbon can never be chiral. It's only got three things around it. And nor can a {C H two|CH₂}, or a {C H three|CH₃}. So that rules out most of the molecule in two seconds. (0.5)
+
+# 83. Making aspirin
+## aspirin
+And let's make one, because it ties together half of Unit 4. You start with salicylic acid, from willow bark. It's got a {C O O H|COOH}, and an {O H|OH} on the ring. And you turn that {O H|OH} into an ester, using ethanoic anhydride. The other product's ethanoic acid.
+Atom economy? Aspirin's {a hundred and eighty|180}. The starting materials are {a hundred and thirty-eight|138}, and {a hundred and two|102}. (6)
+{A hundred and eighty|180}, over {two hundred and forty|240}. {Seventy-five percent|75.0%}. (0.3)
+You start with two grams of salicylic acid, and you get {two point nought five|2.05} grams of aspirin. Percentage yield? (8)
+Two, over {a hundred and thirty-eight|138}, is {nought point nought one four five|0.0145} moles. Times {a hundred and eighty|180}. {Two point six one|2.61} grams, at most. So it's about {seventy-nine percent|78.6%}. (0.5)
+It's a solid. So how do you clean it? (4)
+Recrystallise it. And how do you check it? (4)
+Its melting point should be sharp, and at the right temperature. Or one peak in HPLC. And in infrared, the {O H|OH} on the ring should be gone.
+So that's organic reactions, and yield, and atom economy, and purity, and spectroscopy. In one little white tablet. (0.5)
+
+# 84. The glove
+## protein
+And the glove's a protein. So let's see where it gets its shape.
+First, the order of the amino acids. That's the primary structure, and it's held by covalent bonds. Then parts of the chain curl into a spiral, or fold into a sheet. That's the secondary structure, held by hydrogen bonds, between the {C double bond O|C=O} of one link, and the {N H|N–H} of another. Then it all folds up into a ball. That's the tertiary structure. It's held by the side chains. Hydrogen bonds, and ionic bonds, and dispersion forces, and sometimes a disulfide bridge. And if a few of those balls join up, that's quaternary. (0.6)
+And somewhere in that ball, there's a pocket. The active site. And only the right molecule fits. That's an enzyme. It's a catalyst, so it lowers the activation energy, and it doesn't get used up. That's the tunnel from part three.
+Now heat it up. At first, it goes faster. More collisions, with more energy. That's part three again. But then the attractions that hold the ball together start to break. The active site changes shape. The substrate doesn't fit. It's denatured. And the primary structure's still fine, because covalent bonds are much stronger. (0.5)
+And if it's cold, it's just slow. It isn't broken. That's why the yeast likes thirty-five degrees.
+And p H does it as well. Every amino acid's got an end that can be positive, and an end that can be negative. When it's both at once, it's called a zwitterion. Add acid, and the negative end picks up an {H plus|H⁺}. Add base, and the positive end loses one. So the charges change. And the ionic bonds fall apart. (0.5)
+So don't ever write that the yeast died. Write bonds, and shape, and fit.
+
+# 85. Reading the enzyme graph
+## enzgraph
+They'll nearly always give you a graph. The temperature along the bottom, and the activity up the side. It climbs, up to about forty. And then it falls off a cliff. Explain both halves. (8)
+As it warms up, the particles move faster. So the substrate collides with the active site more often, and with more energy. So the rate goes up. That's collision theory, word for word. (0.4)
+Above the best temperature, the hydrogen bonds, and the other attractions that hold the tertiary structure together, are disrupted. So the active site changes shape. So the substrate can't fit. The enzyme's denatured.
+Two halves. Two completely different reasons. The first one's about the particles. The second one's about the shape. (0.5)
+And what's the difference between denaturing a protein, and hydrolysing it? (5)
+Denaturing unfolds it. The chain's still in one piece. Hydrolysing cuts the chain, with water, into amino acids. Frying an egg does the first one. Eating it does both. (0.5)
+
+# 86. A fake key
+## blocker
+So how do you make a medicine out of that? You make a fake key.
+It's nearly the same shape as the real substrate. So it fits into the active site. But it doesn't react. It just sits there, and it blocks the way. That's a competitive inhibitor. (0.4)
+And if you add more of the real one, it wins more often. So it depends on how much there is of each. Crowding, and collisions. It's rates again.
+And our ethanol's actually one of these. If somebody drinks methanol by accident, an enzyme in their liver turns it into something very poisonous. And one of the old treatments was to give them ethanol. It fits into the same active site, and it keeps the methanol out. And the methanol leaves the body, before it can do any damage. (0.6)
+So our little molecule can be a medicine, too. Because it's the right shape.
+
+# 87. Your own experiment
+## experiment
+And there's one more thing to do this year, and you do it yourself. An investigation, and a poster.
+Say you want to know what makes fermentation faster. What you change is the independent variable. Say, the temperature. What you measure is the dependent variable. How much carbon dioxide you get, in ten minutes. And everything else has to stay the same. Those are the controlled variables. And say how you'll control them. (0.5)
+And write a hypothesis. If the temperature goes up, then the rate will go up, because there are more frequent, and more energetic collisions.
+Then there are the words. Accurate, close to the true value. Precise, close to each other. Repeatable, you got it again. Reproducible, somebody else got it. Valid, you tested what you said you would. And resolution, the smallest change that your instrument can show, with a unit. (0.5)
+Random errors go either way. So repeat it, and take an average. Systematic errors always go the same way. Like the heat escaping, in part one. Repeating won't fix that. You have to change the method. And a spill isn't an error. It's a mistake. Do it again.
+And at the end, you never prove it. The evidence supports it, or it doesn't. Keep a logbook. Do a risk assessment. Be honest about the strange results. Say where your information came from. And on the poster, let the graph do the talking. (0.6)
+
+# 88. Part five. Check yourself
+## quiz5
+Last one of these. Out loud.
+How would you show that something's a carboxylic acid? (5)
+Add sodium carbonate, and look for bubbles of carbon dioxide. (0.3)
+A solid melts from a hundred and ten, to a hundred and twenty. Is it pure? (3)
+No. It's much too wide. (0.3)
+Why do you leave water in the conical flask? (5)
+It doesn't matter. It doesn't change the number of moles in there. (0.3)
+What's the molecular ion? (4)
+The whole molecule, with one electron knocked off. It tells you the molar mass. (0.3)
+Near {seventeen hundred|1700}, in infrared? (2)
+{C double bond O|C=O}. (0.3)
+How many carbon peaks for propane? (4)
+There are two. (0.3)
+A proton signal's split into three. How many neighbours? (3)
+There are two. (0.3)
+What does the area under an HPLC peak tell you? (4)
+How much there is. And the time tells you what it is. (0.3)
+What makes a carbon chiral? (3)
+Four different groups. (0.3)
+What does heat do to an enzyme's primary structure? (4)
+Nothing. It's only the folding that goes. (0.3)
+And your results are close together, but they're all too low. Precise? Accurate? (4)
+Precise, but not accurate. (0.4)
+And that's every topic in the course. Now for the good bit. (0.7)
+
+# 89. Part six. The five threads
+## threads
+So that's everything. Now let's pull on those five threads, and see what comes with them.
+Thread one. Energy is in the bonds. Where have we used the energy profile? Burning a fuel. Exothermic and endothermic. A catalyst, lowering the hill. An enzyme, doing exactly the same. And electrolysis, pushing something up it. One picture. Five topics. (0.5)
+Thread two. Electrons. Burning ethanol. The galvanic cell. The fuel cell. Electrolysis, and charging your phone. Splitting water. Plating a spoon. Turning an alcohol into an acid. And the permanganate in your burette. It's all somebody losing, and somebody gaining. (0.5)
+Thread three. Collisions, and balance. How fast a fuel burns. The factory. An ester that won't finish. Oxygen in your blood. An enzyme, and its fake key. Even a gas coming out of a fizzy drink. Ask how often, and how hard. And ask, can it go backwards?
+Thread four. Stickiness, and shape. Boiling points. Distillation. Why oil's a liquid. Why some things are slow in HPLC. Why an infrared peak's so wide. How a protein folds. And why only one hand fits the glove. (0.5)
+And thread five. Counting. Masses. Gas volumes. Calorimeters. Coulombs. Titres. Peak areas. In through one door, across the room with the equation, and out through another.
+If you're ever stuck on a question, try asking it those five. Where's the energy? Where are the electrons? What's hitting what? What's sticking to what? And what can I count? (0.8)
+
+# 90. The same trick, in different clothes
+## echoes
+And there are some ideas that turn up so often, it's worth saying them side by side.
+Turning an arrow around. Photosynthesis, and respiration. A fuel cell, and an electrolyser. Condensation, and hydrolysis. Using a battery, and charging it. If you know one direction, you know the other one. Swap the sign, and swap the names. (0.5)
+Something running out. The limiting reactant. The flat part of a rate graph. A flat battery. An HPLC standard line that stops. An enzyme with every active site full. They're all the same question. What's the thing that there isn't enough of?
+Comparing with something you know. The calibration factor. The calibration curve. The standard solution in the burette. TMS, at zero. Hydrogen, at zero volts. You can't measure anything, until you've picked a ruler. (0.6)
+Waste. Efficiency, in an engine. Yield, in a flask. Atom economy, in an equation. Current efficiency, when you're plating. They're all useful, over total.
+And surface. Powder, in a beaker. Porous electrodes, in a fuel cell. A fine mesh, for a catalyst. Tiny beads, in HPLC. Glass beads, in a fractionating column. And a branched molecule, that can't touch its neighbours. Whenever you want something to happen faster, or separate better, you give it more surface. (0.6)
+So when you meet something new, ask yourself, what's this wearing? I bet you've seen it before, in a different coat.
+
+# 91. One giant question. The story
+## giant1
+So let's finish with one enormous question. It uses nearly everything. I'll give you the story, and then the parts. Pause it after each one.
+There's an old sugar mill. Every year, it throws away tonnes of leftover plant. And somebody has an idea. Break down the starch. Ferment the sugar. And use the ethanol to keep the lights on. (0.5)
+Part A. What kind of reaction breaks the starch down into glucose? And what does it need? (5)
+Hydrolysis. It needs water. And an enzyme, to do it quickly. (0.3)
+Part B. Write the equation for turning glucose into ethanol. And find the atom economy. (7)
+{C six H twelve O six|C₆H₁₂O₆}, makes two {C two H five O H|C₂H₅OH}, plus two {C O two|CO₂}. {Ninety-two|92.0}, over {a hundred and eighty|180}. {Fifty-one point one percent|51.1%}. (0.4)
+Part C. They start with {nine|9.00} kilograms of glucose, and they get {three point six eight|3.68} kilograms of ethanol. What's the percentage yield? (8)
+{Nine thousand|9000}, over {a hundred and eighty|180}. Fifty moles. So the most you could make is a hundred moles of ethanol. That's {forty-six hundred|4600} grams. And {thirty-six eighty|3680}, over {forty-six hundred|4600}, is eighty percent. (0.5)
+Part D. They raise the temperature to sixty degrees, and it stops. Why? (6)
+The attractions that hold the enzyme's tertiary structure are disrupted. The active site changes shape. Glucose can't fit. It's denatured. And nobody mentioned yeast dying. (0.5)
+
+# 92. One giant question. The energy
+## giant2
+Part E. They need to get the ethanol out of the water. How? And why does it work? (6)
+Fractional distillation. Ethanol has a lower boiling point than water. The attractions between water molecules are stronger, overall, because each one can form more hydrogen bonds. (0.4)
+Part F. They burn all of that {three point six eight|3.68} kilograms, in a generator that's thirty percent efficient. How much electrical energy do they get? {delta H|ΔH}'s minus {thirteen sixty-seven|1367}. (8)
+{Thirty-six eighty|3680}, over {forty-six|46.0}, is eighty moles. Times {thirteen sixty-seven|1367}. About {a hundred and nine thousand|109 000} {kilojoules|kJ}. Times {nought point three|0.30}. About {thirty-three thousand|32 800} {kilojoules|kJ}. (0.5)
+Part G. What if they used a fuel cell instead, at sixty percent? (4)
+Twice as much. About {sixty-six thousand|65 600}. And for the same carbon dioxide. That's designing for energy efficiency. (0.3)
+Part H. Write the half equation at the anode of that fuel cell, in acid. (7)
+{C two H five O H, plus three H two O|C₂H₅OH + 3H₂O}, makes {two C O two|2CO₂}, plus twelve {H plus|H⁺}, plus twelve electrons. (0.4)
+Part I. The fuel cell gives out fifty amps. How many hours would one mole of ethanol last? (8)
+Twelve moles of electrons. Times {ninety-six thousand five hundred|96 500}. {One million, one hundred and fifty-eight thousand|1 158 000} coulombs. Over fifty amps, and over {thirty-six hundred|3600}. {Six point four|6.43} hours. (0.5)
+
+# 93. One giant question. The chemistry
+## giant3
+Part J. Somebody says, we should make something more valuable. So they turn some of the ethanol into ethyl ethanoate. How? (8)
+Oxidise some of it to ethanoic acid, with acidified dichromate and heat. Then mix that with more ethanol, with concentrated sulfuric acid, and heat it under reflux. (0.4)
+Part K. {K C|Kc} for that last step is about four. They mix two moles of acid, with two moles of ethanol. How much ester do they get? The volume cancels. (10)
+Acid, two take away x. Ethanol, two take away x. Ester, x. Water, x. So {x squared, over two take away x, all squared|x² ÷ (2 − x)²}, equals four. Take the square root. {x over two take away x|x ÷ (2 − x)} equals two. So x is four take away two x. Three x is four. {One point three three|1.33} moles. About two thirds. (0.6)
+Part L. How could they get more, without changing the temperature? (5)
+Use extra ethanol. Or take the ester out as it forms. Or take the water away. (0.3)
+Part M. How would infrared tell them that all of the acid had gone? (6)
+That huge, wide {O H|O–H}, from {twenty-five hundred to thirty-five hundred|2500 to 3500}, would disappear. There'd still be a {C double bond O|C=O}, because the ester has one too. (0.4)
+Part N. And how many signals would the ester have, in proton NMR? (6)
+Three. A singlet, a quartet, and a triplet. Three, to two, to three. (0.3)
+And part O. Is this whole idea sustainable? Evaluate it. (9)
+For it. It uses waste, so there's a renewable feedstock, and no extra land. The carbon was recently in the air. And enzymes and yeast work at low temperatures, so it doesn't take much energy. Against it. Distilling takes heat. The atom economy's only fifty-one percent, unless somebody uses the carbon dioxide. And the mill only has waste for part of the year. (0.6)
+So on balance, yes. Especially if the distillation runs on the leftover plant, and the carbon dioxide gets sold to a drinks company.
+Fifteen parts. Every one of them's a topic that you've done. And it was all one molecule. (0.8)
+
+# 94. Twenty ways to lose a mark
+## mistakes1
+Nearly all of the marks that people lose, they lose in the same places. So here are twenty of them. If you can hear yourself doing one, write it down.
+One. Forgetting to turn minutes into seconds. Two. Leaving the answer in joules, when they wanted kilojoules. Three. Using the mass of the fuel, in {m c delta T|mcΔT}. It's the mass of the water. (0.4)
+Four. Forgetting the minus sign, on an exothermic {delta H|ΔH}. Five. Doubling the equation, and not doubling the energy. Six. Doubling a voltage. You never do that. (0.3)
+Seven. Saying that breaking bonds releases energy. Eight. Calling the thing that's been oxidised, the oxidising agent. Nine. Leaving {H plus|H⁺} in an alkaline half equation. (0.4)
+Ten. Putting moles into {K C|Kc}, when it needs concentrations. Eleven. Saying that the concentrations are equal at equilibrium. They're constant. Twelve. Saying that a catalyst gives you more product. (0.4)
+Thirteen. Saying that the yeast died. Fourteen. Saying that the bonds in the molecule break, when it boils. Fifteen. Giving a formula, when they asked for a name. (0.3)
+Sixteen. Using limewater to test for an acid. Seventeen. Forgetting a dilution. Eighteen. Leaving the plus off a fragment. (0.3)
+Nineteen. Writing human error. And twenty. Answering half of the question. If it says explain how, and why, there are two answers. (0.5)
+So on your practice papers, don't just count your marks. Write down which number it was. You'll find that it's the same three or four, every time. And that's good news. Because you can fix four things. (0.7)
+
+# 95. What do they mean by that?
+## verbs
+And the other half of it's knowing what the question wants. So look at the first word.
+State, or identify. Just say it. One line. No reasons. (0.3)
+Describe. Say what happens. What you'd see, or what the graph does. With numbers.
+Explain. Say why. There has to be a because in it. And usually, particles. (0.4)
+Compare. Talk about both of them, in the same sentence. What's the same, and what's different.
+Predict. Say what'll happen. And even if they don't ask, add a few words about why.
+Calculate. Show every line. Units, and significant figures. (0.4)
+Justify. Give the evidence. Which number, in which spectrum?
+And evaluate. That's the big one. Good things, and bad things, and then a decision, with a reason.
+And look at the marks. They're telling you how many separate things they want. Three marks, three things. (0.5)
+And the exam's in two parts. Section A's multiple choice. Section B's the written part. So share out your time by the marks. If you've spent five minutes on one mark, move on, and come back.
+And use your Data Book. It isn't cheating. The electrochemical series is in there. The half equations are in there. The shifts, and the wavenumbers, and the amino acids, and the green principles. And all of the formulas. So before the exam, spend one evening just turning the pages, and learning where everything lives. (0.6)
+
+# 96. Quick fire. Energy
+## fire1
+So here's the last test. Quick fire, over the whole course. I'll say the start of a sentence, and you finish it, before I do. Ready?
+A fuel is something that reacts, to release. (2)
+Useful energy. (0.3)
+Biogas is mostly. (2)
+Methane, and carbon dioxide. (0.3)
+Fats give this many {kilojoules per gram|kJ g⁻¹}. (2)
+It's thirty-seven. (0.3)
+If {delta H|ΔH} is negative, it's. (2)
+It's exothermic. (0.3)
+Incomplete combustion makes. (2)
+Carbon monoxide, or carbon, and water. (0.3)
+One mole of gas, at {S L C|SLC}, takes up. (2)
+{Twenty-four point eight|24.8} litres. (0.3)
+Efficiency is useful energy, over. (2)
+Total energy. (0.3)
+{q|q} equals. (2)
+{m c delta T|mcΔT}. (0.3)
+Oxidation is the loss of. (2)
+It's electrons. (0.3)
+The oxidising agent gets. (2)
+It gets reduced. (0.3)
+Oxidation happens at the. (2)
+At the anode. (0.3)
+The salt bridge keeps each side. (2)
+It stays neutral. (0.3)
+The strongest oxidising agent's at the. (2)
+Top left. (0.3)
+In a fuel cell, the reactants are supplied. (2)
+All the time. Continuously. (0.3)
+Charge equals. (2)
+Current, times time. (0.3)
+And to get moles of electrons, divide by. (2)
+{Ninety-six thousand five hundred|96 500}. (0.6)
+
+# 97. Quick fire. Rate and equilibrium
+## fire2
+Keep going.
+For a reaction to happen, particles have to collide with enough energy, and the right. (2)
+The right orientation. (0.3)
+Raising the concentration makes collisions more. (2)
+More frequent. (0.3)
+A catalyst lowers the. (2)
+Activation energy. (0.3)
+At equilibrium, the forward and reverse rates are. (2)
+They're equal. (0.3)
+{K C|Kc} is products over. (2)
+Over the reactants. (0.3)
+Only one thing changes {K C|Kc}. (2)
+It's temperature. (0.3)
+If {Q|Q} is bigger than {K C|Kc}, it goes. (2)
+It goes backwards. (0.3)
+In an ice table, the row that follows the equation is the. (2)
+Change row. (0.3)
+Squash it, and it shifts to the side with. (2)
+Fewer gas particles. (0.3)
+If rate and yield want opposite things, that's a. (2)
+It's a conflict. (0.3)
+Electrolysis turns electrical energy into. (2)
+Chemical energy. (0.3)
+In electrolysis, the anode is. (2)
+It's positive. (0.3)
+At the cathode, the one that gets reduced is the strongest. (2)
+Oxidising agent. (0.3)
+Cryolite lowers the. (2)
+Melting point. (0.3)
+A rechargeable battery's products have to stay. (2)
+On the electrodes. (0.3)
+And green hydrogen's made from water, and. (2)
+Renewable energy. (0.6)
+
+# 98. Quick fire. Carbon
+## fire3
+Nearly there.
+Same molecular formula, different structure. (2)
+Structural isomers. (0.3)
+{C double bond O|C=O}, at the end of the chain, with a hydrogen. (2)
+It's an aldehyde. (0.3)
+Branching makes the boiling point. (2)
+It's lower. (0.3)
+Alkane, plus chlorine, needs. (2)
+Ultraviolet light. (0.3)
+Alkene, plus steam, needs. (2)
+Phosphoric acid, heat, and pressure. (0.3)
+A primary alcohol oxidises to a. (2)
+Carboxylic acid. (0.3)
+Acid, plus alcohol, makes an ester, and. (2)
+And water. (0.3)
+Breaking a molecule with water is called. (2)
+It's hydrolysis. (0.3)
+Actual over theoretical is the. (2)
+Percentage yield. (0.3)
+Bromine water goes colourless, so there's a. (2)
+Carbon carbon double bond. (0.3)
+More double bonds means the iodine number's. (2)
+It's higher. (0.3)
+The tallest peak in a mass spectrum's the. (2)
+Base peak. (0.3)
+In NMR, the number of signals tells you the number of. (2)
+Different environments. (0.3)
+A triplet means this many neighbours. (2)
+It's two. (0.3)
+In HPLC, the time tells you. (2)
+What it is. (0.3)
+A chiral carbon has four. (2)
+Different groups. (0.3)
+Heat and p H can do this to an enzyme. (2)
+Denature it. (0.3)
+And repeating an experiment reduces this kind of error. (2)
+The random kind. (0.6)
+How did you go? Nobody gets all fifty the first time. Come back in a week, and do it again. You'll be surprised.
+
+# 99. Where we've been
+## close
+So let's go back to that little molecule. Two carbons, six hydrogens, and one oxygen.
+It started as sunlight, in a field. It got built by yeast, and boiled off, and burnt. It warmed up a can of water. It gave twelve electrons to a fuel cell. It was made in a factory, at three hundred degrees, and it was made in a bucket, at thirty-five. (0.5)
+It turned into vinegar. It turned into a smell. We smashed it, and we wobbled it, and we rang up its carbons, and we listened to its hydrogens gossip. And it even saved somebody's life, by sitting in the wrong keyhole.
+And none of that was forty topics. It was one molecule, and five ideas. Energy. Electrons. Collisions. Shape. And counting. (0.6)
+So when you open that exam, and you see a question about something you've never heard of, don't panic. They do that on purpose. They want to see if you can think. So ask your five questions. Where's the energy? Where are the electrons? What's hitting what? What's sticking to what? And what can I count?
+You'll know where to start. And once you've started, the next step's usually sitting right there. (0.6)
+You've come a really long way. Look after yourself. Get some sleep. And go and show them what you can do. (2)
