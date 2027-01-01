@@ -115,7 +115,7 @@ So work backwards to find the way. And then write it out forwards, with the reag
 Let's do two more journeys, and then you'll be ready for anything. I want propan one amine, and I'm starting with propane. (6)
 Backwards. An amine comes from a haloalkane. So I need one chloropropane. And that comes from propane, with chlorine, and ultraviolet light. Then add ammonia. Two steps. (0.5)
 Now a longer one. I want propyl ethanoate. And I can start with any alkenes that I like. (7)
-Backwards. It's an ester. So I need propan one ol, and ethanoic acid. Propan one ol comes from propene, and steam. Ethanoic acid comes from ethanol. And ethanol comes from ethene, and steam. (0.5)
+Backwards. It's an ester. So I need propan one ol, and ethanoic acid. Propan one ol comes from {prop een|propene}, and steam. Ethanoic acid comes from ethanol. And ethanol comes from {eth een|ethene}, and steam. (0.5)
 So there are two branches, and they join up at the end. Write out both of them, and show where they meet.
 And here's your checklist, for every arrow. What did you start with? What did you add? What were the conditions? And what did you make? (0.4)
 If any arrow's got nothing written on it, you've lost a mark. And use names if they ask for names, and structures if they ask for structures.
@@ -123,12 +123,12 @@ If any arrow's got nothing written on it, you've lost a mark. And use names if t
 # 15. An exam question
 ## exam
 Your turn. In the style of an exam.
-Propene is turned into propanoic acid, in two steps. Part {A|(a)}. Give the name of the compound in the middle. Part {B|(b)}. Give the reagents and conditions for both steps. Part {C|(c)}. What else could form in the first step, and what would happen to it in the second step?
+{Prop een|Propene} is turned into propanoic acid, in two steps. Part {A|(a)}. Give the name of the compound in the middle. Part {B|(b)}. Give the reagents and conditions for both steps. Part {C|(c)}. What else could form in the first step, and what would happen to it in the second step?
 Pause it, and draw the map. (5)
 
 Part {A|(a)}. Work backwards. Propanoic acid comes from a primary alcohol with three carbons. So it's {propane one ol|propan-1-ol}.
 Part {B|(b)}. Step one is steam, with a phosphoric acid catalyst, and heat. Step two is acidified potassium dichromate, and heat. (0.3)
-Part {C|(c)}. Propene isn't the same on both sides. So you'd also get {propane two ol|propan-2-ol}. That's a secondary alcohol. So it would be oxidised to {propane own|propanone}, and not to an acid. (0.8)
+Part {C|(c)}. {Prop een|Propene} isn't the same on both sides. So you'd also get {propane two ol|propan-2-ol}. That's a secondary alcohol. So it would be oxidised to {propane own|propanone}, and not to an acid. (0.8)
 
 # 16. Three quick questions
 ## recap

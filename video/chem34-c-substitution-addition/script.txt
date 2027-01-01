@@ -56,9 +56,9 @@ And add water. You need steam, a high pressure, and phosphoric acid as a catalys
 
 # 8. Name what you get
 ## nameit
-Let's see if you can name the products. Ethene, plus chlorine. (5)
+Let's see if you can name the products. {Eth een|Ethene}, plus chlorine. (5)
 The double bond opens, and there's a chlorine on each carbon. So it's {one two dichloro ethane|1,2-dichloroethane}. One and two, because they're on different carbons. (0.4)
-Propene, plus hydrogen, with a nickel catalyst. (4)
+{Prop een|Propene}, plus hydrogen, with a nickel catalyst. (4)
 Propane. It's just filled up the empty seats.
 But two ene, plus bromine. (5)
 Look at where the double bond is. It's between carbon two, and carbon three. So that's where the bromines go. {Two three dibromo butane|2,3-dibromobutane}. (0.5)
@@ -79,7 +79,7 @@ But one ene, plus hydrogen chloride. (5)
 The double bond's between carbon one and carbon two. Carbon one's got two hydrogens. Carbon two's got a hydrogen, and a chain. They're different. So it's two products. {One chloro butane|1-chlorobutane}, and {two chloro butane|2-chlorobutane}. (0.5)
 But two ene, plus hydrogen chloride. (5)
 It's the same on both sides. So it doesn't matter which way around it goes on. Just one. {Two chloro butane|2-chlorobutane}. (0.3)
-Propene, plus bromine. (5)
+{Prop een|Propene}, plus bromine. (5)
 That's a trick. Both of the things that you're adding are the same. A bromine on each side. So there's only one way to do it. {One two dibromo propane|1,2-dibromopropane}.
 So you only get two products if both things are true. The two carbons are different. And the two bits you're adding are different. (0.5)
 If either one's the same, there's only one.
@@ -97,18 +97,18 @@ Let's put a number on that. Here's making ethanol by swapping. Chloroethane, plu
 Atom economy is the mass of what you want, over the mass of everything you put in. Times a hundred. (0.4)
 Ethanol's {forty-six|46}. Chloroethane is {sixty-four point five|64.5}, and sodium hydroxide is {forty|40}. That's {a hundred and four point five|104.5}. So it's {forty-six|46} over {a hundred and four point five|104.5}. {Forty-four percent|44%}.
 So more than half of what you bought goes out as salty water. (0.5)
-And adding water to ethene? {Twenty-eight|28}, plus {eighteen|18}, is {forty-six|46}. And ethanol's {forty-six|46}. A hundred percent.
+And adding water to {eth een|ethene}? {Twenty-eight|28}, plus {eighteen|18}, is {forty-six|46}. And ethanol's {forty-six|46}. A hundred percent.
 So be careful with the words. Atom economy isn't the same as yield. Yield's about how much you actually got, compared with how much you could have got. Atom economy's about how good the plan was, before you even started. (0.4)
 You can have a perfect plan, and then spill half of it on the floor.
 
 # 13. Two steps
 ## route
-Now let's join them together. I want to make ethanamine. And all I've got is ethene. How would you do it? (6)
+Now let's join them together. I want to make ethanamine. And all I've got is {eth een|ethene}. How would you do it? (6)
 Work backwards. How do you make an amine? From a haloalkane, and ammonia. So I need chloroethane. (0.3)
-And how do I make chloroethane from ethene? Add {H Cl|HCl}.
-So it's two steps. Ethene, plus {H Cl|HCl}, makes chloroethane. Then chloroethane, plus ammonia, makes ethanamine. (0.4)
-And what if I'd started with ethane, and not ethene? (4)
-Then the first step would be chlorine, and ultraviolet light. You'd still get chloroethane. But you'd get a mixture as well. So ethene's the better place to start.
+And how do I make chloroethane from {eth een|ethene}? Add {H Cl|HCl}.
+So it's two steps. {Eth een|Ethene}, plus {H Cl|HCl}, makes chloroethane. Then chloroethane, plus ammonia, makes ethanamine. (0.4)
+And what if I'd started with ethane, and not {eth een|ethene}? (4)
+Then the first step would be chlorine, and ultraviolet light. You'd still get chloroethane. But you'd get a mixture as well. So {eth een|ethene}'s the better place to start.
 So the haloalkane really is a halfway house. Nearly everything goes through it. And when you get stuck, start from the end, and ask, what could this have been, one step ago?
 
 # 14. An exam question

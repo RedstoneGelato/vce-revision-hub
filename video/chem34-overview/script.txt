@@ -406,7 +406,7 @@ So now we've got two different words. Rate, which is how fast you get there. And
 # 37. How far does it go?
 ## kc
 And there's a number that tells you how far. It's called {K C|Kc}. Products over reactants. And each one's raised to the power of its number in the equation. And they're all concentrations, in moles per litre, at equilibrium.
-Here's one that matters to us. Ethene, plus steam, makes ethanol. So that's another way to make our molecule, without any sugar cane at all. {K C|Kc} equals the concentration of ethanol, over ethene, times steam. And the units are one on the top, and two on the bottom. {M to the minus one|M⁻¹}. (0.5)
+Here's one that matters to us. {Eth een|Ethene}, plus steam, makes ethanol. So that's another way to make our molecule, without any sugar cane at all. {K C|Kc} equals the concentration of ethanol, over {eth een|ethene}, times steam. And the units are one on the top, and two on the bottom. {M to the minus one|M⁻¹}. (0.5)
 A big {K C|Kc}, past ten thousand, means it's nearly all products. A tiny one, less than one ten thousandth, means it's nearly all reactants. In between, you've got some of each.
 And it belongs to one equation. Turn the equation around, and it's one over {K C|Kc}. Double the equation, and you square it. Halve it, and you take the square root. (0.4)
 And there's only one thing in the world that can change it. Temperature. Not concentration. Not pressure. Not a catalyst. Only temperature.
@@ -415,17 +415,17 @@ And what if you're not at equilibrium yet? Use the same fraction, with the numbe
 
 # 38. Q, for real
 ## qpractice
-Let's use {Q|Q} on our ethanol reaction. Say {K C|Kc} is {two point two|2.2}. And you test the tank, and you find {nought point two|0.20} molar ethene, {nought point two|0.20} molar steam, and {nought point two|0.20} molar ethanol. Which way is it going? (7)
+Let's use {Q|Q} on our ethanol reaction. Say {K C|Kc} is {two point two|2.2}. And you test the tank, and you find {nought point two|0.20} molar {eth een|ethene}, {nought point two|0.20} molar steam, and {nought point two|0.20} molar ethanol. Which way is it going? (7)
 {Nought point two|0.20}, over {nought point two|0.20}, times {nought point two|0.20}. That's five. (0.4)
 Five's bigger than {two point two|2.2}. So there's too much ethanol. So there's a net reverse reaction, until {Q|Q} comes down to {K C|Kc}.
 And write all three bits. The number. The comparison. And the direction. (0.4)
-And {Q|Q} gives you a better way to understand Le Chatelier, as well. Say you're at equilibrium, and you pump in more ethene. That's on the bottom of the fraction. So {Q|Q} gets smaller. Now it's less than {K C|Kc}. So it goes forwards. (0.5)
+And {Q|Q} gives you a better way to understand Le Chatelier, as well. Say you're at equilibrium, and you pump in more {eth een|ethene}. That's on the bottom of the fraction. So {Q|Q} gets smaller. Now it's less than {K C|Kc}. So it goes forwards. (0.5)
 Squash the tank to half the size. All of the concentrations double. But there are two of them on the bottom, and only one on the top. So {Q|Q} halves. And it goes forwards. To the side with fewer particles. That's why that rule works.
 And when you heat it, {Q|Q} doesn't move at all. It's {K C|Kc} that moves. And then {Q|Q} has to chase it. (0.5)
 
 # 39. The ice table
 ## ice
-So let's use it. Put two moles of ethene, and two moles of steam, into a ten litre tank. At equilibrium, there's half a mole of ethanol. Find {K C|Kc}. Pause it, and make your table. (9)
+So let's use it. Put two moles of {eth een|ethene}, and two moles of steam, into a ten litre tank. At equilibrium, there's half a mole of ethanol. Find {K C|Kc}. Pause it, and make your table. (9)
 I, C, E. Initial, change, equilibrium. Ethanol went from nothing, up to {nought point five|0.50}. So the change is plus {nought point five|0.50}. It's one to one to one. So the other two went down by {nought point five|0.50}. They finish at {one point five|1.50} each. (0.5)
 Now, those are moles. And {K C|Kc} wants concentrations. So divide by ten litres. {Nought point one five|0.150}, {nought point one five|0.150}, and {nought point nought five|0.050}.
 Put them in. {Nought point nought five|0.050}, over {nought point one five|0.150}, times {nought point one five|0.150}. {Two point two|2.2}, {M to the minus one|M⁻¹}. (0.5)
@@ -488,7 +488,7 @@ And did you notice who that was? It's dichromate. The same orange that we used t
 
 # 45. Pick two
 ## factory
-So now you can run a factory. You want to make ethanol, from ethene and steam. And it's exothermic. {delta H|ΔH} is about minus {forty-five|45}. What temperature would you choose? (5)
+So now you can run a factory. You want to make ethanol, from {eth een|ethene} and steam. And it's exothermic. {delta H|ΔH} is about minus {forty-five|45}. What temperature would you choose? (5)
 Cold's good for the yield, because it's exothermic. But cold's slow. Hot's good for the rate. But hot shifts it backwards. So what's good for the rate is bad for the yield. That's called a conflict. Write that word. And you solve it with a compromise. They use about three hundred degrees. (0.5)
 And a catalyst. It's phosphoric acid. It doesn't change the yield. But it lets you go fast enough, without having to go even hotter.
 And the pressure? Two gas particles on the left. One on the right. So high pressure pushes it forwards. And it makes it faster, too. So there's no conflict there. But it costs a fortune, in steel, and in electricity. And it's dangerous, if something bursts. So they stop at about sixty or seventy times normal. (0.5)
@@ -667,24 +667,24 @@ So let's change some molecules. And there are two big moves.
 If it's full, you've got to swap. That's substitution. Take ethane, and chlorine, and ultraviolet light. One hydrogen comes off, and one chlorine goes on. You get chloroethane, and {H Cl|HCl}. But it doesn't stop at one. So you get a mixture. (0.4)
 And once you've got a chlorine on there, you can swap that for something more useful. Heat it with sodium hydroxide solution, and the {O H|OH} takes its place. There's our ethanol again. That's the third way to make it. Or use ammonia, and you get an amine.
 If it's got a double bond, you don't have to swap. You can add. One of the two bonds opens, and something joins on to each side. (0.5)
-Ethene, plus hydrogen, with a nickel catalyst, makes ethane. Plus bromine, makes {one two dibromo ethane|1,2-dibromoethane}. And the orange colour disappears, so that's a test for a double bond. Plus {H Cl|HCl}, makes chloroethane, with no mess. And plus steam, with phosphoric acid, makes ethanol.
-And if the alkene isn't the same on both sides, you can get two products. Propene and water gives you propan one ol, and propan two ol. (0.5)
+{Eth een|Ethene}, plus hydrogen, with a nickel catalyst, makes ethane. Plus bromine, makes {one two dibromo ethane|1,2-dibromoethane}. And the orange colour disappears, so that's a test for a double bond. Plus {H Cl|HCl}, makes chloroethane, with no mess. And plus steam, with phosphoric acid, makes ethanol.
+And if the alkene isn't the same on both sides, you can get two products. {Prop een|Propene} and water gives you propan one ol, and propan two ol. (0.5)
 Swapping always leaves something behind. Adding never does. So adding's got a hundred percent atom economy. And that's why the factory chose it.
 
 # 61. Fill in the arrow
 ## arrows
 Quick fire. I'll give you the start and the finish. You tell me what goes on the arrow.
-Ethene, to ethane. (4)
+{Eth een|Ethene}, to ethane. (4)
 Hydrogen, with a nickel catalyst. (0.3)
 Ethane, to chloroethane. (4)
 Chlorine, and ultraviolet light. (0.3)
-Ethene, to chloroethane. (4)
+{Eth een|Ethene}, to chloroethane. (4)
 {H Cl|HCl}. And this one's cleaner, because there's no mixture. (0.3)
 Chloroethane, to ethanamine. (4)
 Ammonia. (0.3)
 Bromoethane, to ethanol. (4)
 Sodium hydroxide solution, and heat. (0.3)
-Ethene, to ethanol. (4)
+{Eth een|Ethene}, to ethanol. (4)
 Steam, phosphoric acid, heat, and high pressure. (0.3)
 Propan two ol, to propanone. (4)
 Acidified dichromate, and heat. And it goes orange to green. (0.3)
@@ -705,9 +705,9 @@ And to take it apart again, add the water back. That's hydrolysis. In acid, you 
 ## route
 So now you've got a map. Alkane, to haloalkane. Haloalkane, to alcohol, or to amine. Alkene, to alcohol, or to haloalkane. Alcohol, to acid. And acid, plus alcohol, to ester.
 And when they ask you to make something, start at the end, and walk backwards. (0.4)
-So try this. Make ethyl ethanoate, and all you've got is ethene. Write every reagent, and every condition. (9)
-An ester. So I need ethanoic acid, and ethanol. Ethanoic acid comes from ethanol. And ethanol comes from ethene.
-So forwards. Ethene, plus steam, with phosphoric acid, at about three hundred degrees, and high pressure, makes ethanol. Take half of it, and heat it with acidified dichromate. That makes ethanoic acid. Then mix that with the other half, add concentrated sulfuric acid, and heat it under reflux. (0.6)
+So try this. Make ethyl ethanoate, and all you've got is {eth een|ethene}. Write every reagent, and every condition. (9)
+An ester. So I need ethanoic acid, and ethanol. Ethanoic acid comes from ethanol. And ethanol comes from {eth een|ethene}.
+So forwards. {Eth een|Ethene}, plus steam, with phosphoric acid, at about three hundred degrees, and high pressure, makes ethanol. Take half of it, and heat it with acidified dichromate. That makes ethanoic acid. Then mix that with the other half, add concentrated sulfuric acid, and heat it under reflux. (0.6)
 So our molecule's in there twice. Once as itself. And once in disguise.
 Every arrow needs something written on it. An empty arrow's an empty mark.
 
@@ -744,15 +744,15 @@ So you've made something. How well did you do? There are two different questions
 How much did I actually get, compared with the most I could've got? That's the percentage yield. Actual, over theoretical. And the theoretical comes from the limiting reactant. Everything falls short. It's reversible, or it's too slow, or some of it sticks to the glass. (0.4)
 And how good was the plan in the first place? That's atom economy. The molar mass of what you wanted, over the molar mass of everything that you put in.
 So now we can settle it. Three ways to make ethanol. Which has the best atom economy? (5)
-Ethene and steam. Everything ends up in the product. A hundred percent. Fermentation. {Ninety-two|92.0}, over {a hundred and eighty|180}. {Fifty-one percent|51.1%}, because of the carbon dioxide. And chloroethane with sodium hydroxide. {Forty-four percent|44.0%}. (0.5)
-So is the factory the winner? Not so fast. Ethene comes from crude oil. And it needs three hundred degrees. Sugar cane grows back every year, and yeast works in a warm bucket.
+{Eth een|Ethene} and steam. Everything ends up in the product. A hundred percent. Fermentation. {Ninety-two|92.0}, over {a hundred and eighty|180}. {Fifty-one percent|51.1%}, because of the carbon dioxide. And chloroethane with sodium hydroxide. {Forty-four percent|44.0%}. (0.5)
+So is the factory the winner? Not so fast. {Eth een|Ethene} comes from crude oil. And it needs three hundred degrees. Sugar cane grows back every year, and yeast works in a warm bucket.
 So that's how you answer a question about sustainability. You don't pick one number. You weigh them up. Atom economy. Yield. Energy. Where it came from. What's left over. And then you decide, and you say why. (0.5)
 And if it takes more than one step, multiply the yields. Eighty percent, and then seventy, is fifty-six. So short paths are better.
 
 # 67. The green list
 ## greenlist
 And behind all of that, there's a list, in your Data Book. The green chemistry principles. Let's hang each one on something that we've already met.
-Prevent waste. Recycling the gases, in the ammonia factory. Atom economy. Adding steam to ethene. (0.4)
+Prevent waste. Recycling the gases, in the ammonia factory. Atom economy. Adding steam to {eth een|ethene}. (0.4)
 Renewable feedstocks. Sugar cane, instead of crude oil. Or water, instead of methane.
 Catalysis. Phosphoric acid, and iron, and enzymes. Design for energy efficiency. Using a fuel cell, instead of an engine. Or lowering the melting point, before you make aluminium. (0.5)
 Designing safer chemicals, and choosing safer solvents. And designing things that break down afterwards, like biodiesel does.
@@ -1168,7 +1168,7 @@ What does branching do to the boiling point? (2)
 It makes it lower. (0.3)
 What does an alkane need, to react with chlorine? (2)
 Ultraviolet light. (0.3)
-What do you need, to turn ethene and steam into ethanol? (2)
+What do you need, to turn {eth een|ethene} and steam into ethanol? (2)
 Phosphoric acid, heat, and pressure. (0.3)
 What does a primary alcohol end up as, when it's oxidised? (2)
 A carboxylic acid. (0.3)
