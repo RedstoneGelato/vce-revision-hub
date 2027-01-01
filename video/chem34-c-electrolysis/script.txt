@@ -52,7 +52,7 @@ Because in a solid, the ions are locked in place. They can wobble, but they can'
 So now you try one. Melted lead bromide. That's {P B two plus|Pb²⁺}, and {B R minus|Br⁻}. What do you get at each electrode? (6)
 Lead two plus is positive. So it goes to the negative one, the cathode, and it picks up two electrons. You get lead. It's a liquid at that temperature, so it sinks to the bottom, as a shiny puddle.
 And bromide goes to the anode. Two bromide, makes bromine, plus two electrons. And you'd see an orange brown gas. (0.5)
-And the electrons match. Two, and two. So the overall equation is lead two plus, plus two bromide, makes lead, plus bromine.
+And the electrons match. Two, and two. So overall, one lead ion and two bromide ions turn into lead metal and bromine.
 With a melted salt, it's always that simple. The metal at the cathode. The non-metal at the anode. There's nobody else in the room.
 
 # 7. But add water
