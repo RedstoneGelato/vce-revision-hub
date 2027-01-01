@@ -1,0 +1,86 @@
+# Exam practice: rate, equilibrium and electrolysis
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The factory boss
+## hook
+You've got a new job. You run a factory that makes methanol. And on your first day, the boss walks in, and says, I want more of it. And I want it faster. And I want it cheaper.
+And you have to say, pick two. (0.4)
+That's what this whole question's about. Every time you make one thing better, something else gets worse.
+So let's work through it. Seven parts, and about twenty-five minutes. I'll stop after each one, so you can go first. (0.6)
+
+# 2. The story
+## story
+Here's the reaction. Carbon monoxide, and two hydrogens, make methanol. And it goes both ways. Delta H is minus {ninety-one|91}.
+So what do I notice, before I've even read the questions? It's exothermic. So it gives out heat. And there are three gas particles on the left, and only one on the right. (0.3)
+Write those two things down, right now. Exothermic. Three to one. I promise you, they'll ask about both of them. (0.8)
+
+# 3. Part A. The expression
+## parta
+Part {A|(a)}. Write the expression for {K C|Kc}, and give the units. (5)
+
+It's products on the top, and reactants on the bottom. So it's methanol, over carbon monoxide, times hydrogen. And there are two hydrogens, so it's squared.
+And the units. On the top, there's one M. On the bottom, there are three. So you're left with M to the minus two. (0.3)
+And use square brackets. Square means concentration. Round ones don't count. (0.8)
+
+# 4. Part B. The table
+## partb
+Part {B|(b)}. You put one mole of carbon monoxide, and two moles of hydrogen, into a two litre tank. And at equilibrium, there's {nought point four|0.40} of a mole of methanol. Calculate {K C|Kc}. (6)
+
+There's a start, and an end. So I need a table. Start, change, and end.
+At the start, it's one, and two, and nothing. And at the end, there's {nought point four|0.40} methanol. So the change is plus {nought point four|0.40}. So carbon monoxide goes down by {nought point four|0.40}. And hydrogen goes down by twice as much. {Nought point eight|0.80}.
+So at the end, there's {nought point six|0.60}, and {one point two|1.20}, and {nought point four|0.40}. (0.4)
+And now the trap. Those are moles. It's a two litre tank. So halve them all. {Nought point three|0.30}, {nought point six|0.60}, and {nought point two|0.20}.
+And put them in. {Nought point two|0.20}, over {nought point three|0.30}, times {nought point six|0.60} squared. It's {one point eight five|1.85}. (0.8)
+
+# 5. Part C. Which way?
+## partc
+Part {C|(c)}. At another moment, the concentrations are {nought point five|0.50} of carbon monoxide, one of hydrogen, and {nought point five|0.50} of methanol. Which way will it go? (5)
+
+It says another moment. So it might not be at equilibrium. So I use {Q|Q}. It's the same sum, but with the numbers right now.
+{Nought point five|0.50}, over {nought point five|0.50}, times one squared. So {Q|Q} is one.
+And {K C|Kc} is {one point eight five|1.85}. So {Q|Q}'s too small. There's not enough methanol yet. So it goes forwards, until {Q|Q} catches up. (0.3)
+And write down both of the numbers, and compare them. That's where the mark is. (0.8)
+
+# 6. Part D. Heat it, squash it
+## partd
+Part {D|(d)}. What happens to the yield, if you raise the temperature? And what if you halve the volume? Explain. (6)
+
+Remember those two things we wrote down?
+First, it's exothermic. So if you heat it, it tries to get rid of the heat. It goes in the endothermic direction. And that's backwards. So the yield goes down. And {K C|Kc} goes down as well. (0.3)
+Second, three to one. If you halve the volume, the pressure goes up. And it tries to bring it back down. So it goes to the side with fewer particles. That's forwards. The yield goes up. But {K C|Kc} doesn't change, because the temperature didn't.
+Say what you changed, and which way it goes, and why, and what happens to the yield. Those four, every time. (0.8)
+
+# 7. Part E. Pick two
+## parte
+Part {E|(e)}. If low temperature gives you more methanol, why do they use two hundred and fifty degrees? And what's the catalyst for? (5)
+
+Because it'd take forever. At a low temperature, you'd get a great yield, but so slowly that you'd go broke. So two hundred and fifty is a compromise. It's fast enough, and the yield's good enough.
+And the catalyst gives it an easier way over the hill. A lower activation energy. So it can go fast, without having to be really hot. That saves energy, and it's green. (0.3)
+But don't say that a catalyst gives you more methanol. It doesn't change the yield. It only gets you there sooner. (0.8)
+
+# 8. Part F. Making hydrogen
+## partf
+Part {F|(f)}. The hydrogen comes from splitting water, in a {P E M|PEM} electrolyser. Write the two half equations. (5)
+
+{P E M|PEM} means that {H plus|H⁺} moves through the middle. So use {H plus|H⁺}, and not hydroxide.
+At the anode, water loses electrons, and makes oxygen. Two water, makes oxygen, and four {H plus|H⁺}, and four electrons.
+Those {H plus|H⁺} go across to the cathode. And there, they pick up the electrons, and make hydrogen. Four {H plus|H⁺}, and four electrons, makes two hydrogens. (0.3)
+And anode is always oxidation. That never changes. (0.8)
+
+# 9. Part G. How long?
+## partg
+Last one. Part {G|(g)}. How long would it take to make one kilogram of hydrogen, with a current of a thousand amps? (6)
+
+We start with a mass, and we want a time. So it's the same road, but backwards.
+A kilogram is a thousand grams. Over two, is five hundred moles of hydrogen. Each one needs two electrons. So that's a thousand moles of electrons.
+Times {ninety-six thousand five hundred|96 500}. That's {ninety-six point five million|96.5 million} coulombs. And time is charge, over current. So divide by a thousand. {Ninety-six thousand five hundred|96 500} seconds. (0.3)
+That's about {twenty-seven|26.8} hours. So more than a day, for one kilogram. And now you know why green hydrogen's expensive. (0.8)
+
+# 10. What did we learn?
+## recap
+So where were the traps?
+Moles aren't concentrations. So always look for the volume. If it says another moment, use {Q|Q}. A catalyst doesn't change the yield. And only temperature changes {K C|Kc}.
+And the best thing we did was at the very start. We looked at the equation, and we wrote down two things. And they were worth four marks. (0.5)
+So before you start writing, spend thirty seconds just looking.
+
+And you can tell your boss, pick two. Next time, it's the last one. We're going to make something that smells like pineapple. (1.6)

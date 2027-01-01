@@ -1,0 +1,82 @@
+# Exam practice: energy, fuels and cells
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Don't panic
+## hook
+You turn the page in the exam. And there's a question that goes on for two whole pages. It's got parts {A|(a)} to {G|(g)}. And your stomach drops.
+But look closer. It isn't one big question. It's seven little ones, standing in a line. And you know how to do every single one. (0.4)
+So today, we'll do one together. I'll say everything that I'm thinking, out loud. And each time, I'll stop, so that you can try it first.
+Get some paper, and a calculator, and your data book. And let's go camping. (0.6)
+
+# 2. Read the story first
+## story
+So here's the story. There's a camping stove, and it burns butane. And there's a little gadget that's powered by a methanol fuel cell.
+Before you answer anything, circle the numbers. The molar mass of butane is {fifty-eight|58.0}. And its enthalpy of combustion is minus {two thousand eight hundred and seventy-seven|2877} kilojoules per mole. And the molar mass of methanol is {thirty-two|32.0}. (0.3)
+And underline the word, acidic. The fuel cell's acidic. We'll need that later. They don't put words in there for fun. (0.8)
+
+# 3. Part A. The equation
+## parta
+Part {A|(a)}. Write the thermochemical equation for the complete combustion of butane, with whole numbers. Try it now. (5)
+
+So I'm thinking, complete. So that means carbon dioxide, and water. Butane has four carbons, and ten hydrogens. So that's four carbon dioxides, and five waters. Now count the oxygens. Eight, and five. That's thirteen. So I need six and a half.
+But they want whole numbers. So double everything. Two butane, and thirteen oxygen, makes eight carbon dioxide, and ten water. (0.3)
+And now the trap. If I double the equation, I have to double the energy. Two times {two thousand eight hundred and seventy-seven|2877} is {five thousand seven hundred and fifty-four|5754}. So delta H is minus {five thousand seven hundred and fifty-four|5754} kilojoules.
+And put the states on. Butane's a gas. And so is the carbon dioxide. And the water's a liquid. (0.8)
+
+# 4. Part B. The canister
+## partb
+Part {B|(b)}. How much energy can a two hundred and fifty gram canister release? (5)
+
+I've got grams, and the energy's per mole. So I need moles. Two hundred and fifty, over {fifty-eight|58.0}, is {four point three one|4.31} moles.
+And each mole gives {two thousand eight hundred and seventy-seven|2877}. Not the doubled one. That was for two moles. So times them together. It's about {twelve thousand four hundred|12 400} kilojoules. (0.3)
+Does that make sense? It's four moles, and each one's nearly three thousand. So yes, about twelve thousand. (0.8)
+
+# 5. Part C. Boiling the water
+## partc
+Part {C|(c)}. The stove heats two litres of water, from fifteen degrees to a hundred. And it uses {thirty-five|35.0} grams of butane. Find the energy that the water took in. And find the efficiency. (6)
+
+There are two jobs here. So let's do the water first. {q equals m c delta T|q = mcΔT}. The mass is two thousand grams, because a litre of water weighs a thousand. Times {four point one eight|4.18}. Times {eighty-five|85.0} degrees. That's {seven hundred and ten thousand six hundred|710 600}. But that's in joules. So it's {seven hundred and eleven|711} kilojoules. (0.3)
+Now the fuel. {Thirty-five|35.0} over {fifty-eight|58.0}, times {two thousand eight hundred and seventy-seven|2877}. That's {one thousand seven hundred and thirty-six|1736} kilojoules.
+And efficiency is useful, over total. {Seven hundred and eleven|711}, over {one thousand seven hundred and thirty-six|1736}, is about {forty-one|40.9} percent. So more than half of it went into the air. (0.8)
+
+# 6. Part D. The gas
+## partd
+Part {D|(d)}. What volume of carbon dioxide does that make, at {S L C|SLC}? (5)
+
+We've already got the moles of butane. {Thirty-five|35.0} over {fifty-eight|58.0} is {nought point six nought three|0.603}. And each butane makes four carbon dioxides. So times four. {Two point four one|2.41} moles.
+And at {S L C|SLC}, one mole of any gas takes up {twenty-four point eight|24.8} litres. So it's {fifty-nine point nine|59.9} litres. (0.3)
+That's enough to fill about half a bath, just to boil some water for tea. (0.8)
+
+# 7. Part E. The fuel cell
+## parte
+Part {E|(e)}. Write the two half equations for the methanol fuel cell, and then the overall one. (6)
+
+Remember the word we underlined. Acidic. So we can use water, and {H plus|H⁺}, and no hydroxide.
+At the anode, methanol's oxidised to carbon dioxide. Balance the oxygen with water. Balance the hydrogen with {H plus|H⁺}. That's six. And then the charge, with six electrons.
+At the cathode, oxygen takes four {H plus|H⁺}, and four electrons, and makes two waters. (0.3)
+Now the electrons have to match. Six, and four. So that's twelve. Two of the first one, and three of the second. And the {H plus|H⁺}, and some of the water, cancel out. Two methanol, and three oxygen, makes two carbon dioxide, and four water. And that's just what you'd get if you burnt it. So that's a good check. (0.8)
+
+# 8. Part F. How much fuel?
+## partf
+Part {F|(f)}. The gadget draws half an amp, for four hours. What mass of methanol does it use? (6)
+
+It's an amps and time question. So start with charge. Current times time. But the time has to be in seconds. Four hours is {fourteen thousand four hundred|14 400} seconds. Times {nought point five|0.500} is {seven thousand two hundred|7200} coulombs.
+Divide by Faraday's constant. That's {nought point nought seven four six|0.0746} moles of electrons. And each methanol gives six electrons. So divide by six. {Nought point nought one two four|0.0124} moles. Times {thirty-two|32.0} is {nought point four|0.398} grams. (0.3)
+Less than half a gram, for four hours. That's why people like them. (0.8)
+
+# 9. Part G. Explain it
+## partg
+And part {G|(g)}. Explain why a fuel cell's more efficient than burning methanol to make electricity. And link it to a green chemistry principle. (5)
+
+It says explain. So I need a because. A fuel cell turns chemical energy straight into electrical energy. There's only one step. But if you burn it, you get heat, and then movement, and then electricity. And you lose some at every step, mostly as heat.
+And the green part. It wastes less energy, so that's designing for energy efficiency. Or you could say that the methanol could come from plants. So that's a renewable feedstock. (0.3)
+Two marks, two ideas. Don't write a page. (0.8)
+
+# 10. What did we learn?
+## recap
+So let's look back. Where were the traps?
+If you double the equation, double the energy. Check joules, and kilojoules. Put the time in seconds. And use the words that they gave you, like acidic.
+And look how the parts helped each other. We used the same moles of butane three times. So never round off in the middle. (0.5)
+And if you get stuck on one part, don't stop. Make up a sensible number, and use it in the next one. You can still get those marks.
+
+So that was seven little questions, standing in a line. Next time, it's equilibrium. And it starts with a factory that makes methanol. (1.6)

@@ -21,7 +21,7 @@ So where does the shape come from? It's built up in four levels.
 Level one is called primary. It's just the order of the amino acids. Like beads on a string. They're held together by covalent bonds.
 Level two is secondary. Parts of the string curl up into a spiral, or fold back and forth, like a paper fan. And they're held there by hydrogen bonds, between the backbone of one bit, and the backbone of another. (0.3)
 Level three is tertiary. Now the whole thing folds up into a ball. And this time, it's the side chains that hold it together.
-And level four is quaternary. That's when a few of those balls stick together, and work as a team. Not every protein has one. (0.8)
+And level four is quaternary. That's when a few of those balls stick together, and work as a team. Not every protein has this one. (0.8)
 
 # 4. What holds the ball together?
 ## tertiary

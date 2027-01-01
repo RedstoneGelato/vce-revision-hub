@@ -1,0 +1,86 @@
+# The scientific investigation and poster
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The best pancake
+## hook
+Let's say you want to make the fluffiest pancake in the world. So you change the flour. And you use a hotter pan. And you leave the batter for an hour.
+And it's brilliant. It's the best one you've ever made. So what was it? Was it the flour, or the pan, or the hour? (0.4)
+You've got no idea. You changed three things at once.
+And that's the whole secret of a good investigation. Change one thing. Measure one thing. And keep everything else the same. (0.6)
+
+# 2. Three kinds of variable
+## variables
+So let's give those some names. And we'll use a real question. Does adding more yeast make fermentation go faster?
+The thing you change on purpose is the independent variable. That's the mass of the yeast.
+The thing you measure is the dependent variable. It depends on the other one. That's how much carbon dioxide you get every minute. (0.3)
+And everything else has to stay the same. Those are the controlled variables. The temperature. How much sugar there is. How long you leave it.
+And don't just say that you'll keep the temperature the same. Say how. In a water bath, at thirty-five degrees. (0.8)
+
+# 3. Accurate, or precise?
+## target
+Now, there are two words that everybody mixes up. So picture a dartboard.
+Accurate means that you're close to the bullseye. That's the true value.
+Precise means that your darts are all close to each other. It doesn't matter where they are. (0.4)
+So you could have three darts, all touching, right in the corner. That's very precise. But it's not accurate at all.
+And in the lab, it's easy to see if you're precise. You just look at how close your results are. But to know if you're accurate, you have to know the real answer. (0.8)
+
+# 4. Two kinds of error
+## errors
+So why do we miss? There are two kinds of error.
+A random error goes either way. Sometimes you read it a bit too high, and sometimes a bit too low. So your results are scattered. If you repeat it, and take an average, they mostly cancel out.
+A systematic error always goes the same way. Maybe your balance wasn't set to zero. So every single answer is too big. And you can repeat it a hundred times, and it'll still be wrong. You have to fix the method. (0.4)
+So a random error hurts your precision. And a systematic one hurts your accuracy.
+And what if you spill it? That's not an error. That's a mistake. You don't write about it. You just do it again. (0.8)
+
+# 5. Again, and by someone else
+## repeat
+There are two more words that sound the same.
+Repeatable means that you did it again, with the same things, and you got the same answer.
+Reproducible means that somebody else did it, in a different lab, with different equipment. And they still got the same answer. (0.3)
+So the second one's harder. And it's much more convincing.
+And then there's valid. That means, did you actually test what you said you were going to test? If you changed two things at once, then no. It isn't valid. (0.8)
+
+# 6. How small can you see?
+## resolution
+And this one caught a lot of people out in a recent exam. Resolution.
+It's the smallest change that your instrument can show you. So if a balance says {twelve point three|12.3} grams, then the smallest thing it can show is {nought point one|0.1} of a gram. And that's its resolution. (0.3)
+And it has to have a unit. {Nought point one|0.1} doesn't mean anything. {Nought point one|0.1} grams does.
+So before you start, look at everything you're using, and write it down. (0.8)
+
+# 7. What can you say at the end?
+## evidence
+So you've finished. And it worked. Can you say that you've proved it?
+No. Never say proved. One experiment can't prove something forever. What you can say is, the evidence supports my hypothesis. Or, it doesn't support it. (0.3)
+And if it doesn't, that's completely fine. You haven't failed. You've found something out. So say what happened, and say why you think it happened.
+And keep a logbook the whole way through. Write down the date, and every result, even the ugly ones. It's how you show that the work's really yours. (0.8)
+
+# 8. The poster
+## poster
+And at the end, you put it all on one poster.
+At the top, there's the question. Then, why it matters, and the chemistry behind it. Then what you did. Then your results, in a table or a graph, with units.
+And then the most important part. The discussion. What does it mean? What went wrong? And how would you make it better? (0.4)
+And then a short conclusion, that answers the question.
+People are going to read it standing up. So keep it short. If one graph can say it, you don't need a paragraph. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+A student burns ethanol under a can of water. They do it three times, and they get {one thousand and forty|1040}, {one thousand and fifty|1050}, and {one thousand and sixty|1060} kilojoules per mole. The data book says {one thousand three hundred and sixty-seven|1367}. Part {A|(a)}. Are the results precise? Are they accurate? Part {B|(b)}. Calculate the percentage difference, using the average. Part {C|(c)}. What kind of error is it, and would repeating it help?
+Pause it, and have a go. (5)
+
+Part {A|(a)}. They're all close together. So they're precise. But they're a long way from the data book. So they're not accurate.
+Part {B|(b)}. The average is {one thousand and fifty|1050}. The difference is three hundred and seventeen. Divide it by {one thousand three hundred and sixty-seven|1367}, and it's about {twenty-three|23.2} percent. (0.3)
+Part {C|(c)}. They're all too low. So it's a systematic error. Heat's escaping into the air, every time. So repeating it won't help. You need to change the method. Put in some insulation, or a lid. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. What do you call the thing that you change on purpose? (3)
+The independent variable. (0.5)
+Two. Your thermometer always reads one degree too high. What kind of error is that? (3)
+Systematic. It always goes the same way. (0.5)
+And three. Can one experiment prove your hypothesis? (3)
+No. It can only support it. (0.7)
+
+So change one thing, and measure one thing, and be honest about the rest.
+And now we've done every topic in the course. So for the last three videos, we're going to put it all together. Three big exam questions. And we'll think our way through them, together. That's next. (1.6)

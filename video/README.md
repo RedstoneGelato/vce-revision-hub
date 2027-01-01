@@ -29,6 +29,27 @@ Animated, narrated videos, made with [HyperFrames](https://github.com/heygen-com
 | `chem34-c-commercial-cells` | Chemistry 3/4: Commercial electrolytic cells and rechargeable cells |
 | `chem34-c-green-hydrogen` | Chemistry 3/4: Producing green hydrogen |
 | `chem34-c-faraday-electrolysis` | Chemistry 3/4: Faraday's laws in electrolysis |
+| `chem34-c-carbon-formulas` | Chemistry 3/4: Carbon compounds: why so many, and how we draw them |
+| `chem34-c-naming` | Chemistry 3/4: Naming organic compounds (IUPAC, up to C₈) |
+| `chem34-c-properties` | Chemistry 3/4: Physical properties of organic compounds |
+| `chem34-c-substitution-addition` | Chemistry 3/4: Substitution and addition reactions |
+| `chem34-c-esters-pathways` | Chemistry 3/4: Oxidation, esters and reaction pathways |
+| `chem34-c-biomolecule-reactions` | Chemistry 3/4: Condensation and hydrolysis of biomolecules; biodiesel |
+| `chem34-c-yield-atom-economy` | Chemistry 3/4: Percentage yield, atom economy and green chemistry |
+| `chem34-c-lab-tests` | Chemistry 3/4: Qualitative tests, melting points and distillation |
+| `chem34-c-volumetric` | Chemistry 3/4: Degree of unsaturation and redox titrations |
+| `chem34-c-mass-spec` | Chemistry 3/4: Mass spectrometry |
+| `chem34-c-ir` | Chemistry 3/4: Infrared spectroscopy |
+| `chem34-c-nmr-c13` | Chemistry 3/4: ¹³C NMR spectroscopy |
+| `chem34-c-nmr-h1` | Chemistry 3/4: ¹H NMR spectroscopy |
+| `chem34-c-structure` | Chemistry 3/4: Putting the spectra together |
+| `chem34-c-hplc` | Chemistry 3/4: Chromatography and HPLC |
+| `chem34-c-medicines` | Chemistry 3/4: Medicines from plants; structure and chirality |
+| `chem34-c-enzymes` | Chemistry 3/4: Enzymes and enzyme inhibitors |
+| `chem34-c-investigation` | Chemistry 3/4: The scientific investigation and poster |
+| `chem34-c-exam-energy` | Chemistry 3/4: Exam practice: energy, fuels and cells (multi-part) |
+| `chem34-c-exam-rate` | Chemistry 3/4: Exam practice: rate, equilibrium and electrolysis (multi-part) |
+| `chem34-c-exam-organic` | Chemistry 3/4: Exam practice: synthesis and analysis (multi-part) |
 | `eng34-units12` | English Language: Units 1 and 2 for Units 3 and 4 |
 
 Run these inside a lesson folder:

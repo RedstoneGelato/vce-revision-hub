@@ -1,0 +1,81 @@
+# Exam practice: synthesis and analysis
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Fake pineapple
+## hook
+Open a packet of pineapple lollies, and smell them. There's probably no pineapple in there. There's just one molecule, that somebody made in a factory. It's called ethyl propanoate.
+And today, you're going to make it. On paper. And then you're going to prove that you made it. (0.4)
+This is the last big question. It's got six parts. And it's got nearly everything from the organic half of the course in it.
+So get your data book, and some paper. And let's make a smell. (0.6)
+
+# 2. Look at the target
+## story
+Here's what we want. And here's what we've got to start with. {eth een|Ethene}, and {propane one ol|propan-1-ol}.
+Before we do anything, let's look at the name. Ethyl, propanoate. The first bit comes from the alcohol. So that's ethanol. And the second bit comes from the acid. That's propanoic acid. (0.3)
+So it's an ester. And now we know the two pieces that we need. And look. One of our starting things has two carbons. And the other one has three. That's not an accident. (0.8)
+
+# 3. Part A. The pathway
+## parta
+Part {A|(a)}. Give a pathway, with all of the reagents and conditions. Draw it out. (6)
+
+So work backwards. I need ethanol. And I've got {eth een|ethene}. So add water. That's steam, with a phosphoric acid catalyst, at about three hundred degrees, and high pressure.
+And I need propanoic acid. And I've got {propane one ol|propan-1-ol}. It's a primary alcohol. So oxidise it. Acidified potassium dichromate, and heat. (0.3)
+And then join them together. Concentrated sulfuric acid as the catalyst, and heat it under reflux. And you get the ester, and water.
+That's three arrows. And every arrow needs something written on it. If there's an empty arrow, there's a missing mark. (0.8)
+
+# 4. Part B. How well did we do?
+## partb
+Part {B|(b)}. {Seven point four|7.40} grams of propanoic acid reacts with plenty of ethanol. And you get {six point one two|6.12} grams of ester. What's the percentage yield? The molar masses are {seventy-four|74.0}, and a hundred and two. (5)
+
+What's the most we could get? {Seven point four|7.40}, over {seventy-four|74.0}, is {nought point one|0.100} moles. And it's one to one. So {nought point one|0.100} moles of ester. Times a hundred and two is {ten point two|10.2} grams.
+And we got {six point one two|6.12}. So that's {sixty|60.0} percent. (0.3)
+And notice, you can't just divide the two masses that they gave you. They're different chemicals. You have to go through moles. (0.8)
+
+# 5. Part C. How good's the recipe?
+## partc
+Part {C|(c)}. Find the atom economy of that last step. The molar mass of ethanol is {forty-six|46.0}. And give one reason why the yield wasn't a hundred percent. (5)
+
+Atom economy's the one you wanted, over everything you put in. A hundred and two, over {seventy-four|74.0} plus {forty-six|46.0}. That's over a hundred and twenty. So it's {eighty-five|85.0} percent. The other fifteen is the water.
+And why wasn't the yield a hundred? It's a reversible reaction. So some of it's always going back the other way. (0.3)
+Be careful with that one. The water isn't the reason. The water's why the atom economy isn't a hundred. The yield's about what happened in the flask. (0.8)
+
+# 6. Part D. Did it work?
+## partd
+Part {D|(d)}. How could you use infrared, to show that the acid's turned into an ester? (5)
+
+What does an acid have, that an ester doesn't? An {O H|OH}. That big, messy tongue, from two thousand five hundred to three thousand five hundred. So if it's gone, then the acid's gone. (0.3)
+And they've both got a {C double bond O|C=O}. So just saying that there's a {C double bond O|C=O} doesn't prove anything. But it does move a bit. In the ester, it's between seventeen twenty, and seventeen fifty.
+So say what disappears, and say what you'd still see. (0.8)
+
+# 7. Part E. Draw it from its name
+## parte
+Part {E|(e)}. Predict the proton {N M R|NMR}. How many signals are there, and how big, and how are they split? And where's the molecular ion? (7)
+
+So draw it, and walk along. {C H three|CH₃}. {C H two|CH₂}. {C double bond O|C=O}. {O|O}. {C H two|CH₂}. {C H three|CH₃}.
+Are any of them the same? No. So there are four signals.
+Two of them are {C H threes|CH₃s}. They're each next to a {C H two|CH₂}. So they're both triplets, and they're worth three.
+And two of them are {C H twos|CH₂s}. They're each next to a {C H three|CH₃}. So they're both quartets, and they're worth two. But one's on an oxygen, so it's further left. It's around four. And the other one's next to the {C double bond O|C=O}. It's around {two point three|2.3}. (0.3)
+And the molecular ion's just the molar mass. It's at a hundred and two. (0.8)
+
+# 8. Part F. Is it pure?
+## partf
+Part {F|(f)}. Give two ways to check that it's pure. (5)
+
+It's a liquid. So don't say melting point. Say, distil it, and check that it boils at one steady temperature, and that it's the right one.
+And what would be left over? Some acid. So test for it. Add sodium carbonate. If it doesn't fizz, there's no acid left. (0.3)
+Or you could put it through {H P L C|HPLC}, and look for just one peak. There are lots of right answers. Just make sure you say what you'd do, and what you'd see. (0.8)
+
+# 9. The mistakes
+## mistakes
+So let's look at where people lose marks on a question like this.
+They leave an arrow empty. They divide two masses, without going through moles. They mix up yield, and atom economy. They say there's a {C double bond O|C=O}, when both of them have one. And they say melting point, for a liquid. (0.4)
+None of those are hard. They're just easy to do when you're in a hurry.
+So slow down for the first thirty seconds. And then check for the last thirty. (0.8)
+
+# 10. The end of the road
+## recap
+So that's it. That's the last one.
+Think about where you started. In the first video, you asked what a fuel was. And now, you can take two simple chemicals, and plan how to make a brand new one. And you can work out how much you'll get. And you can prove that you made it. (0.5)
+That's real chemistry. That's what people do for a living.
+You don't need to know everything. You just need to slow down, and look at what you've got, and take the next step.
+Good luck. You're more ready than you think. (2)
