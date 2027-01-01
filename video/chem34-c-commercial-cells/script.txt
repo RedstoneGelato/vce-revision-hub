@@ -22,7 +22,16 @@ And they're being pulled out of the positive side. So that's oxidation. Now that
 So look at what happened. The signs stayed the same. The negative side is still negative. But the names swapped over.
 And that means you always connect positive to positive, and negative to negative. Like jump leads on a car. (0.8)
 
-# 4. What makes it rechargeable
+# 4. The battery in a car
+## leadacid
+Let's see that in a real one, the big heavy battery in a car. You don't have to memorise it. But it's great practice, because exams love to show you a battery you've never seen before.
+At the negative side, there's lead metal. While it's being used, lead, plus sulfate, makes lead sulfate, plus two electrons. Electrons on the right. So that's oxidation. It's the anode. (0.4)
+At the positive side, there's lead dioxide. It takes two electrons, and {H plus|H⁺}, and sulfate. And it makes lead sulfate too, and water.
+So both sides turn into the same white solid. And it's a solid, so it sticks to the plates. It doesn't float away. That's why you can charge it up again. (0.5)
+And look at what else gets used up. The {H plus|H⁺}, and the sulfate. That's sulfuric acid. So as a car battery goes flat, the acid gets weaker, and the p H goes up.
+And when the engine's running, it charges the battery. Every one of those arrows turns around. You get the lead back, and the lead dioxide back, and the acid gets strong again. So a mechanic can test how full it is, just by checking how strong the acid is.
+
+# 5. What makes it rechargeable
 ## possible
 So why can you do that to a phone battery, but not to the battery in a torch?
 Well, to run a reaction backwards, you need the products. And they need to still be there, right up against the electrodes.
@@ -30,26 +39,79 @@ If they're solids that stay stuck on, that's perfect. But if they've floated off
 And there can't be any other reactions going on along the way. Otherwise you'd make something different each time.
 Nothing's perfect, though. Each time you charge it, a little bit goes wrong. A few crystals fall off. Something else gets made. And after a thousand charges, your phone doesn't last all day any more. (0.8)
 
-# 5. Now make it huge
+# 6. What's going on in your phone?
+## rocking
+And what about the one in your phone? It works in a really neat way.
+There are two stacks of thin layers, like two bookshelves. And there are lithium ions, which are tiny. They slide in between the layers, and they slide out again. (0.4)
+When you're using your phone, the lithium ions move from the negative side, to the positive side, through the liquid in the middle. And the electrons go around the outside, and run the screen.
+When you charge it, they all go back. And that's really all there is to it. They just rock backwards and forwards. So the shelves don't get used up. (0.5)
+So why does it wear out? Every time, a few of the lithium ions get stuck. They react with the liquid, and they turn into a thin layer that never comes back. And the shelves swell up a bit, and shrink again, and after a while they start to crack.
+And heat makes all of that go faster. It's just another reaction rate. So that's why you shouldn't leave your phone in a hot car.
+
+# 7. One you haven't seen before
+## nimh
+Now you try one. This is what's inside those rechargeable double A batteries. I'm going to show you two half equations. This is what happens while it's being used.
+At one electrode. M H, plus hydroxide, makes M, plus water, plus an electron. At the other one. Nickel oxide hydroxide, plus water, plus an electron, makes nickel hydroxide, plus hydroxide. (0.5)
+It looks awful. But don't read the chemicals. Just look for the electrons. Which one's the anode? (5)
+The first one. The electron's on the right. So it's been lost. Oxidation. And this is a battery being used, so the anode's the negative one. (0.3)
+Now, write what happens at the positive electrode, when it's charging. (6)
+Turn the second one around. Nickel hydroxide, plus hydroxide, makes nickel oxide hydroxide, plus water, plus an electron.
+And now the electron's on the right. So during charging, the positive one is the anode. (0.4)
+And the overall equation? Add them up. Hydroxide cancels, and water cancels. They're both just going round and round. So the liquid never gets used up.
+
+# 8. Now make it huge
 ## industry
 Let's scale it up. Say you're running a factory, and you use electrolysis to make something to sell. You don't have to remember any particular factory for the exam. But you do need to know how they think.
 Every factory has four things to decide. What's the liquid? What are the electrodes made of? What else can you add to help? And how do you stop the products from mixing? (0.8)
 
-# 6. The liquid
+# 9. The liquid
 ## melt
 First, the liquid. If you want a reactive metal, like aluminium, you can't have any water. You know why. The water would react first.
 So you have to melt it. But aluminium oxide melts at over two thousand degrees. That's a ridiculous amount of energy.
 So they mix in another compound, called cryolite. And now it melts at about nine hundred and sixty. (0.4)
 It's the same reason that you put salt on an icy road. Adding something makes the melting point go down. It saves a huge amount of energy. And energy is money. (0.8)
 
-# 7. Electrodes and barriers
+# 10. Inside an aluminium smelter
+## smelter
+Let's have a look inside one of those. Everything in there is glowing orange.
+At the bottom, there's the cathode. Aluminium ions come down, and each one picks up three electrons. And aluminium's melted at that temperature, and it's heavier than the liquid above it. So it sinks, and it collects in a pool, and they drain it out from the bottom. (0.4)
+And at the top, there are big blocks of carbon. Those are the anodes. Oxide ions come up, and they lose electrons, and they make oxygen.
+And what happens when you put hot oxygen next to hot carbon? (4)
+It burns. It makes carbon dioxide. So those blocks slowly get eaten away, and they have to put in new ones, every few weeks. (0.5)
+So that's a problem for the climate, in two ways. There's the carbon dioxide from the blocks. And there's all the electricity. Three electrons for every single atom.
+And that's why it's so good to recycle a can. Melting old aluminium takes about five percent of the energy. You don't have to push any electrons at all.
+
+# 11. Electrodes and barriers
 ## parts
 Next, the electrodes. If you're making a gas like chlorine, you want electrodes that won't react with it. So something inert.
 But if you're plating something with nickel, you use a nickel anode on purpose. As nickel comes out of the solution, the anode dissolves, and puts more back in. So the solution stays at the same strength. (0.4)
 And then, keep the products apart. When you split salt water, you get chlorine on one side, and hydrogen and sodium hydroxide on the other. If the chlorine met the hydrogen, it could explode. And if it met the hydroxide, you'd get bleach.
 So they put a membrane down the middle. It lets the sodium ions through. But it keeps everything else where it belongs. (0.8)
 
-# 8. An exam question
+# 12. Following the salt water
+## brine
+Let's go through that salt water one properly, because it's got everything in it.
+Strong salt water goes in on the left. At the anode, chloride gives up its electrons. Two chloride, makes chlorine, plus two electrons. And it has to be strong, or you'd get oxygen instead. (0.4)
+On the right, at the cathode, it's sodium ions, or water. And water wins. Two water, plus two electrons, makes hydrogen, plus two hydroxide.
+So now there's a problem. On the left, you've used up negative ions, so there are sodium ions left over. And on the right, you've made hydroxide, so that side's too negative. (0.5)
+So the sodium ions go through the membrane. They're positive, and it only lets positive ones through. They meet the hydroxide on the other side. And that's sodium hydroxide, ready to sell.
+So from salt, and water, and electricity, you get three things. Chlorine, for clean water, and plastics. Hydrogen, for fuel. And sodium hydroxide, for soap. (0.4)
+And nothing gets thrown away. That's what they mean by a good design.
+
+# 13. You be the engineer
+## design
+Now it's your turn to design one. You want to make magnesium. And you've got magnesium chloride. What do you do?
+First question. Dissolve it, or melt it? (4)
+Melt it. Magnesium's at minus {two point three six|2.36}, and water's much higher. So with any water around, you'd only get hydrogen. (0.3)
+Second. It melts at over seven hundred degrees. How could you save some energy? (4)
+Mix in another salt, to bring the melting point down. But choose one with a metal that's even lower in the table, like sodium, or calcium. Otherwise you'd plate out the wrong one.
+Third. What comes off at the anode, and what would you make it out of? (4)
+Chlorine gas. So use something that doesn't react with it, like graphite. (0.4)
+And the last one. What has to be kept apart? (4)
+The magnesium, and the chlorine. They'd react straight away, and turn back into what you started with. And you'd want to keep the air out too, because hot magnesium catches fire.
+So that's four decisions, and a reason for each of them. And the reason's where the marks are.
+
+# 14. An exam question
 ## exam
 Your turn. In the style of an exam.
 Here's a lithium ion battery. When it's being used, this happens at the negative electrode. {L I C six|LiC₆}, makes {C six|C₆}, plus a lithium ion, plus an electron. Part {A|(a)}. While it's being used, is the negative electrode the anode, or the cathode? Part {B|(b)}. Write the half equation for that same electrode while it's recharging. Part {C|(c)}. Is it the anode, or the cathode, while it's recharging? Part {D|(d)}. Why can it be recharged?
@@ -60,7 +122,7 @@ Part {B|(b)}. Just turn it around. {C six|C₆}, plus a lithium ion, plus an ele
 Part {C|(c)}. Now it's gaining an electron. That's reduction. So it's the cathode. It's still the negative electrode, though.
 Part {D|(d)}. The products stay in contact with the electrodes, and the reactions can be reversed. Say both. (0.8)
 
-# 9. Three quick questions
+# 15. Three quick questions
 ## recap
 Three quick questions.
 One. When you recharge a battery, what changes? The signs, or the names? (4)

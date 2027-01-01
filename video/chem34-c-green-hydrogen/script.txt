@@ -14,14 +14,24 @@ Most of the hydrogen in the world today is grey. It's made from natural gas.
 You take methane, and you blast it with very hot steam. And out comes hydrogen. It's cheap, and we've been doing it for a long time.
 But look at the equation. Methane, plus two water, makes carbon dioxide, plus four hydrogen. So for every four molecules of hydrogen, you get one carbon dioxide. And it came from a fossil fuel. (0.8)
 
-# 3. Splitting water
+# 3. How much carbon dioxide?
+## carbon
+So where did that five and a half kilograms come from? Let's work it out, because they could easily ask you to.
+Start with one kilogram of hydrogen. That's a thousand grams. And {H two|H₂} weighs two grams per mole. So that's five hundred moles. (0.4)
+Now the equation. Four hydrogen, for every one carbon dioxide. So divide by four. {A hundred and twenty-five|125} moles of carbon dioxide.
+Times {forty-four|44}. {Fifty-five hundred|5500} grams. Five and a half kilograms. (0.4)
+And that's just from the reaction. It takes in heat, so they've got to burn even more gas to keep it hot. So in real life, it's more like nine or ten.
+Some factories try to catch the carbon dioxide, and pump it deep underground. They call that blue hydrogen. It's better than grey. But they don't catch all of it, and it still starts with a fossil fuel. (0.5)
+And there's a brown one too. It's made from coal. Victoria's tried that, with the brown coal from the Latrobe Valley. So the colours are really just a way of asking one question. Where did it come from, and what happened to the carbon?
+
+# 4. Splitting water
 ## split
 But there's another place to find hydrogen. It's in every drop of water. You just have to pull it out.
 Two water, makes two hydrogen, plus one oxygen. And that's all. There's no carbon in there, so there's no way to make carbon dioxide.
 It's electrolysis. And it takes a lot of electricity. So that electricity has to be clean as well. If you burn coal to split water, then you haven't fixed anything. You've just moved the smoke somewhere else. (0.4)
 So green hydrogen needs two things. Water, and renewable power. (0.8)
 
-# 4. Inside the cell
+# 5. Inside the cell
 ## pem
 One way to do it is called {P E M|PEM} electrolysis. The M stands for membrane. It's a thin sheet of plastic, and it has one special talent. It lets {H plus|H⁺} ions through, and nothing else.
 Water comes in on this side. That's the anode. And it gets pulled apart. Two water, makes oxygen, plus four {H plus|H⁺}, plus four electrons.
@@ -29,13 +39,35 @@ The oxygen bubbles away. The electrons go around through the wire. And the {H pl
 And on the other side, at the cathode, they meet up again. Four {H plus|H⁺}, plus four electrons, makes two hydrogen.
 Does that look familiar? It should. It's a hydrogen fuel cell, running backwards. (0.8)
 
-# 5. Two jobs for one membrane
+# 6. Backwards, side by side
+## mirror
+Let's check that. Here's the fuel cell, on the left. And here's the PEM cell, on the right.
+In the fuel cell, hydrogen goes in. It turns into {H plus|H⁺}, and electrons. So hydrogen's at the anode. (0.3)
+In the PEM cell, {H plus|H⁺} and electrons turn back into hydrogen. So where's hydrogen now? The anode, or the cathode? (4)
+It's being made by reduction. So it's the cathode. It's the same reaction, turned around. So the name turns around too.
+And which way does the {H plus|H⁺} go? (4)
+From the anode to the cathode. In both of them. (0.4)
+So if you know one of them, you know the other. Water in, gas out. Or gas in, water out. Electricity in. Or electricity out.
+And some machines can really do both. When the sun's shining, they split water. And at night, the same box turns it back into electricity.
+
+# 7. Two jobs for one membrane
 ## membrane
 So that membrane is doing two jobs at once.
 It carries the {H plus|H⁺} ions across, to complete the circuit. And it keeps the hydrogen and the oxygen apart. You remember what happens when those two meet. (0.3)
 And these cells have another good trick. They can start up and stop very quickly. And that matters, because the wind doesn't blow all day, and clouds go past. When there's spare power, you make hydrogen. When there isn't, you stop. (0.8)
 
-# 6. Copying a leaf
+# 8. How much do you lose?
+## losses
+But you don't get all of it back. Let's follow the energy, and be honest about it.
+Start with a hundred units of electricity, from a wind farm. You split the water. And about seventy of them end up in the hydrogen. The rest just warms things up. (0.4)
+Then you've got to squash it into a tank. That costs you some more. Now you're at about sixty.
+And then you put it through a fuel cell. And about half of that turns back into electricity. So you've got thirty left, out of a hundred. (0.5)
+And if you'd just charged a battery instead? You'd get about ninety back.
+So why would anyone use hydrogen? (5)
+Because a battery's heavy, and it slowly goes flat. For a car, a battery's usually better. But for a ship, or for saving up summer sunshine until the winter, you'd need a battery the size of a building. Hydrogen's so light that it can still be worth it.
+So it isn't that one of them's good, and one of them's bad. It depends on the job.
+
+# 9. Copying a leaf
 ## leaf
 And there's another way, and it's an amazing idea. Why not skip the electricity completely?
 Plants have been splitting water with sunlight for billions of years. They don't have any wires. So could we build something that works like a leaf?
@@ -43,7 +75,17 @@ It's called artificial photosynthesis. You have a material that soaks up sunligh
 It's the same two half equations. But it goes straight from sunlight to hydrogen, all in one piece.
 It works in the lab. But so far, it isn't very efficient, and it doesn't last very long. (0.8)
 
-# 7. What's the catch?
+# 10. The parts of a fake leaf
+## parts
+They do ask about the parts, so let's name them properly. There are three.
+Number one, the light absorber. It's usually a semiconductor, or a dye. Sunlight hits it, and it knocks an electron loose. So it does the same job as the solar panel. (0.4)
+Number two, the water oxidation catalyst. That's where water gives up its electrons. Two water, makes oxygen, plus four {H plus|H⁺}, plus four electrons.
+And number three, the proton reduction catalyst. A proton's just another name for {H plus|H⁺}. So two {H plus|H⁺}, plus two electrons, makes hydrogen. (0.5)
+Now, a question. With solar panels and a PEM cell, sunlight turns into what, and then into what? (4)
+Sunlight turns into electrical energy. And that turns into chemical energy. It's two steps.
+And in the fake leaf? It goes from light energy, straight to chemical energy. One step. Every time you change energy from one kind to another, you lose some. So fewer steps could mean less waste. That's why people are so excited about it.
+
+# 11. What's the catch?
 ## catch
 So why isn't all of our hydrogen green already? There are three big problems.
 Cost. The electricity isn't free, and the machines are expensive. And the catalysts use platinum, and iridium. Iridium is one of the rarest metals on Earth.
@@ -51,7 +93,16 @@ Timing. You only get power when it's sunny, or windy. (0.3)
 And storage. Hydrogen is a very light gas, and it takes up a lot of room. So you either squash it, at hundreds of times normal pressure. Or you make it into a liquid, at minus two hundred and fifty-three degrees. And both of those take energy. (0.4)
 But every year, the catalysts get better, and the solar panels get cheaper. (0.8)
 
-# 8. Saying it in an exam
+# 12. What's it for?
+## uses
+So what would we do with all of that green hydrogen? It isn't only for buses.
+Remember ammonia? It needs huge amounts of hydrogen. And right now, nearly all of that comes from natural gas. So if you swap in green hydrogen, you've got green fertiliser. You don't even have to change the rest of the factory. (0.5)
+Or steel. To get iron out of rock, they use coal. It pulls the oxygen off, and it makes carbon dioxide. But hydrogen can pull the oxygen off as well. And then you just get water.
+And there are things that are too big, or too far away, to run on a battery. Ships. Some trucks. Maybe planes, one day.
+And Australia's got a lot of sunshine, and a lot of wind, and a lot of empty space. So it might end up selling sunshine to other countries, in the form of hydrogen. (0.4)
+So if a question asks why it matters, those are good examples. They're things that you can't just plug in.
+
+# 13. Saying it in an exam
 ## link
 When they ask you about this, they nearly always want you to link it to green chemistry. So let's line them up.
 Water, instead of natural gas. That's a renewable feedstock.
@@ -59,7 +110,16 @@ No carbon dioxide to clean up. That's preventing waste.
 And better catalysts, so you need less electricity. That's catalysis, and energy efficiency. (0.4)
 And always give both sides. What's good about it, and what's still a problem. Then finish with a judgement. (0.8)
 
-# 9. An exam question
+# 14. An answer that evaluates
+## evaluate
+So let's see what a really good one looks like. The question says, evaluate the two methods. Evaluate is a special word. It means, weigh them up, and then decide.
+First, the methane way. It's cheap, and it works all day. But it uses a fossil fuel, and it releases one carbon dioxide for every four hydrogen. (0.4)
+Then, the electrolysis way. It uses water, which is a renewable feedstock. With wind power, it doesn't release any carbon dioxide. But it's expensive, and it needs rare metals, and the wind comes and goes.
+And then the bit that most people leave out. So which one's better? (0.4)
+Electrolysis with renewable energy fits the green chemistry principles better, because it prevents waste, and it uses a renewable feedstock. The high cost is a problem now, but better catalysts could bring it down. (0.5)
+So it's one good thing and one bad thing about each. And then a decision, with a reason. If you don't pick one, you haven't evaluated.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 An island uses solar panels to run a {P E M|PEM} electrolysis cell, and stores the hydrogen. Part {A|(a)}. Write the half equation at the anode. Part {B|(b)}. Give two jobs that the membrane does. Part {C|(c)}. Compare this with making hydrogen from methane. Give one advantage, and one disadvantage.
@@ -69,7 +129,7 @@ Part {A|(a)}. The anode is where water gets oxidised. Two water, makes oxygen, p
 Part {B|(b)}. It lets {H plus|H⁺} ions through, from the anode to the cathode. And it keeps the hydrogen and the oxygen apart. (0.3)
 Part {C|(c)}. It doesn't release any carbon dioxide, and methane does. But it costs more, and it only works when the sun's out. Methane can run all night. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. What makes hydrogen green? (4)
