@@ -18,6 +18,17 @@ Animated, narrated videos, made with [HyperFrames](https://github.com/heygen-com
 | `chem34-c-echem-series` | Chemistry 3/4: Using the electrochemical series |
 | `chem34-c-fuel-cells` | Chemistry 3/4: Fuel cells |
 | `chem34-c-faraday-cells` | Chemistry 3/4: Faraday's laws for galvanic and fuel cells |
+| `chem34-c-rates` | Chemistry 3/4: Collision theory and the rate of reaction |
+| `chem34-c-catalysts` | Chemistry 3/4: Catalysts |
+| `chem34-c-equilibrium` | Chemistry 3/4: Reversible reactions and dynamic equilibrium |
+| `chem34-c-kc` | Chemistry 3/4: The equilibrium constant Kc and the reaction quotient Q |
+| `chem34-c-ice` | Chemistry 3/4: Equilibrium calculations (ICE tables) |
+| `chem34-c-le-chatelier` | Chemistry 3/4: Le Chatelier's principle |
+| `chem34-c-industrial` | Chemistry 3/4: Optimising rate and yield in industry |
+| `chem34-c-electrolysis` | Chemistry 3/4: Electrolysis: predicting the products |
+| `chem34-c-commercial-cells` | Chemistry 3/4: Commercial electrolytic cells and rechargeable cells |
+| `chem34-c-green-hydrogen` | Chemistry 3/4: Producing green hydrogen |
+| `chem34-c-faraday-electrolysis` | Chemistry 3/4: Faraday's laws in electrolysis |
 | `eng34-units12` | English Language: Units 1 and 2 for Units 3 and 4 |
 
 Run these inside a lesson folder:
@@ -27,4 +38,4 @@ Run these inside a lesson folder:
 3. `node ../common/check-frames.mjs` (after `python3 ../common/mk.py`) draws the whole film quickly and lists any moment where a scene fails; such a frame would be solid red in the video. Always run it before rendering.
 4. `node ../common/render.mjs out.mp4` builds and renders about six times faster than `bash ../common/render.sh out.mp4`, which uses HyperFrames itself (Node 22.19+, FFmpeg; it fetches HyperFrames 0.10.81). Both draw the same page.
 
-For the chemistry films: a scene file whose first line mentions `chem.js` also gets `common/assets/chem.js` (equations, energy profiles, working, quiz and exam scenes). `python ../common/estimate.py` makes estimated timings before the voice exists, and `node ../common/shots.mjs name chapter…` lays out a frame from the end of every sentence. `python common/speaker.py lesson…` (from `video/`) records several lessons' lines with four workers, and `hear.py` transcribes the result and lists lines whose words differ.
+For the chemistry films: a scene file whose first line mentions `chem.js` also gets `common/assets/chem.js` (equations, energy profiles, working, quiz and exam scenes). `python ../common/estimate.py` makes estimated timings before the voice exists, and `node ../common/shots.mjs name chapter…` lays out a frame from the end of every sentence. `node ../common/overlaps.mjs` lists text that sits on other text or runs off the picture. `python common/speaker.py lesson…` (from `video/`) records several lessons' lines with four workers, and `hear.py` transcribes the result and lists lines whose words differ.

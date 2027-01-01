@@ -45,6 +45,7 @@ function text(s, x, y, o = {}) {
   const w = measure(s, o), size = o.size || 48; let X = x - (o.align === "mid" ? w / 2 : o.align === "end" ? w : 0);
   if (o.name) box(o.name, X, y - size * .74, w, size * .94);
   const words = o.from === undefined ? [s] : s.split(/(?<= )/); c.save(); c.lineJoin = "round";
+  if (window.TX && (o.from === undefined || o.t > o.from + words.length * (o.gap ?? .09) + .5)) { const m = c.getTransform(), k = Math.hypot(m.a, m.b); TX.push({ s, x: m.a * X + m.c * y + m.e, y: m.b * X + m.d * y + m.f - size * k * .72, w: w * k, h: size * k * .9, a: c.globalAlpha, r: Math.abs(m.b) > .05 }); } // for common/overlaps.mjs
   words.forEach((wd, i) => { const p = o.from === undefined ? 1 : seg(o.t, o.from + i * (o.gap ?? .09), .42, E.out), ww = measure(wd, o);
     if (p > 0) put({ x: X, y: y + (1 - p) * size * .5, a: p }, () => { let q = 0; for (const [part, k, dy] of runs(wd)) { c.font = font(o, k); if (o.halo) { c.strokeStyle = o.halo; c.lineWidth = size * .2; c.strokeText(part, q, dy * size); } c.fillStyle = o.fill || "#fff"; c.fillText(part, q, dy * size); q += c.measureText(part).width; } });
     X += ww; });

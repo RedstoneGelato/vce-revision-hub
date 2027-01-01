@@ -4,7 +4,7 @@
 # 1. The same gas, a different story
 ## hook
 Here are two tanks of hydrogen. They're exactly the same. Same gas, same formula, and they burn the same way.
-But one of them put five and a half kilograms of carbon dioxide into the air, for every kilogram of hydrogen. And the other one didn't put in any at all. (0.5)
+But one of them put at least five and a half kilograms of carbon dioxide into the air, for every kilogram of hydrogen. And the other one didn't put in any at all. (0.5)
 You can't tell by looking at it. You have to ask where it came from.
 So people give them colours. The dirty one is called grey hydrogen. And the clean one is called green. Let's see how you make the green one. (0.6)
 
