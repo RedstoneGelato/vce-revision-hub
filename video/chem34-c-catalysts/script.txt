@@ -15,7 +15,18 @@ Now somebody digs a tunnel, halfway up. It's the same two towns. The mountain ha
 That's what a catalyst does. The mountain is the activation energy. And the catalyst gives the reaction a different path, with a lower activation energy.
 Be careful how you say that. It doesn't push people over the mountain. And it doesn't make the mountain smaller. It opens another way through. So the words to use are, an alternative pathway, with a lower activation energy. (0.8)
 
-# 3. On an energy profile
+# 3. How do you prove it?
+## prove
+How would you prove that the black powder really was a catalyst? This turns up as an experiment question, so let's plan it.
+You need to show two things. That it made the reaction faster. And that it didn't get used up.
+So take two beakers of hydrogen peroxide. The same volume, the same concentration, and the same temperature. Put {nought point five|0.50} grams of the powder in one of them, and nothing in the other one. And measure the gas. (0.4)
+If the one with the powder makes gas much faster, that's the first half done.
+And when it's finished, filter the powder out. Wash it, and dry it, and weigh it again. {Nought point five|0.50} grams. So it's all still there. And that's the second half. (0.5)
+Why does it have to be dry? (4)
+Because any water that's left on it will add to the mass. So you heat it, and weigh it, and heat it again, until the mass stops changing.
+And here's a quick extra check. Take that same powder, and drop it into some fresh peroxide. It fizzes just as well the second time.
+
+# 4. On an energy profile
 ## profile
 Let's draw that properly. Here's an energy profile. Reactants on the left, and products on the right, and the hill in between.
 With the catalyst, the hill is lower. That's the new path. (0.3)
@@ -23,7 +34,20 @@ But look at the two ends. The reactants are in the same place. The products are 
 You don't get any more energy out. You don't get a different product. You just get there faster.
 And coming back the other way, that hill is lower too, by the same amount. So a catalyst speeds up the forward reaction, and the reverse reaction. Hold onto that. It's going to matter in the next lesson. (0.8)
 
-# 4. On the other graph
+# 5. Read the hill
+## hills
+Let's put some numbers on that picture, because there are four different things they can ask you for.
+The reactants are at {seventy|70}. The products are at {thirty|30}. The top of the big hill's at {a hundred and fifty|150}. And with the catalyst, the top's at {a hundred and ten|110}.
+First one. What's the activation energy, without the catalyst? (4)
+From the reactants, up to the top. {A hundred and fifty|150}, take away {seventy|70}. {Eighty|80}. (0.3)
+And with the catalyst? (4)
+{A hundred and ten|110}, take away {seventy|70}. {Forty|40}.
+Now go backwards. What's the activation energy for the reverse reaction, without the catalyst? (5)
+Start from the products. {A hundred and fifty|150}, take away {thirty|30}. {A hundred and twenty|120}. And with the catalyst, {a hundred and ten|110}, take away {thirty|30}. {Eighty|80}. (0.4)
+Did you see what happened? The catalyst took {forty|40} off the forward one. And it took {forty|40} off the reverse one. It's the same hill, so it comes down by the same amount from both sides.
+And {delta H|ΔH}? {Thirty|30}, take away {seventy|70}. Minus {forty|40}. We didn't even look at the top of the hill. So the catalyst can't change it.
+
+# 6. On the other graph
 ## curve
 Now let's go back to last lesson's graph. The hill of particles, with the bar for the activation energy.
 When we heated it up, the hill changed shape, and the bar stayed where it was.
@@ -31,7 +55,16 @@ With a catalyst, it's the other way round. The temperature hasn't changed, so th
 And now look at the area past it. So many more particles can make it. And we didn't have to heat anything.
 Heating changes the curve. A catalyst moves the line. If you remember that, you'll never mix up the two graphs. (0.8)
 
-# 5. What does it really do?
+# 7. Say it in full
+## fullmarks
+Now let's put it all together, with both graphs, because this is a favourite question. Hydrogen peroxide breaks down slowly. Add manganese dioxide, and it's fast. Explain why, using both graphs.
+Here's how I'd build it. Start with what the catalyst does. It provides an alternative pathway, with a lower activation energy. (0.4)
+Then go to the energy profile. The top is lower. The reactants and the products haven't moved. So {delta H|ΔH} is the same.
+Then go to the other graph. The temperature's the same, so the curve's the same. But the activation energy line is further left. So a greater proportion of the particles are past it. (0.5)
+And then finish it. So there are more successful collisions, every second. So the rate goes up.
+That last sentence is the one that gets left out. People explain the graph beautifully, and then they stop. But the question said, why is it faster. So you have to come all the way back to the rate.
+
+# 8. What does it really do?
 ## surface
 So what's really happening, on the surface of a catalyst? Let's watch hydrogen and ethene, on a piece of nickel.
 The gas molecules land on the metal, and they stick. The word for that is adsorb. With a D. They're holding on to the surface. (0.3)
@@ -40,21 +73,51 @@ And they're sitting right next to each other, already facing the right way. So i
 Then the new molecule lets go, and floats off. And the metal is free again, and ready for the next one. That's why it never gets used up. It joins in, and then it gets handed back. (0.5)
 When the catalyst is a solid, and the reactants are gases, like this, we call it a heterogeneous catalyst. It just means, in a different state. And they use it as a fine powder, or a mesh, because more surface means more places to land. (0.8)
 
-# 6. Catalysts around you
+# 9. Two kinds, and how to ruin one
+## poison
+So that kind was a solid, with gases. And sometimes it's all in one. If the catalyst is dissolved in the same liquid as the reactants, it's called homogeneous. It means, the same state.
+A homogeneous one mixes in perfectly. But then you've got to get it back out at the end, and that can be hard. A solid one just stays where it is, and the gas flows past it. That's why factories like solids. (0.5)
+But a solid catalyst can be poisoned. Remember, everything happens on the surface. So what if something else lands there, and never lets go? Then there's nowhere left for the real reactants to land.
+That's what used to happen with lead. People used to put it in petrol. And when they started fitting catalytic converters to cars, the lead stuck to the platinum, and ruined it. So they had to take it out of the petrol. (0.5)
+So a catalyst doesn't get used up by the reaction. But it can still stop working. Those aren't the same thing, and it's worth being careful about it.
+
+# 10. Catalysts around you
 ## around
 And they're everywhere, once you start looking.
 Under nearly every car there's a catalytic converter. Nasty gases go in one end, and they meet a thin layer of platinum and other metals. And what comes out is mostly nitrogen, and carbon dioxide, and water.
 The ammonia in fertiliser is made with iron as the catalyst. That helps to feed about half the people on Earth. (0.3)
 And there are thousands of them inside you. They're called enzymes. Chew on a piece of bread for a while, and it starts to taste sweet. That's an enzyme in your spit, turning the starch into sugar. We'll come back to those in Unit 4. (0.8)
 
-# 7. Why it's green
+# 11. Heat it, or use a catalyst?
+## choose
+So if a factory wants to go faster, it's got two choices. It can turn up the heat. Or it can find a catalyst. Let's compare them.
+Heating works for nearly everything. And it's simple. But you've got to keep paying for the fuel, every single day. And some things break down if they get too hot. (0.4)
+And there's another problem with it, which we'll meet very soon. For some reactions, if you heat them up, you actually end up with less product. That sounds impossible, but it's true.
+A catalyst doesn't have that problem. You pay for it once, and it might last for years. But somebody has to find one that works for your reaction, and it might be made of platinum. (0.5)
+So in real life, they use both. They use a catalyst, so that it goes quickly enough at a medium temperature. Not cold. But not as hot as it would've been.
+
+# 12. Why it's green
 ## green
 Chemists get very excited about catalysts, and it's not only because they're fast.
 Without one, a factory might have to run at a thousand degrees to go quickly enough. With one, it might only need four hundred. And all of that heat has to come from somewhere. So you burn less fuel, and you make less carbon dioxide. (0.3)
 And a good catalyst is picky. It helps the reaction that you want, and not the ones you don't. So there's less waste.
 That's why catalysis is one of the green chemistry principles in your data book. If a question asks you to link them, say what it saves. Less energy, or less waste. (0.8)
 
-# 8. An exam question
+# 13. True or false?
+## truefalse
+Let's finish with a quick game. True or false.
+A catalyst gives the particles more energy. (4)
+False. It doesn't touch the particles. It lowers how much they need. Only heat gives them more energy. (0.3)
+A catalyst takes part in the reaction. (4)
+True. It does join in. It grabs the reactants, and lets go of the products. It just comes back to how it was. So don't say that it doesn't react. Say that it isn't used up.
+A catalyst lowers the activation energy, so {delta H|ΔH} gets smaller. (4)
+False. {delta H|ΔH} only cares about the two ends. (0.4)
+A catalyst can make a reaction happen that could never happen by itself. (5)
+False. It's a tunnel between two towns. If there's no second town, a tunnel won't help. It can only speed up something that was already possible.
+And the last one. With a catalyst, you get more product. (4)
+False. You get the same amount, sooner. If you got that one, you're ready for the exam question.
+
+# 14. An exam question
 ## exam
 Your turn. In the style of an exam.
 Ethene reacts with hydrogen to make ethane, and {delta H|ΔH} is minus {one hundred and thirty-seven|137} {kilojoules per mole|kJ per mole}. With a nickel catalyst, the activation energy is {eighty|80}. Part {A|(a)}. What happens to {delta H|ΔH} when the nickel is added? Part {B|(b)}. What's the activation energy for the reverse reaction, with the catalyst? Part {C|(c)}. Explain why the catalyst increases the rate.
@@ -65,7 +128,7 @@ Part {B|(b)}. Going backwards, you start at the bottom, with the products. So fi
 Part {C|(c)}. The nickel gives an alternative pathway, with a lower activation energy. So at the same temperature, a greater proportion of collisions have enough energy. So there are more successful collisions per second. (0.3)
 Three steps. Pathway, proportion, per second. (0.8)
 
-# 9. Three quick questions
+# 15. Three quick questions
 ## recap
 Three quick questions.
 One. On the particle graph, what does a catalyst change? (4)

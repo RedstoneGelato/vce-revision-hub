@@ -31,7 +31,15 @@ Now the oxygen side. Oxygen, plus four {H plus|H⁺}, plus four electrons, makes
 To add them up, double the hydrogen line, so there are four electrons in each. The electrons cancel. And the four {H plus|H⁺} cancel too.
 And what's left is two hydrogen, plus oxygen, makes two water. It's the same as the balloon. Just without the bang. (0.8)
 
-# 5. The alkaline version
+# 5. How much voltage?
+## stack
+So how many volts do you get? You already know how to work that out. Find the two lines in the table. Oxygen's at {one point two three|1.23}. Hydrogen's at zero. So the gap is {one point two three|1.23} volts. (0.4)
+And that's not very much. It's less than a torch battery. And a bus needs hundreds of volts. So what do they do?
+They stack them. You put one cell on top of another, like slices of bread, and the voltages add up. So if each one gives {one point two three|1.23}, then a hundred of them would give {a hundred and twenty-three|123}. (0.5)
+In real life, each cell gives a bit less. It's more like {nought point seven|0.7} of a volt, when it's working hard. Some of it gets used up inside. So a real bus might have several hundred of them, stacked together in one box.
+And remember that {one point two three|1.23} is the most you could get. At standard conditions. If a question asks you for the maximum voltage, that's the one they want.
+
+# 6. The alkaline version
 ## alkali
 That one had an acid in the middle. But some fuel cells use an alkaline electrolyte instead. And then, there's no {H plus|H⁺} around. There's hydroxide.
 So the half equations have to change. Hydrogen, plus two hydroxide, makes two water, plus two electrons.
@@ -40,14 +48,26 @@ This time it's the hydroxide ions that cross the middle. They're made on the oxy
 But add them up, and you get the same thing again. Two hydrogen, plus oxygen, makes two water.
 So always look for that one word in the question. Acidic, or alkaline. It decides which ion you're allowed to use. (0.8)
 
-# 6. The electrodes
+# 7. Acid or alkaline? Side by side
+## sides
+Let's put the two of them next to each other, and I'll test you.
+Here's the first one. In the acidic cell, which side makes the water? (4)
+The oxygen side. The {H plus|H⁺} goes across, and meets the oxygen there. So the water comes out at the cathode.
+And in the alkaline one? (4)
+It's the hydrogen side. The hydroxide goes across, and meets the hydrogen. So the water comes out at the anode. (0.5)
+Here's another one. In the acidic one, which way does the ion go? With the electrons, or against them? (4)
+{H plus|H⁺} goes from the anode to the cathode. And so do the electrons, around the outside. So they're going the same way, just by different roads.
+And in the alkaline one, the hydroxide goes from the cathode back to the anode. So it's like a loop. Electrons go across the top, and hydroxide comes back underneath. (0.5)
+But here's what never changes. Hydrogen always goes to the anode. Oxygen always goes to the cathode. The anode's always negative. And the overall equation's always the same. So only the ion in the middle changes, and where the water comes out.
+
+# 8. The electrodes
 ## electrodes
 Now, the electrodes in a fuel cell are a bit special. They're full of tiny holes, like a sponge. The word is porous.
 Why? Well, for hydrogen to react, three things have to be in the same place. The gas, the electrolyte, and the solid electrode. On a flat sheet, there isn't much room for that. But a sponge has a huge amount of surface, tucked away inside all those little holes.
 So more gas can react every second. You get a faster reaction, and a bigger current. (0.4)
 And they're coated with a catalyst, which is often platinum. It helps the hydrogen molecules to come apart. Without it, the cell would be much too slow to move a bus. (0.8)
 
-# 7. Other fuels
+# 9. Other fuels
 ## others
 And it doesn't have to be hydrogen. You can run a fuel cell on methane, or methanol, or ethanol. The fuel always goes to the anode, and gets oxidised. And oxygen always goes to the cathode.
 Let's do methane, in acid. We need the half equation. So we use the five steps.
@@ -56,7 +76,25 @@ Now the hydrogens. Four in the methane, and four in the water. That's eight. So 
 And the right side is plus eight. So add eight electrons. And you're finished. (0.4)
 Eight electrons, from one little molecule. But look what else came out. Carbon dioxide. So a methane fuel cell still adds to the greenhouse effect. (0.8)
 
-# 8. Is it worth it?
+# 10. Finish the methane cell
+## methane
+We only did half of that one. Let's finish it, because the whole equation has a surprise in it.
+The methane side gives eight electrons. And the oxygen side is the same as always. Oxygen, plus four {H plus|H⁺}, plus four electrons, makes two water.
+Eight and four. So double the oxygen line. Two oxygens, plus eight {H plus|H⁺}, plus eight electrons, makes four water. (0.4)
+Now add them together. The electrons cancel. The {H plus|H⁺} cancels, eight and eight. And there are two waters on the left, and four on the right. So take two from each side.
+And what's left? Methane, plus two oxygen, makes carbon dioxide, plus two water. (0.5)
+Do you recognise it? It's exactly the same as burning methane. Every time. The overall equation for a fuel cell is always the same as the equation for burning that fuel. So that's a great way to check yourself.
+And it tells you something else. It makes just as much carbon dioxide for every mole as a fire does. But you get more electricity out of it. So for every unit of energy you use, you're making less.
+
+# 11. Three things people get wrong
+## wrong
+Let me clear up three things that come up every year.
+First. People write that a fuel cell burns hydrogen. It doesn't. Nothing's on fire. If it was burning, the electrons would jump straight across, and you'd only get heat. Say that the hydrogen is oxidised. (0.5)
+Second. People say that a fuel cell stores energy. It doesn't do that either. The tank stores the hydrogen. The fuel cell's just the thing that turns it into electricity. It's like the difference between a petrol tank, and an engine.
+And third. People think that you need to recharge it. You don't. You just fill it up again. It takes a few minutes, like filling up a car. That's a real advantage over a battery, for something like a bus that has to work all day. (0.5)
+So if you see the words, recharge a fuel cell, in a list of answers, that one's wrong.
+
+# 12. Is it worth it?
 ## worth
 So why go to all this trouble? Why not just burn the hydrogen?
 Because burning is a long way round. Chemical energy turns into heat. Then the heat pushes a piston. Then the piston turns the wheels. And you lose energy at every step. A petrol engine turns about a quarter of its fuel into movement.
@@ -66,7 +104,28 @@ So what's the catch? Platinum is rare, and it costs a lot. Hydrogen is a gas, so
 And most hydrogen is made from natural gas, and that gives off carbon dioxide. So the bus might be clean, but the factory wasn't. (0.5)
 To fix that, you can make the hydrogen by splitting water, with electricity from the sun, or the wind. We call that green hydrogen. (0.8)
 
-# 9. An exam question
+# 13. Green chemistry, with a fuel cell
+## green
+And there's one more kind of question that you should be ready for. They'll tell you about some new invention, and ask you which green chemistry principle it matches. Let's practise.
+A company makes a better membrane, so that less energy gets wasted as heat inside the cell. Which principle? (4)
+Design for energy efficiency. You're getting more useful energy from the same amount of fuel. (0.3)
+Another company makes hydrogen by splitting water, using wind power. (4)
+That's about renewable feedstocks. The thing you start with is water, and it isn't going to run out.
+And a farm runs a fuel cell on biogas, made from cow manure. (4)
+Renewable feedstocks again. (0.4)
+And when you write your answer, don't just name the principle. Join it to the thing they told you about. Like this. It uses wind power to split water, so the hydrogen comes from a renewable feedstock, and not from natural gas. That's the word, so. It does a lot of work.
+
+# 14. The compare question
+## compare
+And here's the big one. Compare a hydrogen fuel cell with a primary cell. It might be worth four marks. So how do you plan it?
+Start with what's the same. They both turn chemical energy into electrical energy. They both use a redox reaction that happens by itself. And in both of them, the anode is negative, and the cathode is positive. (0.5)
+Then what's different. And do it in pairs, so that each sentence has both of them in it.
+The primary cell has all of its reactants sealed inside. But the fuel cell gets them from outside, all the time.
+So the primary cell stops when they run out. But the fuel cell keeps going for as long as you feed it. (0.4)
+And in a primary cell, the electrode is often one of the reactants, like the zinc, so it gets eaten away. But in a fuel cell, the electrodes don't get used up. They're porous, and they've got a catalyst on them.
+So did you hear the word, but, in the middle of each one? That's what makes it a comparison. If you write one paragraph about fuel cells, and then another one about batteries, you've made the examiner do the comparing for you.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 A small fuel cell for laptops runs on methanol, {C H three O H|CH₃OH}, with an acidic electrolyte. The methanol turns into carbon dioxide. Part {A|(a)}. Write the half equation at the anode. Part {B|(b)}. Which way do the {H plus|H⁺} ions move? Part {C|(c)}. Give one advantage, and one disadvantage, of using methanol instead of hydrogen.
@@ -78,7 +137,7 @@ Part {B|(b)}. They're made at the anode, and they're used at the cathode. So the
 Part {C|(c)}. Methanol is a liquid, so it's much easier to store and to carry. But it makes carbon dioxide, and hydrogen doesn't. (0.5)
 See how each of those compares the two? Don't just say, it's easy to store. Say, it's easier than hydrogen, because. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. What's the main difference between a fuel cell, and a primary cell? (4)

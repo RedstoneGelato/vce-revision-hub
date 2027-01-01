@@ -24,14 +24,35 @@ Or keep the same people, and push the walls in. That's pressure, for a gas. It's
 And then there's surface area. If you've got a big lump of something, only the outside can react. All the particles in the middle are just sitting there, waiting. So crush it up, and now there's outside everywhere. That's why you start a campfire with little sticks, and not with a log. (0.4)
 All three of those do the same job. They make collisions more frequent. Learn that word. Frequent. It's the word the examiners are looking for. (0.8)
 
-# 4. Better collisions
+# 4. Spot the right sentence
+## frequent
+Let me show you why that one word matters so much. Here are two answers from two students. The question was, why does more concentrated acid react faster?
+The first one wrote, there are more particles, so there are more collisions.
+The second one wrote, there are more particles in the same volume, so collisions are more frequent. (0.4)
+Who gets the mark? (4)
+The second one. Think about the first answer. A big bucket of weak acid has lots of particles too. And it has lots of collisions. But it isn't any faster. What matters is how crowded they are, and how often they hit. (0.5)
+So for each one, there's a short sentence. Concentration. More particles in each litre, so collisions are more frequent.
+Pressure. The same particles in less space, so collisions are more frequent.
+Surface area. More particles at the surface, where they can be hit. So collisions are more frequent. (0.4)
+They've all got the same ending. You just change the beginning.
+
+# 5. Better collisions
 ## temp
 Now temperature is different. Let's warm it up, and see why.
 The particles move faster. So yes, they do hit each other a little bit more often. But that's not the main thing. The main thing is that they hit harder. (0.3)
 Think about a class of students trying to jump over a bar. On a normal day, maybe two of them can do it. Now give everyone slightly bouncier shoes. Everyone only jumps a little bit higher. But suddenly ten of them get over. (0.4)
 That's why warming something by just ten degrees can nearly double the rate. You didn't double the energy. You got a lot more of them over the bar. (0.8)
 
-# 5. The energy graph
+# 6. Food, fevers and fridges
+## fridge
+Let's use that. Say a reaction doubles its speed for every ten degrees. That's a rough rule, but it's close enough for lots of things.
+Milk in the fridge is at about four degrees. On the bench, it might be {twenty-four|24}. That's two steps of ten. So it's twice as fast, and then twice as fast again. Four times. (0.5)
+And on a hot summer day, at {thirty-four|34}? Double it again. Eight times as fast. So milk that lasts a week in the fridge is off by tomorrow.
+And it works the other way too. A freezer's at minus eighteen. That's another two steps down from the fridge. So everything happens about four times slower again. It's the same reaction. It's just waiting. (0.4)
+And this is why you cook food, as well. At a hundred degrees, an egg goes solid in a few minutes. At {twenty|20} degrees, it never does.
+So when you heat something, you're not making a new reaction happen. You're making the same one happen sooner.
+
+# 7. The energy graph
 ## curve
 There's a graph that shows this, and it comes up all the time. It has a long name. The {Maxwell Boltzmann|Maxwell–Boltzmann} distribution.
 Along the bottom is energy. Up the side is the number of particles. So it's a hill. A few particles are slow, over here. Most of them are in the middle. And a few are really fast, out in the tail. (0.3)
@@ -40,7 +61,20 @@ Now heat it up. The hill gets lower, and it stretches out to the right. And the 
 Notice the bar didn't move. The activation energy is the same. It's the particles that changed.
 So in an exam, you'd say this. At the higher temperature, a greater proportion of collisions have energy greater than the activation energy. So there are more successful collisions, every second. (0.8)
 
-# 6. Measuring a rate
+# 8. What changes, and what doesn't
+## read
+That graph is easy to get wrong, so let's check it together. I'll ask, and you answer first.
+When you heat it up, does the total area under the curve change? (4)
+No. The area is all the particles. And you've still got the same number of particles. So if the hill gets wider, it has to get lower. (0.4)
+What happens to the peak? (4)
+It moves to the right, and it comes down. So the most common energy is a bit higher, but fewer particles have exactly that energy.
+What if you add more particles, at the same temperature? (5)
+Then the whole hill gets taller. But it doesn't move sideways. The peak's in the same place, because the temperature's the same. (0.5)
+And what would a catalyst do to it? (4)
+Nothing at all, to the curve. It moves the line. The bar comes down to the left. We'll do that next time.
+So that's three different changes, and three different pictures. Hotter. It spreads out to the right. More particles. It gets taller. And a catalyst. Only the line moves.
+
+# 9. Measuring a rate
 ## measure
 So how do you actually measure how fast something's going? You watch something that changes.
 If it makes a gas, you can catch it in a syringe, and read the volume. Or leave it open on a balance, and watch the mass go down as the gas floats away. Or you could watch a colour fade, or the {P H|pH} change. (0.4)
@@ -50,7 +84,25 @@ Then it starts to bend over. The particles are getting used up, so they meet les
 And then it goes flat. Something has run out. In this case, it's the magnesium. So it's finished. (0.4)
 How steep the line is tells you how fast. And how high it ends up tells you how much. Keep those two apart. (0.8)
 
-# 7. Changing the graph
+# 10. Reading the numbers
+## gradient
+Let's get some actual numbers off a graph. Examiners say that lots of students write, it got slower, and then they stop. They want you to use the graph.
+In the first ten seconds, the gas went from zero, to {forty|40} millilitres. So that's {forty|40}, divided by ten. Four millilitres every second. (0.4)
+Now look at later on. Between {thirty|30} seconds and {forty|40} seconds, it went from {eighty-five|85}, to {ninety-seven|97}. That's only twelve, in ten seconds. So it's {one point two|1.2} millilitres every second.
+So here's the good answer. The average rate fell from four millilitres per second, in the first ten seconds, to {one point two|1.2}, between {thirty|30} and {forty|40} seconds. (0.5)
+And when did it stop? When the line goes flat. At about {two minutes|120 s}. And it flattened at {a hundred and twenty-two|122} millilitres.
+So that sentence has times in it, and it has values in it. And you could check every one of them on the graph. That's what, refer to the graph, means.
+
+# 11. Does that height make sense?
+## height
+And can we check that height? {A hundred and twenty-two|122} millilitres. Did it have to be that number?
+There was {nought point one two|0.12} grams of magnesium. Divide by {twenty-four point three|24.3}. That's {nought point nought nought four nine|0.0049} moles. (0.3)
+Each magnesium makes one hydrogen. So that's the same number of moles of hydrogen. Times {twenty-four point eight|24.8} litres. And that's {nought point one two two|0.122} litres. {A hundred and twenty-two|122} millilitres. It matches.
+So the height of the line is just stoichiometry. It's how much you started with. It's got nothing to do with how fast. (0.5)
+And what if the student only got {a hundred and ten|110}? Where could the gas have gone?
+Maybe some of it got out, before they put the stopper in. That happens all the time. Or maybe the tube had a small leak. Or the syringe got stuck. And if they ask how to fix it, be exact. Say, hang the magnesium above the acid, put the stopper in, and then drop it.
+
+# 12. Changing the graph
 ## change
 And that's what they love to test. Change something, and ask what the new line looks like.
 Let's crush the magnesium into powder, but use the same mass. It's got more surface, so it's faster. The line is steeper. But there's still the same amount of magnesium. So it ends up at the same height. (0.3)
@@ -58,7 +110,18 @@ What if we warm the acid instead? It's the same answer. Steeper, and the same he
 Now what if we use half as much magnesium? Now there's less to react. So it ends up at half the height. (0.4)
 So always ask yourself two questions. Did I change how often, or how hard, they hit? That's the steepness. And did I change the amount of the thing that runs out? That's the height. (0.8)
 
-# 8. An exam question
+# 13. Draw the new line
+## draw
+Let's do some more of those, and this time, you draw it in the air with your finger.
+Here's our line. Number one. Use the same magnesium, but the acid's half as concentrated. There's still plenty of acid. (5)
+It's not as steep. And it ends at the same height. It just takes longer to get there.
+Number two. Use twice as much magnesium ribbon. There's still plenty of acid. (5)
+It's steeper, because there's more surface for the acid to hit. And it ends twice as high. (0.4)
+Number three. Use a bigger beaker of acid, at the same concentration. (5)
+Nothing changes. It's just as crowded, so they hit just as often. And it was never the acid that was running out. So it's exactly the same line. (0.5)
+That last one catches everybody. More of something isn't the same as more concentrated. A bigger swimming pool isn't more crowded, if you let in more people to match.
+
+# 14. An exam question
 ## exam
 Your turn. In the style of an exam.
 One gram of marble chips is dropped into plenty of acid. The carbon dioxide is collected, and its volume is graphed. Part {A|(a)}. Explain why the graph is steepest at the start. Part {B|(b)}. The same mass of marble is used again, but as a powder. Describe how the graph would be different. Part {C|(c)}. Explain, using collisions, why warming the acid makes the reaction faster.
@@ -68,7 +131,7 @@ Part {A|(a)}. At the start, the acid is at its most concentrated, and the chips 
 Part {B|(b)}. It'd be steeper at the start, because powder has a bigger surface area. But it would level off at the same volume, because the amount of marble is the same. Say both halves. (0.3)
 Part {C|(c)}. At the higher temperature, a greater proportion of collisions have energy above the activation energy. So there are more successful collisions per second. And they're a bit more frequent, too. (0.8)
 
-# 9. Three quick questions
+# 15. Three quick questions
 ## recap
 Three quick questions.
 One. What three things does a successful collision need? (4)

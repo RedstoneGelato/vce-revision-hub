@@ -302,7 +302,7 @@
        "h": "Energy per mole, per gram and per litre",
        "p": [
         "The data book gives molar heats of combustion in kJ mol⁻¹. To compare fuels by mass, divide by the molar mass. Methane: \\(\\dfrac{890}{16.0} = 55.6\\ \\mathrm{kJ\\ g^{-1}}\\). Ethanol: \\(\\dfrac{1360}{46.0} = 29.6\\ \\mathrm{kJ\\ g^{-1}}\\). Ethanol releases less energy per gram because it is already partly oxidised: it contains an oxygen atom.",
-        "For liquid fuels, energy per litre matters for storage: multiply the energy per gram by the density in g L⁻¹. Hydrogen has the highest energy per gram of any fuel (about 141 kJ g⁻¹) but, as a gas, a very low energy per litre, which is why storing it is a challenge."
+        "For liquid fuels, energy per litre matters for storage: multiply the energy per gram by the density in g L⁻¹. Hydrogen has the highest energy per gram of any fuel (about 143 kJ g⁻¹) but, as a gas, a very low energy per litre, which is why storing it is a challenge."
        ],
        "check": [
         [

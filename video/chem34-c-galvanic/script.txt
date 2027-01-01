@@ -31,7 +31,16 @@ The first beaker is too positive, so the negative nitrate ions go there. And the
 Both sides stay balanced, and the electrons can keep on flowing. And the light comes on. (0.5)
 So be careful with this. Electrons go through the wire. Ions go through the salt bridge. Electrons never swim through the water. (0.8)
 
-# 5. Naming the two ends
+# 5. A battery from the kitchen
+## lemon
+You can build one of these in your kitchen. Get a lemon. Push a zinc nail into one side, and a copper coin into the other. Join them up with wires, and you've got a battery. It's enough to run a tiny clock.
+So where's everything we just talked about? The nail is zinc, and it gives away electrons. They go through the wire, and through the clock, to the copper. (0.5)
+And where's the salt bridge? It's the lemon. The juice is full of ions, and they can move around inside. So the lemon does the same job. It lets the charge even itself out.
+And here's a question. Does the energy come from the lemon? (3)
+No. It comes from the zinc. The zinc's getting used up. The lemon's just the liquid in the middle. You could use a potato, or some vinegar, and it'd still work. (0.4)
+So whenever you see a strange looking battery in an exam, don't panic. Look for four things. Something that gives electrons. Something that takes them. A path for the electrons. And a path for the ions.
+
+# 6. Naming the two ends
 ## names
 Now let's name the two electrodes. And these names are always about what's happening there.
 The place where oxidation happens is called the anode. And the place where reduction happens is called the cathode.
@@ -40,7 +49,21 @@ In our cell, zinc is being oxidised. So the zinc is the anode. And copper ions a
 And the signs? The zinc is pushing electrons out, so it's the negative end. The copper is pulling them in, so it's the positive end.
 So in a galvanic cell, the anode is negative, and the cathode is positive. And the electrons go from the anode, to the cathode. (0.8)
 
-# 6. Leave it running
+# 7. A full one, from start to finish
+## full
+Let's describe a whole new cell, with everything in it. I'll ask, and you answer before I do.
+One side's magnesium, in magnesium ions. The other side is silver, in silver ions. And I'll tell you that it's the magnesium that gives up its electrons. So, which one's the anode? (4)
+Magnesium. It's losing electrons, so that's oxidation, and oxidation happens at the anode. (0.3)
+What's the half equation there? (4)
+Magnesium, makes magnesium two plus, plus two electrons.
+And at the cathode? (4)
+Silver plus, plus one electron, makes silver. (0.3)
+Which one's the negative end? The magnesium. And which way do the electrons go? From the magnesium, along the wire, to the silver.
+And the overall equation? One magnesium gives two electrons, and each silver only takes one. So you need two silvers. Magnesium, plus two silver plus, makes magnesium two plus, plus two silver. (0.5)
+And which electrode gets heavier? The silver one. New silver's growing on it.
+That's every question they can ask about a cell. And all of it came from one fact. Who gives the electrons.
+
+# 8. Leave it running
 ## running
 What would you see, if you left it running for a day?
 The zinc strip gets thinner. It's being used up, one atom at a time.
@@ -48,26 +71,69 @@ The copper strip gets fatter, because copper is building up on it.
 And the blue colour gets paler. The blue was the copper ions, and they're turning into metal. (0.4)
 If an exam asks what you'd observe, that's what they want. Something you could see, or weigh. Don't write, zinc is oxidised. Write, the zinc electrode loses mass. (0.8)
 
-# 7. Choosing the salt
+# 9. How much does it change?
+## weigh
+You can even work out how much it changes. And it's just moles again.
+Say the zinc electrode loses {nought point six five four|0.654} grams. One mole of zinc is {sixty-five point four|65.4} grams. So that's {nought point nought one|0.0100} moles of zinc gone.
+For every zinc that leaves, one copper arrives. So {nought point nought one|0.0100} moles of copper has built up on the other side. Times {sixty-three point five|63.5}, and that's {nought point six three five|0.635} grams. (0.4)
+So they aren't the same number of grams. The atoms don't weigh the same. But it's the same number of atoms.
+And what's happened in the liquids? In the zinc beaker, there are more zinc ions now. So that concentration's gone up. And in the copper beaker, the copper ions are getting used. So that one's gone down. (0.5)
+And as that keeps going, the push gets weaker and weaker. There's less and less left to react. So the voltage slowly drops, until it gets to zero. And that's what a flat battery is.
+
+# 10. Choosing the salt
 ## salt
 Why potassium nitrate? Could you use any salt?
 Not quite. It mustn't react with anything in the beakers. And it mustn't make a solid.
 Say one of your half cells had silver ions in it. If you used potassium chloride, the chloride ions would meet the silver, and make silver chloride. That's a solid. It would drop out, and take your silver ions with it.
 Nitrates always dissolve, and so do potassium salts. So potassium nitrate is nearly always a safe choice. (0.8)
 
-# 8. When there's no metal
+# 11. Would this one work?
+## whichsalt
+Let's test a few. For each one, tell me if it's a good salt bridge, or a bad one.
+Number one. Sodium nitrate, with the zinc and copper cell. (4)
+That's fine. Sodium compounds dissolve, and nitrates dissolve. Nothing can make a solid.
+Number two. Potassium sulfate, when one of the half cells has lead ions in it. (4)
+Bad. Lead and sulfate make lead sulfate, and that's a solid. It'd take the lead ions out of the water, and it could block up the bridge. (0.4)
+Number three. Sodium hydroxide, with our copper cell. (4)
+Bad as well. Copper ions and hydroxide make copper hydroxide. It's a blue, jelly-like solid.
+And number four. Sugar, dissolved in water. (4)
+That's a sneaky one. It won't make a solid. But sugar doesn't split up into ions. So there's nothing in there that can carry a charge. The light never comes on. (0.5)
+So there are three rules. It has to have ions. It can't react. And it can't make a solid with anything that's in there.
+
+# 12. When there's no metal
 ## inert
 Sometimes a half cell doesn't have any metal in it. Say it's iron three plus, turning into iron two plus. They're both dissolved. So what do you connect the wire to?
 You put in something that conducts, but won't join in. Usually that's platinum, or graphite. We call it an inert electrode.
 It's like a table at a swap meet. It doesn't buy anything, and it doesn't sell anything. It just gives the electrons somewhere to change hands. (0.8)
 
-# 9. Flat is flat
+# 13. What would you see?
+## ironcell
+Let's put that into a real cell. On the left, zinc, in zinc ions. And on the right, a beaker with iron three plus and iron two plus in it, and a graphite rod. Zinc gives the electrons away.
+So they come down the graphite rod, and the iron three plus is waiting at the surface. It takes one electron, and turns into iron two plus. (0.4)
+And what would you see happening to the graphite? (4)
+Nothing. It doesn't get heavier. It doesn't get lighter. Nothing's sticking to it, because iron two plus just stays in the water.
+But you'd see the colour change. Iron three plus is a yellowy orange. And iron two plus is a very pale green. So the orange slowly fades. (0.5)
+And what about a half cell with a gas in it, like chlorine? You do the same thing. You bubble the gas over a platinum rod, and that's where the electrons get swapped.
+So if they ask you, why use graphite? You need two reasons. It conducts electricity. And it doesn't react. One of those on its own is only half the answer.
+
+# 14. Flat is flat
 ## primary
 So why does a battery go flat? Because one of its chemicals runs out. When the zinc's gone, or the copper ions are gone, there's nobody left to pass electrons.
 Batteries like the ones in a torch are called primary cells. Everything they'll ever have is sealed inside on the day they're made. They use a paste, instead of beakers of liquid, so you can carry them about.
 And you can't recharge them. By the time they're flat, the products have drifted away, or changed form, so you can't push the reaction back again. (0.8)
 
-# 10. Your turn
+# 15. Drawing it in an exam
+## sketch
+They'll often ask you to draw a cell, or to label one. So let's make a list, and you can tick it off every time.
+Two beakers. And write what's in each of them, with the charges, and the letters, a q.
+Two electrodes. Write what they're made of. And label one of them anode, and the other one cathode. And put the signs on. (0.4)
+A wire. And an arrow on the wire, showing which way the electrons go. Draw the arrow on the wire. Not in the water.
+A salt bridge. It has to dip into both of the liquids. That sounds silly, but lots of people draw it floating above them. And name what's in it.
+And then two more arrows, for the ions. Negative ions to the anode. Positive ions to the cathode. (0.5)
+Here's how to remember that last bit. Anions go to the anode. Cations go to the cathode. Even the names match.
+So that's about ten little things. And it's very common to lose marks there, not because you didn't know it, but because you forgot to write it down.
+
+# 16. Your turn
 ## exam
 Your turn. In the style of an exam.
 A cell has a nickel electrode in nickel two plus, and a silver electrode in silver plus, with a potassium nitrate salt bridge. Nickel is oxidised. Part {A|(a)}. Write the half equation at the anode, and give its sign. Part {B|(b)}. Which way do the nitrate ions move? Part {C|(c)}. What would you observe at the silver electrode?
@@ -78,7 +144,7 @@ Part {B|(b)}. The nickel side is making positive ions. So the negative nitrate i
 Part {C|(c)}. Silver ions are turning into silver metal. So the silver electrode gains mass, and you'd see shiny crystals growing on it. (0.5)
 One more thing. Don't just write, the ions move to balance the charge. Say which ions, and say where they go. (0.8)
 
-# 11. Three quick questions
+# 17. Three quick questions
 ## recap
 Three quick questions.
 One. Which way do electrons flow in the wire? (3)

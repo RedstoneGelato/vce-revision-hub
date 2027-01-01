@@ -51,7 +51,7 @@ If you ever forget which one it is, just ask. Is one gram more than a mole, or l
 # 7. Gram for gram
 ## compare
 Let's use that to line up some fuels. We'll do it gram for gram, so that it's fair.
-Ethanol's about {thirty|29.7}. Petrol's about {forty-five|45}. Methane's nearly {fifty-six|55.6}. And hydrogen. One mole of it gives {two hundred and eighty-two|282} {kilojoules|kJ}, and that doesn't sound like much. But one mole only weighs two grams. So divide by two. It's {one hundred and forty-one|141}. (0.5)
+Ethanol's about {thirty|29.7}. Petrol's about {forty-five|45}. Methane's nearly {fifty-six|55.6}. And hydrogen. One mole of it gives {two hundred and eighty-six|286} {kilojoules|kJ}, and that doesn't sound like much. But one mole only weighs two grams. So divide by two. It's {one hundred and forty-three|143}. (0.5)
 Hydrogen has three times as much energy as petrol, gram for gram. That's why rockets use it. When you have to lift your own fuel, every gram matters.
 So why aren't all our cars running on it? Because it's a gas, and it's incredibly light. To fit enough of it into a car, you have to squash it into a very strong tank. So per gram, it's amazing. And per litre, it's hopeless. (0.5)
 So when somebody says, this fuel has the most energy, you should always ask, per what?

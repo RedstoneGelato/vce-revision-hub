@@ -15,15 +15,24 @@ Every line in the table is written the same way round. It's a reduction. Somethi
 And the number tells you how hard it pulls on those electrons. We call it the standard electrode potential, or {E nought|E°}. The bigger the number, the harder the pull. (0.5)
 But you can also read a line backwards. Copper, on the right, could give its electrons away, and turn into copper two plus. So the left side is full of takers. And the right side is full of givers. (0.8)
 
-# 3. Top and bottom
+# 3. Watch out for these
+## twice
+Before we go on, there's something that trips people up. Some things are in the table twice.
+Take iron two plus. Look down the left side, and you'll find it here. Iron two plus, plus two electrons, makes iron. So it's a taker. (0.4)
+But look up here. Iron three plus, plus one electron, makes iron two plus. Now it's on the right. So here, it's a giver.
+So which one is it? It can be both. It depends on what it meets. If it meets something really hungry, like chlorine, it'll give away an electron, and turn into iron three plus. And if it meets zinc, it'll take two, and turn into iron metal. (0.5)
+Water's the same. It's in there twice as well.
+So always check both sides. And check that it's exactly the same thing. Iron, and iron two plus, and iron three plus are three completely different players. If you pick the wrong line, you'll get the wrong answer, even if you do everything else perfectly.
+
+# 4. Top and bottom
 ## ends
 Now let's stack up the lines, with the biggest number at the top.
-Right at the top is fluorine. Plus {two point eight seven|2.87}. It wants electrons more than anything else in the table. So the top left corner is the strongest taker. That means it's the strongest oxidising agent. (0.3)
+Right at the top is fluorine. Plus {two point eight nine|2.89}. It wants electrons more than anything else in the table. So the top left corner is the strongest taker. That means it's the strongest oxidising agent. (0.3)
 Right at the bottom is lithium. Minus {three point nought four|3.04}. Lithium ions hardly pull at all. But flip that around. If the ion doesn't want the electron, then lithium metal is very happy to give it away. So the bottom right corner is the strongest giver. The strongest reducing agent. (0.4)
 So takers get stronger as you go up the left. And givers get stronger as you go down the right. (0.4)
 And what about zero? That's hydrogen. Everyone agreed to call it zero, so that they'd have something to measure from. Like sea level. (0.8)
 
-# 4. The rule
+# 5. The rule
 ## rule
 So when will two things actually react? You need one taker, from the left. And one giver, from the right.
 And here's the rule. The taker has to be higher up than the giver. (0.4)
@@ -31,7 +40,20 @@ Let's test it with something we know. Zinc metal, in copper ions. Copper two plu
 Now swap it. Copper metal, in zinc ions. Zinc two plus is on the left, down low. And copper is on the right, up high. The taker is lower. So nothing happens. You could leave it there for a year. (0.4)
 So draw a line from the taker, to the giver. If it slopes downhill, they react. If it slopes uphill, they don't. (0.8)
 
-# 5. Writing the equation
+# 6. Four quick ones
+## predict
+Let's do four quick ones. Just tell me if it reacts, or if nothing happens.
+Number one. Magnesium's way down near the bottom. Put magnesium metal into zinc ions. (4)
+Zinc two plus is the taker. Magnesium's the giver, and it's lower down. That's downhill. So yes.
+Number two. Silver metal, in copper ions. (4)
+Copper two plus is the taker. It's at {nought point three four|0.34}. And silver's the giver. It's higher up, at {nought point eight|0.80}. So that's uphill. Nothing happens. That's why silver jewellery lasts for so long. (0.4)
+Number three. Iodine, with bromide ions. (4)
+Iodine's the taker, and it's lower than bromide. Uphill. Nothing.
+And number four. Copper ions, and silver ions, mixed together. (4)
+That's a trick. They're both on the left. They're both takers. There's nobody to give. So nothing can happen, and it doesn't matter where they are in the table. (0.5)
+So before you look at who's higher, check that you've really got one from each side.
+
+# 7. Writing the equation
 ## write
 Once you know they'll react, the table nearly writes the equation for you. Let's do silver ions and copper.
 Silver plus is the taker. It's at plus {nought point eight|0.80}. Copper is the giver, at plus {nought point three four|0.34}. The taker's higher, so it goes.
@@ -40,7 +62,17 @@ The bottom line gets flipped. Copper, makes copper two plus, plus two electrons.
 Then you match the electrons, just like last time. Silver takes one, and copper gives two. So double the silver line, and add them up.
 Two silver plus, plus copper, makes two silver, plus copper two plus. (0.8)
 
-# 6. Finding the voltage
+# 8. Why some metals fizz in acid
+## acid
+Here's a use for that. Drop some zinc into acid, and it fizzes. Drop some copper in, and nothing happens. Why?
+Acid is full of {H plus|H⁺}. So that's our taker. Find it in the table. It's the zero line. Two {H plus|H⁺}, plus two electrons, makes hydrogen gas. (0.4)
+Zinc's below it. So it's downhill. Zinc gives away its electrons, and the {H plus|H⁺} turns into hydrogen. And those are the bubbles.
+But copper's above zero. So it's uphill, and the acid can't touch it.
+So that zero line's really handy. Any metal below it will fizz in acid. And any metal above it won't. That's iron, nickel, zinc, and aluminium on one side. And copper, silver, and gold on the other. (0.5)
+Let's write the equation for iron. The taker's line goes forwards. Two {H plus|H⁺}, plus two electrons, makes hydrogen. The iron line gets flipped. Iron, makes iron two plus, plus two electrons.
+Two, and two. They already match. So it's iron, plus two {H plus|H⁺}, makes iron two plus, plus hydrogen. Three steps, and you've explained why a steel bridge hates acid rain.
+
+# 9. Finding the voltage
 ## volts
 Now for the best part. The table can also tell you the voltage of a battery, before you've built it.
 It's just the gap between the two lines. The higher one, take away the lower one.
@@ -49,21 +81,48 @@ Picture it on a number line, and you won't get the sign wrong. You go down {noug
 And the further apart the two lines are, the bigger the voltage. That's why so many batteries use lithium. It's right at the bottom, so it's a long way from nearly everything. (0.5)
 And one warning. When you doubled the silver line, don't double its voltage. The voltage is how hard each electron gets pulled. Having more electrons doesn't change that. (0.8)
 
-# 7. When there's a crowd
+# 10. Using a voltage backwards
+## unknown
+Now let's turn that around. This is a nice one, because it makes you think.
+Somebody's got a mystery metal. They connect it to our copper half cell, and the voltmeter says {nought point five eight|0.58} volts. And the mystery metal is the negative end. What is it? (6)
+It's the negative end, so it's the anode. It's giving electrons. So it must be lower than copper.
+And it's {nought point five eight|0.58} lower. Copper's at {nought point three four|0.34}. Go down by {nought point five eight|0.58}. That's minus {nought point two four|0.24}. (0.4)
+Now look it up. Minus {nought point two four|0.24}. That's nickel.
+And what if it had been the positive end? Then you'd go up instead. {Nought point three four|0.34}, plus {nought point five eight|0.58}. So the sign really matters. (0.5)
+And if your sum ever gives you a negative voltage for a battery, that's the table telling you something. It means you've got them the wrong way round. A battery that works always has a positive voltage.
+
+# 11. When there's a crowd
 ## crowd
 What if there are more than two things in the beaker? Say there's silver ions and copper ions, and we drop in a piece of zinc.
 Both of them want zinc's electrons, and both of them are higher than zinc. So who goes first?
 The strongest one. Silver is higher up, so silver ions get the electrons first. Zinc gets covered in silver. And once the silver ions have run out, then it's copper's turn. (0.4)
 So that's the rule for a crowd. Find the strongest taker, and the strongest giver. They find each other first. (0.8)
 
-# 8. What the table can't tell you
+# 12. Is water joining in?
+## water
+And there's somebody in the crowd that people always forget. The water.
+Everything's dissolved in it. So it's always there. And it's in the table. Down here, near the bottom, water's a taker. Two water, plus two electrons, makes hydrogen gas, and hydroxide. That's at minus {nought point eight three|0.83}. (0.4)
+So what happens if you drop sodium into water? Sodium's right down near the bottom. It's a really strong giver. Water's the taker, and it's higher up. So it's downhill, by nearly two volts. And that's why it goes off with a bang.
+And what about a sodium battery? You couldn't put the sodium in water. It'd react with the water, and never mind the other half. So lithium batteries can't have any water in them at all. (0.5)
+So when a question says, in solution, put water on your list. Write down everything that's in the beaker. Put a T next to the takers, and a G next to the givers. And then find the highest T, and the lowest G.
+
+# 13. What the table can't tell you
 ## limits
 Now, this table is brilliant, but it doesn't know everything. And exams love asking what it leaves out.
 First. Those numbers were all measured at {twenty-five|25} degrees, with every solution at one mole per litre. Those are called standard conditions. Change them, and the voltages change too.
 Second. It tells you if a reaction can happen. It doesn't tell you how fast. Aluminium is near the bottom, so it should react with nearly everything. But you can cook in an aluminium pan. It's got a thin skin of oxide on it, and that gets in the way.
 And third. It gives you the most you could get. A real battery loses a little bit of that, just pushing its own current through itself. (0.8)
 
-# 9. An exam question
+# 14. When it doesn't do what you said
+## surprise
+So let's practise explaining. You'll often get a question like this. The student predicted a reaction. But when they tried it, nothing seemed to happen. Why?
+There are two good answers. One. The reaction might be too slow to see. The table never told you about speed. Two. There might be a layer on the metal, like an oxide, so the two things never touched. (0.5)
+Or they say, the student predicted {one point one|1.10} volts, but they only measured {one point nought four|1.04}. Why?
+Now you've got different answers. The concentrations weren't one mole per litre. Or it wasn't at {twenty-five|25} degrees. Or some of the voltage got used up inside the battery itself. (0.4)
+So read which one they're asking about. If it's about whether it happens, talk about rate. If it's about how many volts, talk about conditions.
+And don't ever write, the table was wrong. It wasn't. It answered a slightly different question from the one you asked. It said, under these conditions, this is what's possible.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 A student has three half cells. Silver, at plus {nought point eight|0.80} volts. Tin, at minus {nought point one four|0.14}. And iron, at minus {nought point four four|0.44}. Part {A|(a)}. Which two would give the largest voltage, and what is it? Part {B|(b)}. Write the overall equation for that cell. Part {C|(c)}. The real voltage was a bit lower. Suggest one reason.
@@ -73,13 +132,13 @@ Part {A|(a)}. We want the biggest gap. So take the top one, and the bottom one. 
 Part {B|(b)}. Silver's on top, so it's reduced. Iron's line gets flipped. Silver takes one electron, and iron gives two. So it's two silver plus, plus iron, makes two silver, plus iron two plus. (0.3)
 Part {C|(c)}. Maybe the solutions weren't at one mole per litre. Or maybe the temperature wasn't {twenty-five|25} degrees. Say what wasn't standard, and you've got the mark. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions. You'll need the lines on the screen.
 One. Would copper metal react with iron two plus ions? (4)
 No. Iron two plus is the taker, and it's lower than copper. That's uphill. (0.5)
-Two. Chlorine is at {one point three six|1.36}, and bromine is at {one point nought nine|1.09}. Can chlorine take electrons from bromide ions? (5)
-Yes. Chlorine is higher, so it wins. And the gap is {nought point two seven|0.27} volts. (0.5)
+Two. Chlorine is at {one point three six|1.36}, and bromine is at {one point nought eight|1.08}. Can chlorine take electrons from bromide ions? (5)
+Yes. Chlorine is higher, so it wins. And the gap is {nought point two eight|0.28} volts. (0.5)
 And three. Can you keep copper sulfate in an iron can? (4)
 No. Copper ions are higher than iron. They'd eat through the can. (0.7)
 
