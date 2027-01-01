@@ -1,0 +1,85 @@
+# Equilibrium calculations (ICE tables)
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Before and after
+## hook
+Here's a sealed flask. You know exactly what you put in it this morning. And you come back in the afternoon, when it's reached equilibrium.
+So what's in there now? You can't just look. Some of it's reacted, and some of it's gone back again. (0.4)
+But if you can measure just one thing, only one, then you can work out everything else. And you can find {K C|Kc} as well.
+All you need is a little table with three rows. I, C, and E. It spells ice. (0.6)
+
+# 2. The three rows
+## rows
+I is for initial. That's what you started with.
+C is for change. That's how much each one went up, or went down.
+And E is for equilibrium. That's what you end up with. (0.3)
+And the rule for the last row is very easy. What you started with, plus the change, is what you've got at the end.
+So it's like a bank account. What was in there, what went in or out, and what's in there now. (0.4)
+The only row that needs any chemistry is the middle one. Because the changes always follow the big numbers in the equation. (0.8)
+
+# 3. A first example
+## first
+Let's do one. We put {nought point four|0.40} moles of {N two O four|N₂O₄} into a two litre flask. At equilibrium, {nought point one|0.10} moles of it has split up.
+First row. {Nought point four|0.40} of {N two O four|N₂O₄}. And no {N O two|NO₂} at all, so that's zero.
+Second row. {N two O four|N₂O₄} went down by {nought point one|0.10}. And {N O two|NO₂} went up. But by how much? Each one that splits makes two. So it went up by {nought point two|0.20}. (0.4)
+Last row. {Nought point four|0.40}, take away {nought point one|0.10}, is {nought point three|0.30}. And zero, plus {nought point two|0.20}, is {nought point two|0.20}. (0.3)
+And that's the table finished. (0.8)
+
+# 4. Don't forget the flask
+## volume
+Now, here's the step that catches nearly everybody. Those are moles. But {K C|Kc} needs concentrations.
+So divide each one by the volume of the flask. It's two litres. So {nought point three|0.30} becomes {nought point one five|0.15}. And {nought point two|0.20} becomes {nought point one|0.10}. (0.3)
+Now put them into the fraction. {N O two|NO₂} squared, over {N two O four|N₂O₄}. {Nought point one|0.10} squared is {nought point nought one|0.010}. Divide by {nought point one five|0.15}, and {K C|Kc} is {nought point nought six seven|0.067}.
+And the units are just M. Two on the top, and one on the bottom. (0.8)
+
+# 5. Starting from the product
+## product
+Sometimes they don't tell you the change. They tell you what's there at the end. So you have to work back to it.
+This time it's sulfur dioxide and oxygen, making sulfur trioxide. In a five litre vessel. We start with two moles of {S O two|SO₂}, and one and a half of oxygen. At equilibrium, there's {one point six|1.60} moles of {S O three|SO₃}.
+Put in what you know. Two, {one point five|1.50}, and zero. And at the end, {one point six|1.60}. (0.3)
+{S O three|SO₃} went from zero to {one point six|1.60}. So its change is plus {one point six|1.60}. That's the one that unlocks everything.
+It's two to one to two. So {S O two|SO₂} went down by {one point six|1.60} as well. And oxygen went down by half of that. {Nought point eight|0.80}. (0.4)
+So there's {nought point four|0.40} of {S O two|SO₂} left, and {nought point seven|0.70} of oxygen. (0.3)
+Divide them all by five. And then into the fraction. And {K C|Kc} comes out at about {a hundred and fourteen|114}. (0.8)
+
+# 6. Working backwards from Kc
+## unknown
+Now let's turn it around. You know {K C|Kc}, and you want to know how much you'll get.
+Hydrogen and iodine, half a mole of each, in a one litre flask. And {K C|Kc} is {sixty-four|64}.
+We don't know the change. So let's call it x. Hydrogen goes down by x. Iodine goes down by x. And hydrogen iodide goes up by two x. (0.4)
+Now put those into the fraction. Two x, all squared. Over {nought point five|0.50} minus x, all squared. And that equals {sixty-four|64}.
+That looks nasty. But look. The top is a square, and the bottom is a square. So take the square root of both sides. And now it's just two x, over {nought point five|0.50} minus x, equals eight. (0.4)
+Multiply it out, and x is {nought point four|0.40}. So hydrogen iodide is two x. That's {nought point eight|0.80} moles.
+And check it. {Nought point eight|0.80} squared, over {nought point one|0.10} squared. {Sixty-four|64}. (0.8)
+
+# 7. Read the last line twice
+## ask
+Before you finish, go back and read the last line of the question.
+Did it ask for a concentration? Then you need to divide by the volume. Did it ask for an amount, in moles? Then you don't.
+Examiners say that this is one of the most common mistakes. People do all of the hard work, and then they answer a different question. (0.4)
+So underline what it's asking for, before you even start. (0.8)
+
+# 8. An exam question
+## exam
+Your turn. In the style of an exam.
+One mole of {P C L five|PCl₅} is put into a five litre vessel. It breaks down into {P C L three|PCl₃}, and chlorine. At equilibrium, there's {nought point four|0.40} moles of chlorine. Part {A|(a)}. Find {K C|Kc}. Part {B|(b)}. What amount of {P C L five|PCl₅} is left, in moles? Part {C|(c)}. What percentage of it broke down?
+Pause it, and draw your table. (5)
+
+Part {A|(a)}. Chlorine went up by {nought point four|0.40}. It's one to one to one. So {P C L three|PCl₃} went up by {nought point four|0.40} too, and {P C L five|PCl₅} went down by {nought point four|0.40}.
+So at equilibrium, it's {nought point six|0.60}, {nought point four|0.40}, and {nought point four|0.40}. Divide by five. {Nought point one two|0.12}, {nought point nought eight|0.080}, and {nought point nought eight|0.080}. (0.3)
+Then the fraction. {Nought point nought eight|0.080} times {nought point nought eight|0.080}, over {nought point one two|0.12}. {K C|Kc} is {nought point nought five three|0.053}, and the units are M. (0.4)
+Part {B|(b)}. It asked for moles. So it's {nought point six|0.60}. Not {nought point one two|0.12}.
+Part {C|(c)}. {Nought point four|0.40} broke down, out of one. That's forty percent. (0.8)
+
+# 9. Three quick questions
+## recap
+Three quick questions.
+One. Which row follows the numbers in the equation? (3)
+The change row. Only that one. (0.5)
+Two. You've finished your table in moles. What do you do before you find {K C|Kc}? (4)
+Divide by the volume. (0.5)
+And three. In nitrogen plus three hydrogen, makes two ammonia, ammonia goes up by {nought point six|0.60}. How much does hydrogen go down by? (5)
+{Nought point nine|0.90}. It's three for every two. (0.7)
+
+So write down what you know, find one change, and the rest of the table fills itself in.
+But so far, we've left the flask alone. What if you reach in, and mess with it? Add more, or squash it, or heat it up. The reaction fights back. That's next. (1.6)

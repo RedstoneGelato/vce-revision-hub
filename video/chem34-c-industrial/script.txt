@@ -1,0 +1,85 @@
+# Optimising rate and yield in industry
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The factory that feeds you
+## hook
+About half the nitrogen in your body, right now, came out of a factory. It was turned into fertiliser, and the fertiliser grew the food, and the food turned into you.
+It all comes from one reaction. Nitrogen and hydrogen, making ammonia. And it's so important that it uses more than one percent of all the energy in the world. (0.4)
+So if you were in charge of that factory, what temperature would you run it at? What pressure?
+It sounds like there should be one perfect answer. But there isn't. Whatever you choose, you have to give something up. Let's see why. (0.6)
+
+# 2. Two things you want
+## want
+There are two things that you want from a reaction.
+You want it to be fast. Nobody wants to wait a month for a truck full of fertiliser. That's the rate.
+And you want as much product as you can get. That's the yield. (0.3)
+Those are two different things. And you've got four things that you can change. The temperature, the pressure, a catalyst, and what you take out, or put back in.
+So let's go through them, one at a time, and see what each one does to the rate, and what it does to the yield. (0.8)
+
+# 3. Temperature, and the conflict
+## temp
+Start with temperature. Turn it up, and the reaction goes faster. So that's good for the rate.
+But making ammonia gives out heat. So if you heat it up, it shifts backwards. And that's bad for the yield. (0.4)
+Turn it down, and it's the opposite. You'd get a really good yield. But you might be waiting for years.
+So this is the conflict. What's good for the rate is bad for the yield. They pull in opposite directions. (0.3)
+And so they meet in the middle. It's about {four hundred and fifty|450} degrees. It's hot enough to be fast. And it's not so hot that you lose most of your ammonia. That's called a compromise temperature. (0.8)
+
+# 4. The catalyst
+## cat
+Now here's how you cheat. You add a catalyst. For ammonia, it's iron.
+It doesn't change the yield. Not at all. But it makes the reaction much faster.
+And that means you can run it cooler than you could before, and it's still fast enough. And cooler means a better yield. (0.4)
+So the catalyst helps the yield, but only in a roundabout way. It lets you turn the temperature down. Be careful how you say that in an exam. (0.8)
+
+# 5. Pressure
+## press
+What about the pressure? Push it up, and the particles are closer together. So they collide more often, and it's faster. That's good.
+And there are four gas particles on the left, and only two on the right. So it shifts to the right. That's good as well.
+So with pressure, there isn't any conflict. They both want it as high as possible. (0.4)
+So why not go as high as you can? Because of the cost. You need thick steel walls, and big pumps, and it all takes energy. And if something goes wrong, it's very dangerous.
+So they stop at about two hundred times normal air pressure. That's twenty thousand {kilopascals|kPa}. (0.8)
+
+# 6. Take it out, and go round again
+## recycle
+And here's the cleverest part. Each time the gases go through, only about fifteen percent of them turn into ammonia. That sounds terrible.
+But then they cool the mixture down. Ammonia turns into a liquid first, so it just drips out of the bottom. And the nitrogen and hydrogen that didn't react get sent back to the start, for another go.
+So round and round it goes. And in the end, nearly all of it gets used. (0.4)
+And taking the ammonia out does something else too. It means there's less product in there. So the reaction keeps shifting forward, to make more. (0.8)
+
+# 7. Another one
+## other
+The same ideas work for any reaction. Let's do sulfuric acid. {S O two|SO₂}, plus oxygen, makes {S O three|SO₃}. And it gives out heat.
+So it's the same problem with temperature. They use about {four hundred and fifty|450} degrees, and a catalyst.
+There are three gas particles on the left, and two on the right. So you'd expect them to use a high pressure, like they do for ammonia. But they don't. They just use a bit more than normal air pressure. (0.3)
+Why? Because {K C|Kc} is already so big that the yield's about {ninety-seven|97} percent. Spending all of that money to get a tiny bit more just isn't worth it. (0.4)
+So it's never just about the chemistry. It's about what's worth paying for. (0.8)
+
+# 8. Making it greener
+## green
+So how could you make it better for the planet?
+One way is a better catalyst. If it works at a lower temperature, then you burn less fuel. That's two of the green chemistry principles at once. Catalysis, and energy efficiency.
+And then there's the hydrogen. Right now, most of it's made from natural gas, and that gives off a huge amount of carbon dioxide. You could make it by splitting water instead, with power from the sun, or the wind. That's a renewable feedstock. (0.4)
+And when you answer a question like that, join it all up. Say what you'd change. Say which principle it is. And say what it saves. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Methanol is made from carbon monoxide, and two hydrogen. {Delta H|ΔH} is minus {ninety-one|91}. It's made at about {two hundred and fifty|250} degrees, at high pressure, with a copper catalyst. Part {A|(a)}. Explain the conflict in choosing the temperature. Part {B|(b)}. Explain how a high pressure affects the rate, and the yield. Part {C|(c)}. What does the copper do to the yield?
+Pause it, and have a go. (4)
+
+Part {A|(a)}. The reaction gives out heat. So a low temperature shifts it to the right, and gives a higher yield. But a low temperature makes it slow. So what's best for the yield is worst for the rate. So they choose a temperature in between. (0.3)
+Part {B|(b)}. A higher pressure pushes the particles closer together, so collisions are more frequent, and the rate goes up. And there are three gas particles on the left, and one on the right. So it shifts right, and the yield goes up too.
+Part {C|(c)}. Nothing. It speeds up both directions equally. But it lets them use a lower temperature, and still have it fast enough. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. A reaction takes in heat. Is there still a conflict with temperature? (5)
+No. Hot is good for the rate, and it's good for the yield too. (0.5)
+Two. Why don't they use the highest pressure they can? (4)
+It costs too much, and it's dangerous. (0.5)
+And three. Why do they send the leftover gases back to the start? (4)
+So that they get used up in the end, and nothing's wasted. (0.7)
+
+So running a factory is about making deals. A bit of yield for a bit of speed. A bit of pressure for a bit of money.
+And all of these reactions wanted to happen. You just had to help them along. But what about the ones that don't want to happen at all? Can you force them? Yes. You plug them in. That's electrolysis, and it's next. (1.6)

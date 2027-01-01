@@ -1,0 +1,85 @@
+# Le Chatelier's principle
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. It fights back
+## hook
+You're on a crowded train, standing in the doorway. Somebody squeezes in behind you. So what do you do? You shuffle down the carriage, where there's a bit more room.
+You didn't make the crowd go away. But you made it a little bit less bad. (0.4)
+A reaction at equilibrium does exactly the same thing. If you disturb it, it shuffles, to make up for what you did.
+And if you can work out which way it's going to shuffle, you can control it. You can push it into making more of whatever you want. (0.6)
+
+# 2. The principle
+## law
+This is called {Le Sha-tell-yay's|Le Chatelier's} principle. And it says this. If you change a system that's at equilibrium, it'll shift in the direction that partly opposes the change.
+The word to notice is, partly. It never gets all the way back to where it was. It just takes the edge off. (0.4)
+So every time, you ask two questions. What did I do to it? And which direction would undo a bit of that? (0.8)
+
+# 3. Adding and taking away
+## conc
+Let's use the most famous one. Nitrogen and hydrogen, making ammonia.
+Say we pump in more nitrogen. What did I do? I added nitrogen. So what would undo it? Using some of it up. So it shifts to the right, and makes more ammonia. (0.3)
+Now let's take some ammonia away. What would undo that? Making more of it. So it shifts to the right again. (0.3)
+So it moves away from whatever you add. And it moves towards whatever you take out.
+And that's a trick that factories use all the time. If you keep taking the product away, the reaction keeps making more, trying to replace it. (0.8)
+
+# 4. Squashing it
+## pressure
+Now let's push the walls in. That makes the pressure go up. So how could a reaction bring the pressure back down?
+By having fewer particles. Pressure comes from gas particles hitting the walls. So fewer of them means less pressure.
+So count them. On the left, there's one nitrogen and three hydrogens. That's four. On the right, it's only two. (0.3)
+So squash it, and it shifts to the right, towards the side with fewer gas particles. And if you let it expand, it goes the other way. (0.4)
+But watch out for this one. Hydrogen and iodine, making two hydrogen iodide. That's two on the left, and two on the right. So it doesn't matter which way it goes. There's no shift at all. (0.8)
+
+# 5. Heating it up
+## temp
+Temperature is the one that people find hardest. So here's a trick. Pretend that heat is one of the chemicals.
+Making ammonia gives out heat. So write heat on the right, like a product.
+Now warm it up. What did I do? I added heat. So it moves away from the heat. It shifts left. And you get less ammonia. (0.3)
+Cool it down, and it's as if you've taken heat away. So it shifts to the right, to make some more. (0.3)
+And if a reaction takes in heat, then heat goes on the left. And everything swaps over. (0.4)
+And remember this from before. Temperature is the only one that changes {K C|Kc}. For all the others, {K C|Kc} stays exactly the same. (0.8)
+
+# 6. The ones that do nothing
+## nothing
+And there are two things that don't shift it at all. And they love to put these in multiple choice.
+A catalyst. It speeds up both directions by the same amount. So it doesn't move.
+And adding a gas that doesn't react, like argon, into a container that can't grow. The total pressure goes up. But the nitrogen, and the hydrogen, and the ammonia, are all just as spread out as they were before. They don't even notice. (0.8)
+
+# 7. Seeing it on a graph
+## graph
+So what does each one look like on a graph?
+Add something, and that one line jumps straight up. Then it comes down a bit, while the others adjust. (0.3)
+Squash it, and every line jumps at the same moment. They're all more crowded. Then they drift, towards the side with fewer particles. (0.3)
+Heat it, and nothing jumps. Nobody added anything. All the lines just start to curve, and settle somewhere new. (0.4)
+One jump, somebody added something. All of them jump, the volume changed. No jumps, it was the temperature. (0.8)
+
+# 8. In a beaker
+## aqueous
+It works in water too, and here's a beautiful one. Pale yellow iron ions, and a thiocyanate ion that has no colour. When they join up, they're blood red.
+Add more iron. It shifts right, and the red gets deeper. (0.3)
+Now add plain water. Everything gets more spread out. So it shifts towards the side with more particles. That's the left. Two ions, instead of one.
+So the red fades. And it fades by more than you'd expect from just watering it down. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+A gas syringe holds {N two O four|N₂O₄}, which has no colour, and {N O two|NO₂}, which is brown, at equilibrium. {N two O four|N₂O₄}, makes two {N O two|NO₂}, and {delta H|ΔH} is plus {fifty-seven|57}. Part {A|(a)}. The plunger is pushed in. Which way does it shift, and why? Part {B|(b)}. The syringe is put in hot water. What happens to the colour? Part {C|(c)}. Which one of those changes {K C|Kc}?
+Pause it, and have a try. (4)
+
+Part {A|(a)}. Pushing it in makes the pressure go up. So it shifts to the side with fewer gas particles. That's one on the left, and two on the right. So it shifts left, and that partly brings the pressure back down.
+Part {B|(b)}. {Delta H|ΔH} is positive, so the forward reaction takes in heat. Heating it pushes it forward. So there's more {N O two|NO₂}, and it goes a darker brown. (0.3)
+Part {C|(c)}. Only the heating. {K C|Kc} goes up. (0.4)
+See how each answer has three parts? What changed, which way it goes, and why that helps. If you leave one out, you lose a mark. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. {S O two|SO₂} and oxygen make {S O three|SO₃}, and it gives out heat. You cool it down. Which way does it go? (5)
+Right. It makes more heat, to replace some of what you took. (0.5)
+Two. You halve the volume, and there are three particles on the left, and two on the right. Which way? (4)
+Right. Fewer particles. (0.5)
+And three. You add a catalyst. Which way? (3)
+Neither. It just gets there faster. (0.7)
+
+So ask what you did to it, and then ask what would undo a bit of it. That's the whole idea.
+But there's a catch. Cooling it down gives you more ammonia. And it also makes the reaction painfully slow. So what does a real factory do? It makes a deal. That's next. (1.6)

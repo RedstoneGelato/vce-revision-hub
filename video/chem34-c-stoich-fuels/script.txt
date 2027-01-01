@@ -73,7 +73,7 @@ So the oxygen runs out first. Oxygen is the limiting reactant, even though there
 
 # 9. What you get, and what's left
 ## left
-From here on, work from the limiting one, and forget about the other number.
+So from here on, use the oxygen for all of your working, and forget about the other number.
 {Nought point nine three eight|0.938} moles of oxygen can only burn half that much methane. So {nought point four six nine|0.469} moles of methane react.
 The energy is {nought point four six nine|0.469}, times {eight hundred and ninety|890}. That's {four hundred and seventeen|417} {kilojoules|kJ}. (0.3)
 And what's left over? We started with {nought point six two five|0.625} moles of methane, and used {nought point four six nine|0.469}. So {nought point one five six|0.156} is left. Times sixteen, and that's two and a half grams of methane that never burnt.
