@@ -1,0 +1,100 @@
+# Solution calorimetry and calibration
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The thirsty cup
+## hook
+Pour hot coffee into a cold mug, and the coffee isn't as hot any more. The mug drank some of the heat.
+Now imagine you're trying to measure a reaction in that mug. You read the thermometer, and you work out the energy. But the mug has been quietly taking some of it, and you never counted that. (0.5)
+So how do you measure heat, when the container keeps stealing it? You can't stop it. But you can find out how much it steals. And that's all that calibration is. (0.6)
+
+# 2. What's in the box
+## box
+Here's a solution calorimeter. It's a cup, with thick insulation around it, and a lid. There's a thermometer, and a stirrer.
+You put a solution inside. Then you tip something in, they react, and you watch the temperature change. (0.3)
+So what gets warmer? The water does. But so does the cup. And the stirrer, and the thermometer, and the bottom of the lid.
+Last time, we used {q equals m c delta T|q = mcΔT}, and that only counts the water. So it's going to miss all of those other bits. (0.7)
+
+# 3. One number for the whole lot
+## factor
+Here's the clever part. We don't have to work out each piece. We treat the whole thing as one lump, and ask one question.
+How much energy does it take to warm up all of this, by one degree?
+That number is called the calibration factor. Once you know it, the rest is easy. If it takes fifteen hundred joules for one degree, then two degrees means three thousand joules. (0.8)
+
+# 4. Calibrating with electricity
+## electric
+To find it, you put in an amount of energy that you know exactly, and see how far the temperature goes up.
+And the easiest energy to measure is electricity. There's a little heater inside. You switch it on, and you time it.
+The energy is voltage, times current, times time. {V I t|VIt}. Volts, amps, and seconds. (0.3)
+So let's do one. {Six|6.00} volts, and {two and a half|2.50} amps, for {one hundred and twenty|120} seconds. Multiply them, and it's {eighteen hundred|1800} joules.
+And the temperature went up by {one point two|1.20} degrees.
+So the calibration factor is {eighteen hundred|1800}, divided by {one point two|1.20}. That's {fifteen hundred|1500} joules, for every degree. (0.4)
+Watch the time. If they give you two minutes, turn it into {one hundred and twenty|120} seconds first. (0.8)
+
+# 5. Now the real thing
+## reaction
+So now we know our calorimeter. Let's measure a reaction in it.
+We mix {fifty|50.0} mils of hydrochloric acid, with {fifty|50.0} mils of sodium hydroxide. Both of them are one mole per litre. And the temperature goes up by {one point nine|1.90} degrees.
+How much energy was released? It's {fifteen hundred|1500} joules for each degree, and it went up {one point nine|1.90}. So that's {two thousand, eight hundred and fifty|2850} joules, or {two point eight five|2.85} {kilojoules|kJ}. (0.4)
+How many moles reacted? {Nought point nought five|0.0500} of a litre, times one, is {nought point nought five|0.0500} moles.
+So for one whole mole, it's {two point eight five|2.85}, divided by {nought point nought five|0.0500}. {Fifty-seven|57.0} {kilojoules|kJ}. (0.8)
+
+# 6. Don't forget the sign
+## sign
+We're not finished. Is {delta H|ΔH} plus {fifty-seven|57.0}, or minus {fifty-seven|57.0}?
+The calorimeter can't tell you that. You have to look at the thermometer. It went up. So the reaction gave energy out. So it's exothermic, and {delta H|ΔH} is negative. Minus {fifty-seven|57.0} {kilojoules per mole|kJ per mole}.
+And if you dissolved ammonium nitrate instead, which is what's in some cold packs, the temperature would go down. Then {delta H|ΔH} would be positive. (0.4)
+So that's the last step, every time. Up means minus. Down means plus. (0.8)
+
+# 7. Keep it the same
+## same
+There's one rule you can't break. The calibration factor only works for that exact set-up.
+If you calibrate it with {one hundred|100} mils inside, and then run the reaction with {two hundred|200}, there's twice as much liquid to warm up. So your number isn't true any more.
+Same cup, same volume. If an exam asks why, that's your answer. The factor depends on everything that's being heated, including the amount of solution. (0.8)
+
+# 8. The leak
+## graph
+There's one more problem. Even the best insulation leaks a bit. So while the reaction is heating things up, some of that heat is already sneaking out.
+Let's look at the temperature on a graph.
+It sits flat at {twenty|20.0} degrees. At two minutes, we mix them, and up it goes. It reaches {twenty-seven point four|27.4}. And then it slowly slides back down, as it cools. (0.4)
+So is the change {seven point four|7.4} degrees? Not quite. It would have gone higher, if nothing had leaked on the way up.
+But look at that cooling line. It's straight. So it's telling us how fast the heat leaks. And if we know that, we can run it backwards. (0.3)
+Put a ruler on the cooling line, and draw it back to the moment they were mixed. That's called extrapolating. It hits {twenty-seven point eight|27.8} degrees.
+So that's where it would have got to, with no leaks. And the real change is {seven point eight|7.8} degrees. (0.8)
+
+# 9. Try reading one
+## practice
+Let's practise with numbers. We mix at three minutes, and it starts at {twenty|20.0} degrees.
+At four minutes it's {twenty-eight point two|28.2}. At five, {twenty-seven point six|27.6}. And at six, {twenty-seven|27.0}.
+How fast is it cooling? It drops by {nought point six|0.6} every minute.
+So go back one minute, from four to three, and add {nought point six|0.6} on. That's {twenty-eight point eight|28.8}. Take away the {twenty|20.0}, and {delta T|ΔT} is {eight point eight|8.8} degrees. (0.8)
+
+# 10. Calibrating with chemistry
+## chemical
+You don't have to use electricity. You can calibrate with a reaction, as long as you already know its {delta H|ΔH}.
+Say you run a reaction that you know gives out exactly two {kilojoules|kJ}, and the temperature goes up by {one point six|1.60} degrees. Two thousand, divided by {one point six|1.60}, is {twelve hundred and fifty|1250} joules for each degree.
+It's the same idea. Known energy, over the change in temperature. It doesn't matter where the energy came from. (0.8)
+
+# 11. Your turn
+## exam
+Your turn, and this one's a full exam-style question.
+A calorimeter is calibrated with {five and a half|5.50} volts, and {three point two|3.20} amps, for {one hundred and fifty|150} seconds. The temperature rises by {one point eight five|1.85} degrees. Then {two|2.00} grams of calcium chloride is dissolved in it, and the temperature rises by {one point five two|1.52}. The molar mass is {one hundred and eleven point one|111.1}. Find {delta H|ΔH}, in {kilojoules per mole|kJ per mole}.
+Take your time. Pause it here. (4)
+
+Step one is the calibration factor. {Five and a half|5.50}, times {three point two|3.20}, times {one hundred and fifty|150}, is {two thousand, six hundred and forty|2640} joules. Divide by {one point eight five|1.85}, and it's {fourteen hundred and twenty-seven|1427} joules per degree.
+Step two is the energy. {Fourteen hundred and twenty-seven|1427}, times {one point five two|1.52}, is about {two thousand, one hundred and seventy|2170} joules. {Two point one seven|2.17} {kilojoules|kJ}.
+Step three is the moles. {Two|2.00}, divided by {one hundred and eleven point one|111.1}, is {nought point nought one eight|0.0180}.
+Step four. Divide, and it's {one hundred and twenty|120} {kilojoules per mole|kJ per mole}. And the temperature went up, so it's minus {one hundred and twenty|120}. (0.5)
+Four steps, in that order, every single time. Factor, energy, moles, {delta H|ΔH}. (0.8)
+
+# 12. Three quick questions
+## recap
+Three quick questions.
+One. What does a calibration factor tell you? (3)
+How much energy it takes to warm the whole calorimeter, and everything in it, by one degree. (0.5)
+Two. {Five|5.00} volts, {two|2.00} amps, for three minutes. How much energy is that? (4)
+Three minutes is {one hundred and eighty|180} seconds. So it's {eighteen hundred|1800} joules. (0.5)
+And three. Why do you draw the cooling line back to the time of mixing? (4)
+To correct for the heat that leaked out while the temperature was still going up. (0.7)
+
+So the cup still steals some heat. But now you know exactly how much, and that's as good as not stealing at all.
+And that's the end of measuring heat. Next, we'll look at a way to get energy out of chemicals with no flame at all. We're going to steal their electrons. (1.6)

@@ -1,0 +1,104 @@
+# Energy from fuels and food: calculations and efficiency
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Most of it is wasted
+## hook
+Imagine you put a hundred dollars of petrol in the car. And somebody stood at the exhaust pipe, and set fire to about {seventy-five|75} of them.
+That's roughly what happens. A petrol engine turns only about a quarter of its fuel into motion. The rest just warms up the street. (0.5)
+
+So there are two questions worth asking about any fuel. How much energy is in it? And how much of that do you actually get to use?
+We'll do both today. None of it is hard, as long as you pick the right road at the start. (0.6)
+
+# 2. Two roads
+## roads
+To work out the energy in a fuel, there are two roads, and the question tells you which one to take.
+If the fuel is one pure substance, like propane, you go through moles. Find the moles, then multiply by the {kilojoules per mole|kJ per mole}.
+If the fuel is a mixture, like petrol, or diesel, or food, you can't use moles. There isn't one formula. So you use grams, and multiply by the {kilojoules per gram|kJ per gram}. (0.4)
+So before you touch the calculator, ask yourself. Is this one substance, or a mix? (0.7)
+
+# 3. The moles road
+## pure
+Let's take the moles road first. We'll burn {fifty|50.0} grams of propane, on a barbecue.
+One mole of propane is {forty-four|44.0} grams. So {fifty|50.0} divided by {forty-four|44.0} is {one point one four|1.14} moles.
+Each mole gives out {two thousand, two hundred and twenty|2220} {kilojoules|kJ}. Multiply, and you get about {twenty-five hundred|2520} {kilojoules|kJ}.
+That's it. Two lines. (0.3)
+Does the answer make sense? It's a bit more than one mole, so it should be a bit more than {two thousand, two hundred and twenty|2220}. And it is. Always do that little check. It catches most mistakes. (0.8)
+
+# 4. The grams road
+## mixture
+Now the grams road. How much energy is in a full tank of petrol? Say, {fifty|50.0} litres.
+We've got litres, and we need grams. So we need the density. One millilitre of petrol has a mass of {nought point seven four|0.74} grams.
+Fifty litres is fifty thousand millilitres. Times {nought point seven four|0.74}, and that's {thirty-seven thousand|37 000} grams. {Thirty-seven|37} kilos. (0.3)
+Each gram gives {forty-five|45} {kilojoules|kJ}. So it's {thirty-seven thousand|37 000} times {forty-five|45}, which is about {one point seven million|1.7 million} {kilojoules|kJ}.
+That's a huge amount of energy. It would boil about five thousand kettles. And it's sitting under the back seat. (0.8)
+
+# 5. Switching between them
+## convert
+Sometimes you need to swap from one to the other. So how do you turn {kilojoules per mole|kJ per mole} into {kilojoules per gram|kJ per gram}?
+Think about what it means. One mole of ethanol gives {thirteen hundred and sixty-seven|1367} {kilojoules|kJ}. And one mole of ethanol weighs {forty-six|46.0} grams.
+So that energy is shared out between {forty-six|46.0} grams. Divide, and each gram gets {twenty-nine point seven|29.7}. (0.4)
+To go back the other way, multiply by the molar mass.
+If you ever forget which one it is, just ask. Is one gram more than a mole, or less? It's less. So the number for a gram should be smaller. (0.8)
+
+# 6. What efficiency means
+## efficiency
+Alright, second question. How much do you actually get to use?
+Energy never disappears. But it does wander off. You want your heater to warm the room, and some of the heat goes up the chimney instead.
+Efficiency is just the share that went where you wanted it. Useful energy, divided by the total energy released, times a hundred. (0.4)
+So if a heater burns enough gas to release two thousand {kilojoules|kJ}, and fifteen hundred of it warms the room, that's {seventy-five|75} percent efficient.
+It can never be more than a hundred. If you get a hundred and thirty percent, you've just divided upside down. (0.8)
+
+# 7. Where does it all go?
+## losses
+So where does the rest of it go? Let's look inside that car.
+The biggest loss is heat. It goes out with the hot exhaust gas, and through the radiator. Then some goes to friction, between all the moving parts. And a little bit is lost as noise.
+And if the fuel doesn't burn completely, some of the energy never comes out at all. (0.4)
+In an exam, be specific about it. Don't write, energy is lost. Write, energy is transferred to the surroundings as heat, and through sound. Or, some of the fuel underwent incomplete combustion. (0.8)
+
+# 8. The camp stove
+## stove
+Let's put both halves together. A camp stove burns {twelve|12.0} grams of butane, and the pot of water on top gains {three hundred and twenty|320} {kilojoules|kJ}. How efficient is it?
+First, what did the fuel release? Butane is pure, so take the moles road. {Twelve|12.0}, divided by {fifty-eight|58.0}, is {nought point two nought seven|0.207} moles. Times {two thousand, eight hundred and seventy-seven|2877}, and that's {five hundred and ninety-five|595} {kilojoules|kJ}.
+Now what was useful? The {three hundred and twenty|320} that got into the water.
+{Three hundred and twenty|320}, divided by {five hundred and ninety-five|595}, times a hundred. That's {fifty-four|54} percent.
+So nearly half of that gas just heated up the campsite. (0.8)
+
+# 9. Working backwards
+## backwards
+Now the one that trips people up. What if they give you the useful energy, and ask how much fuel you need?
+Say you need {six thousand, two hundred and seventy|6270} {kilojoules|kJ} of heat, for a hot water tank. And the heater is {sixty|60} percent efficient.
+Will you need more than {six thousand, two hundred and seventy|6270} from the gas, or less? More. Because some of it is going to be wasted. (0.3)
+So you divide by {nought point six|0.60}. And that's {ten thousand, four hundred and fifty|10 450} {kilojoules|kJ}.
+If you multiplied by {nought point six|0.60} instead, you'd get a smaller number. And that's how you'd know that something had gone wrong. (0.8)
+
+# 10. Which fuel would you pick?
+## choose
+Let's use that to choose a fuel. We need {ten thousand, four hundred and fifty|10 450} {kilojoules|kJ}. Should we burn methane, or ethanol?
+Methane gives {eight hundred and ninety|890} per mole. So we need {eleven point seven|11.7} moles, and that's {one hundred and eighty-eight|188} grams. And it makes about {five hundred and twenty|520} grams of carbon dioxide.
+Ethanol gives {thirteen hundred and sixty-seven|1367}. So we need {seven point six|7.64} moles, which is {three hundred and fifty-two|352} grams. And each ethanol makes two carbon dioxides, so that's about {six hundred and seventy|670} grams. (0.4)
+So methane wins on both counts. You need less of it, and it makes less carbon dioxide on the spot.
+But that isn't the whole story. The ethanol came from a crop, and that crop took carbon dioxide out of the air while it was growing. A good answer says both. (0.8)
+
+# 11. Your turn
+## exam
+Your turn. In the style of an exam.
+A propane camp stove is {forty|40} percent efficient. It needs to put {twelve hundred|1200} {kilojoules|kJ} of heat into some food. Part {A|(a)}. How much energy must the propane release? Part {B|(b)}. What mass of propane is needed? Part {C|(c)}. What mass of carbon dioxide does that make?
+Pause it here, and work it through. (4)
+
+Part {A|(a)}. We need more than {twelve hundred|1200}, so divide. {Twelve hundred|1200}, over {nought point four|0.40}, is three thousand {kilojoules|kJ}.
+Part {B|(b)}. Three thousand, divided by {two thousand, two hundred and twenty|2220}, is {one point three five|1.35} moles. Times {forty-four|44.0}, and it's {fifty-nine point five|59.5} grams.
+Part {C|(c)}. Each propane has three carbons, so it makes three carbon dioxides. That's {four point nought five|4.05} moles. Times {forty-four|44.0}, and it's {one hundred and seventy-eight|178} grams. (0.5)
+Keep the full numbers in your calculator, and only round at the very end. If you round in the middle, your last digit can come out wrong. (0.8)
+
+# 12. Three quick questions
+## recap
+Three quick ones.
+One. Diesel gives {forty-five|45} {kilojoules per gram|kJ per gram}. How much energy is in two kilograms? (4)
+Ninety thousand {kilojoules|kJ}. Turn kilograms into grams first. (0.5)
+Two. A power station burns five million {kilojoules|kJ} of coal, and makes {one point eight million|1.8 million} of electricity. How efficient is it? (4)
+{Thirty-six|36} percent. Useful, over total. (0.5)
+And three. You need {nine hundred|900} {kilojoules|kJ}, and your heater is {seventy-five|75} percent efficient. How much must the fuel release? (4)
+{Twelve hundred|1200}. Divide, because you need more. (0.7)
+
+So now you can say what's in a fuel, and what you'll really get out of it.
+But there's something we've skipped. Where did the numbers in the Data Book come from? Somebody had to measure them. Next time, we'll do it ourselves, with a flame, a can, and some water. (1.6)
