@@ -21,14 +21,24 @@ Most of the time, the line's along the top. That means the light got through. An
 Along the bottom is the wavenumber. It's like the note. The unit's per centimetre. And the numbers go backwards. The big ones are on the left. (0.4)
 And you don't have to remember the numbers. There's a table in your data book. (0.8)
 
-# 4. The two big ones
+# 4. Using the table
+## table
+Let's practise using that table, because it's there in the exam, and it saves you from guessing.
+Each row has a bond, and a range. Not one number. A range. So you look at your dip, and you find the row that it fits into. (0.4)
+Say there's a strong dip at {seventeen forty|1740}. Look for {C double bond O|C=O}. And there are lots of rows for that one. Ester. Aldehyde. Ketone. Acid. Amide. And they're all a tiny bit different.
+{Seventeen forty|1740} fits in the ester row. It also just fits in the aldehyde row. So you can't be completely sure, just from that. (0.5)
+So what would you do? (4)
+Look for something else. And if there's nothing else, say what you know. There's a {C double bond O|C=O}. It could be an ester, or an aldehyde. And use another kind of test to decide.
+That's what a good answer looks like. It doesn't pretend to know more than the data tells you.
+
+# 5. The two big ones
 ## big
 But there are two dips that you should look for first, every time.
 The first is the {C double bond O|C=O}. It's near seventeen hundred. And it looks like a long, sharp tooth. You can't miss it.
 The second is the {O H|OH}. It's over on the left, and it's wide, and round. It looks like somebody's tongue. (0.3)
 So a tooth, and a tongue. Check those two, and you already know a lot. (0.8)
 
-# 5. Two kinds of tongue
+# 6. Two kinds of tongue
 ## hydroxyl
 But there are two kinds of {O H|OH}. And they look different.
 In an alcohol, it's a smooth, wide dip, from about three thousand two hundred, to three thousand six hundred.
@@ -36,7 +46,18 @@ In an acid, it's enormous. It goes from two thousand five hundred, all the way t
 And there's a third thing that could be there. An {N H|NH}. That's in the same kind of place as the alcohol, but it's usually smaller and sharper. (0.3)
 And everything has {C H|CH} bonds. So you'll nearly always see those, just under three thousand. They don't really help you. (0.8)
 
-# 6. What's the group?
+# 7. Which tongue is it?
+## tongues
+Let's see if you can tell them apart. I'll show you just the left-hand side.
+Number one. It's smooth, and wide, and it's centred on about {thirty-three fifty|3350}. And you can still see the {C H|C–H} dips next to it, nice and clear. (5)
+That's an alcohol. (0.3)
+Number two. It's a huge, wide mess, and the {C H|C–H} dips are sitting inside it. (5)
+That's an acid. It goes so far to the right that it swallows everything.
+Number three. It's in the same place as the first one, but it's narrower. And it's got two little points. (5)
+That's an {N H two|NH₂}. An amine. Two points, because there are two hydrogens on that nitrogen. (0.5)
+So why is an {O H|OH} so wide, anyway? It's because of hydrogen bonding. Each molecule's being tugged on by its neighbours, and they're all being tugged a bit differently. So they don't all have exactly the same note. They're spread out. And acids hydrogen bond the most. So they're the widest of all.
+
+# 8. What's the group?
 ## groups
 So now let's do some detective work. You only need to ask two questions. Is there a tooth? And is there a tongue?
 No tooth, but there's a tongue. That's an alcohol.
@@ -44,20 +65,64 @@ A tooth, and a huge, messy tongue. That's a carboxylic acid.
 A tooth, but no tongue. That could be an aldehyde, or a ketone, or an ester. (0.3)
 And if there's no tooth, and no tongue? Then maybe it's just an alkane. And what isn't there is just as useful as what is. (0.8)
 
-# 7. The fingerprint
+# 9. Four mystery spectra
+## quiz
+Here are four. Two questions for each one. Is there a tooth? Is there a tongue?
+Number one. (5)
+There's a tooth, near {seventeen hundred|1700}. And a huge tongue. It's a carboxylic acid. (0.3)
+Number two. (5)
+No tooth. A smooth tongue. It's an alcohol.
+Number three. (5)
+A tooth, and nothing on the left except for the {C H|C–H}. So it's an aldehyde, or a ketone, or an ester. You can't say which one from here. (0.4)
+And number four. (5)
+No tooth, no tongue. Just {C H|C–H}. So it's probably an alkane. Or it might be a haloalkane, because the chlorine's dip is hiding down in the messy part. (0.5)
+And did you notice how quick that was? You didn't read every dip. You only looked in two places. That's what you should do in an exam, too. Look at {seventeen hundred|1700}. Look to the left. And then decide.
+
+# 10. The fingerprint
 ## finger
 Now, look at the right-hand side. Everything below about fifteen hundred. It's a mess. There are little dips everywhere.
 Don't try and read it. Nobody does. That's called the fingerprint region.
 But it's got a really good use. It's different for every single molecule. So you can't work it out, but you can match it. If yours looks exactly the same as the one in the library, then it's the same stuff. Just like the police do. (0.8)
 
-# 8. Writing it down
+# 11. Watching a reaction
+## follow
+And here's a really clever thing that you can do with it. You can watch a reaction happen.
+Say you're turning propan two ol into propanone. How would you know when it's finished? (5)
+At the start, there's a big tongue, and no tooth. That's the alcohol. (0.3)
+Halfway through, the tongue's getting smaller. And there's a little tooth growing.
+And at the end, the tongue's completely gone, and there's a big tooth. So all of the alcohol's been used up. (0.5)
+And if there's still a bit of a tongue? Then it isn't finished. Or it's not pure. There's still some alcohol mixed in with it.
+And if it turned into an acid instead? Then the tongue wouldn't disappear. It'd get wider, and move to the right. (0.4)
+So if a question gives you a spectrum from before, and a spectrum from after, just ask, what's disappeared, and what's new?
+
+# 12. You already know this one
+## air
+And infrared isn't only in a laboratory. You've met it before in this course. Right at the start.
+Remember why carbon dioxide warms up the planet? It's the same thing. The ground gives off infrared. And the {C double bond O|C=O} bonds in carbon dioxide are just the right note to soak it up, and wobble. (0.5)
+And nitrogen and oxygen, which are nearly all of the air, don't absorb it at all. So it goes straight past them.
+And water absorbs it, and methane does too. They've all got bonds that can wobble in the right way.
+So a greenhouse gas is just a molecule with an infrared spectrum. It's the same picture. It's just a much bigger tube.
+And scientists use it the other way around, as well. They point an infrared detector at the sky, or at somebody's breath, and they can measure how much of something's in there. Some breath testing machines work like that. They look for the dip from ethanol.
+
+# 13. Writing it down
 ## writing
 And this is how you get the marks. You have to say three things. Where it is, and what bond it is, and what that tells you.
 So don't just write, it's an alcohol. Write, there's a broad absorption at three thousand three hundred, from an {O H|OH} bond in an alcohol. (0.3)
 And then say what's missing. There's no strong absorption near seventeen hundred. So there's no {C double bond O|C=O}. (0.3)
 And remember, it tells you which bonds are in there. But it can't tell you how long the chain is, or where things are. (0.8)
 
-# 9. An exam question
+# 14. Mark these answers
+## marking
+Let's mark some. The question was, what does the spectrum tell you about this molecule?
+Answer one. It has a peak at {seventeen fifteen|1715}, so it's a ketone. (5)
+It jumped too far. {Seventeen fifteen|1715} tells you there's a {C double bond O|C=O}. It doesn't tell you that it's a ketone. It could be an acid. You've got to rule out the others first. (0.4)
+Answer two. There's an {O H|OH}, and a {C double bond O|C=O}. (5)
+It's right. But where are the numbers? It needs, at about three thousand. And at {seventeen fifteen|1715}.
+Answer three. The broad absorption from {twenty-five hundred|2500} to {thirty-five hundred|3500} is from the {O H|O–H} bond in a carboxylic acid. The strong absorption at {seventeen fifteen|1715} is from the {C double bond O|C=O}. So it's a carboxylic acid. (0.5)
+Yes. Full marks. Every sentence has a number, and a bond, and what it means.
+And one more thing. Call it an absorption, or a trough. Not a peak. In infrared, they go down.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Here's the spectrum of an unknown compound. It's either {propane one ol|propan-1-ol}, or {prop an al|propanal}, or propanoic acid. There's a strong dip at seventeen thirty. And there's nothing wide above three thousand. Part {A|(a)}. Which one is it? Give two pieces of evidence. Part {B|(b)}. How could you make completely sure?
@@ -67,7 +132,7 @@ Part {A|(a)}. There's a strong absorption at seventeen thirty. So there's a {C d
 And there's no broad {O H|OH} absorption, between two thousand five hundred and three thousand five hundred. So it isn't the acid. And that leaves {prop an al|propanal}. (0.3)
 Part {B|(b)}. Compare the fingerprint region with a known sample of {prop an al|propanal}. If it matches, you've got it. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. Which bond makes the big, sharp dip near seventeen hundred? (3)

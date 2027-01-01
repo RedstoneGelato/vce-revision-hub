@@ -25,14 +25,37 @@ And where they are works the same way as before. But the numbers are much smalle
 If it's near an oxygen, it moves to the left. And an acid hydrogen's all the way over there, past nine. (0.3)
 So you look up the number in your data book, and it tells you what it could be. (0.8)
 
-# 4. How many live there?
+# 4. Count the signals
+## counth
+Let's practise counting. How many signals would each of these give?
+Propan two ol. (5)
+The two {C H three|CH₃} groups are the same. So that's one signal, for all six hydrogens. Then there's the single {H|H} on the middle carbon. And then the one on the oxygen. So it's three. (0.4)
+Did you forget the {O H|OH}? Nearly everybody does. In carbon NMR, it doesn't show up, because it isn't on a carbon of its own. But here, every hydrogen counts.
+Propanone. (4)
+One. All six hydrogens are in {C H three|CH₃} groups, next to the same {C double bond O|C=O}. (0.3)
+And pentan three one. (5)
+There's a mirror through the middle. So both of the {C H three|CH₃} groups match, and both of the {C H two|CH₂} groups match. Two signals. And there's nothing for the {C double bond O|C=O} carbon, because it doesn't have any hydrogens on it. (0.5)
+So carbon NMR can see that {C double bond O|C=O}, and this one can't. This one can see the {O H|OH}, and carbon can't. That's why you want both.
+
+# 5. How many live there?
 ## integration
 Next, how big is it? We don't mean how tall. We mean the area underneath.
 The machine measures it for you. It draws a line with steps in it. And the height of each step tells you how many hydrogens there are. It's called the integration.
 But be careful. It only gives you a ratio. (0.3)
 So let's say the steps are fifteen, and ten, and fifteen millimetres. That's three, to two, to three. And that adds up to eight. And there are eight hydrogens. So we've got a {C H three|CH₃}, and a {C H two|CH₂}, and another {C H three|CH₃}. (0.8)
 
-# 5. Who's next door?
+# 6. It's only a ratio
+## ratio
+Let me show you why that word, ratio, matters.
+Here's a spectrum with two signals. The steps are eighteen millimetres, and twelve millimetres. What's the ratio? (4)
+Divide them both by six. Three, to two. (0.3)
+So it's a {C H three|CH₃}, and a {C H two|CH₂}. Is that right? (4)
+Maybe. But now I tell you the formula. {C five H ten O|C₅H₁₀O}. There are ten hydrogens. And three plus two is only five. (0.4)
+So everything has to be doubled. Six, and four. That's two {C H three|CH₃} groups, and two {C H two|CH₂} groups. So there's a mirror in there. It's pentan three one. (0.5)
+So always add up your ratio, and compare it with the formula. If it's half, then double it.
+And if you measure them with a ruler, they won't be perfect. Seventeen, and eleven and a half? That's still three to two. Round it to something sensible.
+
+# 7. Who's next door?
 ## splitting
 And now for the best bit. If you look really closely, some of the signals aren't just one line. They're split into two, or three, or four.
 And that's the neighbours talking. The hydrogens on the next carbon along are little magnets as well. So they push and pull on this one. (0.3)
@@ -40,14 +63,37 @@ And the rule's really simple. Count the hydrogens next door, and add one.
 No neighbours, and it's one line. We call it a singlet. One neighbour, and it's two lines. That's a doublet. Two neighbours, and it's three. A triplet. And three neighbours, and it's four. A quartet. (0.4)
 So you look at the lines, and you take away one. And that's how many live next door. (0.8)
 
-# 6. The one you'll see all the time
+# 8. Why plus one?
+## why
+Why is it one more? You don't need this for the exam. But it makes it much easier to remember.
+Say you're a hydrogen, and you've got one neighbour. That neighbour's a tiny magnet. It could be pointing up, or it could be pointing down. If it's up, you feel a bit more pull. If it's down, you feel a bit less. (0.4)
+So half of the molecules answer a little bit to the left. And the other half answer a little bit to the right. Two lines.
+Now you've got two neighbours. They could both be up. Or both be down. Or one up, and one down. And there are two ways of doing that one. (0.5)
+So there are three different pulls. Three lines. And the middle one's twice as tall, because there are two ways to get it.
+So with two neighbours, you get three. With three neighbours, you get four. It's always one more, because you start counting from zero. Zero up, one up, two up, three up. (0.4)
+And that's why a triplet looks like a little mountain. It isn't random.
+
+# 9. The one you'll see all the time
 ## ethyl
 There's one pattern that comes up over and over again. So let's get to know it.
 If you've got a {C H three|CH₃} next to a {C H two|CH₂}, then the {C H three|CH₃} sees two neighbours. So it's a triplet. And the {C H two|CH₂} sees three neighbours. So it's a quartet. (0.3)
 A triplet for three, and a quartet for two. When you see those two together, it's an ethyl group. Every time. (0.3)
 And if there's a big doublet that's worth six, and a tiny one that's split into seven, that's two {C H threes|CH₃s} on the same {C H|CH}. That's the other one to know. (0.8)
 
-# 7. Let's read one
+# 10. Who lives next door?
+## nextdoor
+Your turn. I'll describe a signal, and you tell me what's next door.
+It's worth three, and it's a doublet. (5)
+Two lines. Take away one. One neighbour. So it's a {C H three|CH₃}, next to a {C H|CH}. (0.3)
+It's worth one, and it's a quartet. (5)
+Three neighbours. So it's a {C H|CH}, next to a {C H three|CH₃}. And those two go together. They're talking about each other. (0.4)
+It's worth three, and it's a singlet. (5)
+Nobody next door. So it's a {C H three|CH₃}, and the thing next to it has no hydrogens on it. Maybe it's a {C double bond O|C=O}. Or maybe it's an oxygen. (0.5)
+And how would you choose between those two? (4)
+Look at where it is. At two, it's next to a {C double bond O|C=O}. Near {three point seven|3.7}, it's on an oxygen.
+So if A says it's got a neighbour, then that neighbour has to say so too. They always come in pairs. If only one of them's split, then you've made a mistake.
+
+# 11. Let's read one
 ## read
 So let's go back to our ester, and put it all together. There are three signals.
 There's one at two. It's worth three hydrogens, and it's a singlet. So it's a {C H three|CH₃}, with nobody next door. And two is where you'd find something next to a {C double bond O|C=O}.
@@ -55,13 +101,32 @@ There's one at {four point one|4.1}. It's worth two, and it's a quartet. So it's
 And there's one at {one point two|1.2}. It's worth three, and it's a triplet. So it's the {C H three|CH₃} that's next door.
 So join them up. Ethyl ethanoate. (0.8)
 
-# 8. The quiet ones
+# 12. Two esters, one difference
+## swap
+Now look at this. Ethyl ethanoate, and methyl propanoate. They've got the same formula. And their spectra look nearly the same. Each one's got a quartet, a triplet, and a singlet. Two, three, and three.
+So how can you tell them apart? (6)
+You have to look at where they are. (0.3)
+In ethyl ethanoate, the {C H two|CH₂} is joined to the oxygen. So the quartet's far to the left. {Four point one|4.1}. And the singlet's next to the {C double bond O|C=O}. So it's at two.
+In methyl propanoate, they've swapped. Now the {C H three|CH₃} that's alone is on the oxygen. So the singlet's at {three point seven|3.7}. And the {C H two|CH₂} is next to the {C double bond O|C=O}. So the quartet's at {two point three|2.3}. (0.5)
+So the question to ask is, who's holding the oxygen? The quartet, or the singlet?
+This is one of their favourite questions. The splitting tells you what the pieces are. But only the shift can tell you which way around they go.
+
+# 13. The quiet ones
 ## quiet
 And there's one that doesn't join in. A hydrogen on an oxygen. It's nearly always a singlet, and it doesn't split anyone else either.
 And it can turn up in different places. So don't worry if it isn't exactly where you thought. (0.3)
 And also, hydrogens that are the same as each other don't split each other. Only the ones that are different count as neighbours. (0.8)
 
-# 9. An exam question
+# 14. Say it properly
+## sayit
+So how do you write it down? Let's take the quartet at {four point one|4.1}.
+Here's the whole sentence. The quartet at {four point one|4.1} {ppm|ppm}, with an integration of two, is due to a {C H two|CH₂} group. It's split into four by the three hydrogens on the neighbouring {C H three|CH₃}. And its shift shows that it's bonded to an oxygen. (0.5)
+It's got everything in it. Where. How many. What shape. Who's next door. And what it's attached to.
+And here's a mistake that people make. They write, it's a quartet, so there are four hydrogens. (4)
+No. The splitting tells you about the neighbours. It doesn't tell you about itself. If you want to know how many there are, you look at the integration. (0.4)
+So the integration's about me. And the splitting's about next door.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 There are two compounds with the formula {C three H six O two|C₃H₆O₂}. {A|A} has a triplet worth three, and a quartet worth two, and a singlet worth one, way over at eleven. {B|B} has two singlets. They're both worth three. One's at two, and the other's at {three point seven|3.7}. Name {A|A}, and name {B|B}.
@@ -71,7 +136,7 @@ Let's start with {A|A}. A triplet and a quartet. That's an ethyl group. And one 
 Now {B|B}. There are two {C H threes|CH₃s}, and they're both singlets. So neither of them's got a neighbour. One's at two, so it's next to a {C double bond O|C=O}. And one's at {three point seven|3.7}, so it's on an oxygen.
 {C H three, C O O, C H three|CH₃COOCH₃}. It's methyl ethanoate. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. A signal's split into three. How many hydrogens are next door? (4)

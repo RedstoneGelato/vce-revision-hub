@@ -16,41 +16,89 @@ And one of them's moving, and it carries everything along. That's the crowd. We 
 If a molecule likes the stationary phase, it keeps stopping. So it's slow. And if it likes the mobile phase, it just gets carried along. So it's fast.
 And what decides which one it likes? It's the same rule as always. Polar likes polar. (0.8)
 
-# 3. The machine
+# 3. Who gets there first?
+## first
+Let's practise. The beads are polar. And there are three things in the mixture. Hexane, which isn't polar at all. Propanone, which is a bit polar. And ethanol, which is very polar. Who comes out first? (5)
+Hexane. It doesn't care about the beads, so it just gets carried along. Then propanone. And ethanol's last, because it can hydrogen bond to the beads. It keeps stopping. (0.5)
+Now swap it over. What if the beads aren't polar, and the liquid is? (5)
+Then it's the other way around. Ethanol loves the liquid, so it comes out first. And hexane sticks to the beads, and it comes out last.
+And that second way's actually the most common one, in real laboratories. So don't just learn, polar is slow. Read the question. What are the beads made of? (0.5)
+And here's how to write it. Ethanol's more strongly attracted to the polar stationary phase, so it moves more slowly, and it has a longer retention time. Say who's attracted to what. And then say what that does.
+
+# 4. The machine
 ## machine
 Now, in the lab, there's a really good way to do this. It's called {H P L C|HPLC}. That's high performance liquid chromatography.
 The street is a steel tube. And it's packed with tiny little beads. That's the stationary phase.
 The crowd is a liquid. And because the beads are so tiny, you need a strong pump to push it through.
 You squirt in your sample at one end. And at the other end, there's a detector. Each time something comes out, it draws a peak. (0.8)
 
-# 4. When it turns up
+# 5. When it turns up
 ## time
 How long it took is called the retention time.
 And if you do it in exactly the same way, then the same chemical always takes the same time. So if caffeine takes three minutes today, then it'll take three minutes tomorrow. (0.3)
 So how do you know which peak is caffeine? You put some pure caffeine through first. And you see when it comes out. Then you look for a peak at the same time in your sample.
 But be careful. Two different chemicals could take the same time. So it's good evidence. It isn't proof. (0.8)
 
-# 5. How much there is
+# 6. Read this one
+## chromat
+Here's a real looking one. It's from a soft drink. There are four peaks. At {one point two|1.2}, {two point eight|2.8}, {four point five|4.5}, and six minutes.
+And here are some pure samples, run on the same machine. Vitamin C comes out at {one point two|1.2}. Caffeine, at {four point five|4.5}. And aspartame, that's a sweetener, comes out at six. (0.5)
+So what's in the drink? (5)
+The first peak matches vitamin C. The third matches caffeine. The fourth matches the sweetener. And the one at {two point eight|2.8}? We don't know. None of our samples match it. So say that. It's an unidentified component. (0.5)
+Which one is there the most of? (4)
+Careful. The biggest peak isn't always the one that there's the most of. Different chemicals give different sized peaks, even if there's the same amount. So you can only compare a peak with the same chemical. Caffeine with caffeine. (0.4)
+And how many things are in the drink? At least four. There might be two things hiding under one peak. And sugar and water might not show up at all.
+
+# 7. How much there is
 ## area
 So when it comes out tells you what it is. And how big the peak is tells you how much there is.
 And it's the area that counts, and not the height.
 But what does an area of two thousand mean? On its own, nothing. You have to compare it with something that you know. (0.8)
 
-# 6. The calibration curve
+# 8. A quick one, with one standard
+## onestd
+Sometimes they only give you one known sample. And then you can do it in your head.
+A standard with {fifty|50.0} milligrams in a litre gives an area of two thousand. Your sample gives an area of {thirty-two hundred|3200}. What's the concentration? (5)
+The area goes up in step with the concentration. So {thirty-two hundred|3200}, over two thousand, is {one point six|1.6}. So there's {one point six|1.6} times as much. Times {fifty|50.0}. {Eighty|80.0} milligrams in a litre. (0.5)
+And check it makes sense. It's a bigger area. So it has to be a bigger number.
+So why does anyone bother making four or five standards? (4)
+Because one of them might be wrong. If you've only got one, you'd never know. But if you've got five, and four are on a line, and one's way off, you can see it straight away. (0.4)
+And it also shows you that it really is a straight line, and how far it goes. So more standards makes it more reliable.
+
+# 9. The calibration curve
 ## curve
 So you make some that you do know. Those are called standards.
 Twenty milligrams in a litre. And forty. And sixty. And eighty. You put each one through, and you measure the area. And you plot them. And you get a nice straight line. That's your calibration curve. (0.3)
 And now you put your mystery sample through. It gives you an area. You go across from the area, until you hit the line. And then you go down. And there's your concentration. (0.3)
 Across, and down. That's it. (0.8)
 
-# 7. Too strong
+# 10. Do one yourself
+## curve2
+Your turn to read one. Here's the line. And the sample's area is {three point nine|3.9}. What's the concentration? (6)
+Start on the left, at {three point nine|3.9}. Go across until you hit the line. Then go straight down. {Twenty-six|26} milligrams in a litre. (0.4)
+Use a ruler. And draw the lines on the graph, so that the examiner can see them. You can get a mark for the method, even if your number's a tiny bit off.
+And you could do it with the gradient, too. At {forty|40}, the area's six. So every one milligram gives you {nought point one five|0.15}. {Three point nine|3.9}, over {nought point one five|0.15}, is {twenty-six|26}. (0.5)
+And does the line have to go through zero? (4)
+Usually. If there's nothing in there, there's no peak. But sometimes there's something else in the liquid that gives a little signal of its own. Then the line starts a bit higher up. And that's called a blank. So they'll often run one with nothing in it, just to check.
+
+# 11. Too strong
 ## dilution
 But what if it's off the end of the line?
 You can't just make the line longer. You don't know that it stays straight. So you have to water down your sample, until it fits inside. That's why people dilute things. (0.3)
 Let's say you take ten {mils|mL}, and make it up to a hundred. That's ten times weaker. So whatever you read off the graph, you have to times it by ten.
 And this is the one that catches people out. It's the most common mistake of all. So when you see the word diluted, circle it. (0.8)
 
-# 8. What if you change things?
+# 12. From a tablet, to a number
+## tablet
+Let's do a longer one, because this is what they look like in an exam. Somebody takes a painkiller tablet. They crush it, and dissolve it, and make it up to {two hundred and fifty|250.0} {millilitres|mL}. Then they take five {millilitres|mL} of that, and make it up to a hundred. And the machine says, {sixty|60.0} milligrams in a litre. How much was in the tablet? (8)
+Walk it backwards. The machine measured the weakest one. (0.3)
+Five was made up to a hundred. So that's twenty times weaker. Times twenty. {Twelve hundred|1200} milligrams in a litre. That's what was in the first flask.
+Now, how much is in that flask? It's only {two hundred and fifty|250.0} {millilitres|mL}. That's a quarter of a litre. So {twelve hundred|1200}, times {nought point two five|0.250}. {Three hundred|300} milligrams. (0.5)
+And on the box, it says {three hundred|300} milligrams. So it's right.
+So draw it, every time. A tablet. An arrow to a flask. An arrow to another flask. And write the numbers on the arrows. Then you just follow them home. (0.4)
+And for each arrow, ask, did it get weaker? By how many times? Big volume, over little volume.
+
+# 13. What if you change things?
 ## change
 And what happens if you change something?
 If you pump it faster, everything comes out sooner. But they don't have as long to spread out. So the peaks might run into each other.
@@ -58,7 +106,17 @@ If you use a longer tube, it takes more time. But they spread out more.
 And if you change the liquid, you change who likes what. So the times all change. (0.3)
 So you can only compare two results if everything was kept the same. (0.8)
 
-# 9. An exam question
+# 14. When two peaks touch
+## touch
+So let's say your two peaks are running into each other. How would you fix it? And what would it cost you? (5)
+You could slow down the pump. They've got more time to separate. But it takes longer. (0.3)
+You could use a longer tube. It's the same idea. It's better, but it's slower.
+You could use smaller beads. There's more surface for them to stick to, so they separate better. But you need a stronger pump.
+Or you could change the liquid, so that one of them likes it more than the other one does. (0.5)
+And what if they still won't come apart? Then you join another machine on the end. As each thing comes out, it goes straight into a mass spectrometer. So even if two of them come out together, you can see two different weights. (0.4)
+That's what they use in drug testing at the Olympics. The time tells them, it might be this. And the mass tells them, it really is.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Here's a calibration curve for caffeine. At {forty|40.0} milligrams per litre, the area is two thousand four hundred. And it goes through zero. An energy drink was diluted from ten {mils|mL}, to a hundred {mils|mL}. And then it gave an area of one thousand nine hundred and fifty. Part {A|(a)}. What's the concentration of caffeine in the diluted drink? Part {B|(b)}. What was it in the can? Part {C|(c)}. How much caffeine is in a {two hundred and fifty|250} {mil|mL} can?
@@ -68,7 +126,7 @@ Part {A|(a)}. Two thousand four hundred, over forty, is sixty. So every milligra
 Part {B|(b)}. It was diluted ten times. So it's {three hundred and twenty-five|325} milligrams per litre. (0.3)
 Part {C|(c)}. {Two hundred and fifty|250} {mils|mL} is a quarter of a litre. So it's about {eighty-one|81.3} milligrams. That's about the same as a cup of coffee. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. What tells you what the chemical is? The time, or the area? (3)

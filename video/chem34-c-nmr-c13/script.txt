@@ -24,7 +24,20 @@ Take {propane one ol|propan-1-ol}. There are three carbons in a row, with an {O 
 Now take {propane two ol|propan-2-ol}. The {O H|OH} is in the middle. And the two ends see exactly the same thing. It's like a mirror. So they give the same answer, at the same place. So that's only two peaks. (0.4)
 Three carbons, but two peaks. So don't count the carbons. Count the different views. (0.8)
 
-# 4. Find the mirror
+# 4. Count with me
+## count
+Let's practise counting. I'll show you one, and you tell me how many peaks.
+Pentane. Five carbons in a row. (5)
+The middle one's on its own. Then the two next to it are the same as each other. And the two on the ends are the same. Three peaks. (0.4)
+{Two methyl propane|2-methylpropane}. A carbon in the middle, with three {C H three|CH₃} groups around it. (5)
+The three on the outside all see the same thing. So that's one peak. And the middle's another one. Two. (0.3)
+Butan two ol. Four carbons in a row, and the {O H|OH} on the second one. (5)
+Now the {O H|OH} breaks the mirror. One side's got one carbon, and the other side's got two. So they're all different. Four peaks.
+And cyclohexane. Six carbons in a ring. (4)
+They're all the same. One. (0.5)
+And here's how to check. Point at two carbons, and describe what's on each side of them. If you'd say exactly the same words, they're the same. If you'd say anything different, they're not.
+
+# 5. Find the mirror
 ## symmetry
 So the trick is to look for a mirror.
 Here's butane. Four carbons. But there's a mirror right down the middle. So the two ends match, and the two in the middle match. Two peaks.
@@ -32,7 +45,19 @@ Here's {propane own|propanone}. There's a mirror through the {C double bond O|C=
 And here's ethyl ethanoate. Is there a mirror? No. The two sides are different. So it's four carbons, and four peaks. (0.3)
 And benzene's my favourite. It's got six carbons, and they're all exactly the same. So you only get one. (0.8)
 
-# 5. Where is it?
+# 6. Four alcohols, one formula
+## fouralc
+This is where it gets powerful. Remember when we found all of the alcohols with the formula {C four H ten O|C₄H₁₀O}? There were four of them. Let's see if this can tell them apart.
+Butan one ol. No mirror. Four peaks. (0.3)
+Butan two ol. No mirror. Four peaks.
+{Two methyl propan one ol|2-methylpropan-1-ol}. The two {C H three|CH₃} groups match. So that's three peaks. (0.4)
+And {two methyl propan two ol|2-methylpropan-2-ol}. Three {C H three|CH₃} groups, all the same. And the one in the middle. Two peaks.
+So if your spectrum has two peaks, you know exactly which one it is. If it has three, you know that as well. (0.5)
+But if it has four, you're stuck between two of them. So what would you do then? (5)
+Look at where the peaks are. Or use another machine. In the mass spectrum, butan one ol has a big line at thirty-one. And butan two ol has one at {forty-five|45}.
+That's why chemists use more than one.
+
+# 7. Where is it?
 ## shift
 So the number of peaks tells you how many kinds. And where each peak is, tells you what kind.
 That's called the chemical shift. It's measured in {parts per million|ppm}. And just like infrared, the numbers go backwards. So zero's on the right.
@@ -40,14 +65,40 @@ Zero is a chemical called {T M S|TMS}. We just use it as a starting line. (0.3)
 And here's the pattern. Oxygen pulls electrons away from the carbon. And the more that they get pulled away, the further left the peak goes.
 So a plain {C H three|CH₃} is on the right. A carbon that's holding an oxygen is in the middle, around sixty. And a {C double bond O|C=O} is way over on the left, past a hundred and sixty. (0.8)
 
-# 6. Which C double bond O?
+# 8. Who's who?
+## assign
+So let's match some peaks to their carbons. This is propan one ol. There are three peaks. {Sixty-four|64}, {twenty-six|26}, and ten.
+Which one's the carbon that's holding the {O H|OH}? (4)
+{Sixty-four|64}. It's the furthest to the left, because the oxygen's pulling its electrons away. (0.3)
+And which one's the {C H three|CH₃}, out at the end? (4)
+Ten. It's the furthest from the oxygen, so it hardly feels it. And {twenty-six|26} is the one in the middle. (0.4)
+So it goes in order. The closer you are to the oxygen, the further left you are.
+Now ethyl ethanoate. {A hundred and seventy-one|171}, {sixty|60}, {twenty-one|21}, and {fourteen|14}. (6)
+{A hundred and seventy-one|171}'s the {C double bond O|C=O}. {Sixty|60}'s the {C H two|CH₂} that's joined to the oxygen. {Twenty-one|21}'s the {C H three|CH₃} next to the {C double bond O|C=O}. And {fourteen|14}'s the {C H three|CH₃} on the far end. (0.5)
+The last two are close together, so nobody expects you to guess which is which, without the table. But you should always be able to find the {C double bond O|C=O}, and the one that's holding an oxygen.
+
+# 9. Which C double bond O?
 ## carbonyl
 And those {C double bond O|C=O} peaks are really useful. Because there are two groups.
 If it's between a hundred and sixty, and a hundred and eighty-five, it's an acid, or an ester. There's a second oxygen on that carbon.
 But if it's a hundred and ninety or more, it's an aldehyde, or a ketone. Ketones are the furthest left, past two hundred. (0.3)
 So infrared could only say, there's a {C double bond O|C=O} in there somewhere. And this can tell you which kind it is. (0.8)
 
-# 7. Let's read one
+# 10. Which family?
+## whichco
+Quick practice. I'll give you the number, and you tell me the family.
+{Two hundred and seven|207}. (4)
+Ketone. (0.3)
+{A hundred and seventy-eight|178}. (4)
+Acid, or ester.
+{Two hundred and two|202}. (4)
+An aldehyde. Or it's close to a ketone. So check the table, and look for more clues. (0.3)
+And {a hundred and thirty|130}? (4)
+That's not a {C double bond O|C=O} at all. It's too low. That's a carbon in a {C double bond C|C=C}, or in a benzene ring. (0.5)
+Now, if it's {a hundred and seventy-eight|178}, how would you choose between an acid, and an ester? (5)
+Go back to infrared. Is there a huge, wide {O H|OH}? If there is, it's an acid. If there isn't, it's an ester. Or look for a peak around {sixty|60}. An ester's got another carbon that's holding an oxygen. And an acid doesn't.
+
+# 11. Let's read one
 ## read
 Let's try one. It's {C four H eight O|C₄H₈O}. And there are four peaks. One's at two hundred and nine. And the others are at thirty-seven, twenty-nine, and eight.
 Four peaks, and four carbons. So they're all different. There's no mirror.
@@ -55,14 +106,36 @@ There's one at two hundred and nine. So it's a ketone. (0.3)
 And the other three are all low. So none of them are holding an oxygen.
 A ketone with four carbons. There's only one way to draw that. {butane own|Butanone}. (0.8)
 
-# 8. Watch out
+# 12. One more mystery
+## second
+Here's another one. The formula's {C three H six O two|C₃H₆O₂}. It's got three peaks. {A hundred and seventy-one|171}, {fifty-two|52}, and {twenty-one|21}. What is it? (8)
+Three carbons, three peaks. No mirror.
+{A hundred and seventy-one|171}. That's an acid, or an ester. (0.3)
+{Fifty-two|52}. That's a carbon that's holding an oxygen. So it can't be propanoic acid. In propanoic acid, the other two carbons are only joined to carbon. So it's an ester.
+There are only two esters with three carbons. Methyl ethanoate, and ethyl methanoate. (0.5)
+And {twenty-one|21} is a {C H three|CH₃} that's next to a {C double bond O|C=O}. So it's methyl ethanoate.
+And how would propanoic acid be different? It'd have one up near {a hundred and eighty|180}. And the other two would both be low, under thirty. Nothing in the middle. (0.4)
+So that one peak, at {fifty-two|52}, did all of the work.
+
+# 13. Watch out
 ## traps
 A few things to watch out for.
 How tall the peaks are doesn't tell you how many carbons there are. Not in carbon {N M R|NMR}. So ignore the heights.
 If there are fewer peaks than carbons, then there's some symmetry. That's a clue, so use it.
 And use the data book for the ranges. Some of them overlap. So always check that your answer fits everything. (0.8)
 
-# 9. An exam question
+# 14. A plan for any spectrum
+## plan
+So here's a plan that you can use every time.
+Step one. Count the carbons in the formula. Then count the peaks. Are they the same? If there are fewer peaks, there's a mirror somewhere. (0.4)
+Step two. Look on the left, past {a hundred and sixty|160}. Is there a {C double bond O|C=O}? If there is, which kind?
+Step three. Look in the middle, from fifty to ninety. Is there a carbon holding an oxygen?
+Step four. Draw something that fits. And then count its peaks, and see if it matches. (0.5)
+And step five. Ask, is there anything else that would fit as well? If there is, say so, or find another clue.
+And write it with the numbers in. The peak at {two hundred and nine|209} is from the {C double bond O|C=O} carbon of a ketone. There are four peaks, so there are four different carbon environments.
+Number, carbon, meaning. It's the same three things as infrared.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Two ketones both have the formula {C five H ten O|C₅H₁₀O}. {pent ane two own|Pentan-2-one}, and {pent ane three own|pentan-3-one}. Part {A|(a)}. How many peaks would each one have? Part {B|(b)}. The unknown has three peaks. And one's at two hundred and eleven. Which one is it, and why? Part {C|(c)}. Could you tell them apart with infrared, just by looking at the {C double bond O|C=O}?
@@ -72,7 +145,7 @@ Part {A|(a)}. In {pent ane two own|pentan-2-one}, there's no mirror. So there ar
 Part {B|(b)}. So it's {pent ane three own|pentan-3-one}. There are five carbons, but only three environments. And two hundred and eleven means that it's a ketone. (0.3)
 Part {C|(c)}. Not really. They're both ketones, so they'd both have the same kind of dip. You'd have to compare the fingerprint region. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. How many peaks does propane have? (4)

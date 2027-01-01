@@ -41,3 +41,4 @@ say("recap", "7:which bonds", "wby", { kind: "under", hold: 1.1 }); say("recap",
 // short phrases over openings that would otherwise be empty
 opener(Hx("0"), Hx("1") - .25, "2 kinds of O−H");
 opener(Gp("0"), Gp("0:Is there a tooth"), "just 2 questions");
+opener(Wr("0"), Wr("1"), "where, which bond, and so what?");

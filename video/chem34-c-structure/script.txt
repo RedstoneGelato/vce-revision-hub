@@ -17,19 +17,29 @@ Carbon {N M R|NMR} knows how many different kinds of carbon there are.
 And proton {N M R|NMR} knows how many hydrogens are in each place, and who their neighbours are. (0.4)
 And always ask them in that order. You go from the big picture, to the small details. (0.8)
 
-# 3. Case one. The weight.
+# 3. What the formula tells you
+## missingh
+Before you even call the first witness, look at the formula. It's already telling you something.
+If a molecule's only got single bonds, and no rings, then there's a pattern. The hydrogens are double the carbons, plus two. So three carbons should have eight. Four carbons should have ten. (0.5)
+Now look at {C three H six O two|C₃H₆O₂}. Three carbons should have eight. But it's only got six. It's two short. So there must be one double bond, or a ring. (0.4)
+You don't know where it is yet. But you know to go looking for it. And if infrared shows you a {C double bond O|C=O}, then that's it. You've found it. There can't be a {C double bond C|C=C} as well.
+And {C four H ten O|C₄H₁₀O}? (4)
+Four carbons should have ten. And it's got ten. So there aren't any double bonds at all. It can't be an acid, or a ketone, or an ester. It's probably an alcohol. (0.4)
+The oxygens don't change it. You only count the carbons and the hydrogens. It takes five seconds, and it rules out half of the suspects.
+
+# 4. Case one. The weight.
 ## mass
 Case number one. We know that the formula's {C three H six O two|C₃H₆O₂}.
 The mass spectrum has its last peak at {seventy-four|74}. Does that fit? Three twelves are {thirty-six|36}, and six, and two sixteens. That's {seventy-four|74}. Good.
 And there's a strong peak at {forty-five|45}. That could be a {C O O H|COOH}. It's a clue. But it's not proof. So let's write it down, and keep going. (0.8)
 
-# 4. Case one. The bonds.
+# 5. Case one. The bonds.
 ## bonds
 Next, the infrared. Is there a tooth? Yes. At seventeen fifteen. So there's a {C double bond O|C=O}.
 Is there a tongue? Yes, and it's a huge one. It goes from two thousand five hundred, to three thousand three hundred. So that's an {O H|OH}, in an acid. (0.3)
 So now we've got two witnesses saying the same thing. It's a carboxylic acid. And that uses up one carbon, and both of the oxygens. (0.8)
 
-# 5. Case one. The skeleton.
+# 6. Case one. The skeleton.
 ## skeleton
 So there are two carbons left. Let's ask the carbon {N M R|NMR}.
 There are three peaks. So all three carbons are different. And one's at a hundred and eighty, and that's where acids are.
@@ -37,14 +47,25 @@ And the proton {N M R|NMR}? There's a singlet at {eleven point five|11.5}, and i
 There's a quartet that's worth two, and a triplet that's worth three. We know that one. It's an ethyl group. (0.4)
 So it's an ethyl group, stuck to a {C O O H|COOH}. It's propanoic acid. Case closed. (0.8)
 
-# 6. Check your answer
+# 7. Check your answer
 ## check
 But a good detective always checks.
 Draw it. Count the atoms. Does it match the formula? Does it weigh {seventy-four|74}? Would it have three kinds of carbon? Would the hydrogens be three, to two, to one?
 If even one of them doesn't fit, then it's wrong. And you have to start again. (0.3)
 It only takes thirty seconds. And it's the best thirty seconds you'll spend in the whole exam. (0.8)
 
-# 7. Case two
+# 8. The wrong suspect
+## suspect
+Let's see what that looks like when it goes wrong. Somebody else looked at case one, and they said, it's methyl ethanoate. Are they right? Let's check it against everything. (4)
+The formula. {C three H six O two|C₃H₆O₂}. It matches. And it weighs {seventy-four|74}. That matches as well. (0.3)
+Carbon NMR. Three kinds of carbon. It matches. So far, so good.
+Infrared. There was a huge {O H|OH}. And methyl ethanoate hasn't got one. It doesn't match. (0.4)
+And proton NMR. It should have two singlets. And we've got a triplet, and a quartet. It doesn't match at all.
+So three clues said yes. And two clues said no. And that means it's wrong. (0.5)
+It isn't a vote. It has to fit every single one. One clue that doesn't fit is enough to let the suspect go.
+And that's why you should never stop at the first clue that matches. Lots of molecules weigh {seventy-four|74}.
+
+# 9. Case two
 ## second
 Case number two. This one's {C four H eight O two|C₄H₈O₂}.
 Infrared. There's a tooth at seventeen forty. And there's no tongue at all. So it isn't an acid, and it isn't an alcohol. But it's got two oxygens. So it's probably an ester.
@@ -52,14 +73,58 @@ Carbon {N M R|NMR}. Four peaks. So there's no mirror. And one's at {a hundred an
 Proton {N M R|NMR}. A quartet at {four point one|4.1}, and it's worth two. So it's a {C H two|CH₂} on an oxygen, next to a {C H three|CH₃}. A triplet, worth three. That's the {C H three|CH₃}. And a singlet at two. It's a {C H three|CH₃} with no neighbours, next to the {C double bond O|C=O}. (0.3)
 So what is it? It's ethyl ethanoate. (0.8)
 
-# 8. Writing it up
+# 10. Case three
+## third
+Case number three, and this time, you're the detective. {C four H eight O|C₄H₈O}. (4)
+Infrared. Strong, at {seventeen fifteen|1715}. Nothing wide on the left.
+Carbon NMR. Four peaks. And one's at {two hundred and nine|209}.
+Proton NMR. A singlet at {two point one|2.1}, worth three. A quartet at {two point four|2.4}, worth two. And a triplet at {one point one|1.1}, worth three.
+And the mass spectrum's got its tallest peak at {forty-three|43}. Pause it. What is it? (8)
+Four carbons should have ten hydrogens. It's two short. So there's one double bond. And infrared says it's a {C double bond O|C=O}. (0.4)
+{Two hundred and nine|209} is a ketone. So it's in the middle somewhere.
+The quartet and the triplet are an ethyl group. And it's at {two point four|2.4}, so it's next to the {C double bond O|C=O}. And the singlet's a {C H three|CH₃}, on the other side of the {C double bond O|C=O}. (0.4)
+So it's {C H three C O C H two C H three|CH₃COCH₂CH₃}. Butanone. And {forty-three|43} is {C H three C O|CH₃CO}. It all fits.
+
+# 11. Case four
+## fourth
+And case four. {C three H eight O|C₃H₈O}. (4)
+Infrared. It's broad, at {thirty-three fifty|3350}. And there's nothing at {seventeen hundred|1700}.
+Carbon NMR. Only two peaks.
+And proton NMR. A doublet, worth six. A tiny one that's split into seven, worth one. And a singlet, worth one. Who is it? (8)
+Three carbons, eight hydrogens. That's full. So there are no double bonds. And it's got an {O H|OH}. It's an alcohol. (0.3)
+There are only two alcohols with three carbons. And two peaks means that there's a mirror. So the {O H|OH} has to be in the middle. Propan two ol.
+And look how the hydrogens back it up. A doublet worth six. That's two {C H three|CH₃} groups, with one neighbour. And seven lines is six neighbours. That's the {C H|CH} in the middle, looking at both sides. (0.5)
+And the singlet's the {O H|OH}.
+You could've got it from the carbon NMR alone. But in an exam, use all of them. Each one's worth a mark.
+
+# 12. When there's a test tube too
+## tube
+Sometimes one of the witnesses is an old-fashioned one. They'll tell you about a test tube.
+Here's one. The formula's {C three H four O two|C₃H₄O₂}. It makes bromine water go colourless. And it fizzes with sodium carbonate. What is it? (7)
+Three carbons should have eight hydrogens. And it's only got four. So it's four short. That's two double bonds. (0.4)
+The bromine tells you that one of them's a {C double bond C|C=C}. And the fizzing tells you that it's an acid. So the other one's the {C double bond O|C=O}.
+So that's one carbon for the acid. And two carbons for the double bond. {C H two double bond C H C O O H|CH₂=CHCOOH}. (0.5)
+Its name's {prop two enoic acid|prop-2-enoic acid}. And you'd find it in some kinds of glue, and in nappies.
+And you could predict the rest. Infrared would have a huge {O H|OH}, and a {C double bond O|C=O}. And there'd be three peaks in the carbon NMR.
+
+# 13. Writing it up
 ## writing
 So how do you get all the marks? Every time you say something about the molecule, say who told you.
 Don't just write, it's an ester. Write, the infrared has a strong absorption at seventeen forty, so there's a {C double bond O|C=O}. And there's nothing broad above two thousand five hundred, so there's no {O H|OH}. (0.3)
 What you saw, where you saw it, and what it means.
 In the last few years, that's what lots of people lost marks for. They knew the answer. But they didn't say how they knew. (0.8)
 
-# 9. An exam question
+# 14. A whole answer
+## whole
+Here's what a full answer looks like. Let's write one for case three.
+The infrared spectrum has a strong absorption at {seventeen fifteen|1715}, due to a {C double bond O|C=O}. There's no broad absorption above {twenty-five hundred|2500}, so there's no {O H|O–H}. (0.4)
+The carbon NMR has a peak at {two hundred and nine|209} {ppm|ppm}, which is in the range for a ketone. There are four peaks, so all four carbons are in different environments.
+The proton NMR has a quartet and a triplet, in the ratio two to three. So there's an ethyl group. And the singlet, with an integration of three, is a {C H three|CH₃} with no hydrogens next door. (0.5)
+So the compound is butanone.
+Did you hear the pattern? This spectrum. This number. So this piece. And then the next one. And then, only at the very end, the name.
+If you write the name first, and then try to explain it, you'll leave something out.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 The formula's {C four H ten O|C₄H₁₀O}. The infrared has a broad dip at three thousand four hundred, and nothing near seventeen hundred. The carbon {N M R|NMR} has two peaks. And the proton {N M R|NMR} has two singlets. One's worth nine, and one's worth one. Part {A|(a)}. What kind of compound is it? Part {B|(b)}. What's the structure? Part {C|(c)}. What would you see, if you heated it with acidified dichromate?
@@ -69,7 +134,7 @@ Part {A|(a)}. There's an {O H|OH}, and no {C double bond O|C=O}. So it's an alco
 Part {B|(b)}. Nine hydrogens that are all the same. That's three {C H threes|CH₃s}. And they've got no neighbours. So they're all on one carbon, that's got no hydrogens. And the {O H|OH} is on it too. That's two kinds of carbon, and it fits. It's {two methyl propane two ol|2-methylpropan-2-ol}. (0.3)
 Part {C|(c)}. Nothing. It stays orange. It's a tertiary alcohol. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. Which one tells you what the whole molecule weighs? (3)

@@ -31,14 +31,34 @@ And there's one at {twenty-nine|29}. That's two carbons, and five hydrogens. So 
 And there's a little one at fifteen. That's the {C H three|CH₃}. (0.4)
 But when you write them down, you have to put a plus on it. Because the machine can only see things that have got a charge. If you leave off the plus, you lose the mark. (0.8)
 
-# 5. What went missing?
+# 5. Which half gets seen?
+## halves
+Let's look at that snap a bit more closely, because they can ask you to write it as an equation.
+The whole molecule's got a positive charge. Then it breaks in two. But there's only one charge to share. So one piece gets it, and the other one doesn't. (0.4)
+The piece with the charge shows up. The piece without it just floats away, and the machine never sees it.
+So for ethanol, you could write this. {C H three C H two O H, plus|CH₃CH₂OH⁺}, makes {C H two O H, plus|CH₂OH⁺}, plus {C H three|CH₃}. Only one of them gets the plus. (0.5)
+But hang on. We saw a line at fifteen too. So how come the {C H three|CH₃} showed up? (5)
+Because it doesn't always break the same way. In some molecules, the {C H three|CH₃} keeps the charge. In most of them, it's the other half. That's why one line's tall, and the other one's small.
+So a tall line means, that piece likes having the charge. It's happy like that. So it happens a lot.
+
+# 6. What went missing?
 ## missing
 And here's another way to do it. You can look at the gap.
 If the whole molecule's at {seventy-four|74}, and there's a line at {fifty-nine|59}, then it's lost fifteen. What weighs fifteen? {C H three|CH₃}.
 Here are the ones that you'll see all the time. Losing fifteen is a {C H three|CH₃}. Losing seventeen is an {O H|OH}. Losing twenty-nine is a {C two H five|C₂H₅}, or a {C H O|CHO}. And losing forty-five is a {C O O H|COOH}. (0.3)
 So it's like a puzzle. What's left, and what's gone. They always add up to the whole thing. (0.8)
 
-# 6. Two at the top
+# 7. Two to try
+## gaps
+Let's practise the gaps. Here's ethanoic acid. Its molecular ion's at {sixty|60}. And there are two tall lines, at {forty-five|45}, and {forty-three|43}. What was lost, for each one? (6)
+{Sixty|60}, take away {forty-five|45}, is fifteen. It lost a {C H three|CH₃}. So {forty-five|45} is what's left. {C O O H, plus|COOH⁺}. (0.3)
+{Sixty|60}, take away {forty-three|43}, is seventeen. It lost an {O H|OH}. So {forty-three|43} is {C H three C O, plus|CH₃CO⁺}.
+And that fits. An acid can break on either side of the {C double bond O|C=O}. (0.4)
+Here's another one. The molecular ion's at {seventy-four|74}, and there's a big line at {fifty-six|56}. What's that? (5)
+It lost eighteen. And what weighs eighteen? Water. So this molecule can lose a whole water. Alcohols love to do that. So if you see a gap of eighteen, think alcohol. (0.5)
+So there's a tiny list worth knowing. Fifteen, {C H three|CH₃}. Seventeen, {O H|OH}. Eighteen, water. Twenty-nine, {C two H five|C₂H₅}, or {C H O|CHO}. Thirty-one, {O C H three|OCH₃}. And forty-five, {C O O H|COOH}.
+
+# 8. Two at the top
 ## isotopes
 Sometimes, you'll see two lines at the top end, and they're two apart.
 That means there's a chlorine, or a bromine. And that's because of isotopes.
@@ -47,7 +67,17 @@ Bromine has two sizes too. But there's about the same of each. So you get two li
 Three to one, it's chlorine. One to one, it's bromine. (0.4)
 And if there's a really tiny line, just one to the right of the last one, don't panic. That's just a bit of carbon thirteen. (0.8)
 
-# 7. Be a detective
+# 9. Where's 64.5?
+## chloro
+Let's look at chloroethane, because it's got a surprise in it. Its molar mass is {sixty-four point five|64.5}. So where would you look for the molecular ion? (5)
+There's nothing at {sixty-four point five|64.5}. There never is. No single molecule weighs that much. (0.4)
+{Sixty-four point five|64.5} is an average. Most of the molecules have a chlorine thirty-five in them. So they weigh {sixty-four|64}. And some have a chlorine thirty-seven. They weigh {sixty-six|66}.
+So you get two lines. {Sixty-four|64}, and {sixty-six|66}. And the first one's three times as tall. (0.4)
+And there's a tall line at twenty-nine. That's the {C two H five|C₂H₅}. But there's only one line there. It doesn't have a partner. Why not? (5)
+Because the chlorine's gone. So that piece only comes in one size. (0.4)
+And that's useful. If a piece has a partner, two higher, then the chlorine's still in it. If it doesn't, then the chlorine fell off.
+
+# 10. Be a detective
 ## solve
 So let's put it together. Here's a mystery molecule. What is it?
 The last line's at {fifty-eight|58}. So that's how heavy it is.
@@ -56,13 +86,41 @@ And {forty-three|43} is {C H three C O|CH₃CO}. Fifteen, and twelve, and sixtee
 So we've got a {C H three|CH₃}, and a {C H three C O|CH₃CO}. Put them back together. It's {propane own|propanone}. (0.4)
 And you didn't even need to see it. (0.8)
 
-# 8. What it can't do
+# 11. Two that weigh the same
+## twins
+Let's try something harder. Propan one ol, and propan two ol. They're both {sixty|60}. So the last line's in the same place. Can you still tell them apart? (5)
+You can. Because they break in different places.
+In propan one ol, the {O H|OH} is on the end. Snap it next to the carbon that's holding the {O H|OH}, and you get {C H two O H|CH₂OH}. That's thirty-one. So thirty-one's the tallest. (0.5)
+In propan two ol, the {O H|OH} is in the middle. Snap it next to that carbon, and you lose a {C H three|CH₃} from one side. {Sixty|60}, take away fifteen, is {forty-five|45}. So the tallest's at {forty-five|45}.
+So one's got a big line at thirty-one. And the other one's got a big line at {forty-five|45}. (0.5)
+And be careful with that {forty-five|45}. In an acid, {forty-five|45} means {C O O H|COOH}. Here, it's {C H three C H O H|CH₃CHOH}. It's the same number, but it's different atoms. So always check that it makes sense for the molecule that you've got.
+
+# 12. Two esters
+## esters
+One more pair. Both of these are {C four H eight O two|C₄H₈O₂}, and they both weigh {eighty-eight|88}. One's ethyl ethanoate. And the other's methyl propanoate. Here's the spectrum of one of them. The tallest line's at {fifty-seven|57}. Which one is it? (7)
+Find what's gone. {Eighty-eight|88}, take away {fifty-seven|57}, is thirty-one. That's {O C H three|OCH₃}. (0.4)
+So there's an {O C H three|OCH₃} on one end. That's the methanol part. So it's methyl something.
+And what's left, at {fifty-seven|57}, is {C H three C H two C O|CH₃CH₂CO}. Fifteen, and fourteen, and twelve, and sixteen. {Fifty-seven|57}. So it's methyl propanoate. (0.5)
+And what would ethyl ethanoate look like? It'd snap in the same kind of place, next to the {C double bond O|C=O}. But now the piece is {C H three C O|CH₃CO}. So the tallest would be at {forty-three|43}.
+So esters usually break right beside the {C double bond O|C=O}. That's a good first guess.
+
+# 13. What it can't do
 ## limits
 But be careful. {Forty-three|43} could also be three carbons, and seven hydrogens. That weighs exactly the same.
 So one spectrum on its own isn't always enough. You need some more clues. That's what the next few lessons are for. (0.3)
 And it's also got no unit. So don't write, fifty-eight {m over zed|m/z}. Write, a peak at {m over zed|m/z}, equals fifty-eight. (0.8)
 
-# 9. An exam question
+# 14. Writing it down
+## write
+So how do you write it, to get all the marks?
+Here's what not to do. There's a {C H three|CH₃} at fifteen. (4)
+There's no plus on it. And it doesn't say what fifteen is.
+Here's the good one. The peak at {m over z|m/z} equals fifteen is due to {C H three, plus|CH₃⁺}. (0.4)
+And for a gap. The peak at {m over z|m/z} equals {fifty-nine|59} is fifteen less than the molecular ion, so a {C H three|CH₃} group's been lost. And you don't put a plus on that one. Because it's the bit that wasn't charged. (0.5)
+So the piece that you can see gets a plus. The piece that's missing doesn't.
+And if they ask you for the molar mass, say how you know. The molecular ion peak is at {m over z|m/z} equals {seventy-four|74}, so the molar mass is {seventy-four|74} grams per mole.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 A carboxylic acid gives peaks at {seventy-four|74}, {fifty-seven|57}, {forty-five|45}, and {twenty-nine|29}. {Seventy-four|74} is the molecular ion. Part {A|(a)}. What was lost, to give the peak at {fifty-seven|57}? Part {B|(b)}. What's the formula of the ion at {forty-five|45}? Part {C|(c)}. Name the compound.
@@ -72,7 +130,7 @@ Part {A|(a)}. {Seventy-four|74}, take away {fifty-seven|57}, is seventeen. So it
 Part {B|(b)}. {C O O H|COOH}. Twelve, and two sixteens, and one. And don't forget the plus. (0.3)
 Part {C|(c)}. {Twenty-nine|29} is {C two H five|C₂H₅}. And {forty-five|45} is {C O O H|COOH}. Put them together, and you get {seventy-four|74}. So it's propanoic acid. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. Which peak tells you how heavy the whole molecule is? (3)
