@@ -22,34 +22,84 @@ So the acid end of one can join up with the amine end of the next. Out comes wat
 And look. The new molecule still has an amine on one end, and an acid on the other. So you can add another one. And another one. Hundreds of them.
 And there are twenty different amino acids. So it's like an alphabet. Change the order, and you've got a completely different protein. (0.8)
 
-# 4. Carbohydrates
+# 4. Two names for one pair
+## dipeptide
+Let's slow that down, with two real ones. Glycine's the smallest. Its side group is just a hydrogen. And alanine's side group is a {C H three|CH₃}.
+Every amino acid in your body has the same middle. An {N H two|NH₂}, then a carbon, then a {C O O H|COOH}. The only thing that's different is what's hanging off that middle carbon. (0.5)
+Put glycine on the left, and alanine on the right. Glycine's acid end meets alanine's amine end. The {O H|OH} comes off, and an {H|H} comes off, and the carbon joins the nitrogen. So the link's a {C double bond O|C=O}, and then an {N H|NH}. Learn to spot that. {C O N H|CONH}. (0.4)
+Now swap them over. Put alanine on the left. And you get a different molecule. The {C H three|CH₃} has moved.
+And what about three of them? Glycine, alanine, and one more. How many orders can you put three things in? (5)
+Six. Three choices for the first, and two for the second, and one for the last. And that's with only three. A real protein might have three hundred.
+
+# 5. Carbohydrates
 ## carbs
 Next, carbohydrates. The brick is glucose. It's a ring, and it's got lots of {O H|OH} groups hanging off it.
 Two {O H|OH} groups meet. Water drops out. And the two rings are joined through one oxygen. That's called a glycosidic link.
 Plants join up thousands of them, and make starch. That's how a potato stores its energy. And you do the same thing in your liver, and your muscles. But yours is called glycogen. (0.8)
 
-# 5. Fats
+# 6. How heavy is a chain?
+## mass
+They can turn that into a calculation. Let's say a hundred glucose molecules join up. What's the molar mass of the chain? (6)
+Each glucose is {a hundred and eighty|180}. So a hundred of them would be {eighteen thousand|18 000}. But that's not the answer. Water's come out. (0.4)
+How many waters? A hundred bricks, so ninety-nine links. Ninety-nine times eighteen is {seventeen hundred and eighty-two|1782}.
+So take that away. {Sixteen thousand, two hundred and eighteen|16 218} grams per mole. (0.5)
+The mistake is to forget about the water completely. Or to take away a hundred of them.
+And if you've got a really long chain, thousands of them, then one extra water doesn't matter. So each brick in the chain weighs {a hundred and sixty-two|162}. That's {a hundred and eighty|180}, take away eighteen. And that's where the formula comes from, {C six H ten O five|(C₆H₁₀O₅)ₙ}. It's glucose, with one water missing.
+
+# 7. Fats
 ## fats
 And the third one is fats and oils. This one's built a bit differently. It isn't a long chain. It's more like a fork.
 The handle's called glycerol. It's got three carbons, and three {O H|OH} groups. And each of those can join on to a fatty acid. So you get three long tails.
 It's an acid and an alcohol joining up. So the links are esters. There are three of them. And three waters come out. We call it a triglyceride. (0.4)
 If the tails are straight, they pack together nicely, and it's solid. Like butter. If they've got double bonds, they're bent, and they can't pack together. So it's a liquid. Like olive oil. (0.8)
 
-# 6. Counting the water
+# 8. How many double bonds?
+## double
+Your Data Book has a list of fatty acids, with their formulas. And you can work out how many double bonds are in one, just by counting the hydrogens.
+Here's stearic acid. {C seventeen H thirty-five C O O H|C₁₇H₃₅COOH}. Look at the tail. Seventeen carbons. If it's full, the number of hydrogens is double that, plus one. Thirty-five. So it's full. It's saturated. (0.5)
+Now oleic acid, from olive oil. {C seventeen H thirty-three C O O H|C₁₇H₃₃COOH}. It's two hydrogens short. And every double bond costs you two hydrogens. So there's one double bond. (0.4)
+Try this one. {C seventeen H thirty-one C O O H|C₁₇H₃₁COOH}. (5)
+Four short. So two double bonds. That's linoleic acid, and you'll find it in sunflower oil.
+One double bond's called monounsaturated. More than one's called polyunsaturated. (0.4)
+And if they ask you to compare two of them, talk about both. Oleic acid has one double bond, and stearic acid has none. So stearic acid's tails pack closer together, and it has a higher melting point. In a recent exam, people only talked about one of them, and it wasn't enough.
+
+# 9. Counting the water
 ## count
 Exams love asking how many waters. So let's be careful.
 If you join two bricks, you make one link. So that's one water. If you join three bricks, that's two links, and two waters.
 So for a chain, it's always one less than the number of bricks. A hundred amino acids, and it's ninety-nine waters. (0.3)
 But a triglyceride isn't a chain. It's one glycerol, and three fatty acids. So there are three links, and three waters. Don't use the rule. Count the links. (0.8)
 
-# 7. Taking it apart
+# 10. Your turn to count
+## counting
+Let's practise. How many waters do you need, to take apart a tripeptide? (4)
+Three bricks. Two links. Two waters. (0.3)
+A protein with {fifty-one|51} amino acids, all in one chain. How many waters came out when it was made? (4)
+Fifty. (0.3)
+And this one. You've got two moles of a triglyceride. How many moles of water does it take to break it all down? And what do you get? (6)
+Three links each. So three waters each. Six moles of water. And you get two moles of glycerol, and six moles of fatty acids. (0.5)
+And sometimes they'll make you work it out from the mass. Say a chain of amino acids gets broken down completely, and the total mass goes up by {ninety|90} grams, for one mole of it. How many links were there? (5)
+{Ninety|90} over eighteen. Five waters. So five links, and six amino acids.
+That one's clever. The mass goes up, because the water joins on.
+
+# 11. Taking it apart
 ## digest
 So now let's digest that sandwich.
 Water goes in, at every link, and it all falls apart. The protein turns back into amino acids. The starch turns back into glucose. And the fat turns back into glycerol, and fatty acids.
 On its own, that would take years. So you have enzymes to speed it up. There's a different one for each kind of link. (0.3)
 And now the pieces are small enough to get through the wall of your gut, and into your blood. And then your cells can start building. (0.8)
 
-# 8. Turning chips into fuel
+# 12. Where does it all go?
+## trip
+Let's follow the sandwich down, because each part gets taken apart in a different place.
+The bread starts first, in your mouth. There's an enzyme in your spit, and it cuts up starch.
+Then your stomach. It's very acidic in there. The enzyme from your mouth stops working. But there's a new one, that loves acid, and it starts on the protein. (0.5)
+And then the small intestine. It's slightly alkaline in there. And that's where the fats get taken apart, and where everything else gets finished off.
+So why does your body need so many different enzymes? (4)
+Because each one only fits one kind of link. An enzyme that cuts ester links can't touch an amide link. It's like a set of keys. (0.4)
+And what happens to the pieces? Some of the glucose gets burned straight away, in respiration, for energy. Some gets stored as glycogen. And the amino acids get built up again, into your own proteins. So it's hydrolysis on the way down. And condensation on the way back up.
+
+# 13. Turning chips into fuel
 ## biodiesel
 And here's something fun. Take the old oil from a fish and chip shop. It's a triglyceride. Could you run a car on it?
 It's too thick. It'd block the engine. But you can swap the handle.
@@ -57,7 +107,17 @@ Mix it with methanol, and a bit of potassium hydroxide as a catalyst. And the th
 So we call that {trans esterification|transesterification}. It's an ester, swapping its alcohol.
 It runs much more easily than oil does. It comes from plants, so it's renewable. But it's still thicker than normal diesel, and on a cold morning, it can turn to jelly. (0.8)
 
-# 9. An exam question
+# 14. Do the numbers
+## numbers
+And it's got a calculation in it too. Say we've got {eight hundred and eighty-five|885} grams of oil, and one mole of it weighs {eight hundred and eighty-five|885} grams. What mass of methanol do we need? (5)
+That's one mole of oil. It needs three moles of methanol. Each one's {thirty-two|32} grams. So that's {ninety-six|96} grams. (0.4)
+In real life, they'd put in double. Why? (4)
+Because it's reversible. Extra methanol pushes it to the right.
+And how does biodiesel compare with ordinary diesel? It comes from plants, and that carbon was in the air not long ago. It hasn't got any sulfur in it. And if you spill it, it breaks down. (0.5)
+But it gives a bit less energy for every gram, because it's already got some oxygen in it. It's thicker, so it can block things up in the cold. And the land that you grow it on could've grown food.
+So if they ask you to compare, give one good thing, and one bad thing. And for each of them, say, compared with diesel.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Part {A|(a)}. Glycine and alanine are two amino acids. How many different dipeptides can you make, using one of each? Part {B|(b)}. What type of link joins them, and what else is made? Part {C|(c)}. One mole of a triglyceride reacts completely with methanol. How many moles of methanol does it need, and how many moles of biodiesel form?
@@ -67,7 +127,7 @@ Part {A|(a)}. Two. You could have glycine first, and then alanine. Or alanine fi
 Part {B|(b)}. It's an amide link. And one molecule of water is made. (0.3)
 Part {C|(c)}. It's got three ester links. So it needs three moles of methanol, and it makes three moles of biodiesel. And one mole of glycerol. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. Which one uses up water? Condensation, or hydrolysis? (3)

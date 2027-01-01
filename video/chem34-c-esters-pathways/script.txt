@@ -15,14 +15,24 @@ If you heat it with something that's good at taking electrons, it gets oxidised.
 It happens in two steps. First, it loses two hydrogens, and turns into an aldehyde. That's {eth an al|ethanal}. And then it picks up an oxygen, and it's a carboxylic acid. Ethanoic acid. That's vinegar.
 And if you keep on heating it, it goes all the way. So for a primary alcohol, think acid. (0.8)
 
-# 3. What you'd see
+# 3. Prove it's an oxidation
+## halfeq
+And if they ask, you can write that as a half equation. It's the same five steps as before.
+Ethanol, turning into ethanoic acid. {C H three C H two O H|CH₃CH₂OH}, makes {C H three C O O H|CH₃COOH}.
+The carbons match. Two, and two. Now the oxygens. One on the left, and two on the right. So add one water, on the left. (0.4)
+Hydrogens. Six in the ethanol, and two in the water. Eight. And there are four in the acid. So add four {H plus|H⁺}, on the right.
+And now the charge. The left's zero. The right's plus four. So add four electrons, on the right. (0.5)
+And electrons on the right means it's an oxidation. So it really is losing electrons. It isn't just a word.
+And here's a shortcut, if you only need to spot it. In organic chemistry, if a molecule gains oxygen, or it loses hydrogen, it's been oxidised. Ethanol to ethanal. Same oxygen, but two hydrogens have gone. Oxidised. Ethanal to ethanoic acid. One more oxygen. Oxidised again.
+
+# 4. What you'd see
 ## colour
 So what do you use to do that? There are two favourites, and they both change colour.
 One is acidified dichromate. It starts off orange. And as it takes the electrons, it turns green.
 The other one's acidified permanganate. It starts off a deep purple, and it goes clear. (0.3)
 And you need the acid in there, and you need to heat it. So in an exam, don't just write, oxidise it. Write, acidified potassium dichromate, and heat. (0.8)
 
-# 4. Secondary and tertiary
+# 5. Secondary and tertiary
 ## others
 So what about the other two kinds of alcohol?
 A secondary alcohol has its {O H|OH} in the middle. It can lose two hydrogens as well. But then it's a ketone, and it stops there. To go any further, you'd have to break the carbon chain.
@@ -30,27 +40,69 @@ And a tertiary alcohol doesn't do anything. The colour doesn't change at all. (0
 Why not? Because the carbon that's holding the {O H|OH} has to have a hydrogen on it, so that it can lose it. And a tertiary one doesn't. It's holding three other carbons. (0.4)
 So one, two, three. Acid, ketone, nothing. (0.8)
 
-# 5. Making an ester
+# 6. What will it turn into?
+## which
+Let's practise. I'll give you an alcohol, heated with acidified dichromate. You tell me what it makes, and what you'd see.
+Propan one ol. (5)
+It's primary. So it's propanoic acid, and it goes from orange to green. (0.3)
+Butan two ol. (5)
+The {O H|OH} is in the middle. Secondary. So it's a ketone. Butanone. And that goes orange to green as well. (0.4)
+{Two methyl butan two ol|2-methylbutan-2-ol}. (5)
+Carbon two's holding three other carbons. Tertiary. Nothing happens. It stays orange.
+So if it stays orange, you know that it's tertiary. But if it goes green, you only know that it isn't tertiary. It could be a primary one, or a secondary one. To tell those two apart, you've got to look at what you made. (0.5)
+Is the product an acid? Then drop some sodium carbonate in. If it fizzes, it was a primary alcohol. We'll do a whole lesson on tests like that soon.
+And what if you wanted to stop halfway, at the aldehyde? You'd let it boil off as soon as it's made, before it can be oxidised again.
+
+# 7. Making an ester
 ## ester
 Now for the sweet smell. Take a carboxylic acid, and an alcohol, and put them together.
 The acid gives up its {O H|OH}. The alcohol gives up an H. And those two make water. And what's left joins together, through an oxygen. That's an ester. (0.4)
 We call it a condensation reaction, because a little molecule of water drops out.
 You need a few drops of concentrated sulfuric acid as a catalyst. And you need to heat it. (0.8)
 
-# 6. Why the funny glassware?
+# 8. Follow the atoms
+## atoms
+Let's do one with the actual molecules, so that you can see where each piece goes. Propanoic acid, and methanol.
+The acid's {C H three C H two C O O H|CH₃CH₂COOH}. And methanol's {C H three O H|CH₃OH}. Put them so that the two {O H|OH} groups are facing each other. (0.4)
+The {O H|OH} comes off the acid. And just the {H|H} comes off the alcohol. That's your water.
+And now the carbon that had the {C double bond O|C=O} is joined to the oxygen from the alcohol. {C H three C H two C O O C H three|CH₃CH₂COOCH₃}. (0.5)
+What's it called? (5)
+The alcohol was methanol. So it's methyl. And the acid was propanoic. So it's propanoate. Methyl propanoate.
+And when you write the equation, don't leave the water out. There's a mark for it. And use the two way arrow, because it's reversible. (0.4)
+Different esters smell of different things. Bananas. Pineapples. Apples. So when you eat a lolly that tastes like a banana, there's no banana in it. There's just one little ester.
+
+# 9. Why the funny glassware?
 ## reflux
 But there's a problem. Alcohols boil at quite a low temperature. So if you heat it in an open flask, half of it just floats off into the room.
 So you put a cold tube on top, standing straight up. When the vapour goes up, it hits the cold glass, and turns back into a liquid, and it drips back in. That's called heating under reflux. So you can cook it for an hour, and nothing gets lost. (0.3)
 And it's a reversible reaction. So you'll never get a hundred percent. (0.8)
 
-# 7. Going backwards
+# 10. Getting more out of it
+## moreester
+So how could you get a better yield? You've already got the tools for this. It's an equilibrium.
+Acid, plus alcohol, makes ester, plus water. How could you push it to the right? (5)
+You could add more of one of the reactants. So use lots of the cheaper one. If ethanol's cheap, put in double. (0.4)
+Or you could take something away. The water. And that's the other reason why they use concentrated sulfuric acid. It's a catalyst, but it also soaks up water. So it's doing two jobs.
+Would it help to use more catalyst? (4)
+No. It gets there faster, but it's the same amount. (0.3)
+And how do you get the ester out, at the end? It's mixed up with acid, and alcohol, and water. Esters don't mix well with water, so most of it floats on the top. You can pour it off. And then you can distil it, to clean it up. We'll come back to that one too.
+
+# 11. Going backwards
 ## hydrolysis
 And since it's reversible, you can take an ester apart again. You just add the water back in. That's called hydrolysis. Hydro means water, and lysis means splitting.
 Heat it with dilute acid, and you get back the acid, and the alcohol.
 Or heat it with sodium hydroxide. You still get the alcohol. But now the acid's in an alkaline solution, so it loses its hydrogen, and you get its salt instead. (0.4)
 So condensation takes water out. And hydrolysis puts it back in. You'll see those two words a lot. (0.8)
 
-# 8. Planning a journey
+# 12. Take this one apart
+## apart
+Your turn. Here's butyl ethanoate. {C H three C O O C H two C H two C H two C H three|CH₃COOCH₂CH₂CH₂CH₃}. You heat it with dilute acid. What do you get? (6)
+Cut it between the {C double bond O|C=O}, and the other oxygen. On the left, there are two carbons. Give it back its {O H|OH}. Ethanoic acid. On the right, there are four carbons. Give the oxygen back its hydrogen. Butan one ol. (0.5)
+And what if you used sodium hydroxide instead? (5)
+The alcohol's the same. Butan one ol. But the acid can't stay as an acid, with all of that hydroxide around. It turns into the ethanoate ion. So you'd get sodium ethanoate. (0.4)
+And that one isn't reversible. The ethanoate ion doesn't react with alcohols. So it goes all the way. That's why soap makers use sodium hydroxide. They cut up fats with it, and the salt that's left behind is soap.
+
+# 13. Planning a journey
 ## pathway
 Now let's put everything together. Here's a map of all the reactions so far.
 An alkane can turn into a {halo alkane|haloalkane}. A {halo alkane|haloalkane} can turn into an alcohol, or an amine. An {al keen|alkene} can turn into an alcohol. An alcohol can turn into an acid. And an acid and an alcohol make an ester. (0.4)
@@ -58,7 +110,17 @@ So if somebody asks you to make ethyl ethanoate, starting from {eth een|ethene},
 To make the ester, I need ethanol, and ethanoic acid. To make ethanoic acid, I need ethanol. To make ethanol, I need {eth een|ethene}, and steam. And that's where we started. (0.3)
 So work backwards to find the way. And then write it out forwards, with the reagent on every arrow. (0.8)
 
-# 9. An exam question
+# 14. Plan two more
+## plan
+Let's do two more journeys, and then you'll be ready for anything. I want propan one amine, and I'm starting with propane. (6)
+Backwards. An amine comes from a haloalkane. So I need one chloropropane. And that comes from propane, with chlorine, and ultraviolet light. Then add ammonia. Two steps. (0.5)
+Now a longer one. I want propyl ethanoate. And I can start with any alkenes that I like. (7)
+Backwards. It's an ester. So I need propan one ol, and ethanoic acid. Propan one ol comes from propene, and steam. Ethanoic acid comes from ethanol. And ethanol comes from ethene, and steam. (0.5)
+So there are two branches, and they join up at the end. Write out both of them, and show where they meet.
+And here's your checklist, for every arrow. What did you start with? What did you add? What were the conditions? And what did you make? (0.4)
+If any arrow's got nothing written on it, you've lost a mark. And use names if they ask for names, and structures if they ask for structures.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Propene is turned into propanoic acid, in two steps. Part {A|(a)}. Give the name of the compound in the middle. Part {B|(b)}. Give the reagents and conditions for both steps. Part {C|(c)}. What else could form in the first step, and what would happen to it in the second step?
@@ -68,7 +130,7 @@ Part {A|(a)}. Work backwards. Propanoic acid comes from a primary alcohol with t
 Part {B|(b)}. Step one is steam, with a phosphoric acid catalyst, and heat. Step two is acidified potassium dichromate, and heat. (0.3)
 Part {C|(c)}. Propene isn't the same on both sides. So you'd also get {propane two ol|propan-2-ol}. That's a secondary alcohol. So it would be oxidised to {propane own|propanone}, and not to an acid. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. What does a secondary alcohol turn into, when it's oxidised? (3)

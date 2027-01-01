@@ -21,14 +21,35 @@ Let's try one. We've got five grams of oil. And it uses up {six point six|6.60} 
 But we want it for a hundred grams. A hundred is twenty times as much as five. So twenty times {six point six|6.60} is a hundred and thirty-two. (0.3)
 So the iodine number's a hundred and thirty-two. That's high. It's probably something like sunflower oil. Butter's only about thirty. (0.8)
 
-# 4. How many per molecule?
+# 4. What should the number be?
+## predictn
+You can also work out what the iodine number should be, if you know the molecule. Let's do oleic acid. It's got one double bond, and its molar mass is {two hundred and eighty-two|282}. (4)
+Start with a hundred grams of it. That's what the number's about. A hundred, over {two hundred and eighty-two|282}, is {nought point three five five|0.355} moles. (0.4)
+One double bond. So it needs {nought point three five five|0.355} moles of iodine. Times {two hundred and fifty-three point eight|253.8}. That's ninety grams. So the iodine number's ninety.
+Now linoleic acid. It's nearly the same size, but it's got two double bonds. What would you guess? (5)
+About double. And it is. A hundred and eighty-one. (0.5)
+And what about stearic acid, with none? (4)
+Zero. There's nowhere for the iodine to go.
+So it's a really nice way to compare oils. And real oils are mixtures of all of those, so the number comes out somewhere in between. Olive oil's about eighty-five.
+
+# 5. How many per molecule?
 ## count
 But sometimes, they want to know how many double bonds there are in one molecule. Then you need moles.
 Let's say {nought point nought one|0.0100} moles of an oil uses {seven point six two|7.62} grams of iodine.
 The molar mass of iodine is {two hundred and fifty-three point eight|253.8}. So divide. That's {nought point nought three|0.0300} moles of iodine. (0.3)
 And that's three times as many as the oil. So every molecule of oil took three iodines. And that means it's got three double bonds. (0.8)
 
-# 5. Drop by drop
+# 6. From the number, to the molecule
+## back2
+Let's put those two ideas together. An oil has an iodine number of {eighty-six point seven|86.7}. And its molar mass is {eight hundred and seventy-eight|878}. How many double bonds has each molecule got? (7)
+The iodine number means, {eighty-six point seven|86.7} grams of iodine, for a hundred grams of oil. So turn both of those into moles. (0.4)
+Iodine. {Eighty-six point seven|86.7}, over {two hundred and fifty-three point eight|253.8}. {Nought point three four two|0.342} moles.
+Oil. A hundred, over {eight hundred and seventy-eight|878}. {Nought point one one four|0.114} moles. (0.4)
+And divide. {Nought point three four two|0.342}, over {nought point one one four|0.114}. Three.
+So there are three double bonds. It's a triglyceride, and it's got three tails. So maybe there's one in each tail. Like olive oil. (0.5)
+It should always come out as a whole number, or very close to one. You can't have two and a half double bonds. If you get something strange, check that you used {two hundred and fifty-three point eight|253.8}. That's for {I two|I₂}. Not {a hundred and twenty-seven|126.9}, which is for one iodine atom.
+
+# 7. Drop by drop
 ## titration
 Now for the juice. This is where we use a titration.
 At the top, there's a burette. It's a long glass tube with a tap, and it's filled with something that we know the concentration of. That's the standard solution.
@@ -36,13 +57,24 @@ At the bottom, there's a flask. It's got an exact amount of the thing we want to
 Then you open the tap. You let it run in, slower and slower, until the colour changes. And you stop. That's the end point. How much you used is called the titre.
 And you do it again, until you get three that are really close together. Those are your concordant titres. And you take the average. (0.8)
 
-# 6. The one that tells you itself
+# 8. Doing it properly
+## technique
+Examiners love to ask about the little details. So let's go through them.
+Before you start, you rinse everything. But what with? The burette gets rinsed with the solution that's going to go in it. If you rinsed it with water, some water would be left behind, and it would water down your solution. And then you'd need more of it. So your titre would be too big. (0.5)
+The pipette's the same. Rinse it with the sample.
+But the flask at the bottom gets rinsed with water. And it doesn't matter if it's still wet. Why not? (5)
+Because you've already measured exactly how much you put in. A bit of extra water doesn't change how many moles there are. (0.5)
+And then there's choosing your titres. Say you got {nineteen point one|19.10}, {eighteen point four five|18.45}, {eighteen point five|18.50}, and {eighteen point five five|18.55}. Which ones do you use? (5)
+The last three. They're all within {nought point one|0.10} of each other. The first one was a rough go. So leave it out. The average is {eighteen point five|18.50}.
+And read the scale at the bottom of the curve, with your eyes level with it.
+
+# 9. The one that tells you itself
 ## permanganate
 Most titrations need an indicator. But in a redox titration, sometimes you don't.
 Permanganate is a deep purple. And when it reacts, it goes colourless. So you drip it in, and the purple disappears. And again. And again.
 And then, all of a sudden, one drop stays pink. There's nothing left for it to react with. So that's your end point. It's its own indicator. (0.8)
 
-# 7. Let's do the maths
+# 10. Let's do the maths
 ## worked
 Let's use it to measure some iron. We've got twenty {mils|mL} of iron solution. And the average titre's {eighteen point five|18.50} {mils|mL} of permanganate. It's {nought point nought two|0.0200} molar.
 Step one. Start with the one you know everything about. That's the permanganate. Concentration times volume, in litres. That's {nought point nought nought nought three seven|0.000370} moles.
@@ -50,14 +82,34 @@ Step two. Use the ratio. One permanganate reacts with five irons. So times five.
 Step three. Divide by the volume that it was in. That was twenty {mils|mL}. So it's {nought point nought nine two five|0.0925} molar.
 Know it. Ratio. And back again. It's the same three steps, every time. (0.8)
 
-# 8. Two ways to lose marks
+# 11. This one's been watered down
+## diluted
+Now you do one, and watch out for the trap. {Ten|10.00} {millilitres|mL} of an iron solution gets made up to {a hundred|100.0} {millilitres|mL} with water. Then you take {twenty-five|25.00} {millilitres|mL} of that. And it needs {twenty-two point four|22.40} {millilitres|mL} of permanganate, at {nought point nought one five|0.0150} molar. What was the concentration of the original iron? (8)
+Permanganate first. {Nought point nought one five|0.0150}, times {nought point nought two two four|0.02240} litres. {Nought point nought nought nought three three six|0.000336} moles. (0.4)
+Times five. {Nought point nought nought one six eight|0.00168} moles of iron. That was in {twenty-five|25.00} {millilitres|mL}.
+Divide by {nought point nought two five|0.02500}. {Nought point nought six seven two|0.0672} molar. (0.4)
+But that's the watered down one. Ten went up to a hundred. So it was ten times weaker. So the original was ten times stronger. {Nought point six seven two|0.672} molar.
+If you stop one line too early, you lose the last mark. So when you read the words, made up to, put a big circle around them. (0.5)
+And do that step last. Find the concentration of what was in the flask, and then walk it back to the bottle.
+
+# 12. Two ways to lose marks
 ## traps
 There are two places where people lose marks.
 The first is the ratio. They forget to times by five. So write down the equation before you do anything else.
 The second is dilution. Sometimes, the sample was too strong, so somebody watered it down first. Let's say they took ten {mils|mL}, and made it up to a hundred. Then the real one was ten times stronger than what you measured. So you need to times by ten, right at the end. (0.3)
 So read the question twice, and underline every volume. (0.8)
 
-# 9. An exam question
+# 13. What's left over?
+## leftover
+And there's one more kind. They just mix two things together, and they ask you what's left.
+Say we mix {nought point nought nought one|0.00100} moles of permanganate, with {nought point nought nought four|0.00400} moles of iron. What colour will it be at the end? (6)
+That sounds like a trick. But let's work it out. One permanganate needs five irons. So to use up all of the iron, you need {nought point nought nought four|0.00400}, over five. {Nought point nought nought nought eight|0.00080} moles of permanganate. (0.4)
+And we've got {nought point nought nought one|0.00100}. That's more than we need. So the iron runs out first. And there's {nought point nought nought nought two|0.00020} moles of permanganate left over.
+And permanganate's purple. So the whole thing stays purple. (0.5)
+So that's limiting and excess again. And this time, you can actually see it.
+And what about iodine? It's brown, and it goes colourless when it reacts. But pale brown's hard to see. So you add a little bit of starch. And as soon as there's any iodine left over, it goes blue black. You can't miss it.
+
+# 14. An exam question
 ## exam
 Your turn. In the style of an exam.
 Vitamin {C|C} reacts with iodine. And it's one to one. A twenty {mil|mL} sample of juice needs {twelve point four|12.40} {mils|mL} of iodine, and it's {nought point nought nought five|0.00500} molar. The molar mass of vitamin {C|C} is {a hundred and seventy-six|176}. Part {A|(a)}. How many moles of iodine were used? Part {B|(b)}. What mass of vitamin {C|C} is in the sample, in milligrams? Part {C|(c)}. How much is there in a hundred {mils|mL} of juice?
@@ -67,7 +119,7 @@ Part {A|(a)}. Concentration times volume. {Nought point nought nought five|0.005
 Part {B|(b)}. It's one to one. So that's how many moles of vitamin {C|C} there are. Times {a hundred and seventy-six|176}, and it's {nought point nought one nought nine|0.0109} grams. So {ten point nine|10.9} milligrams. (0.3)
 Part {C|(c)}. A hundred {mils|mL} is five times as much. So it's about {fifty-five|54.6} milligrams. (0.8)
 
-# 10. Three quick questions
+# 15. Three quick questions
 ## recap
 Three quick questions.
 One. Which has a higher iodine number? Butter, or olive oil? (3)

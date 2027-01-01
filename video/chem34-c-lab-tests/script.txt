@@ -29,14 +29,35 @@ Add some sodium carbonate, or sodium hydrogencarbonate. If it's an acid, it fizz
 And if you want to be sure it's carbon dioxide, bubble it through limewater. The limewater goes milky. (0.4)
 But be careful here, because lots of people lost a mark on this one. Limewater doesn't test for the acid. It tests for the gas. So you need the carbonate first. (0.8)
 
-# 5. Solving the mystery
+# 5. What's the fizz?
+## fizz
+Let's write that one down, because they might ask for the equation.
+Ethanoic acid, plus sodium carbonate. {C H three C O O H|CH₃COOH}, plus {N A two C O three|Na₂CO₃}. It makes a salt, and carbon dioxide, and water. (0.4)
+The salt's sodium ethanoate. And carbonate has a two minus charge. So it can take two {H plus|H⁺}. So you need two acids. {Two C H three C O O H|2CH₃COOH}, makes {two C H three C O O N A|2CH₃COONa}, plus {C O two|CO₂}, plus {H two O|H₂O}.
+And if it's hydrogencarbonate, it only takes one. So it's one to one. (0.5)
+And would an alcohol fizz with it? (4)
+No. Alcohols aren't acidic enough. So that's what makes it such a good test. It says yes to one family, and no to all the others. (0.3)
+And that's what you want from any test. If everything says yes, it hasn't told you anything.
+
+# 6. Solving the mystery
 ## solve
 So let's go back to our three bottles. What's the quickest way?
 Take a little bit from each one, and add bromine water. One of them goes colourless. That's the {al keen|alkene}.
 Take the other two, and add sodium carbonate. One fizzes. That's the acid. (0.3)
 And the one that's left must be the alcohol. Two tests, for three bottles. And you could do the dichromate test, just to make sure. (0.8)
 
-# 6. Is it pure?
+# 7. Now four bottles
+## four
+Let's make it harder. Four bottles. Hexane. {Hex one ene|hex-1-ene}. {Hexan one ol|hexan-1-ol}. And hexanoic acid. What would you do? (7)
+Make a table. Put the bottles across the top, and the tests down the side. (0.3)
+Bromine water. Only the alkene makes it go colourless. The other three stay orange. So that one's done.
+Sodium carbonate, on the three that are left. Only the acid fizzes.
+Now there are two. Warm them with acidified dichromate. The alcohol goes green. And hexane does nothing. (0.5)
+So hexane never said yes to anything. And that's how you know it's an alkane. It's the one that's left over.
+And what if the alcohol was either {hexan one ol|hexan-1-ol}, or {hexan two ol|hexan-2-ol}? They'd both go green. So you'd do one more step. Keep heating it, and then test what you've made. If that fizzes with carbonate, it was the primary one. (0.4)
+And always use a fresh bit from each bottle. Don't do two tests in the same tube. You won't know which one caused the change.
+
+# 8. Is it pure?
 ## melting
 So now you know what it is. But is it pure?
 If it's a solid, you melt it. Put a tiny bit in a thin glass tube, and heat it up very slowly, and watch. A pure solid melts sharply. It might all go within one degree. And it's exactly at the temperature in the book.
@@ -44,20 +65,57 @@ If there's something else mixed in, two things happen. It melts at a lower tempe
 Why? Because the particles don't fit together neatly any more. The impurity gets in the way. So it's easier to pull them apart.
 And here's a trap. What if it melts sharply, but at the wrong temperature? Then it's pure. It's just not what you thought it was. (0.8)
 
-# 7. Distillation
+# 9. Read the numbers
+## ranges
+Let's try reading some. The book says that it should melt at {a hundred and thirty-five|135}.
+Sample one. It melts from {a hundred and thirty-four|134} to {a hundred and thirty-five|135}. (4)
+Sharp, and in the right place. Pure, and it's probably the right thing. (0.3)
+Sample two. {A hundred and twenty-two|122} to {a hundred and thirty|130}. (4)
+It's wide, and it's low. So it's probably the right thing, but it's got something else in it.
+Sample three. {A hundred and nine|109} to {a hundred and ten|110}. (4)
+Sharp, but in the wrong place. So it's pure. But it's a different compound. Maybe it's what you started with. (0.5)
+So how would you clean up sample two? You'd use recrystallisation. Dissolve it in as little hot liquid as you can. Then let it cool down slowly. The thing you want turns back into crystals. And most of the rubbish stays dissolved. Then you filter it.
+But that only works for a solid. In a recent exam, they asked how to purify an oil, and lots of people wrote recrystallisation. You can't. An oil's a liquid. So you'd distil it.
+
+# 10. Distillation
 ## distil
 And if it's a liquid, you can clean it up by boiling it.
 Heat the mixture. The one with the lower boiling point turns into a gas first. It goes over the top, and down through a cold tube. And it turns back into a liquid, and drips into a clean flask. And everything else stays behind.
 That's simple distillation. It works really well if the two boiling points are far apart. (0.8)
 
-# 8. When they're close together
+# 11. Watch the thermometer
+## thermo2
+There's a thermometer at the top, where the vapour goes past. And it tells you what's coming over.
+Say you've got propanone, which boils at {fifty-six|56}, mixed with water. You start heating. The temperature at the top climbs. And then it stops, at {fifty-six|56}, and it just sits there. (0.4)
+Why does it stop, when you're still heating it? (4)
+Because all of that energy's going into turning the propanone into a gas. So as long as there's propanone left, it stays at {fifty-six|56}. And everything that's dripping into your flask is propanone.
+Then it runs out. And the temperature starts climbing again. That's when you change the flask. (0.5)
+And that gives you a way to check if a liquid's pure. A pure liquid boils at one temperature, and it stays there until it's all gone. If the temperature keeps creeping up, it's a mixture.
+So it's just like the melting point. Sharp, and steady, means pure.
+
+# 12. When they're close together
 ## fraction
 But what about ethanol and water? That's seventy-eight degrees, and a hundred. When you boil that, some of the water comes over too.
 So you put a tall column in between, and it's full of glass beads. It's hot at the bottom, and it's cooler at the top.
 The vapour goes up, and it turns into a liquid on a bead. And then it boils again. And each time that happens, there's a bit more ethanol in it, and a bit less water. So it's like distilling it over and over again, all in one go. (0.4)
 By the time it gets to the top, it's nearly all ethanol. And that's fractional distillation. (0.8)
 
-# 9. An exam question
+# 13. Which one would you use?
+## choose
+Let's practise choosing. I'll give you a job, and you pick the tool.
+Getting pure water out of sea water. (4)
+Simple distillation. Salt doesn't boil at anything like a hundred degrees. So they're miles apart. (0.3)
+Separating hexane, at {sixty-nine|69}, from heptane, at {ninety-eight|98}. (4)
+Fractional. They're both liquids, and they're quite close together.
+Cleaning up some aspirin that's a bit yellow. (4)
+It's a solid. So recrystallisation. (0.3)
+Checking if that aspirin's really pure. (4)
+That isn't cleaning. That's checking. So measure its melting point. (0.4)
+And crude oil? (4)
+Fractional again. But that's a giant one. It's as tall as a building, and you take different things off at different heights. Petrol near the top, and diesel further down.
+So ask two questions. Is it a solid, or a liquid? And am I cleaning it, or am I checking it?
+
+# 14. An exam question
 ## exam
 Your turn. In the style of an exam.
 A student oxidises {propane one ol|propan-1-ol} to propanoic acid. Part {A|(a)}. Describe a test that shows that an acid has formed. Part {B|(b)}. The mixture still has some {propane one ol|propan-1-ol} in it. It boils at {ninety-seven|97} degrees, and the acid boils at {a hundred and forty-one|141}. Name a way to separate them, and say which one you'd collect first. Part {C|(c)}. A different student makes a solid. It should melt at {a hundred and thirty-five|135}. It melts sharply, at a hundred and ten. What does that tell you?
@@ -67,7 +125,7 @@ Part {A|(a)}. Add sodium carbonate. If there's an acid, you'll see bubbles of ca
 Part {B|(b)}. Distillation. The {propane one ol|propan-1-ol} boils at the lower temperature, so it comes over first. (0.3)
 Part {C|(c)}. It melted sharply, so it's pure. But it's the wrong temperature. So it's a different compound. Maybe it's the starting material, and it never reacted. (0.8)
 
-# 10. Three quick questions
+# 15. Three quick questions
 ## recap
 Three quick questions.
 One. Bromine water stays orange. What does that tell you? (4)

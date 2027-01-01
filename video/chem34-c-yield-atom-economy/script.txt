@@ -24,21 +24,48 @@ One mole of it weighs {eighty-eight|88.0} grams. So the most we could get is {ei
 And we got {five point seven two|5.72}. So divide. That's {sixty-five|65.0} percent. (0.4)
 Where did the rest go? It's a reversible reaction, so some of it never turned into product. And some of it got stuck in the glassware, or lost when we were cleaning it up. (0.8)
 
-# 4. Lots of steps
+# 4. When neither one is extra
+## limit
+In that one, there was plenty of ethanol. But what if they give you the mass of both? Then you've got to find out which one runs out.
+Three grams of ethanoic acid, and three grams of ethanol. How much ester could you possibly make? (5)
+Moles of each. Three over sixty is {nought point nought five|0.0500} moles of acid. Three over {forty-six|46.0} is {nought point nought six five two|0.0652} moles of ethanol. (0.4)
+It's one to one. So the acid runs out first. It's the limiting one. And the theoretical yield comes from that. {Nought point nought five|0.0500} moles of ester. Times {eighty-eight|88.0}. {Four point four|4.40} grams.
+If you used the ethanol by mistake, you'd get {five point seven four|5.74} grams. And then your percentage would come out too low. (0.5)
+So the theoretical yield always comes from the one that runs out. Same as the sandwiches, back in Unit 3. Everything in this course comes back again.
+
+# 5. Lots of steps
 ## steps
 Now, what if you need more than one step?
 Say the first step gives you eighty percent. And the second step gives you seventy percent of that. You don't add them, and you don't take an average. You multiply. {Nought point eight|0.80}, times {nought point seven|0.70}, is {fifty-six|56} percent. (0.3)
 And it gets worse. Ten steps, at ninety percent each. That sounds great. But by the end, you've only got about a third of it left.
 It's like carrying water in your hands. Every time you pass it to somebody else, you spill a bit more. So short pathways are better. (0.8)
 
-# 5. Atom economy
+# 6. How much do I need to start with?
+## start
+Now they might turn that around. I want to end up with {nought point one|0.100} of a mole of my product. And there are two steps, at {eighty percent|80%}, and {seventy percent|70%}. How much do I have to start with? (6)
+The overall yield is {fifty-six percent|56%}. So what I get is {nought point five six|0.56}, times what I started with. So what I started with is what I want, divided by {nought point five six|0.56}. (0.4)
+{Nought point one|0.100}, over {nought point five six|0.56}. {Nought point one seven nine|0.179} moles.
+Always check that it's bigger. You have to start with more than you want, because you're going to lose some. If your answer came out smaller, you multiplied when you should've divided. (0.5)
+And here's one to try. Three steps. {Ninety|90%}, {eighty|80%}, and {seventy-five|75%}. What's the overall yield? (5)
+{Nought point nine|0.90}, times {nought point eight|0.80}, times {nought point seven five|0.75}. {Fifty-four percent|54%}. And it doesn't matter what order the steps are in. It comes out the same.
+
+# 7. Atom economy
 ## atom
 Now for the orange problem. This one's called atom economy. And it's about the recipe, not about you.
 It asks, out of all the atoms you started with, how many end up in the thing you wanted?
 So you take the molar mass of the product that you want. You divide it by the total molar mass of all the reactants. And times a hundred. (0.3)
 And you don't need to do an experiment. You only need the balanced equation. (0.8)
 
-# 6. Three roads to ethanol
+# 8. Mind the numbers in front
+## front
+Before we compare some, here's the mistake that everybody makes. Forgetting about the big numbers in the equation.
+Try this. Ethane, plus chlorine, makes chloroethane, plus {H Cl|HCl}. (5)
+Chloroethane's {sixty-four point five|64.5}. Ethane's {thirty|30.0}, and chlorine's {seventy-one|71.0}. That's {a hundred and one|101}. So {sixty-four point five|64.5}, over {a hundred and one|101}. {Sixty-three point nine percent|63.9%}. (0.4)
+And chlorine was {C L two|Cl₂}. Two of them. If you only put in {thirty-five point five|35.5}, you'd get the wrong answer.
+Now this one. Glucose, makes two ethanol, plus two carbon dioxide. There's a two in front of the ethanol. So it's two lots of {forty-six|46.0}. {Ninety-two|92.0}. Over {a hundred and eighty|180}. (0.5)
+And a quick way to check. The total mass on the left has to be the same as the total on the right. {Ninety-two|92.0}, plus two lots of {forty-four|44.0}, is {a hundred and eighty|180}. It matches. If it doesn't, you've missed a number.
+
+# 9. Three roads to ethanol
 ## roads
 Let's compare three ways to make ethanol.
 First, {eth een|ethene} and water. There's only one product. So every atom gets used. That's a hundred percent.
@@ -46,14 +73,37 @@ Second, fermentation. Glucose turns into two ethanol, and two carbon dioxide. Ni
 And third, {chloro ethane|chloroethane} and sodium hydroxide. You get ethanol, but you get salt as well. {Forty-four|44.0} percent. (0.4)
 So adding wins, and swapping loses. We said that two lessons ago. And now you can prove it. (0.8)
 
-# 7. It's not the only thing
+# 10. What if you can sell the rest?
+## sell
+Hang on, though. Is all of that other stuff really waste? It depends on whether anyone wants it.
+Take the fermentation one. Carbon dioxide comes off. Breweries catch it, and they use it to put the bubbles in drinks. So if you count both of them as products you want, then nothing's wasted. (0.4)
+Or making biodiesel. You get glycerol on the side. And glycerol goes into soap, and into toothpaste.
+And salt, from the chloroethane one? There's plenty of salt in the world. Nobody's going to pay you for it. (0.5)
+So atom economy tells you how much could be wasted. But a clever factory finds somebody who wants it. So in an exam, you could say, the atom economy could be improved by finding a use for the by-product.
+
+# 11. It's not the only thing
 ## balance
 So does that mean fermentation's bad? Not so fast.
 The {eth een|ethene} comes from crude oil. But the glucose comes from plants. So fermentation has a worse atom economy, but it uses a renewable feedstock.
 And it runs at about thirty-five degrees. The other one needs three hundred degrees, and high pressure. (0.3)
 So a good answer always looks at more than one thing. Atom economy, and the feedstock, and the energy, and how dangerous it all is. (0.8)
 
-# 8. Green chemistry
+# 12. Yield, or atom economy?
+## sortit
+Let's make sure you've got the two of them straight. I'll tell you what happened, and you tell me which one changes.
+The student stopped heating it too early. (4)
+Yield. They didn't get as much as they could have. (0.3)
+They found a different reaction, that makes the same thing, and only makes water on the side. (4)
+Atom economy. It's a different equation. (0.3)
+Some of the crystals stuck to the filter paper. (4)
+Yield.
+They swapped to a better catalyst. (4)
+Neither, really. The equation's the same. And the catalyst only gets you there faster. (0.5)
+And can you have a high yield, with a low atom economy? (4)
+Of course. You could do it perfectly, and get every bit of product that's possible, and still have a bucket of salt to throw away.
+And if they ask you to explain atom economy without any numbers, say this. Compare the mass of the product that you want, with the mass of the by-products.
+
+# 13. Green chemistry
 ## green
 And that's really what green chemistry is. It's a list of questions to ask yourself, before you make anything.
 Could it come from something that grows back? That's renewable feedstocks.
@@ -61,7 +111,20 @@ Could a catalyst help, so you need less energy? That's catalysis.
 And is the thing you're making safe? If it ends up in a river, will it hurt anyone? That's designing safer chemicals. (0.4)
 They're all listed in your data book. So you don't have to remember them. You just have to use them. (0.8)
 
-# 9. An exam question
+# 14. Which principle is it?
+## match
+Let's practise that part, because it's easy marks, if you use the right words.
+A company makes plastic bags from corn starch, instead of crude oil. (4)
+Renewable feedstocks. Corn grows back. (0.3)
+They find an enzyme that lets them run the reaction at forty degrees. (4)
+Catalysis. And you could say energy efficiency too.
+They change their bug spray, so that it breaks down in the soil after a week. (4)
+Designing safer chemicals. It does its job, and then it's gone. (0.4)
+They change the pathway, so that there are two steps, and not five. (4)
+That's preventing waste. Every step throws something away.
+And for every one of those, add the word, because. It's catalysis, because the enzyme lowers the activation energy, so less heat's needed. The principle's one mark. And the because is the other one.
+
+# 15. An exam question
 ## exam
 Your turn. In the style of an exam.
 Ethanoic acid reacts with ethanol, to make ethyl ethanoate and water. The molar masses are sixty, {forty-six|46.0}, and {eighty-eight|88.0}, for the ester. Part {A|(a)}. Calculate the atom economy. Part {B|(b)}. A student starts with {three|3.00} grams of ethanoic acid, and gets {three point three|3.30} grams of ester. Calculate the percentage yield. Part {C|(c)}. Would a better catalyst change the atom economy?
@@ -72,7 +135,7 @@ Part {B|(b)}. Three grams, over sixty, is {nought point nought five|0.0500} mole
 Part {C|(c)}. No. Atom economy only depends on the equation. It doesn't matter how well the experiment goes. (0.3)
 And if they ask for both, give both. Lots of people only do one. (0.8)
 
-# 10. Three quick questions
+# 16. Three quick questions
 ## recap
 Three quick questions.
 One. You spill some of your product on the bench. Which one goes down? Yield, or atom economy? (4)
