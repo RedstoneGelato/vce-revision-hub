@@ -1,0 +1,85 @@
+# Enzymes and enzyme inhibitors
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The fried egg
+## hook
+Crack an egg into a hot pan. It's clear, and it's runny. And then, in a few seconds, it goes white, and solid.
+And now let it cool down. Does it go clear again? No. You can't un-fry an egg. (0.4)
+So what happened to it? It's made of protein. And a protein is a long chain that's been folded up, very carefully, into one exact shape. And the heat shook it, until it fell apart.
+And your body's full of proteins. They only work if they stay folded. So let's see how they fold. And what happens when they don't. (0.6)
+
+# 2. The lock and the key
+## lock
+An enzyme is a protein that speeds up a reaction. It's a catalyst.
+Somewhere on it, there's a little pocket. That's the active site. And the molecule that fits into it is called the substrate. (0.3)
+It fits like a key in a lock. It slides in. The reaction happens. And the pieces come out. And then the enzyme's ready for the next one.
+And it only works for one kind of key. So the shape is everything. (0.8)
+
+# 3. Four levels of folding
+## levels
+So where does the shape come from? It's built up in four levels.
+Level one is called primary. It's just the order of the amino acids. Like beads on a string. They're held together by covalent bonds.
+Level two is secondary. Parts of the string curl up into a spiral, or fold back and forth, like a paper fan. And they're held there by hydrogen bonds, between the backbone of one bit, and the backbone of another. (0.3)
+Level three is tertiary. Now the whole thing folds up into a ball. And this time, it's the side chains that hold it together.
+And level four is quaternary. That's when a few of those balls stick together, and work as a team. Not every protein has one. (0.8)
+
+# 4. What holds the ball together?
+## tertiary
+Let's look at level three, because that's the one that makes the pocket.
+There are four different things holding it. Hydrogen bonds. Ionic bonds, between a side chain that's positive, and one that's negative. Dispersion forces, between the oily ones. And sometimes, two sulfur atoms join up, and make a real covalent bond. That's a disulfide bridge. (0.3)
+And most of those are quite weak. One on its own is nothing. But there are hundreds of them. So it's like velcro.
+And that's the important part. Because weak things can be undone. (0.8)
+
+# 5. Too hot, too cold
+## heat
+So what happens when you warm it up?
+At first, it works better. Everything's moving faster. So there are more collisions between the enzyme and the substrate, and they've got more energy. So the rate goes up. (0.3)
+But if you keep going, the whole chain starts to shake. And those weak bonds break. And the pocket loses its shape. Now the key doesn't fit. We say that it's denatured. And the rate crashes.
+But notice. The chain itself isn't broken. The order of the beads is still the same. It's only the folding that's gone. (0.3)
+And what about the cold? That's different. It just slows down. The shape's still fine. So when you warm it up again, it works again. (0.8)
+
+# 6. The pH
+## acidity
+And {P H|pH} can ruin it as well.
+Remember those ionic bonds? They need a plus, and a minus. But if you add acid, there are lots of {H|H} plus ions around. And they stick on to the negative ones. So now it isn't negative any more. And the bond's gone.
+And if you add a base, it takes {H|H} plus away from the positive ones. And that breaks it too. (0.3)
+So the shape changes. And the key doesn't fit. It's denatured, in a different way.
+So every enzyme has a {P H|pH} that it likes the best. In your stomach, it's about two. And in your blood, it's about {seven point four|7.4}. (0.8)
+
+# 7. Blocking the lock
+## inhibitor
+So now, here's a clever idea. What if you want to stop an enzyme?
+Maybe it belongs to a germ. Or maybe it's the one that's making you feel pain. So you make a fake key. It's nearly the same shape as the real one. So it fits into the lock. But it doesn't turn. It just sits there. (0.3)
+And while it's in there, the real key can't get in.
+We call that a competitive inhibitor, because they're both competing for the same spot. And lots of medicines work exactly like that. (0.3)
+And if you add a lot more of the real one, it wins more often. So it's all about how many there are of each. (0.8)
+
+# 8. Saying it properly
+## words
+And there are some words to be careful with.
+Enzymes aren't alive. So they don't die, and you can't kill them. They're denatured.
+And don't just say, it stops working. Say why. The bonds that hold the tertiary structure are broken. So the active site changes shape. So the substrate doesn't fit any more. (0.3)
+Bonds, and shape, and fit. If you've got all three, you've got the marks. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Here's a graph of an enzyme. It gets faster, up to thirty-seven degrees. And above forty-five, it drops very quickly. Part {A|(a)}. Explain why it goes up. Part {B|(b)}. Explain why it drops. Part {C|(c)}. Does the primary structure change at fifty degrees?
+Pause it, and write it down. (6)
+
+Part {A|(a)}. As it gets warmer, the particles move faster. So there are more frequent collisions between the substrate and the active site, and more of them have enough energy. (0.3)
+Part {B|(b)}. The hydrogen bonds, and the other attractions that hold the tertiary structure, are broken. So the active site changes shape. So the substrate doesn't fit. The enzyme is denatured. (0.3)
+Part {C|(c)}. No. That's held by covalent bonds, and they're much stronger. They don't break at fifty degrees. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. What holds the secondary structure together? (3)
+Hydrogen bonds, along the backbone. (0.5)
+Two. You cool an enzyme to two degrees. Is it denatured? (3)
+No. It's just slow. (0.5)
+And three. What shape does a competitive inhibitor need to have? (4)
+Nearly the same shape as the substrate. (0.7)
+
+So it's a chain, and it folds into a shape, and the shape is what does the job.
+And that's all of the chemistry. But there's one more thing that you have to do this year, and you don't do it in the exam room. You have to do your own investigation. And most people lose marks in exactly the same places. That's next. (1.6)

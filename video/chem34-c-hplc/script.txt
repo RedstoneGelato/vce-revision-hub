@@ -1,0 +1,82 @@
+# Chromatography and HPLC
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The sticky street
+## hook
+A big group of friends is walking down a street that's full of shops. Some of them walk straight past. Some of them stop at every single window.
+They all started at the same time. But by the end of the street, they're all spread out. The ones who don't care about shopping get there first. (0.4)
+And if you stood at the end with a watch, you could work out who's who. Just by when they turned up.
+And that's chromatography. It's a race, where some of the runners keep getting distracted. (0.6)
+
+# 2. Two things are pulling
+## phases
+So there are two things pulling on every molecule.
+One of them stays still. That's the shops. We call it the stationary phase.
+And one of them's moving, and it carries everything along. That's the crowd. We call it the mobile phase. (0.3)
+If a molecule likes the stationary phase, it keeps stopping. So it's slow. And if it likes the mobile phase, it just gets carried along. So it's fast.
+And what decides which one it likes? It's the same rule as always. Polar likes polar. (0.8)
+
+# 3. The machine
+## machine
+Now, in the lab, there's a really good way to do this. It's called {H P L C|HPLC}. That's high performance liquid chromatography.
+The street is a steel tube. And it's packed with tiny little beads. That's the stationary phase.
+The crowd is a liquid. And because the beads are so tiny, you need a strong pump to push it through.
+You squirt in your sample at one end. And at the other end, there's a detector. Each time something comes out, it draws a peak. (0.8)
+
+# 4. When it turns up
+## time
+How long it took is called the retention time.
+And if you do it in exactly the same way, then the same chemical always takes the same time. So if caffeine takes three minutes today, then it'll take three minutes tomorrow. (0.3)
+So how do you know which peak is caffeine? You put some pure caffeine through first. And you see when it comes out. Then you look for a peak at the same time in your sample.
+But be careful. Two different chemicals could take the same time. So it's good evidence. It isn't proof. (0.8)
+
+# 5. How much there is
+## area
+So when it comes out tells you what it is. And how big the peak is tells you how much there is.
+And it's the area that counts, and not the height.
+But what does an area of two thousand mean? On its own, nothing. You have to compare it with something that you know. (0.8)
+
+# 6. The calibration curve
+## curve
+So you make some that you do know. Those are called standards.
+Twenty milligrams in a litre. And forty. And sixty. And eighty. You put each one through, and you measure the area. And you plot them. And you get a nice straight line. That's your calibration curve. (0.3)
+And now you put your mystery sample through. It gives you an area. You go across from the area, until you hit the line. And then you go down. And there's your concentration. (0.3)
+Across, and down. That's it. (0.8)
+
+# 7. Too strong
+## dilution
+But what if it's off the end of the line?
+You can't just make the line longer. You don't know that it stays straight. So you have to water down your sample, until it fits inside. That's why people dilute things. (0.3)
+Let's say you take ten {mils|mL}, and make it up to a hundred. That's ten times weaker. So whatever you read off the graph, you have to times it by ten.
+And this is the one that catches people out. It's the most common mistake of all. So when you see the word diluted, circle it. (0.8)
+
+# 8. What if you change things?
+## change
+And what happens if you change something?
+If you pump it faster, everything comes out sooner. But they don't have as long to spread out. So the peaks might run into each other.
+If you use a longer tube, it takes more time. But they spread out more.
+And if you change the liquid, you change who likes what. So the times all change. (0.3)
+So you can only compare two results if everything was kept the same. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Here's a calibration curve for caffeine. At {forty|40.0} milligrams per litre, the area is two thousand four hundred. And it goes through zero. An energy drink was diluted from ten {mils|mL}, to a hundred {mils|mL}. And then it gave an area of one thousand nine hundred and fifty. Part {A|(a)}. What's the concentration of caffeine in the diluted drink? Part {B|(b)}. What was it in the can? Part {C|(c)}. How much caffeine is in a {two hundred and fifty|250} {mil|mL} can?
+Pause it, and have a go. (6)
+
+Part {A|(a)}. Two thousand four hundred, over forty, is sixty. So every milligram per litre gives you sixty. And one thousand nine hundred and fifty, over sixty, is {thirty-two point five|32.5}.
+Part {B|(b)}. It was diluted ten times. So it's {three hundred and twenty-five|325} milligrams per litre. (0.3)
+Part {C|(c)}. {Two hundred and fifty|250} {mils|mL} is a quarter of a litre. So it's about {eighty-one|81.3} milligrams. That's about the same as a cup of coffee. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. What tells you what the chemical is? The time, or the area? (3)
+The time. (0.5)
+Two. Something really likes the stationary phase. Is it fast, or slow? (3)
+Slow. It keeps stopping. (0.5)
+And three. You diluted it five times, and the graph says twelve. What was it really? (4)
+Sixty. (0.7)
+
+So when it comes out is what it is. And how big it is, is how much there is.
+And some of the most useful things that we've ever pulled out of a mixture came from plants. Tree bark, and poppies, and leaves. And some of them come in left-handed and right-handed. That's next. (1.6)

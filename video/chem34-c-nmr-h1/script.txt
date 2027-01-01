@@ -1,0 +1,85 @@
+# Proton NMR spectroscopy
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The gossips
+## hook
+Last time, we rang up the carbons. They were a bit quiet. They told us what kind of place they lived in, and that was about it.
+But now, we're ringing up the hydrogens. And they love to gossip. (0.4)
+They'll tell you what kind of place they live in. And then they'll tell you how many of them live there. And then, without even being asked, they'll tell you how many live next door.
+So from one picture, you can nearly build the whole molecule. We just have to learn how to listen. (0.6)
+
+# 2. Four questions
+## four
+So every time you see one of these, you ask it four questions.
+One. How many signals are there? That's how many different kinds of hydrogen.
+Two. Where are they? That's what kind of place it is.
+Three. How big is each one? That's how many hydrogens live there.
+And four. Is it split up? That's how many live next door. (0.4)
+The first two are just like carbon. So let's do those quickly. (0.8)
+
+# 3. How many, and where
+## signals
+Here's ethyl ethanoate. It's got eight hydrogens.
+But these three are all on the same carbon, so they're all the same. And so are these two. And so are these three. So that's three signals. (0.3)
+And where they are works the same way as before. But the numbers are much smaller. It only goes up to about twelve.
+If it's near an oxygen, it moves to the left. And an acid hydrogen's all the way over there, past nine. (0.3)
+So you look up the number in your data book, and it tells you what it could be. (0.8)
+
+# 4. How many live there?
+## integration
+Next, how big is it? We don't mean how tall. We mean the area underneath.
+The machine measures it for you. It draws a line with steps in it. And the height of each step tells you how many hydrogens there are. It's called the integration.
+But be careful. It only gives you a ratio. (0.3)
+So let's say the steps are fifteen, and ten, and fifteen millimetres. That's three, to two, to three. And that adds up to eight. And there are eight hydrogens. So we've got a {C H three|CH₃}, and a {C H two|CH₂}, and another {C H three|CH₃}. (0.8)
+
+# 5. Who's next door?
+## splitting
+And now for the best bit. If you look really closely, some of the signals aren't just one line. They're split into two, or three, or four.
+And that's the neighbours talking. The hydrogens on the next carbon along are little magnets as well. So they push and pull on this one. (0.3)
+And the rule's really simple. Count the hydrogens next door, and add one.
+No neighbours, and it's one line. We call it a singlet. One neighbour, and it's two lines. That's a doublet. Two neighbours, and it's three. A triplet. And three neighbours, and it's four. A quartet. (0.4)
+So you look at the lines, and you take away one. And that's how many live next door. (0.8)
+
+# 6. The one you'll see all the time
+## ethyl
+There's one pattern that comes up over and over again. So let's get to know it.
+If you've got a {C H three|CH₃} next to a {C H two|CH₂}, then the {C H three|CH₃} sees two neighbours. So it's a triplet. And the {C H two|CH₂} sees three neighbours. So it's a quartet. (0.3)
+A triplet for three, and a quartet for two. When you see those two together, it's an ethyl group. Every time. (0.3)
+And if there's a big doublet that's worth six, and a tiny one that's split into seven, that's two {C H threes|CH₃s} on the same {C H|CH}. That's the other one to know. (0.8)
+
+# 7. Let's read one
+## read
+So let's go back to our ester, and put it all together. There are three signals.
+There's one at two. It's worth three hydrogens, and it's a singlet. So it's a {C H three|CH₃}, with nobody next door. And two is where you'd find something next to a {C double bond O|C=O}.
+There's one at {four point one|4.1}. It's worth two, and it's a quartet. So it's a {C H two|CH₂}, and it lives next to a {C H three|CH₃}. And it's far over to the left, so it's holding an oxygen. (0.3)
+And there's one at {one point two|1.2}. It's worth three, and it's a triplet. So it's the {C H three|CH₃} that's next door.
+So join them up. Ethyl ethanoate. (0.8)
+
+# 8. The quiet ones
+## quiet
+And there's one that doesn't join in. A hydrogen on an oxygen. It's nearly always a singlet, and it doesn't split anyone else either.
+And it can turn up in different places. So don't worry if it isn't exactly where you thought. (0.3)
+And also, hydrogens that are the same as each other don't split each other. Only the ones that are different count as neighbours. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+There are two compounds with the formula {C three H six O two|C₃H₆O₂}. {A|A} has a triplet worth three, and a quartet worth two, and a singlet worth one, way over at eleven. {B|B} has two singlets. They're both worth three. One's at two, and the other's at {three point seven|3.7}. Name {A|A}, and name {B|B}.
+Pause it, and have a go. (6)
+
+Let's start with {A|A}. A triplet and a quartet. That's an ethyl group. And one hydrogen at eleven is an acid. So it's {C H three C H two C O O H|CH₃CH₂COOH}. Propanoic acid. (0.3)
+Now {B|B}. There are two {C H threes|CH₃s}, and they're both singlets. So neither of them's got a neighbour. One's at two, so it's next to a {C double bond O|C=O}. And one's at {three point seven|3.7}, so it's on an oxygen.
+{C H three, C O O, C H three|CH₃COOCH₃}. It's methyl ethanoate. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. A signal's split into three. How many hydrogens are next door? (4)
+Two. Take away one. (0.5)
+Two. What does the integration tell you? (4)
+The ratio of hydrogens in each place. (0.5)
+And three. You see a triplet and a quartet, three to two. What is it? (3)
+An ethyl group. (0.7)
+
+So how many, and where, and how big, and who's next door.
+And that's the last of our detective tools. We've got a smasher, and a wobbler, and two lots of gossip. So next time, we put them all on the table, and we solve a proper mystery. (1.6)

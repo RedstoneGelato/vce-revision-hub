@@ -1,0 +1,80 @@
+# Medicines from plants; structure and chirality
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. A tree for a headache
+## hook
+More than two thousand years ago, if you had a headache, somebody might have given you a piece of bark to chew. It was from a willow tree. And it tasted awful.
+But it worked. And nobody knew why. (0.4)
+It turns out that there's a chemical hiding in that bark. And when chemists finally got it out, and changed it a tiny bit, they made aspirin.
+Lots of our medicines started like that. Somebody noticed that a plant did something. So today, we'll see how you get it out. And why it matters which way round it is. (0.6)
+
+# 2. Getting it out
+## extract
+So how do you get one chemical out of a leaf?
+First, you crush it up. That breaks open the cells. And then you soak it in a solvent, and it dissolves the thing that you want. It's just like making a cup of tea. (0.3)
+Then, you need to separate the solvent from all the water. So you pour it into one of these. It's called a separating funnel. The two liquids don't mix. So one of them floats on top. You open the tap, and let the bottom one run out.
+And then you boil off the solvent. And what's left is your chemical. (0.8)
+
+# 3. Choosing a solvent
+## solvent
+So what makes a good solvent? There are four things.
+It has to dissolve the thing you want. It shouldn't mix with water, or you can't separate them. It shouldn't react with it. And it should boil at a low temperature, so that it's easy to get rid of. (0.4)
+So if the chemical's not very polar, then you choose a solvent that's not very polar either. Like dissolves like. (0.8)
+
+# 4. Steam distillation
+## steam
+But some of these chemicals are really delicate. Eucalyptus oil boils at about {a hundred and seventy-five|175} degrees. But if you get it that hot, it starts to break down.
+So there's a clever trick. You blow steam through the leaves. And the oil comes off with the steam, at just under a hundred degrees. (0.3)
+Then you cool it down. And oil and water don't mix. So the oil just floats on the top, and you can pour it off. (0.8)
+
+# 5. Spot the groups
+## groups
+Now, let's look at some medicines. They look really scary. But you know all of these pieces already.
+Here's aspirin. That's a benzene ring. And here's a {C O O H|COOH}. So that's a carboxylic acid. And over here, there's a {C double bond O|C=O}, and then an oxygen, and it joins on to something else. That's an ester. (0.3)
+And here's paracetamol. There's a benzene ring. There's an {O H|OH}. So that's a hydroxyl. And there's a {C double bond O|C=O}, that's right next to an {N H|NH}. That's an amide. (0.3)
+So look at the {C double bond O|C=O} first. And then see what's next to it. An {O H|OH} is an acid. An {O|O} is an ester. An {N|N} is an amide. (0.8)
+
+# 6. Left hands and right hands
+## chiral
+Now hold out both of your hands. They've got the same parts. Four fingers and a thumb. And they're mirror images. But you can't put your left hand into a right-handed glove. It just doesn't fit.
+And some molecules are like that too. (0.3)
+It happens when a carbon's holding four different things. And they all have to be different. Then you can build it in two ways. And they're mirror images, and you can't turn one into the other, no matter how you twist it.
+We call that carbon a chiral centre. And the two versions are called enantiomers. (0.8)
+
+# 7. Finding the chiral carbon
+## find
+So how do you find it? Go along the chain, and check each carbon. Is it holding four different things?
+Here's {butane two ol|butan-2-ol}. The first carbon has three hydrogens. They're all the same, so no. What about the second one? It's got a hydrogen. And an {O H|OH}. And a {C H three|CH₃}. And an ethyl group. That's four different things. So yes. (0.3)
+The third one's got two hydrogens. So no. And a {C double bond O|C=O} can't ever be one, because it's only got three things around it.
+So look for the carbon with just one hydrogen, or none. That's nearly always where it is. (0.8)
+
+# 8. Why it matters
+## matters
+So does it matter which hand you've got?
+Well, your body's full of chiral things. Enzymes are like gloves. So one hand fits, and the other one doesn't.
+Take ibuprofen. One of them stops the pain. The other one doesn't do very much. (0.3)
+And sometimes, it's much worse than that. In the nineteen fifties, there was a medicine called thalidomide. It helped people to sleep, and it helped with morning sickness. But one of the two hands caused terrible harm to babies before they were born. (0.5)
+So now, chemists check both hands. And if they can, they only make the one that helps. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Salicylic acid is turned into aspirin. Part {A|(a)}. The {O H|OH} on the ring is changed into something else. What's the new functional group? Part {B|(b)}. A student uses {two|2.00} grams of salicylic acid. Its molar mass is {a hundred and thirty-eight|138}. The molar mass of aspirin is a hundred and eighty. They get {two point nought five|2.05} grams of aspirin. What's the percentage yield? Part {C|(c)}. Is {propane two ol|propan-2-ol} chiral? Explain.
+Pause it, and have a go. (6)
+
+Part {A|(a)}. It's an ester.
+Part {B|(b)}. {Two|2.00}, over {a hundred and thirty-eight|138}, is {nought point nought one four five|0.0145} moles. Times a hundred and eighty is {two point six one|2.61} grams. That's the most you could get. So {two point nought five|2.05}, over {two point six one|2.61}, is about {seventy-nine|78.6} percent. (0.3)
+Part {C|(c)}. No. The middle carbon has a hydrogen, and an {O H|OH}, and two {C H threes|CH₃s}. Two of them are the same. So it's not four different groups. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. Why should the solvent boil at a low temperature? (4)
+So it's easy to get rid of at the end. (0.5)
+Two. There's a {C double bond O|C=O}, with an {N H|NH} next to it. What's it called? (3)
+An amide. (0.5)
+And three. What does a chiral carbon need? (3)
+Four different groups. (0.7)
+
+So a medicine has to have the right pieces. And it has to be the right way round.
+But the right way round for what? What's the glove? It's a protein. It's folded up like a piece of paper, and it's got a little pocket in it. And if you heat it up, it's ruined. That's next. (1.6)

@@ -1,0 +1,83 @@
+# Putting the spectra together
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The case
+## hook
+It's late at night. There's a bottle on your desk. It's clear, and it's got no label. And somebody needs to know what's in it by the morning.
+You've got four witnesses. And none of them saw everything. (0.4)
+One of them knows how heavy it was. One of them knows what it was wearing. And two of them know who it was standing next to.
+On their own, they're not much help. But if you put them all together, there's only one answer. (0.6)
+
+# 2. The four witnesses
+## witnesses
+So let's meet them.
+The mass spectrum knows how much it weighs. It might know a few pieces too.
+The infrared knows which bonds are in there. Is there an {O H|OH}? Is there a {C double bond O|C=O}?
+Carbon {N M R|NMR} knows how many different kinds of carbon there are.
+And proton {N M R|NMR} knows how many hydrogens are in each place, and who their neighbours are. (0.4)
+And always ask them in that order. You go from the big picture, to the small details. (0.8)
+
+# 3. Case one. The weight.
+## mass
+Case number one. We know that the formula's {C three H six O two|C₃H₆O₂}.
+The mass spectrum has its last peak at {seventy-four|74}. Does that fit? Three twelves are {thirty-six|36}, and six, and two sixteens. That's {seventy-four|74}. Good.
+And there's a strong peak at {forty-five|45}. That could be a {C O O H|COOH}. It's a clue. But it's not proof. So let's write it down, and keep going. (0.8)
+
+# 4. Case one. The bonds.
+## bonds
+Next, the infrared. Is there a tooth? Yes. At seventeen fifteen. So there's a {C double bond O|C=O}.
+Is there a tongue? Yes, and it's a huge one. It goes from two thousand five hundred, to three thousand three hundred. So that's an {O H|OH}, in an acid. (0.3)
+So now we've got two witnesses saying the same thing. It's a carboxylic acid. And that uses up one carbon, and both of the oxygens. (0.8)
+
+# 5. Case one. The skeleton.
+## skeleton
+So there are two carbons left. Let's ask the carbon {N M R|NMR}.
+There are three peaks. So all three carbons are different. And one's at a hundred and eighty, and that's where acids are.
+And the proton {N M R|NMR}? There's a singlet at {eleven point five|11.5}, and it's worth one. There's our acid hydrogen.
+There's a quartet that's worth two, and a triplet that's worth three. We know that one. It's an ethyl group. (0.4)
+So it's an ethyl group, stuck to a {C O O H|COOH}. It's propanoic acid. Case closed. (0.8)
+
+# 6. Check your answer
+## check
+But a good detective always checks.
+Draw it. Count the atoms. Does it match the formula? Does it weigh {seventy-four|74}? Would it have three kinds of carbon? Would the hydrogens be three, to two, to one?
+If even one of them doesn't fit, then it's wrong. And you have to start again. (0.3)
+It only takes thirty seconds. And it's the best thirty seconds you'll spend in the whole exam. (0.8)
+
+# 7. Case two
+## second
+Case number two. This one's {C four H eight O two|C₄H₈O₂}.
+Infrared. There's a tooth at seventeen forty. And there's no tongue at all. So it isn't an acid, and it isn't an alcohol. But it's got two oxygens. So it's probably an ester.
+Carbon {N M R|NMR}. Four peaks. So there's no mirror. And one's at {a hundred and seventy-one|171}, and that's an ester. (0.3)
+Proton {N M R|NMR}. A quartet at {four point one|4.1}, and it's worth two. So it's a {C H two|CH₂} on an oxygen, next to a {C H three|CH₃}. A triplet, worth three. That's the {C H three|CH₃}. And a singlet at two. It's a {C H three|CH₃} with no neighbours, next to the {C double bond O|C=O}. (0.3)
+So what is it? It's ethyl ethanoate. (0.8)
+
+# 8. Writing it up
+## writing
+So how do you get all the marks? Every time you say something about the molecule, say who told you.
+Don't just write, it's an ester. Write, the infrared has a strong absorption at seventeen forty, so there's a {C double bond O|C=O}. And there's nothing broad above two thousand five hundred, so there's no {O H|OH}. (0.3)
+What you saw, where you saw it, and what it means.
+In the last few years, that's what lots of people lost marks for. They knew the answer. But they didn't say how they knew. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+The formula's {C four H ten O|C₄H₁₀O}. The infrared has a broad dip at three thousand four hundred, and nothing near seventeen hundred. The carbon {N M R|NMR} has two peaks. And the proton {N M R|NMR} has two singlets. One's worth nine, and one's worth one. Part {A|(a)}. What kind of compound is it? Part {B|(b)}. What's the structure? Part {C|(c)}. What would you see, if you heated it with acidified dichromate?
+Pause it, and have a go. (6)
+
+Part {A|(a)}. There's an {O H|OH}, and no {C double bond O|C=O}. So it's an alcohol.
+Part {B|(b)}. Nine hydrogens that are all the same. That's three {C H threes|CH₃s}. And they've got no neighbours. So they're all on one carbon, that's got no hydrogens. And the {O H|OH} is on it too. That's two kinds of carbon, and it fits. It's {two methyl propane two ol|2-methylpropan-2-ol}. (0.3)
+Part {C|(c)}. Nothing. It stays orange. It's a tertiary alcohol. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. Which one tells you what the whole molecule weighs? (3)
+The mass spectrum. (0.5)
+Two. There's a {C double bond O|C=O}, and no {O H|OH}, and two oxygens. What should you think of first? (4)
+An ester. (0.5)
+And three. You've got an answer. What do you do next? (3)
+Check it, against every single clue. (0.7)
+
+So nobody knows the whole story. But if you listen to all of them, you can work it out.
+But all of this only works if there's one thing in the bottle. What if it's a mixture? What if it's a cup of coffee, with a thousand things in it? Then you need to make them race. That's next. (1.6)
