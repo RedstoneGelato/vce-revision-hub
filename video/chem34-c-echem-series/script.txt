@@ -60,7 +60,7 @@ Silver plus is the taker. It's at plus {nought point eight|0.80}. Copper is the 
 The top line happens just the way it's written. Silver plus, plus an electron, makes silver. That's the reduction.
 The bottom line gets flipped. Copper, makes copper two plus, plus two electrons. That's the oxidation. (0.4)
 Then you match the electrons, just like last time. Silver takes one, and copper gives two. So double the silver line, and add them up.
-Two silver plus, plus copper, makes two silver, plus copper two plus. (0.8)
+So two silver ions react with one copper atom. You end up with two silver atoms, and a copper ion. (0.8)
 
 # 8. Why some metals fizz in acid
 ## acid
@@ -125,7 +125,7 @@ And don't ever write, the table was wrong. It wasn't. It answered a slightly dif
 # 15. An exam question
 ## exam
 Your turn. In the style of an exam.
-A student has three half cells. Silver, at plus {nought point eight|0.80} volts. Tin, at minus {nought point one four|0.14}. And iron, at minus {nought point four four|0.44}. Part {A|(a)}. Which two would give the largest voltage, and what is it? Part {B|(b)}. Write the overall equation for that cell. Part {C|(c)}. The real voltage was a bit lower. Suggest one reason.
+A student has three half cells. Silver, at plus {nought point eight|0.80} volts. Tin, at minus {nought point one four|0.14}. And iron, at minus {nought point four four|0.44}. Part {A|(a)}. Which two would give the largest voltage, and what is it? Part {B|(b)}. Write the overall equation for that cell. Part {C|(c)}. The real voltage was a bit lower. Give a reason for that.
 Pause it, and sketch the three lines in order. (4)
 
 Part {A|(a)}. We want the biggest gap. So take the top one, and the bottom one. Silver and iron. {Nought point eight|0.80}, take away minus {nought point four four|0.44}, is {one point two four|1.24} volts.
@@ -137,7 +137,7 @@ Part {C|(c)}. Maybe the solutions weren't at one mole per litre. Or maybe the te
 Three quick questions. You'll need the lines on the screen.
 One. Would copper metal react with iron two plus ions? (4)
 No. Iron two plus is the taker, and it's lower than copper. That's uphill. (0.5)
-Two. Chlorine is at {one point three six|1.36}, and bromine is at {one point nought eight|1.08}. Can chlorine take electrons from bromide ions? (5)
+Two. Chlorine is at {one point three six|1.36}, and bromine is at {one point nought eight|1.08}. Would chlorine be able to take electrons from bromide ions? (5)
 Yes. Chlorine is higher, so it wins. And the gap is {nought point two eight|0.28} volts. (0.5)
 And three. Can you keep copper sulfate in an iron can? (4)
 No. Copper ions are higher than iron. They'd eat through the can. (0.7)
