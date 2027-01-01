@@ -1,0 +1,74 @@
+# Commercial electrolytic cells and rechargeable cells
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Backwards every night
+## hook
+Every night, you plug in your phone. And by the morning, it's full again. But full of what?
+Nothing got poured in. All the same chemicals are in there. They've just been pushed back to where they started. (0.4)
+All day long, your battery runs downhill. And all night, the charger pushes it back up.
+So the same little box is a battery in the day, and an electrolysis cell at night. Today, we'll see how that works. And we'll see how factories use the same idea, but a million times bigger. (0.6)
+
+# 2. Discharging
+## discharge
+Let's call one electrode the negative one, and the other one the positive one. They've got little signs printed on the battery, and those signs never change.
+While you're using it, it's just like any other battery. Electrons leave from the negative side. So that's oxidation, and that's the anode.
+They go around through your phone, and they arrive at the positive side. So that's reduction, and that's the cathode. (0.8)
+
+# 3. Recharging
+## recharge
+Now plug in the charger. And the charger is stronger than the battery. So it pushes the electrons back the other way.
+Now they're being pushed into the negative side. So that side is gaining electrons. That's reduction. So now it's the cathode.
+And they're being pulled out of the positive side. So that's oxidation. Now that's the anode. (0.4)
+So look at what happened. The signs stayed the same. The negative side is still negative. But the names swapped over.
+And that means you always connect positive to positive, and negative to negative. Like jump leads on a car. (0.8)
+
+# 4. What makes it rechargeable
+## possible
+So why can you do that to a phone battery, but not to the battery in a torch?
+Well, to run a reaction backwards, you need the products. And they need to still be there, right up against the electrodes.
+If they're solids that stay stuck on, that's perfect. But if they've floated off, or turned into a gas and escaped, then you've lost them. (0.3)
+And there can't be any other reactions going on along the way. Otherwise you'd make something different each time.
+Nothing's perfect, though. Each time you charge it, a little bit goes wrong. A few crystals fall off. Something else gets made. And after a thousand charges, your phone doesn't last all day any more. (0.8)
+
+# 5. Now make it huge
+## industry
+Let's scale it up. Say you're running a factory, and you use electrolysis to make something to sell. You don't have to remember any particular factory for the exam. But you do need to know how they think.
+Every factory has four things to decide. What's the liquid? What are the electrodes made of? What else can you add to help? And how do you stop the products from mixing? (0.8)
+
+# 6. The liquid
+## melt
+First, the liquid. If you want a reactive metal, like aluminium, you can't have any water. You know why. The water would react first.
+So you have to melt it. But aluminium oxide melts at over two thousand degrees. That's a ridiculous amount of energy.
+So they mix in another compound, called cryolite. And now it melts at about nine hundred and sixty. (0.4)
+It's the same reason that you put salt on an icy road. Adding something makes the melting point go down. It saves a huge amount of energy. And energy is money. (0.8)
+
+# 7. Electrodes and barriers
+## parts
+Next, the electrodes. If you're making a gas like chlorine, you want electrodes that won't react with it. So something inert.
+But if you're plating something with nickel, you use a nickel anode on purpose. As nickel comes out of the solution, the anode dissolves, and puts more back in. So the solution stays at the same strength. (0.4)
+And then, keep the products apart. When you split salt water, you get chlorine on one side, and hydrogen and sodium hydroxide on the other. If the chlorine met the hydrogen, it could explode. And if it met the hydroxide, you'd get bleach.
+So they put a membrane down the middle. It lets the sodium ions through. But it keeps everything else where it belongs. (0.8)
+
+# 8. An exam question
+## exam
+Your turn. In the style of an exam.
+Here's a lithium ion battery. When it's being used, this happens at the negative electrode. {L I C six|LiC₆}, makes {C six|C₆}, plus a lithium ion, plus an electron. Part {A|(a)}. While it's being used, is the negative electrode the anode, or the cathode? Part {B|(b)}. Write the half equation for that same electrode while it's recharging. Part {C|(c)}. Is it the anode, or the cathode, while it's recharging? Part {D|(d)}. Why can it be recharged?
+Pause it, and have a go. (4)
+
+Part {A|(a)}. An electron is on the right, so it's losing electrons. That's oxidation. So it's the anode.
+Part {B|(b)}. Just turn it around. {C six|C₆}, plus a lithium ion, plus an electron, makes {L I C six|LiC₆}. (0.3)
+Part {C|(c)}. Now it's gaining an electron. That's reduction. So it's the cathode. It's still the negative electrode, though.
+Part {D|(d)}. The products stay in contact with the electrodes, and the reactions can be reversed. Say both. (0.8)
+
+# 9. Three quick questions
+## recap
+Three quick questions.
+One. When you recharge a battery, what changes? The signs, or the names? (4)
+The names. Positive is always positive. (0.5)
+Two. Why is cryolite added to aluminium oxide? (4)
+To lower the melting point, and save energy. (0.5)
+And three. Why do you plate nickel with an anode made of nickel? (4)
+So that it replaces the ions that get used up, and the solution stays at the same concentration. (0.7)
+
+So a rechargeable battery is two cells in one. Downhill while you use it. And uphill while it charges.
+And there's one kind of electrolysis that might change the world. You take water, and sunshine, and you make a fuel that burns without any smoke. That's green hydrogen, and it's next. (1.6)

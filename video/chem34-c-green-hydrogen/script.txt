@@ -1,0 +1,83 @@
+# Producing green hydrogen
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The same gas, a different story
+## hook
+Here are two tanks of hydrogen. They're exactly the same. Same gas, same formula, and they burn the same way.
+But one of them put five and a half kilograms of carbon dioxide into the air, for every kilogram of hydrogen. And the other one didn't put in any at all. (0.5)
+You can't tell by looking at it. You have to ask where it came from.
+So people give them colours. The dirty one is called grey hydrogen. And the clean one is called green. Let's see how you make the green one. (0.6)
+
+# 2. Where it comes from now
+## grey
+Most of the hydrogen in the world today is grey. It's made from natural gas.
+You take methane, and you blast it with very hot steam. And out comes hydrogen. It's cheap, and we've been doing it for a long time.
+But look at the equation. Methane, plus two water, makes carbon dioxide, plus four hydrogen. So for every four molecules of hydrogen, you get one carbon dioxide. And it came from a fossil fuel. (0.8)
+
+# 3. Splitting water
+## split
+But there's another place to find hydrogen. It's in every drop of water. You just have to pull it out.
+Two water, makes two hydrogen, plus one oxygen. And that's all. There's no carbon in there, so there's no way to make carbon dioxide.
+It's electrolysis. And it takes a lot of electricity. So that electricity has to be clean as well. If you burn coal to split water, then you haven't fixed anything. You've just moved the smoke somewhere else. (0.4)
+So green hydrogen needs two things. Water, and renewable power. (0.8)
+
+# 4. Inside the cell
+## pem
+One way to do it is called {P E M|PEM} electrolysis. The M stands for membrane. It's a thin sheet of plastic, and it has one special talent. It lets {H plus|H⁺} ions through, and nothing else.
+Water comes in on this side. That's the anode. And it gets pulled apart. Two water, makes oxygen, plus four {H plus|H⁺}, plus four electrons.
+The oxygen bubbles away. The electrons go around through the wire. And the {H plus|H⁺} ions slip through the membrane. (0.4)
+And on the other side, at the cathode, they meet up again. Four {H plus|H⁺}, plus four electrons, makes two hydrogen.
+Does that look familiar? It should. It's a hydrogen fuel cell, running backwards. (0.8)
+
+# 5. Two jobs for one membrane
+## membrane
+So that membrane is doing two jobs at once.
+It carries the {H plus|H⁺} ions across, to complete the circuit. And it keeps the hydrogen and the oxygen apart. You remember what happens when those two meet. (0.3)
+And these cells have another good trick. They can start up and stop very quickly. And that matters, because the wind doesn't blow all day, and clouds go past. When there's spare power, you make hydrogen. When there isn't, you stop. (0.8)
+
+# 6. Copying a leaf
+## leaf
+And there's another way, and it's an amazing idea. Why not skip the electricity completely?
+Plants have been splitting water with sunlight for billions of years. They don't have any wires. So could we build something that works like a leaf?
+It's called artificial photosynthesis. You have a material that soaks up sunlight. And it drives two catalysts. One of them turns water into oxygen, and {H plus|H⁺}. And the other one turns the {H plus|H⁺} into hydrogen. (0.4)
+It's the same two half equations. But it goes straight from sunlight to hydrogen, all in one piece.
+It works in the lab. But so far, it isn't very efficient, and it doesn't last very long. (0.8)
+
+# 7. What's the catch?
+## catch
+So why isn't all of our hydrogen green already? There are three big problems.
+Cost. The electricity isn't free, and the machines are expensive. And the catalysts use platinum, and iridium. Iridium is one of the rarest metals on Earth.
+Timing. You only get power when it's sunny, or windy. (0.3)
+And storage. Hydrogen is a very light gas, and it takes up a lot of room. So you either squash it, at hundreds of times normal pressure. Or you make it into a liquid, at minus two hundred and fifty-three degrees. And both of those take energy. (0.4)
+But every year, the catalysts get better, and the solar panels get cheaper. (0.8)
+
+# 8. Saying it in an exam
+## link
+When they ask you about this, they nearly always want you to link it to green chemistry. So let's line them up.
+Water, instead of natural gas. That's a renewable feedstock.
+No carbon dioxide to clean up. That's preventing waste.
+And better catalysts, so you need less electricity. That's catalysis, and energy efficiency. (0.4)
+And always give both sides. What's good about it, and what's still a problem. Then finish with a judgement. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+An island uses solar panels to run a {P E M|PEM} electrolysis cell, and stores the hydrogen. Part {A|(a)}. Write the half equation at the anode. Part {B|(b)}. Give two jobs that the membrane does. Part {C|(c)}. Compare this with making hydrogen from methane. Give one advantage, and one disadvantage.
+Pause it, and have a go. (4)
+
+Part {A|(a)}. The anode is where water gets oxidised. Two water, makes oxygen, plus four {H plus|H⁺}, plus four electrons. It's an acidic membrane, so use {H plus|H⁺}, not hydroxide.
+Part {B|(b)}. It lets {H plus|H⁺} ions through, from the anode to the cathode. And it keeps the hydrogen and the oxygen apart. (0.3)
+Part {C|(c)}. It doesn't release any carbon dioxide, and methane does. But it costs more, and it only works when the sun's out. Methane can run all night. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. What makes hydrogen green? (4)
+It's made with renewable energy, and it doesn't release any carbon dioxide. (0.5)
+Two. Which way do the {H plus|H⁺} ions go, in a {P E M|PEM} cell? (4)
+From the anode, to the cathode. (0.5)
+And three. How many electrons does it take to make one molecule of hydrogen? (4)
+Two. One for each {H plus|H⁺}. (0.7)
+
+So the gas is the same. What matters is the story behind it.
+But if you're running that island, you'd want to know something else. How much hydrogen will I get, for an hour of sunshine? You've already got the tool for that. It's Faraday again. And it's next. (1.6)

@@ -33,359 +33,359 @@ To work out the energy in a fuel, there are two roads,
 00:00:31.665 --> 00:00:34.022
 and the question tells you which one to take.
 
-00:00:34.322 --> 00:00:38.542
+00:00:34.322 --> 00:00:37.852
 If the fuel is one pure substance, like propane, you go through moles.
 
-00:00:39.112 --> 00:00:42.256
+00:00:38.322 --> 00:00:41.777
 Find the moles, then multiply by the kJ per mole.
 
-00:00:42.556 --> 00:00:47.376
+00:00:42.077 --> 00:00:46.897
 If the fuel is a mixture, like petrol, or diesel, or food, you can't use moles.
 
-00:00:47.996 --> 00:00:52.712
+00:00:47.517 --> 00:00:52.233
 There isn't one formula. So you use grams, and multiply by the kJ per gram.
 
-00:00:53.412 --> 00:00:55.892
+00:00:52.933 --> 00:00:55.413
 So before you touch the calculator, ask yourself.
 
-00:00:56.542 --> 00:00:58.728
+00:00:56.063 --> 00:00:58.249
 Is this one substance, or a mix?
 
-00:01:00.178 --> 00:01:01.568
+00:00:59.699 --> 00:01:01.089
 Let's take the moles road first.
 
-00:01:02.138 --> 00:01:04.730
+00:01:01.659 --> 00:01:04.250
 We'll burn 50.0 grams of propane, on a barbecue.
 
-00:01:05.030 --> 00:01:07.470
+00:01:04.550 --> 00:01:06.990
 One mole of propane is 44.0 grams.
 
-00:01:08.060 --> 00:01:11.250
+00:01:07.580 --> 00:01:10.771
 So 50.0 divided by 44.0 is 1.14 moles.
 
-00:01:11.550 --> 00:01:18.653
+00:01:11.071 --> 00:01:17.932
 Each mole gives out 2220 kJ. Multiply, and you get about 2520 kJ.
 
-00:01:18.953 --> 00:01:20.340
+00:01:18.232 --> 00:01:19.619
 That's it. Two lines.
 
-00:01:20.940 --> 00:01:22.250
+00:01:20.219 --> 00:01:21.529
 Does the answer make sense?
 
-00:01:22.790 --> 00:01:27.100
+00:01:22.069 --> 00:01:26.379
 It's a bit more than one mole, so it should be a bit more than 2220.
 
-00:01:27.650 --> 00:01:31.312
+00:01:26.929 --> 00:01:30.591
 And it is. Always do that little check. It catches most mistakes.
 
-00:01:32.862 --> 00:01:36.942
+00:01:32.141 --> 00:01:36.221
 Now the grams road. How much energy is in a full tank of petrol?
 
-00:01:37.312 --> 00:01:38.624
+00:01:36.591 --> 00:01:37.903
 Say, 50.0 litres.
 
-00:01:38.924 --> 00:01:42.334
+00:01:38.203 --> 00:01:41.613
 We've got litres, and we need grams. So we need the density.
 
-00:01:42.804 --> 00:01:46.868
+00:01:42.083 --> 00:01:46.147
 One millilitre of petrol has a mass of 0.74 grams.
 
-00:01:47.168 --> 00:01:49.908
+00:01:46.447 --> 00:01:49.187
 Fifty litres is fifty thousand millilitres.
 
-00:01:50.198 --> 00:01:54.917
+00:01:49.477 --> 00:01:54.197
 Times 0.74, and that's 37 000 grams. 37 kilos.
 
-00:01:55.517 --> 00:01:57.417
+00:01:54.797 --> 00:01:56.697
 Each gram gives 45 kJ.
 
-00:01:57.837 --> 00:02:02.403
+00:01:57.117 --> 00:02:01.683
 So it's 37 000 times 45, which is about 1.7 million kJ.
 
-00:02:02.703 --> 00:02:07.073
+00:02:01.983 --> 00:02:06.353
 That's a huge amount of energy. It would boil about five thousand kettles.
 
-00:02:07.613 --> 00:02:09.146
+00:02:06.893 --> 00:02:08.425
 And it's sitting under the back seat.
 
-00:02:10.696 --> 00:02:12.906
+00:02:09.975 --> 00:02:12.185
 Sometimes you need to swap from one to the other.
 
-00:02:13.386 --> 00:02:17.058
+00:02:12.665 --> 00:02:16.337
 So how do you turn kJ per mole into kJ per gram?
 
-00:02:17.358 --> 00:02:22.568
+00:02:16.637 --> 00:02:21.847
 Think about what it means. One mole of ethanol gives 1367 kJ.
 
-00:02:23.268 --> 00:02:25.994
+00:02:22.547 --> 00:02:25.273
 And one mole of ethanol weighs 46.0 grams.
 
-00:02:26.294 --> 00:02:29.174
+00:02:25.573 --> 00:02:28.453
 So that energy is shared out between 46.0 grams.
 
-00:02:29.604 --> 00:02:32.627
+00:02:28.883 --> 00:02:31.907
 Divide, and each gram gets 29.7.
 
-00:02:33.327 --> 00:02:36.469
+00:02:32.607 --> 00:02:35.748
 To go back the other way, multiply by the molar mass.
 
-00:02:36.769 --> 00:02:39.159
+00:02:36.048 --> 00:02:38.438
 If you ever forget which one it is, just ask.
 
-00:02:39.699 --> 00:02:42.389
+00:02:38.978 --> 00:02:41.668
 Is one gram more than a mole, or less? It's less.
 
-00:02:42.669 --> 00:02:44.551
+00:02:41.948 --> 00:02:43.830
 So the number for a gram should be smaller.
 
-00:02:46.101 --> 00:02:49.893
+00:02:45.380 --> 00:02:49.172
 Alright, second question. How much do you actually get to use?
 
-00:02:50.193 --> 00:02:53.583
+00:02:49.472 --> 00:02:52.862
 Energy never disappears. But it does wander off.
 
-00:02:53.603 --> 00:02:55.087
+00:02:52.882 --> 00:02:54.366
 You want your heater to warm the room, and some
 
-00:02:55.087 --> 00:02:56.350
+00:02:54.366 --> 00:02:55.629
 of the heat goes up the chimney instead.
 
-00:02:56.650 --> 00:02:59.290
+00:02:55.929 --> 00:02:58.569
 Efficiency is just the share that went where you wanted it.
 
-00:02:59.840 --> 00:03:03.894
+00:02:59.119 --> 00:03:03.173
 Useful energy, divided by the total energy released, times a hundred.
 
-00:03:04.594 --> 00:03:08.185
+00:03:03.873 --> 00:03:07.464
 So if a heater burns enough gas to release two thousand kJ, and
 
-00:03:08.185 --> 00:03:11.946
+00:03:07.464 --> 00:03:11.225
 fifteen hundred of it warms the room, that's 75 percent efficient.
 
-00:03:12.246 --> 00:03:13.936
+00:03:11.525 --> 00:03:13.215
 It can never be more than a hundred.
 
-00:03:14.406 --> 00:03:17.448
+00:03:13.685 --> 00:03:16.727
 If you get a hundred and thirty percent, you've just divided upside down.
 
-00:03:18.998 --> 00:03:22.236
+00:03:18.277 --> 00:03:21.515
 So where does the rest of it go? Let's look inside that car.
 
-00:03:22.536 --> 00:03:23.986
+00:03:21.815 --> 00:03:23.265
 The biggest loss is heat.
 
-00:03:24.376 --> 00:03:27.036
+00:03:23.655 --> 00:03:26.315
 It goes out with the hot exhaust gas, and through the radiator.
 
-00:03:27.646 --> 00:03:30.706
+00:03:26.925 --> 00:03:29.985
 Then some goes to friction, between all the moving parts.
 
-00:03:31.066 --> 00:03:32.608
+00:03:30.345 --> 00:03:31.887
 And a little bit is lost as noise.
 
-00:03:32.908 --> 00:03:34.777
+00:03:32.187 --> 00:03:34.057
 And if the fuel doesn't burn completely,
 
-00:03:34.777 --> 00:03:36.740
+00:03:34.057 --> 00:03:36.020
 some of the energy never comes out at all.
 
-00:03:37.440 --> 00:03:41.560
+00:03:36.720 --> 00:03:40.840
 In an exam, be specific about it. Don't write, energy is lost.
 
-00:03:41.820 --> 00:03:45.410
+00:03:41.100 --> 00:03:44.690
 Write, energy is transferred to the surroundings as heat, and through sound.
 
-00:03:45.760 --> 00:03:48.666
+00:03:45.040 --> 00:03:47.945
 Or, some of the fuel underwent incomplete combustion.
 
-00:03:50.216 --> 00:03:51.606
+00:03:49.495 --> 00:03:50.885
 Let's put both halves together.
 
-00:03:52.356 --> 00:03:55.161
+00:03:51.635 --> 00:03:54.440
 A camp stove burns 12.0 grams of butane,
 
-00:03:55.161 --> 00:03:58.036
+00:03:54.440 --> 00:03:57.315
 and the pot of water on top gains 320 kJ.
 
-00:03:58.596 --> 00:03:59.641
+00:03:57.875 --> 00:03:58.920
 How efficient is it?
 
-00:03:59.941 --> 00:04:01.771
+00:03:59.220 --> 00:04:00.850
 First, what did the fuel release?
 
-00:04:02.321 --> 00:04:04.211
+00:04:01.100 --> 00:04:03.210
 Butane is pure, so take the moles road.
 
-00:04:04.771 --> 00:04:15.342
+00:04:03.380 --> 00:04:14.035
 12.0, divided by 58.0, is 0.207 moles. Times 2877, and that's 595 kJ.
 
-00:04:15.642 --> 00:04:19.337
+00:04:14.335 --> 00:04:18.029
 Now what was useful? The 320 that got into the water.
 
-00:04:19.637 --> 00:04:25.096
+00:04:18.329 --> 00:04:23.788
 320, divided by 595, times a hundred. That's 54 percent.
 
-00:04:25.396 --> 00:04:28.217
+00:04:24.088 --> 00:04:26.909
 So nearly half of that gas just heated up the campsite.
 
-00:04:29.767 --> 00:04:31.267
+00:04:28.459 --> 00:04:29.959
 Now the one that trips people up.
 
-00:04:31.757 --> 00:04:34.855
+00:04:30.449 --> 00:04:33.548
 What if they give you the useful energy, and ask how much fuel you need?
 
-00:04:35.155 --> 00:04:40.025
+00:04:33.848 --> 00:04:38.718
 Say you need 6270 kJ of heat, for a hot water tank.
 
-00:04:40.515 --> 00:04:42.828
+00:04:39.208 --> 00:04:41.521
 And the heater is 60 percent efficient.
 
-00:04:43.128 --> 00:04:47.368
+00:04:41.821 --> 00:04:46.061
 Will you need more than 6270 from the gas, or less? More.
 
-00:04:47.628 --> 00:04:49.752
+00:04:46.321 --> 00:04:48.444
 Because some of it is going to be wasted.
 
-00:04:50.352 --> 00:04:55.245
+00:04:49.044 --> 00:04:53.937
 So you divide by 0.60. And that's 10 450 kJ.
 
-00:04:55.545 --> 00:04:59.365
+00:04:54.237 --> 00:04:58.057
 If you multiplied by 0.60 instead, you'd get a smaller number.
 
-00:05:00.055 --> 00:05:02.077
+00:04:58.747 --> 00:05:00.770
 And that's how you'd know that something had gone wrong.
 
-00:05:03.627 --> 00:05:08.207
+00:05:02.320 --> 00:05:06.900
 Let's use that to choose a fuel. We need 10 450 kJ.
 
-00:05:08.747 --> 00:05:10.798
+00:05:07.440 --> 00:05:09.490
 Should we burn methane, or ethanol?
 
-00:05:11.098 --> 00:05:17.328
+00:05:09.790 --> 00:05:16.020
 Methane gives 890 per mole. So we need 11.7 moles, and that's 188 grams.
 
-00:05:17.688 --> 00:05:20.695
+00:05:16.380 --> 00:05:19.387
 And it makes about 520 grams of carbon dioxide.
 
-00:05:20.995 --> 00:05:27.715
+00:05:19.687 --> 00:05:26.407
 Ethanol gives 1367. So we need 7.64 moles, which is 352 grams.
 
-00:05:28.415 --> 00:05:33.068
+00:05:27.107 --> 00:05:31.760
 And each ethanol makes two carbon dioxides, so that's about 670 grams.
 
-00:05:33.768 --> 00:05:35.238
+00:05:32.460 --> 00:05:33.930
 So methane wins on both counts.
 
-00:05:35.718 --> 00:05:39.042
+00:05:34.410 --> 00:05:37.734
 You need less of it, and it makes less carbon dioxide on the spot.
 
-00:05:39.342 --> 00:05:41.482
+00:05:38.034 --> 00:05:40.174
 But that isn't the whole story.
 
-00:05:41.502 --> 00:05:43.650
+00:05:40.194 --> 00:05:42.342
 The ethanol came from a crop, and that crop took
 
-00:05:43.650 --> 00:05:45.932
+00:05:42.342 --> 00:05:44.624
 carbon dioxide out of the air while it was growing.
 
-00:05:46.342 --> 00:05:47.844
+00:05:45.034 --> 00:05:46.536
 A good answer says both.
 
-00:05:49.394 --> 00:05:51.499
+00:05:48.086 --> 00:05:50.191
 Your turn. In the style of an exam.
 
-00:05:51.799 --> 00:05:54.249
+00:05:50.491 --> 00:05:52.941
 A propane camp stove is 40 percent efficient.
 
-00:05:54.759 --> 00:05:58.929
+00:05:53.451 --> 00:05:57.621
 It needs to put 1200 kJ of heat into some food. Part (a).
 
-00:05:59.299 --> 00:06:02.199
+00:05:57.991 --> 00:06:00.891
 How much energy must the propane release? Part (b).
 
-00:06:02.529 --> 00:06:05.189
+00:06:01.221 --> 00:06:03.881
 What mass of propane is needed? Part (c).
 
-00:06:05.809 --> 00:06:08.213
+00:06:04.501 --> 00:06:06.905
 What mass of carbon dioxide does that make?
 
-00:06:08.513 --> 00:06:10.330
+00:06:07.205 --> 00:06:09.022
 Pause it here, and work it through.
 
-00:06:14.630 --> 00:06:17.910
+00:06:13.322 --> 00:06:16.602
 Part (a). We need more than 1200, so divide.
 
-00:06:18.310 --> 00:06:22.518
+00:06:17.002 --> 00:06:21.210
 1200, over 0.40, is three thousand kJ.
 
-00:06:22.818 --> 00:06:29.338
+00:06:21.510 --> 00:06:28.030
 Part (b). Three thousand, divided by 2220, is 1.35 moles.
 
-00:06:29.748 --> 00:06:32.755
+00:06:28.440 --> 00:06:31.447
 Times 44.0, and it's 59.5 grams.
 
-00:06:33.055 --> 00:06:33.535
+00:06:31.747 --> 00:06:32.227
 Part (c).
 
-00:06:34.475 --> 00:06:37.855
+00:06:33.167 --> 00:06:36.547
 Each propane has three carbons, so it makes three carbon dioxides.
 
-00:06:38.085 --> 00:06:43.244
+00:06:36.777 --> 00:06:41.936
 That's 4.05 moles. Times 44.0, and it's 178 grams.
 
-00:06:44.044 --> 00:06:48.684
+00:06:42.736 --> 00:06:46.536
 Keep the full numbers in your calculator, and only round at the very end.
 
-00:06:48.914 --> 00:06:51.744
+00:06:46.806 --> 00:06:49.820
 If you round in the middle, your last digit can come out wrong.
 
-00:06:53.294 --> 00:06:54.297
+00:06:51.370 --> 00:06:52.422
 Three quick ones.
 
-00:06:54.597 --> 00:06:57.857
+00:06:52.722 --> 00:06:55.982
 One. Diesel gives 45 kJ per gram.
 
-00:06:58.317 --> 00:07:00.480
+00:06:56.442 --> 00:06:58.606
 How much energy is in two kilograms?
 
-00:07:04.780 --> 00:07:09.288
+00:07:02.906 --> 00:07:07.414
 Ninety thousand kJ. Turn kilograms into grams first.
 
-00:07:10.088 --> 00:07:10.358
+00:07:08.214 --> 00:07:08.484
 Two.
 
-00:07:11.138 --> 00:07:13.644
+00:07:09.264 --> 00:07:11.770
 A power station burns five million kJ of
 
-00:07:13.644 --> 00:07:16.338
+00:07:11.770 --> 00:07:14.464
 coal, and makes 1.8 million of electricity.
 
-00:07:17.018 --> 00:07:17.945
+00:07:15.144 --> 00:07:16.070
 How efficient is it?
 
-00:07:22.245 --> 00:07:25.406
+00:07:20.370 --> 00:07:23.532
 36 percent. Useful, over total.
 
-00:07:26.206 --> 00:07:31.926
+00:07:24.332 --> 00:07:30.052
 And three. You need 900 kJ, and your heater is 75 percent efficient.
 
-00:07:32.486 --> 00:07:33.842
+00:07:30.612 --> 00:07:31.967
 How much must the fuel release?
 
-00:07:38.142 --> 00:07:40.709
+00:07:36.267 --> 00:07:38.834
 1200. Divide, because you need more.
 
-00:07:41.709 --> 00:07:45.313
+00:07:39.834 --> 00:07:43.439
 So now you can say what's in a fuel, and what you'll really get out of it.
 
-00:07:45.613 --> 00:07:47.803
+00:07:43.739 --> 00:07:45.759
 But there's something we've skipped.
 
-00:07:47.853 --> 00:07:50.393
+00:07:45.779 --> 00:07:48.869
 Where did the numbers in the Data Book come from?
 
-00:07:50.433 --> 00:07:52.143
+00:07:49.219 --> 00:07:50.699
 Somebody had to measure them.
 
-00:07:52.373 --> 00:07:55.423
+00:07:50.979 --> 00:07:52.792
 Next time, we'll do it ourselves, with a flame, a can, and some water.
