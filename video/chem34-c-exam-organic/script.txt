@@ -10,7 +10,7 @@ So get your data book, and some paper. And let's make a smell. (0.6)
 
 # 2. Look at the target
 ## story
-Here's what we want. And here's what we've got to start with. {eth een|Ethene}, and {propane one ol|propan-1-ol}.
+Here's what we want. And here's what we've got to start with. Ethene, and {propane one ol|propan-1-ol}.
 Before we do anything, let's look at the name. Ethyl, propanoate. The first bit comes from the alcohol. So that's ethanol. And the second bit comes from the acid. That's propanoic acid. (0.3)
 So it's an ester. And now we know the two pieces that we need. And look. One of our starting things has two carbons. And the other one has three. That's not an accident. (0.8)
 
@@ -22,13 +22,13 @@ On the left, there are three carbons. Count the one in the {C double bond O|C=O}
 On the right, there are two carbons. That's the alcohol. Ethanol. (0.5)
 Now, what if you'd cut it in the wrong place, or you'd read the name the wrong way around? You might have made propyl ethanoate. And that's got the same formula. And it weighs the same. But it smells like pears, and not pineapples. And you'd have zero for the whole question.
 So spend the extra ten seconds here. If the first step's wrong, everything after it's wrong. (0.4)
-And look at your starting molecules again. {Eth een|Ethene} has two carbons. Propan one ol has three. It fits. That's how you know that you've cut it in the right place.
+And look at your starting molecules again. Ethene has two carbons. Propan one ol has three. It fits. That's how you know that you've cut it in the right place.
 
 # 4. Part A. The pathway
 ## parta
 Part {A|(a)}. Give a pathway, with all of the reagents and conditions. Draw it out. (6)
 
-So work backwards. I need ethanol. And I've got {eth een|ethene}. So add water. That's steam, with a phosphoric acid catalyst, at about three hundred degrees, and high pressure.
+So work backwards. I need ethanol. And I've got ethene. So add water. That's steam, with a phosphoric acid catalyst, at about three hundred degrees, and high pressure.
 And I need propanoic acid. And I've got {propane one ol|propan-1-ol}. It's a primary alcohol. So oxidise it. Acidified potassium dichromate, and heat. (0.3)
 And then join them together. Concentrated sulfuric acid as the catalyst, and heat it under reflux. And you get the ester, and water.
 That's three arrows. And every arrow needs something written on it. If there's an empty arrow, there's a missing mark. (0.8)
@@ -36,7 +36,7 @@ That's three arrows. And every arrow needs something written on it. If there's a
 # 5. Now write the equations
 ## eqs
 They might ask for the equations as well. So let's do all three.
-{Eth een|Ethene}, and steam. {C H two double bond C H two|CH₂=CH₂}, plus {H two O|H₂O}, makes {C H three C H two O H|CH₃CH₂OH}. Everything ends up in the product. It's an addition. (0.4)
+Ethene, and steam. {C H two double bond C H two|CH₂=CH₂}, plus {H two O|H₂O}, makes {C H three C H two O H|CH₃CH₂OH}. Everything ends up in the product. It's an addition. (0.4)
 The oxidation. You can do that one as a half equation. {C H three C H two C H two O H|CH₃CH₂CH₂OH}, plus {H two O|H₂O}, makes {C H three C H two C O O H|CH₃CH₂COOH}, plus four {H plus|H⁺}, plus four electrons. And what would you see? (4)
 Orange, going to green. (0.3)
 And the ester. Propanoic acid, plus ethanol, with a two way arrow, makes ethyl propanoate, plus water. Don't forget the water. And don't use an ordinary arrow.

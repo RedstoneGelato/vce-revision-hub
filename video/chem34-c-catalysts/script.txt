@@ -66,7 +66,7 @@ That last sentence is the one that gets left out. People explain the graph beaut
 
 # 8. What does it really do?
 ## surface
-So what's really happening, on the surface of a catalyst? Let's watch hydrogen and {eth een|ethene}, on a piece of nickel.
+So what's really happening, on the surface of a catalyst? Let's watch hydrogen and ethene, on a piece of nickel.
 The gas molecules land on the metal, and they stick. The word for that is adsorb. With a D. They're holding on to the surface. (0.3)
 And while they're stuck there, the metal tugs on them. Their bonds get stretched, and weaker. The hydrogen comes apart.
 And they're sitting right next to each other, already facing the right way. So it takes hardly any energy for them to join up. (0.3)
@@ -120,7 +120,7 @@ False. You get the same amount, sooner. If you got that one, you're ready for th
 # 14. An exam question
 ## exam
 Your turn. In the style of an exam.
-{Eth een|Ethene} reacts with hydrogen to make ethane, and {delta H|ΔH} is minus {one hundred and thirty-seven|137} {kilojoules per mole|kJ per mole}. With a nickel catalyst, the activation energy is {eighty|80}. Part {A|(a)}. What happens to {delta H|ΔH} when the nickel is added? Part {B|(b)}. What's the activation energy for the reverse reaction, with the catalyst? Part {C|(c)}. Explain why the catalyst increases the rate.
+Ethene reacts with hydrogen to make ethane, and {delta H|ΔH} is minus {one hundred and thirty-seven|137} {kilojoules per mole|kJ per mole}. With a nickel catalyst, the activation energy is {eighty|80}. Part {A|(a)}. What happens to {delta H|ΔH} when the nickel is added? Part {B|(b)}. What's the activation energy for the reverse reaction, with the catalyst? Part {C|(c)}. Explain why the catalyst increases the rate.
 Pause it, and sketch the energy profile. (4)
 
 Part {A|(a)}. Nothing. The reactants and the products are the same, so the energy between them is the same. It's still minus {one hundred and thirty-seven|137}.

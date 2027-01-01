@@ -68,7 +68,7 @@ And a quick way to check. The total mass on the left has to be the same as the t
 # 9. Three roads to ethanol
 ## roads
 Let's compare three ways to make ethanol.
-First, {eth een|ethene} and water. There's only one product. So every atom gets used. That's a hundred percent.
+First, ethene and water. There's only one product. So every atom gets used. That's a hundred percent.
 Second, fermentation. Glucose turns into two ethanol, and two carbon dioxide. Ninety-two grams of ethanol, out of a hundred and eighty of glucose. {Fifty-one|51.1} percent. (0.3)
 And third, {chloro ethane|chloroethane} and sodium hydroxide. You get ethanol, but you get salt as well. {Forty-four|44.0} percent. (0.4)
 So adding wins, and swapping loses. We said that two lessons ago. And now you can prove it. (0.8)
@@ -84,7 +84,7 @@ So atom economy tells you how much could be wasted. But a clever factory finds s
 # 11. It's not the only thing
 ## balance
 So does that mean fermentation's bad? Not so fast.
-The {eth een|ethene} comes from crude oil. But the glucose comes from plants. So fermentation has a worse atom economy, but it uses a renewable feedstock.
+The ethene comes from crude oil. But the glucose comes from plants. So fermentation has a worse atom economy, but it uses a renewable feedstock.
 And it runs at about thirty-five degrees. The other one needs three hundred degrees, and high pressure. (0.3)
 So a good answer always looks at more than one thing. Atom economy, and the feedstock, and the energy, and how dangerous it all is. (0.8)
 
