@@ -20,7 +20,13 @@ def diff(l, h):
     A, B = n(l["text"]), n(h); d = [(" ".join(A[i:j]), " ".join(B[k:m])) for op, i, j, k, m in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes() if op != "equal"]
     return [x for x in d if not re.search(r"\d", x[1]) and x not in SAME]
 L = [l for l in T if not only or any(l["text"].startswith(o) for o in only)]
+C, R = "voice-cache/heard.json", json.load(open("retakes.json")) if os.path.exists("retakes.json") else {}  # verdicts on takes already heard, so a retake only costs its own line
+seen = json.load(open(C)) if os.path.exists(C) and not only else {}; key = lambda l: f'{next((v for k, v in R.items() if l["text"].startswith(k)), "")}|{l["text"]}'
+for l in L:
+    if seen.get(key(l)): print(seen[key(l)])
+A = L = [l for l in L if key(l) not in seen]
 H = hear(L, [(0, 8, 512), (8, 18, 1024), (18, 28, 1500)]); L = [l for l, h in zip(L, H) if only or diff(l, h)]
 for l, h in zip(L, hear(L, [(0, 28, 1500)])):  # the small window mishears some lines, so hear the doubtful ones again in full
     d = diff(l, h)
-    if d or only: print(l["text"][:60], "|", "; ".join(f"{a or '-'} → {b or '-'}" for a, b in d), *(["|", h] if only else []))
+    if d or only: seen[key(l)] = f"{l['text'][:60]} | " + "; ".join(f"{a or '-'} → {b or '-'}" for a, b in d); print(seen[key(l)], *(["|", h] if only else []))
+if not only: json.dump({key(l): "" for l in A} | seen, open(C, "w"))
