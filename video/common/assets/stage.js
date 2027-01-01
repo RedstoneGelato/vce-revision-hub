@@ -68,7 +68,7 @@ function drawNotes(t) {
 }
 // ---- shots and the ways between them ----
 const shots = [];
-const shot = (from, draw, via = { kind: "cut", d: 0 }) => shots.push({ from, draw, via });
+const shot = (from, draw, via = { kind: "cut", d: 0 }) => { const i = shots.findLastIndex(s => s.from <= from); shots.splice(i + 1, 0, { from, draw, via }); };  // kept in order of time, so a later file can add chapters in the middle
 const into = (g, s, t) => { const keep = c; c = g; c.reset(); try { s.draw(t); } catch (e) { c.reset(); c.fillStyle = "#c00"; c.fillRect(0, 0, W, H); c.fillStyle = "#fff"; c.font = "40px monospace"; c.fillText(`${t.toFixed(2)} ${e.message}`.slice(0, 80), 40, 500); console.error(t, e); } c = keep; };
 const zoomed = (g, x, y, s, a, blur = 0) => { c.save(); c.globalAlpha = a; if (blur > .6) c.filter = `blur(${blur.toFixed(1)}px)`; c.translate(x, y); c.scale(s, s); c.translate(-x, -y); c.drawImage(g.canvas, 0, 0); c.restore(); };
 function frame(t) {

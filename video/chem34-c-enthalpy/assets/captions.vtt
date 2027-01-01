@@ -78,476 +78,740 @@ People write that energy is stored in the bonds, and breaking them lets it out.
 00:01:24.693 --> 00:01:27.998
 It's the other way around. Breaking always costs. Making always pays.
 
-00:01:29.548 --> 00:01:32.548
+00:01:29.548 --> 00:01:32.508
+Let's try that with some real numbers, so you can see there's no trick.
+
+00:01:33.078 --> 00:01:36.919
+We'll take hydrogen gas, and chlorine gas, and make hydrogen chloride.
+
+00:01:37.219 --> 00:01:41.769
+First, what do we have to break? One bond between two hydrogens.
+
+00:01:42.329 --> 00:01:49.496
+That costs 436 kJ. And one bond between two chlorines. That's 242.
+
+00:01:49.796 --> 00:01:53.878
+So before anything good can happen, we've spent 678.
+
+00:01:54.578 --> 00:01:55.998
+Now, what do we get to make?
+
+00:01:56.788 --> 00:02:00.078
+Two new bonds, each one between a hydrogen and a chlorine.
+
+00:02:00.518 --> 00:02:05.661
+And each of those pays out 431. So that's 862 coming back.
+
+00:02:05.961 --> 00:02:11.987
+Spent 678. Earned 862. So we're 184 kJ ahead.
+
+00:02:12.787 --> 00:02:16.747
+You won't have to do that sum in your exam.
+
+00:02:16.997 --> 00:02:18.904
+But now when somebody says, more energy is released than
+
+00:02:18.904 --> 00:02:20.674
+absorbed, you'll know exactly what's being added up.
+
+00:02:21.424 --> 00:02:24.424
 So every reaction is a bit like running a market stall.
 
-00:01:33.068 --> 00:01:36.188
+00:02:24.944 --> 00:02:28.064
 You spend some money to set up, and then you earn some money back.
 
-00:01:36.608 --> 00:01:38.349
+00:02:28.484 --> 00:02:30.225
 What matters is the difference.
 
-00:01:38.649 --> 00:01:43.279
+00:02:30.525 --> 00:02:35.155
 Let's use some easy numbers. Say it costs 500 kJ to break the old bonds.
 
-00:01:43.639 --> 00:01:46.152
+00:02:35.515 --> 00:02:38.029
 And when the new bonds form, you get 800 back.
 
-00:01:46.452 --> 00:01:49.032
+00:02:38.329 --> 00:02:40.909
 You spent 500, and you earned 800.
 
-00:01:49.722 --> 00:01:52.922
+00:02:41.599 --> 00:02:44.799
 So there's 300 left over, and it has to go somewhere.
 
-00:01:53.552 --> 00:01:55.908
+00:02:45.429 --> 00:02:47.785
 It goes out, into whatever's nearby.
 
-00:01:56.708 --> 00:01:59.578
+00:02:48.585 --> 00:02:51.455
 That's an exothermic reaction. Exo, like exit.
 
-00:01:59.888 --> 00:02:01.866
+00:02:51.765 --> 00:02:53.742
 More energy is released making the new bonds,
 
-00:02:01.866 --> 00:02:03.624
+00:02:53.742 --> 00:02:55.500
 than was absorbed breaking the old ones.
 
-00:02:03.924 --> 00:02:07.814
+00:02:55.800 --> 00:02:59.690
 Burning petrol does this. So does respiration, in your cells.
 
-00:02:08.254 --> 00:02:09.644
+00:03:00.130 --> 00:03:01.520
 And so does the hand warmer.
 
-00:02:10.174 --> 00:02:12.797
+00:03:02.050 --> 00:03:04.673
 It's full of iron powder, and when you open the packet,
 
-00:02:12.797 --> 00:02:15.181
+00:03:04.673 --> 00:03:07.058
 the iron starts reacting with oxygen from the air.
 
-00:02:16.731 --> 00:02:17.611
+00:03:08.608 --> 00:03:09.488
 Now flip it around.
 
-00:02:18.281 --> 00:02:22.759
+00:03:10.158 --> 00:03:14.635
 This time it costs 800 to break the old bonds, and you only get 500 back.
 
-00:02:23.059 --> 00:02:26.839
+00:03:14.935 --> 00:03:18.715
 You're 300 short. And a reaction can't go into debt.
 
-00:02:26.899 --> 00:02:28.851
+00:03:18.775 --> 00:03:20.727
 That energy has to come from somewhere, so
 
-00:02:28.851 --> 00:02:30.710
+00:03:20.727 --> 00:03:22.586
 it gets taken in from whatever's nearby.
 
-00:02:31.410 --> 00:02:34.320
+00:03:23.286 --> 00:03:26.196
 That's an endothermic reaction. Endo means inside.
 
-00:02:34.640 --> 00:02:36.572
+00:03:26.516 --> 00:03:28.448
 More energy is absorbed breaking the old
 
-00:02:36.572 --> 00:02:38.697
+00:03:28.448 --> 00:03:30.574
 bonds, than is released making the new ones.
 
-00:02:38.997 --> 00:02:40.537
+00:03:30.874 --> 00:03:32.414
 Photosynthesis is the famous one.
 
-00:02:41.137 --> 00:02:43.144
+00:03:33.014 --> 00:03:35.022
 Another is heating limestone until it breaks
 
-00:02:43.144 --> 00:02:44.787
+00:03:35.022 --> 00:03:36.664
 down, which is how cement gets made.
 
-00:02:45.317 --> 00:02:47.222
+00:03:37.194 --> 00:03:39.099
 You have to keep the heat on the whole time,
 
-00:02:47.222 --> 00:02:49.128
+00:03:39.099 --> 00:03:41.005
 because the reaction never pays its own way.
 
-00:02:50.678 --> 00:02:52.238
+00:03:42.555 --> 00:03:46.695
+Here's one that surprises people. Melting ice is endothermic too.
+
+00:03:47.235 --> 00:03:48.615
+And nothing's even reacted.
+
+00:03:49.165 --> 00:03:51.926
+It was water before, and it's still water afterwards.
+
+00:03:52.226 --> 00:03:53.366
+So where's the energy going?
+
+00:03:54.106 --> 00:03:57.096
+In ice, every water molecule is holding on to its neighbours.
+
+00:03:57.556 --> 00:03:59.736
+To melt it, you have to loosen those grips.
+
+00:03:59.996 --> 00:04:02.013
+And pulling things apart always costs.
+
+00:04:02.713 --> 00:04:05.013
+That's why a few ice cubes cool your drink so well.
+
+00:04:05.413 --> 00:04:08.527
+They're taking energy out of the drink, to pay for their own melting.
+
+00:04:08.827 --> 00:04:10.697
+And it works the other way too.
+
+00:04:10.737 --> 00:04:13.317
+When steam touches your skin, it turns back into water.
+
+00:04:13.867 --> 00:04:15.605
+All those grips form again, so a lot of
+
+00:04:15.605 --> 00:04:17.477
+energy comes out, straight into your hand.
+
+00:04:18.117 --> 00:04:21.183
+That's why a steam burn is so much worse than a hot water burn.
+
+00:04:21.983 --> 00:04:26.173
+So it's the same rule as before. Pulling apart costs. Coming together pays.
+
+00:04:26.463 --> 00:04:28.931
+It doesn't matter if it's atoms inside a molecule,
+
+00:04:28.931 --> 00:04:30.806
+or whole molecules next to each other.
+
+00:04:31.556 --> 00:04:33.116
 Here's the part that confuses people.
 
-00:02:52.798 --> 00:02:56.048
+00:04:33.676 --> 00:04:36.926
 If an endothermic reaction takes energy in, why does it feel cold?
 
-00:02:56.808 --> 00:02:57.710
+00:04:37.686 --> 00:04:38.588
 Shouldn't it get hotter?
 
-00:02:58.010 --> 00:03:00.330
+00:04:38.888 --> 00:04:41.208
 To sort that out, chemists split the world in two.
 
-00:03:00.960 --> 00:03:03.500
+00:04:41.838 --> 00:04:44.378
 There's the system, which is the chemicals that are reacting.
 
-00:03:03.620 --> 00:03:06.200
+00:04:44.498 --> 00:04:47.078
 And there's the surroundings, which is everything else.
 
-00:03:06.410 --> 00:03:08.319
+00:04:47.288 --> 00:04:49.197
 The water, the beaker, the air, and your hand.
 
-00:03:09.019 --> 00:03:13.389
+00:04:49.897 --> 00:04:54.267
 Now ask, which one is your hand in? It's in the surroundings.
 
-00:03:13.419 --> 00:03:13.982
+00:04:54.297 --> 00:04:54.860
 And so is the thermometer.
 
-00:03:14.282 --> 00:03:16.703
+00:04:55.160 --> 00:04:57.581
 So when an exothermic reaction pushes energy out
 
-00:03:16.703 --> 00:03:18.922
+00:04:57.581 --> 00:04:59.800
 of the system, it lands in the surroundings.
 
-00:03:19.322 --> 00:03:21.407
+00:05:00.200 --> 00:05:02.285
 The thermometer goes up, and it feels hot.
 
-00:03:21.707 --> 00:03:23.762
+00:05:02.585 --> 00:05:04.640
 When an endothermic reaction pulls energy
 
-00:03:23.762 --> 00:03:25.767
+00:05:04.640 --> 00:05:06.645
 in, it pulls it out of the surroundings.
 
-00:03:26.147 --> 00:03:28.077
+00:05:07.025 --> 00:05:08.955
 Out of the water, and out of your hand.
 
-00:03:28.987 --> 00:03:31.268
+00:05:09.865 --> 00:05:12.146
 The thermometer goes down, and it feels cold.
 
-00:03:32.068 --> 00:03:34.462
+00:05:12.946 --> 00:05:15.340
 So whenever you see a temperature in a question,
 
-00:03:34.462 --> 00:03:36.408
+00:05:15.340 --> 00:05:17.286
 remember who's holding the thermometer.
 
-00:03:36.478 --> 00:03:38.071
+00:05:17.356 --> 00:05:18.949
 It's always measuring the surroundings.
 
-00:03:39.621 --> 00:03:41.881
+00:05:20.499 --> 00:05:22.759
 Right, let's give this a number.
 
-00:03:41.941 --> 00:03:43.990
+00:05:22.819 --> 00:05:24.868
 Chemists call the energy stored in a substance
 
-00:03:43.990 --> 00:03:45.817
+00:05:24.868 --> 00:05:26.695
 its enthalpy, and the letter for it is H.
 
-00:03:46.117 --> 00:03:49.127
+00:05:26.995 --> 00:05:30.005
 And delta, the little triangle, always means change in.
 
-00:03:49.217 --> 00:03:51.287
+00:05:30.095 --> 00:05:32.165
 So ΔH is just the change in enthalpy.
 
-00:03:51.547 --> 00:03:55.812
+00:05:32.425 --> 00:05:36.690
 Where you finished, minus where you started. Products, minus reactants.
 
-00:03:56.612 --> 00:03:57.972
+00:05:37.490 --> 00:05:38.850
 Try it on the exothermic one.
 
-00:03:58.772 --> 00:04:01.482
+00:05:39.650 --> 00:05:42.360
 The products finish lower than the reactants, because energy left.
 
-00:04:01.582 --> 00:04:05.300
+00:05:42.460 --> 00:05:46.178
 So finish minus start comes out negative. ΔH is minus 300.
 
-00:04:05.600 --> 00:04:08.580
+00:05:46.478 --> 00:05:49.458
 And the endothermic one finishes higher, because energy came in.
 
-00:04:09.040 --> 00:04:11.109
+00:05:49.918 --> 00:05:51.987
 So ΔH is positive 300.
 
-00:04:11.909 --> 00:04:13.269
+00:05:52.787 --> 00:05:54.147
 Here's how I'd remember the sign.
 
-00:04:13.929 --> 00:04:16.369
+00:05:54.807 --> 00:05:57.247
 ΔH is the reaction's own bank balance.
 
-00:04:16.909 --> 00:04:20.709
+00:05:57.787 --> 00:06:01.587
 If the reaction gives energy away, its balance goes down, so it's negative.
 
-00:04:21.359 --> 00:04:24.257
+00:06:02.237 --> 00:06:05.135
 Even though, to you, it feels like you've gained some heat.
 
-00:04:25.807 --> 00:04:27.397
+00:06:06.685 --> 00:06:08.275
 There's one more piece.
 
-00:04:27.427 --> 00:04:31.057
+00:06:08.305 --> 00:06:11.935
 Petrol and oxygen are downhill all the way to carbon dioxide and water.
 
-00:04:31.777 --> 00:04:34.539
+00:06:12.655 --> 00:06:15.418
 So why doesn't a petrol tank just go off by itself?
 
-00:04:34.839 --> 00:04:38.029
+00:06:15.718 --> 00:06:18.908
 Because the old bonds have to start breaking before any new ones can form.
 
-00:04:38.539 --> 00:04:40.369
+00:06:19.418 --> 00:06:21.248
 You have to spend, before you can earn.
 
-00:04:40.899 --> 00:04:42.551
+00:06:21.778 --> 00:06:23.429
 So there's a bump at the start of the hill,
 
-00:04:42.551 --> 00:04:43.972
+00:06:23.429 --> 00:06:24.850
 and something has to get you over it.
 
-00:04:44.672 --> 00:04:47.102
+00:06:25.550 --> 00:06:27.980
 The height of that bump is called the activation energy.
 
-00:04:47.772 --> 00:04:50.143
+00:06:28.650 --> 00:06:31.021
 It's the minimum energy the particles need, when
 
-00:04:50.143 --> 00:04:52.169
+00:06:31.021 --> 00:06:33.047
 they collide, for the reaction to happen.
 
-00:04:52.469 --> 00:04:56.469
+00:06:33.347 --> 00:06:37.347
 That's the job of the spark. It gets the first few particles over the bump.
 
-00:04:56.859 --> 00:04:58.841
+00:06:37.737 --> 00:06:39.719
 They roll down the other side, and the energy
 
-00:04:58.841 --> 00:05:00.559
+00:06:39.719 --> 00:06:41.437
 they let out pushes the next ones over.
 
-00:05:00.829 --> 00:05:02.109
+00:06:41.707 --> 00:06:42.987
 And then it keeps itself going.
 
-00:05:03.659 --> 00:05:05.726
+00:06:44.537 --> 00:06:45.997
+Now, be careful with one thing.
+
+00:06:46.427 --> 00:06:48.243
+It's easy to think that if a reaction gives
+
+00:06:48.243 --> 00:06:49.847
+out a lot of energy, it must be quick.
+
+00:06:50.117 --> 00:06:50.812
+It isn't true.
+
+00:06:51.112 --> 00:06:55.722
+How far down the hill goes, tells you how much energy comes out. That's ΔH.
+
+00:06:55.952 --> 00:06:59.892
+How high the bump is, tells you how hard it is to get going.
+
+00:07:00.622 --> 00:07:04.402
+That's the activation energy. And those are two separate things.
+
+00:07:05.102 --> 00:07:06.392
+Think about the page of a book.
+
+00:07:07.002 --> 00:07:09.732
+Paper reacts with oxygen, and it's a big drop downhill.
+
+00:07:10.212 --> 00:07:12.372
+But a book can sit on a shelf for two hundred years.
+
+00:07:12.802 --> 00:07:14.905
+The bump's too high, and at room temperature,
+
+00:07:14.905 --> 00:07:16.635
+hardly any particles can get over it.
+
+00:07:16.935 --> 00:07:18.665
+And then somebody lights one match.
+
+00:07:19.465 --> 00:07:24.045
+So a big negative ΔH says, a lot of energy will come out, if it goes.
+
+00:07:24.465 --> 00:07:28.040
+It doesn't say when. We'll come back to the when part later in the course.
+
+00:07:28.790 --> 00:07:30.857
 Put the bump and the hill together, and you've
 
-00:05:05.726 --> 00:05:07.479
+00:07:30.857 --> 00:07:32.610
 got a picture called an energy profile.
 
-00:05:08.059 --> 00:05:11.533
+00:07:33.190 --> 00:07:36.664
 Exams love these, so let's draw one properly, for burning methane.
 
-00:05:11.833 --> 00:05:14.503
+00:07:36.964 --> 00:07:39.634
 Start with two axes. Up the side is energy.
 
-00:05:14.903 --> 00:05:17.171
+00:07:40.034 --> 00:07:42.303
 Along the bottom is the progress of the reaction.
 
-00:05:17.471 --> 00:05:20.811
+00:07:42.603 --> 00:07:45.943
 Draw a flat line for the reactants, and write what they are, with their states.
 
-00:05:21.061 --> 00:05:23.024
+00:07:46.193 --> 00:07:48.155
 CH4 gas, and two O2 gas.
 
-00:05:23.324 --> 00:05:25.714
+00:07:48.455 --> 00:07:50.845
 It's exothermic, so the products go lower.
 
-00:05:26.404 --> 00:05:29.438
+00:07:51.535 --> 00:07:54.570
 Carbon dioxide gas, and two water, as a liquid.
 
-00:05:29.738 --> 00:05:31.767
+00:07:54.870 --> 00:07:56.899
 Then join them up, with a hump in the middle.
 
-00:05:32.467 --> 00:05:35.678
+00:07:57.599 --> 00:08:00.809
 Now the two arrows, and this is where marks go missing.
 
-00:05:35.978 --> 00:05:39.258
+00:08:01.109 --> 00:08:04.389
 The activation energy goes from the reactants, up to the top of the hump.
 
-00:05:39.768 --> 00:05:42.374
+00:08:04.899 --> 00:08:07.506
 Not from the bottom of the graph. From the reactants.
 
-00:05:42.674 --> 00:05:46.024
+00:08:07.806 --> 00:08:11.156
 And ΔH goes from the reactants, to the products.
 
-00:05:46.384 --> 00:05:50.368
+00:08:11.516 --> 00:08:15.499
 So here it points down, and we label it minus 890 kJ.
 
-00:05:51.168 --> 00:05:53.152
+00:08:16.299 --> 00:08:18.283
 For an endothermic reaction, it's the same
 
-00:05:53.152 --> 00:05:55.088
+00:08:18.283 --> 00:08:20.219
 drawing, but the products finish up high.
 
-00:05:55.498 --> 00:05:56.769
+00:08:20.629 --> 00:08:21.900
 And ΔH points up.
 
-00:05:57.069 --> 00:05:58.719
+00:08:22.200 --> 00:08:23.850
 Look at the hump on that one.
 
-00:05:58.729 --> 00:06:02.129
+00:08:23.860 --> 00:08:27.260
 It has to be taller than the products, or there wouldn't be a hump.
 
-00:06:02.189 --> 00:06:06.649
+00:08:27.320 --> 00:08:31.780
 So in an endothermic reaction, the activation energy is always bigger than ΔH.
 
-00:06:08.199 --> 00:06:10.899
+00:08:33.330 --> 00:08:35.460
+Let's look at what goes wrong in this question,
+
+00:08:35.460 --> 00:08:37.590
+because nearly all of it is careless, not hard.
+
+00:08:38.410 --> 00:08:41.420
+Here are four drawings. In each one, something's missing.
+
+00:08:41.810 --> 00:08:43.529
+See if you can spot it before I say it.
+
+00:08:43.829 --> 00:08:44.389
+Number one.
+
+00:08:45.419 --> 00:08:48.249
+The activation energy arrow starts from the bottom of the graph.
+
+00:08:48.739 --> 00:08:50.442
+It should start from the reactants.
+
+00:08:51.142 --> 00:08:54.072
+Number two. It says reactants, and products.
+
+00:08:54.182 --> 00:08:55.712
+But it doesn't say what they are.
+
+00:08:56.162 --> 00:08:59.722
+If the question gives you an equation, write the formulas, and the states.
+
+00:09:00.022 --> 00:09:03.532
+Number three. The ΔH arrow has a point on both ends.
+
+00:09:03.812 --> 00:09:05.592
+It's a change, so it has a direction.
+
+00:09:05.942 --> 00:09:08.746
+From the reactants, to the products. One point.
+
+00:09:09.446 --> 00:09:14.266
+And number four. There's nothing on the axis up the side.
+
+00:09:14.626 --> 00:09:15.507
+It needs to say energy, or enthalpy.
+
+00:09:15.807 --> 00:09:18.367
+So before you move on, check four things.
+
+00:09:18.727 --> 00:09:22.747
+Axis, formulas, and two arrows, each starting in the right place.
+
+00:09:23.017 --> 00:09:24.212
+It takes ten seconds.
+
+00:09:24.962 --> 00:09:27.662
 Sometimes they'll give you the picture, and ask for the numbers.
 
-00:06:11.439 --> 00:06:12.286
+00:09:28.202 --> 00:09:29.049
 So let's do one.
 
-00:06:12.586 --> 00:06:18.093
+00:09:29.349 --> 00:09:34.855
 The reactants are at 200. The peak is at 350. And the products are at 120.
 
-00:06:18.393 --> 00:06:21.453
+00:09:35.155 --> 00:09:38.215
 Activation energy is the climb from the reactants to the peak.
 
-00:06:22.003 --> 00:06:26.255
+00:09:38.765 --> 00:09:43.018
 350, minus 200, is 150 kJ.
 
-00:06:26.555 --> 00:06:32.315
+00:09:43.318 --> 00:09:49.078
 ΔH is products minus reactants. 120, minus 200, is minus 80.
 
-00:06:32.605 --> 00:06:33.898
+00:09:49.368 --> 00:09:50.661
 So it's exothermic.
 
-00:06:34.698 --> 00:06:37.631
+00:09:51.461 --> 00:09:54.394
 Now the sneaky one. What if the reaction ran backwards?
 
-00:06:37.931 --> 00:06:39.941
+00:09:54.694 --> 00:09:56.704
 Just walk the same hill from the other side.
 
-00:06:40.391 --> 00:06:44.331
+00:09:57.154 --> 00:10:01.094
 You start down at 120, and you still have to get over the same peak.
 
-00:06:44.791 --> 00:06:49.299
+00:10:01.554 --> 00:10:06.062
 So the climb is 350 minus 120, and that's 230.
 
-00:06:49.599 --> 00:06:53.949
+00:10:06.362 --> 00:10:10.712
 And ΔH is the same size, but the sign flips. Plus 80.
 
-00:06:54.589 --> 00:06:56.752
+00:10:11.352 --> 00:10:13.515
 Downhill one way is uphill the other way.
 
-00:06:58.302 --> 00:07:01.090
+00:10:15.065 --> 00:10:17.893
+Let's do another one, and this time, you go first.
+
+00:10:18.193 --> 00:10:24.283
+The reactants are at 50. The peak's at 260. And the products are at 140.
+
+00:10:24.703 --> 00:10:29.443
+I want the activation energy, and ΔH, and the activation energy going backwards.
+
+00:10:35.743 --> 00:10:38.333
+Okay. Activation energy, forwards.
+
+00:10:38.553 --> 00:10:43.749
+From the reactants, up to the peak. 260, take away 50, is 210.
+
+00:10:44.049 --> 00:10:50.229
+ΔH. Products, take away reactants. 140, take away 50. That's plus 90.
+
+00:10:51.009 --> 00:10:53.493
+The products finish higher up, so it's endothermic.
+
+00:10:54.193 --> 00:10:58.013
+And backwards. You're starting from the products now.
+
+00:10:58.223 --> 00:11:00.966
+260, take away 140, is 120.
+
+00:11:01.266 --> 00:11:03.056
+And here's a nice way to check yourself.
+
+00:11:03.616 --> 00:11:05.996
+Forwards, take away backwards, should give you ΔH.
+
+00:11:06.636 --> 00:11:12.447
+210, take away 120, is 90. It works every single time.
+
+00:11:13.197 --> 00:11:15.986
 Let's talk about units, because ΔH turns up with three
 
-00:07:01.090 --> 00:07:03.569
+00:11:15.986 --> 00:11:18.465
 of them, and each one means something different.
 
-00:07:03.869 --> 00:07:09.229
+00:11:18.765 --> 00:11:24.125
 First, just kJ. That goes with a whole equation, exactly as it's written.
 
-00:07:09.969 --> 00:07:14.221
+00:11:24.865 --> 00:11:29.116
 Burn one methane, and ΔH is minus 890 kJ.
 
-00:07:14.521 --> 00:07:16.051
+00:11:29.416 --> 00:11:30.946
 So what if you double the equation?
 
-00:07:16.551 --> 00:07:19.671
+00:11:31.446 --> 00:11:34.566
 You're burning twice as much methane, so you get twice as much energy.
 
-00:07:20.391 --> 00:07:24.700
+00:11:35.286 --> 00:11:39.595
 Minus 1780. And if you flip the equation around, flip the sign.
 
-00:07:25.500 --> 00:07:30.860
+00:11:40.395 --> 00:11:45.755
 Second, kJ per mole. That's for one mole of one particular substance.
 
-00:07:31.510 --> 00:07:34.921
+00:11:46.405 --> 00:11:49.816
 One mole of methane, minus 890.
 
-00:07:35.221 --> 00:07:38.921
+00:11:50.116 --> 00:11:53.816
 And third, kJ per gram. You need that one for mixtures.
 
-00:07:38.951 --> 00:07:42.241
+00:11:53.846 --> 00:11:57.136
 Petrol is hundreds of different molecules, so you can't have a mole of petrol.
 
-00:07:42.761 --> 00:07:46.754
+00:11:57.656 --> 00:12:01.649
 But you can have a gram of it. And a gram of petrol gives about 45 kJ.
 
-00:07:48.304 --> 00:07:51.365
+00:12:03.199 --> 00:12:06.319
+And you can move between those last two, as long as you've got a molar mass.
+
+00:12:07.049 --> 00:12:08.093
+Let's do it with methane.
+
+00:12:08.393 --> 00:12:11.473
+One mole of methane gives out 890 kJ.
+
+00:12:12.143 --> 00:12:14.585
+And one mole of methane weighs sixteen grams.
+
+00:12:14.885 --> 00:12:18.765
+So if sixteen grams gives you 890, then how much does one gram give you?
+
+00:12:18.795 --> 00:12:24.395
+Just share it out. 890, divided by sixteen, is about 55.6.
+
+00:12:24.695 --> 00:12:26.566
+So that's 55.6 kJ per gram.
+
+00:12:27.366 --> 00:12:28.036
+Does that sound right?
+
+00:12:28.466 --> 00:12:31.436
+One gram is a lot less than a mole, so it should be a lot smaller.
+
+00:12:31.456 --> 00:12:31.873
+And it is.
+
+00:12:32.173 --> 00:12:35.163
+Now look at petrol again. That was about 45.
+
+00:12:35.193 --> 00:12:37.073
+So gram for gram, methane gives you more.
+
+00:12:37.743 --> 00:12:40.095
+That's the sort of comparison they love to ask for, and
+
+00:12:40.095 --> 00:12:42.490
+you can only do it if both of them are in the same unit.
+
+00:12:43.240 --> 00:12:46.301
 Okay, your turn. This one's in the style of an exam.
 
-00:07:51.665 --> 00:07:54.915
+00:12:46.601 --> 00:12:49.851
 Nitrogen gas, plus three hydrogen gas, makes
 
-00:07:54.915 --> 00:07:57.795
+00:12:49.851 --> 00:12:52.731
 two ammonia gas, and ΔH is minus 92 kJ.
 
-00:07:58.635 --> 00:08:02.655
+00:12:53.571 --> 00:12:57.591
 Part (a). In terms of bonds, explain why this reaction is exothermic.
 
-00:08:03.245 --> 00:08:03.715
+00:12:58.181 --> 00:12:58.651
 Part (b).
 
-00:08:04.115 --> 00:08:08.252
+00:12:59.051 --> 00:13:03.188
 Find ΔH for four ammonia breaking down into two nitrogen and six hydrogen.
 
-00:08:08.552 --> 00:08:11.884
+00:13:03.488 --> 00:13:06.820
 Pause the video and have a go. Write it down, don't just think it.
 
-00:08:16.184 --> 00:08:18.914
+00:13:11.120 --> 00:13:13.850
 Part (a) first. Here's an answer that wouldn't get there.
 
-00:08:19.444 --> 00:08:22.039
+00:13:14.380 --> 00:13:16.975
 The reaction releases energy, so it's exothermic.
 
-00:08:22.639 --> 00:08:24.659
+00:13:17.575 --> 00:13:19.595
 That's true, but it's only what the word means.
 
-00:08:25.309 --> 00:08:27.367
+00:13:20.245 --> 00:13:22.303
 The question said, in terms of bonds.
 
-00:08:27.667 --> 00:08:29.797
+00:13:22.603 --> 00:13:24.733
 So say both halves, and compare them.
 
-00:08:30.327 --> 00:08:33.777
+00:13:25.263 --> 00:13:28.713
 Energy is absorbed to break the bonds in nitrogen and hydrogen.
 
-00:08:34.107 --> 00:08:36.527
+00:13:29.043 --> 00:13:31.463
 Energy is released when the bonds in ammonia form.
 
-00:08:36.927 --> 00:08:41.176
+00:13:31.863 --> 00:13:36.112
 More is released than absorbed, so overall, energy goes out to the surroundings.
 
-00:08:41.976 --> 00:08:44.746
+00:13:36.912 --> 00:13:39.682
 Now part (b). Two things have changed.
 
-00:08:45.156 --> 00:08:49.569
+00:13:40.092 --> 00:13:44.505
 It's running backwards, so the sign flips, and minus 92 becomes plus 92.
 
-00:08:49.869 --> 00:08:55.179
+00:13:44.805 --> 00:13:50.115
 And there's twice as much of everything, so double it. Plus 184 kJ.
 
-00:08:55.229 --> 00:08:57.088
+00:13:50.165 --> 00:13:52.024
 Always write the plus sign. It shows that you meant it.
 
-00:08:58.638 --> 00:09:02.516
+00:13:53.574 --> 00:13:57.452
 Three quick questions before you go. Say the answer before I do.
 
-00:09:02.816 --> 00:09:08.503
+00:13:57.752 --> 00:14:03.439
 One. A beaker feels cold during a reaction. Is ΔH positive, or negative?
 
-00:09:11.803 --> 00:09:12.303
+00:14:06.739 --> 00:14:07.239
 Positive.
 
-00:09:13.283 --> 00:09:15.689
+00:14:08.219 --> 00:14:10.625
 The reaction is taking energy in from the surroundings,
 
-00:09:15.689 --> 00:09:17.527
+00:14:10.625 --> 00:14:12.463
 and your hand is part of the surroundings.
 
-00:09:18.327 --> 00:09:21.760
+00:14:13.263 --> 00:14:16.696
 Two. What's the activation energy, in one sentence?
 
-00:09:25.060 --> 00:09:27.018
+00:14:19.996 --> 00:14:21.955
 It's the minimum energy that colliding
 
-00:09:27.018 --> 00:09:29.234
+00:14:21.955 --> 00:14:24.171
 particles need, for the reaction to happen.
 
-00:09:30.034 --> 00:09:35.354
+00:14:24.971 --> 00:14:30.291
 And three. The activation energy is 80, and ΔH is minus 30.
 
-00:09:36.104 --> 00:09:38.368
+00:14:31.041 --> 00:14:33.305
 What's the activation energy going backwards?
 
-00:09:43.668 --> 00:09:48.681
+00:14:38.605 --> 00:14:43.617
 110. You climb the 30 that you rolled down, and then the 80 on top of that.
 
-00:09:49.681 --> 00:09:51.621
+00:14:44.617 --> 00:14:46.557
 So, back to our two packets.
 
-00:09:52.041 --> 00:09:54.645
+00:14:46.977 --> 00:14:49.581
 In the hand warmer, making the new bonds pays more than
 
-00:09:54.645 --> 00:09:57.391
+00:14:49.581 --> 00:14:52.327
 breaking the old ones cost, and your hands get the change.
 
-00:09:57.771 --> 00:10:01.109
+00:14:52.707 --> 00:14:56.045
 In the cold pack, it's the other way around, and your ankle pays the bill.
 
-00:10:01.409 --> 00:10:04.604
+00:14:56.345 --> 00:14:59.540
 Next time, we'll put ΔH to work, and write out equations
 
-00:10:04.604 --> 00:10:07.400
+00:14:59.540 --> 00:15:02.336
 for burning real fuels, with the energy included.

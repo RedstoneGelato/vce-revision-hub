@@ -14,7 +14,16 @@ K is for the key atoms. O is for oxygen. H is for hydrogen. E is for electrons. 
 You do them in that order, and you never go back. Each step fixes one thing, and leaves the earlier ones alone. (0.5)
 And you only ever add three things. Water, {H plus|H⁺}, and electrons. That's the whole toolbox. (0.7)
 
-# 3. The big one, step by step
+# 3. Why those three?
+## toolbox
+Why are you only allowed those three things? Because of where the reaction's happening. It's in water. So there's always plenty of water around. And if it's acidic, there's plenty of {H plus|H⁺}. And electrons are the whole point.
+You can't just throw in an oxygen gas, because you feel like you need some oxygen. There isn't any in there. (0.5)
+And the order matters too. When you add water, to fix the oxygen, you've brought in some hydrogens. So you have to do hydrogen after that. And when you add {H plus|H⁺}, you've changed the charge. So the electrons have to come last. Each step cleans up after the one before. (0.4)
+Let's warm up with an easy one. Iron three plus turns into iron two plus.
+Key atoms. One iron, and one iron. Done. Oxygen? There isn't any. Hydrogen? There isn't any. So skip straight to the charge. Three plus on the left. Two plus on the right. So one electron, on the left.
+That's it. You don't need to use every step. If there's nothing to fix, just move on.
+
+# 4. The big one, step by step
 ## acid
 So let's build that monster. All they'd give you is this. Dichromate turns into chromium three plus, in acid.
 K. The key atom is chromium. There are two on the left, and one on the right. So put a two in front.
@@ -25,13 +34,24 @@ They have to match. Electrons are negative, so they bring a charge down. We need
 And S. Put in the states. The ions are aqueous, and the water is a liquid.
 And there it is. That's the line you couldn't have memorised. (0.8)
 
-# 4. Check it
+# 5. Check it
 ## check
 Before you move on, always check two things. It takes five seconds.
 Count the atoms on each side. Then add up the charge on each side. Here, the left is minus two, plus fourteen, minus six. That's plus six. And the right is plus six. It matches.
 And look where the electrons are. They're on the left, so this is a reduction. Dichromate is taking electrons. That makes sense, because it's an oxidising agent. (0.8)
 
-# 5. An oxidation
+# 6. You do one
+## nitrate
+Your turn. Nitrate ions turn into nitrogen monoxide gas, in acid. So that's {N O three minus|NO₃⁻}, turning into {N O|NO}. Pause it, and do all five steps. (7)
+Okay. Key atoms. One nitrogen on each side. Good.
+Oxygen. Three on the left, and one on the right. So we need two more on the right. Two waters.
+Hydrogen. Those two waters brought in four. So four {H plus|H⁺}, on the left. (0.4)
+Now the charge. Left. Minus one from the nitrate, and plus four. That's plus three. And on the right, there's nothing with a charge. So that's zero.
+We need to bring plus three down to zero. Three electrons, on the left.
+And the states. Nitrate's aqueous. {H plus|H⁺} is aqueous. {N O|NO} is a gas. And water's a liquid. (0.5)
+If you put the electrons on the wrong side, check it like this. Three electrons on the right would make that side minus three. And plus three isn't equal to minus three. The check always tells you.
+
+# 7. An oxidation
 ## oxidise
 Let's do one that goes the other way. In some fuel cells, ethanol is turned into carbon dioxide. Same five steps.
 K. Two carbons in ethanol, so two carbon dioxides.
@@ -41,14 +61,24 @@ E. The left has no charge at all. The right is plus twelve. So add twelve electr
 And then the states. (0.4)
 Twelve electrons, out of one little molecule. And they're on the right, so it's an oxidation. That's why ethanol makes such a good fuel. (0.8)
 
-# 6. When it's alkaline
+# 8. When it starts with no charge
+## sulfur
+Here's another oxidation. Sulfur dioxide, turning into sulfate. It happens when you put sulfur dioxide into wine, to keep it fresh.
+{S O two|SO₂}, turns into {S O four, two minus|SO₄²⁻}. Have a go at this one too. (7)
+Sulfur's fine. One, and one. Oxygen. Two on the left, and four on the right. So this time, the water goes on the left. Two of them. (0.3)
+Hydrogen. There are four on the left now. So four {H plus|H⁺}, on the right.
+Charge. The left's zero. And the right is minus two, plus four. So that's plus two. Two electrons, on the right, brings it down to zero.
+And the electrons are on the right, so it's an oxidation. (0.5)
+Did you notice? You never have to decide, before you start, whether it's oxidation or reduction. You just follow the steps, and the electrons turn up on the right side, all by themselves. And then you read it off.
+
+# 9. When it's alkaline
 ## base
 Everything so far has been in acid. But what if the question says that it's alkaline, or basic?
 Then there's a problem. In an alkaline solution there's hardly any {H plus|H⁺} around. So you're not allowed to leave it in your answer.
 But don't learn a new method. Do exactly the same thing as before, as if it was acidic. And then fix it at the end. (0.4)
 Here's the fix. For every {H plus|H⁺}, add one hydroxide, to both sides. {H plus|H⁺} and hydroxide make water. So the {H plus|H⁺} disappears. Then you cancel any water that's on both sides. (0.8)
 
-# 7. Zinc in a battery
+# 10. Zinc in a battery
 ## zinc
 Let's try it on a real one. Inside an ordinary torch battery, zinc turns into zinc oxide, and it's alkaline in there.
 Pretend it's acidic first. Zinc is balanced. For the oxygen, add one water on the left. For the hydrogen, add two {H plus|H⁺} on the right. For the charge, add two electrons on the right. (0.4)
@@ -58,7 +88,18 @@ Now there's one water on the left, and two on the right. Cancel one from each. A
 So we end up with zinc, plus two hydroxide, makes zinc oxide, plus water, plus two electrons.
 No {H plus|H⁺} anywhere. That's how you know you've finished. (0.8)
 
-# 8. Putting two together
+# 11. Oxygen, in a fuel cell
+## oxygen
+Let's do another alkaline one, because in a recent exam, these were done really badly. And this one turns up all the time. It's oxygen, in an alkaline fuel cell.
+Pretend it's acidic. Oxygen gas turns into water. Two oxygens, so two waters. That's four hydrogens, so four {H plus|H⁺}, on the left. And that's plus four, so four electrons on the left. (0.4)
+Now fix it. There are four {H plus|H⁺}. So add four hydroxides, to both sides.
+On the left, the four {H plus|H⁺} and the four hydroxides make four waters. On the right, you've got two waters, and four hydroxides.
+Cancel two waters from each side. And you're left with oxygen, plus two water, plus four electrons, makes four hydroxides. (0.5)
+Now you try the other half. Hydrogen gas, in the same fuel cell. Start with hydrogen, turning into two {H plus|H⁺}, and two electrons. (6)
+Two {H plus|H⁺}, on the right. So two hydroxides, on both sides. On the right, they make two waters. And there's nothing to cancel. So it's hydrogen, plus two hydroxides, makes two water, plus two electrons.
+And both of those are in your Data Book. So you can check yourself.
+
+# 12. Putting two together
 ## combine
 Often they'll want the full equation. You need one oxidation, and one reduction. And the electrons have to match.
 Say permanganate is reacting with iron two plus, in acid. The permanganate needs five electrons. But each iron only gives up one.
@@ -66,13 +107,34 @@ So how many irons do you need? Five. Multiply the whole iron line by five. Now i
 Add them together, and cross out the electrons. And what's left is the whole reaction.
 If you can still see an electron in your final answer, something's gone wrong. They're only ever passed from one to the other. They don't float around. (0.8)
 
-# 9. Two ways to lose every mark
+# 13. When neither one is a one
+## multiply
+That was a nice one, because the iron only had one electron. What if it's three, and two?
+Aluminium gives up three electrons. And each copper two plus takes two. What's the smallest number that they both go into? Six.
+So double the aluminium. That's six given. And triple the copper. That's six taken. (0.4)
+Now add them up. Two aluminium, plus three copper two plus, makes two aluminium three plus, plus three copper. And the electrons are gone.
+Check the charge. Three lots of two plus, on the left. That's plus six. Two lots of three plus, on the right. Plus six. Good. (0.5)
+And when you multiply, multiply everything in the line. Not just the electrons. If the permanganate line gets doubled, then the eight {H plus|H⁺} turns into sixteen. That's the bit that gets forgotten.
+And after you've added them together, look for anything that's on both sides. It might be water, or {H plus|H⁺}. Cancel those as well. If you leave them in, it isn't the simplest equation.
+
+# 14. Two ways to lose every mark
 ## traps
 Here are two mistakes that cost people the whole question.
 First. If the question says acidic, you can't have hydroxide anywhere. And if it says alkaline, you can't have {H plus|H⁺} anywhere. Underline that word before you start.
 Second. Balancing the charge with the wrong number of electrons, because you forgot to multiply. Fourteen {H plus|H⁺} is plus fourteen, not plus one. Write the charge under every term, and then add it up. (0.8)
 
-# 10. Your turn
+# 15. Find the mistake
+## spotit
+Let's see if you can catch somebody else's mistakes. I'll show you three half equations, and there's one thing wrong in each.
+Number one. In acid, permanganate, plus four {H plus|H⁺}, plus five electrons, makes manganese two plus, plus four water. (5)
+Count the hydrogens. Four waters have eight hydrogens. And there are only four on the left. It should be eight {H plus|H⁺}.
+Number two. In acid, hydrogen peroxide, plus two electrons, makes two hydroxides. (5)
+The atoms balance. And the charge balances. But it says, in acid. And there's hydroxide in it. In an acid, that hydroxide would turn into water straight away. It gets zero. (0.5)
+Number three. Chlorine, makes two chloride, plus two electrons. (5)
+Add up the charge. The left is zero. And the right is minus two, and minus two more. That's minus four. The electrons are on the wrong side.
+So none of those people were silly. They just didn't check. Atoms, and then charge, and then read the question again. Ten seconds.
+
+# 16. Your turn
 ## exam
 Your turn, in the style of an exam.
 Hydrogen peroxide reacts with iodide ions, in acid. The hydrogen peroxide turns into water, and the iodide turns into iodine. Part {A|(a)}. Write the half equation for the reduction. Part {B|(b)}. Write the half equation for the oxidation. Part {C|(c)}. Write the overall equation.
@@ -84,7 +146,7 @@ The left is plus two, and the right is zero. So add two electrons to the left. (
 Part {B|(b)}. Two iodides make one iodine, {I two|I₂}. The left is minus two, and the right is zero. So add two electrons to the right.
 Part {C|(c)}. Two taken, and two given. They already match. So just add them up. Hydrogen peroxide, plus two {H plus|H⁺}, plus two iodide, makes two water, plus iodine. (0.8)
 
-# 11. Three quick questions
+# 17. Three quick questions
 ## recap
 Three quick questions.
 One. What do you use to balance oxygen? (3)

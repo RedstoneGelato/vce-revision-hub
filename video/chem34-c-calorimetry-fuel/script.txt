@@ -22,35 +22,76 @@ What about two hundred grams? Two hundred times as much. And what if it goes up 
 So you multiply all three. The mass, times {four point one eight|4.18}, times the change in temperature. {q equals m c delta T|q = mcΔT}. (0.4)
 For two hundred grams, and {twenty-five|25} degrees, that's {twenty thousand, nine hundred|20 900} joules. Divide by a thousand, and it's {twenty point nine|20.9} {kilojoules|kJ}. (0.8)
 
-# 4. Three things to watch
+# 4. Using it three ways
+## practise
+Let's use it a few times, so it feels normal.
+First one. {One hundred and fifty|150} grams of water goes up by twelve degrees. How much energy did it take? (5)
+{One hundred and fifty|150}, times {four point one eight|4.18}, times twelve. That's about {seventy-five hundred|7520} joules. So {seven and a half|7.52} {kilojoules|kJ}.
+Second one. {Two hundred and fifty|250} mils of water goes from {eighteen and a half|18.5} degrees, up to {forty-one|41.0}. This time, you have to find the change yourself. (5)
+{Forty-one|41.0}, take away {eighteen and a half|18.5}, is {twenty-two and a half|22.5}. So it's {two hundred and fifty|250}, times {four point one eight|4.18}, times {twenty-two and a half|22.5}. And that's {twenty-three and a half|23.5} {kilojoules|kJ}. (0.4)
+And now let's turn it around. I put {eight thousand, three hundred and sixty|8360} joules into {one hundred|100} grams of water. How much warmer does it get?
+Just ask, how much does one degree cost? A hundred grams, times {four point one eight|4.18}, is {four hundred and eighteen|418} joules. So how many lots of {four hundred and eighteen|418} are there in {eight thousand, three hundred and sixty|8360}? Twenty. So it goes up by twenty degrees. (0.5)
+You don't need a new formula for that. You just need to know what each piece means.
+
+# 5. Three things to watch
 ## watch
 There are three things to watch in that formula.
 First, m is the mass of the water. It's not the mass of the fuel. The water is what's getting warmer. And one millilitre of water is one gram, so {two hundred|200} mils is {two hundred|200} grams.
 Second, {delta T|ΔT} is the change. Finish, minus start. If it went from {twenty|20} up to {forty-five|45}, you use {twenty-five|25}.
 Third, you might see degrees Celsius, or you might see kelvin. For a change, it doesn't matter. Going up by one degree and going up by one kelvin are the same size step. So don't add {two hundred and seventy-three|273}. (0.8)
 
-# 5. The experiment
+# 6. The experiment
 ## setup
 Now let's set it up. Here's a metal can, held in a clamp, with {two hundred|200} mils of water in it. There's a thermometer in the water.
 Underneath is a spirit burner. It's a little lamp, with ethanol in it, and a wick.
 You weigh the burner. You light it, and let it warm the water, and keep stirring gently. Then you put the cap on, and you weigh it again straight away. (0.4)
 Why straight away, and why the cap? Because ethanol evaporates. If some of it drifts off while you're writing down your results, it'll look like you burnt more fuel than you really did. (0.8)
 
-# 6. Doing the sums
+# 7. What do you write down?
+## record
+So what do you actually need to write down? It's less than you'd think. There are only five numbers.
+The mass of the water. The temperature at the start. And the highest temperature that it gets to.
+And the mass of the burner, before and after. (0.4)
+Why the highest one? Because when you blow the flame out, the can's still hot. So the water keeps on warming up, for a little bit longer. If you read it too early, you'll miss some. So keep watching, until it stops going up.
+And where does the thermometer go? In the middle of the water. If it touches the bottom of the can, it's measuring hot metal, and not water. (0.5)
+And don't try to heat it all the way to boiling. The hotter the water gets, the faster it loses heat to the room. A rise of about twenty or thirty degrees is plenty.
+It's a simple experiment. But every one of those little choices changes your answer.
+
+# 8. Doing the sums
 ## sums
 Here are the results. The water went from {twenty|20.0} degrees to {forty-five|45.0}. And the burner lost {one point two|1.20} grams.
 The water gained {twenty point nine|20.9} {kilojoules|kJ}. We've just worked that out.
 That came from {one point two|1.20} grams of ethanol. So each gram gave {twenty point nine|20.9}, divided by {one point two|1.20}. That's {seventeen point four|17.4} {kilojoules per gram|kJ per gram}. (0.4)
 And per mole? {One point two|1.20}, divided by {forty-six|46.0}, is {nought point nought two six one|0.0261} moles. So {twenty point nine|20.9}, divided by that, is about {eight hundred|800}. It's exothermic, so {delta H|ΔH} is minus {eight hundred|800} {kilojoules per mole|kJ per mole}. (0.8)
 
-# 7. What went wrong?
+# 9. What should have happened?
+## should
+Let's do something fun. Let's pretend it was a perfect experiment, and nothing got lost. How hot should that water have got?
+We burned {one point two|1.20} grams. And the Data Book says that every gram gives {twenty-nine point seven|29.7} {kilojoules|kJ}. So that's {thirty-five point six|35.6} {kilojoules|kJ} coming out of the flame. (0.4)
+Now, how much does it cost to warm up our water by one degree? {Two hundred|200} grams, times {four point one eight|4.18}. That's {eight hundred and thirty-six|836} joules.
+So how many degrees can we afford? {Thirty-five thousand, six hundred|35 600}, over {eight hundred and thirty-six|836}. It's about {forty-three|42.6}. (0.4)
+So it should have gone from twenty degrees, all the way up to nearly {sixty-three|63}. And it only got to {forty-five|45}.
+So those missing eighteen degrees are the heat that got away. And that's what the next part's all about.
+
+# 10. What went wrong?
 ## compare
 Now look it up. The Data Book says {thirteen hundred and sixty-seven|1367}. We got {eight hundred|800}. We only caught about {fifty-nine|59} percent of it.
 So where's the other {forty-one|41} percent? (0.4)
 Look at the picture. The flame is heating the air, all the way around the can. It's heating the can, and the clamp. And the warm water is losing heat off the top, the whole time.
 And look underneath. There's black on the bottom of the can. That's carbon, so some of the ethanol didn't burn completely. (0.8)
 
-# 8. Doing it better
+# 11. Too high, or too low?
+## direction
+In an exam, they love asking this. Somebody makes a mistake. Does it make the answer too high, or too low?
+Let's try some. Number one. They forget to put the cap back on the burner, and some ethanol evaporates. (4)
+It looks like they burned more fuel than they did. So they're sharing the same energy between too many grams. The answer's too low. (0.4)
+Number two. They measure out {two hundred|200} mils of water, but they spill a bit. So there's really only {one hundred and ninety|190} in there. But they still use {two hundred|200} in the sum. (4)
+With less water, it heats up more. And then they multiply by a mass that's too big. So the answer's too high.
+Number three. The thermometer always reads one degree too high. (4)
+That's a sneaky one. It's too high at the start, and it's too high at the end. So when you take them away, it cancels out. There's no effect at all. (0.5)
+So how do you do these? Follow the number through the sum. Does it make q bigger, or smaller? Does it make the mass bigger, or smaller? Don't guess. Walk it through.
+
+# 12. Doing it better
 ## better
 Every one of those has a fix, and exams love asking for them.
 Heat going into the air? Put a shield around the flame, and bring the can closer to it.
@@ -58,7 +99,7 @@ Heat going off the top? Put a lid on.
 Heat going out through the sides? Insulate them. And keep stirring, so that the thermometer reads the temperature of all the water, and not just one warm patch. (0.4)
 When you suggest one, always say what it does. Not just, use a lid. Say, use a lid, so that less heat is lost from the surface of the water. (0.8)
 
-# 9. Accurate, or just repeatable?
+# 13. Accurate, or just repeatable?
 ## errors
 Here's a question that catches a lot of people. Could you fix it by doing the experiment five times, and taking an average?
 No. Think about a set of bathroom scales that always reads two kilos light. You can step on it a hundred times. You'll get the same wrong answer, a hundred times. (0.4)
@@ -66,7 +107,16 @@ Losing heat is like that. It always makes the result too low. We call that a sys
 Repeating helps with random errors, the ones that go up and down. That improves precision, which is how close your results are to each other.
 So to fix a systematic error, you have to change the equipment. Repeating it won't help. (0.8)
 
-# 10. Burning a corn chip
+# 14. Precise, and still wrong
+## precise
+Let's put some numbers on that. Here are three results for ethanol. {Seven hundred and ninety-five|795}. {Eight hundred and one|801}. And {eight hundred and seven|807}.
+Are they precise? Yes. They're really close together. Whoever did that was careful.
+Are they accurate? No. The true value's {thirteen hundred and sixty-seven|1367}. They're miles away. (0.4)
+Here's somebody else's. {Twelve hundred|1200}. {Fourteen hundred and fifty|1450}. And {thirteen hundred and ninety|1390}. They're all over the place, so it's not precise. But the average is {thirteen hundred and forty-seven|1347}. That's nearly right.
+So you can be precise and wrong. And you can be messy, and nearly right. They're two different things. (0.5)
+And when you write about it, use both words. The results were precise, because they were all within twelve {kilojoules|kJ} of each other. But they weren't accurate, because heat was lost to the surroundings every time. That's two marks, in two sentences.
+
+# 15. Burning a corn chip
 ## food
 You can do exactly the same thing with food. Stick a corn chip on a pin, set fire to it, and hold it under a can with {one hundred|100} grams of water.
 The water went up by {seventeen and a half|17.5} degrees. So that's {one hundred|100}, times {four point one eight|4.18}, times {seventeen and a half|17.5}. About {seven point three|7.3} {kilojoules|kJ}.
@@ -74,14 +124,23 @@ Now, the chip started at {one point two|1.20} grams. But there's a black lump le
 And that gives {eight point six|8.6} {kilojoules per gram|kJ per gram}. The packet says {twenty-one|21}. (0.4)
 That's a long way off. But it isn't because the packet is lying. A corn chip burning in the open air is a terrible way of heating a can. (0.8)
 
-# 11. The proper way
+# 16. The proper way
 ## bomb
 So how do the professionals do it? They use something called a bomb calorimeter. It sounds dramatic, but it's really just a very well sealed box.
 The food goes inside a strong steel container, and it's filled with pure oxygen. Then the whole thing is sunk in water, inside an insulated tank.
 Light it with an electric spark. There's plenty of oxygen, so it burns completely. And there's water all around it, so there's nowhere else for the heat to go.
 Both problems are solved. That's how the good numbers are made. (0.8)
 
-# 12. Your turn
+# 17. The same sum, in a better box
+## bombsum
+And the nice thing is, the sum's exactly the same. Let's do the corn chip again, in the good equipment.
+This time we burn {one|1.00} gram of it, and all of it burns. And there's {fifteen hundred|1500} grams of water around it. The temperature goes up by {three point three five|3.35} degrees. (0.4)
+That doesn't sound like much. But there's a lot of water. {Fifteen hundred|1500}, times {four point one eight|4.18}, times {three point three five|3.35}. That's {twenty-one thousand|21 000} joules. {Twenty-one|21.0} {kilojoules|kJ}, from one gram.
+And that's exactly what it says on the packet. In the open air, we only got {eight point six|8.6}. (0.5)
+So the formula was never the problem. It was the equipment. If you catch all of the heat, then q equals m c delta T tells you the truth.
+And if an exam asks you, how could you get a more accurate value? Now you've got the best answer there is. Use a bomb calorimeter, because the food burns completely in pure oxygen, and it's surrounded by water, so almost no heat is lost.
+
+# 18. Your turn
 ## exam
 Your turn. In the style of an exam.
 A spirit burner with methanol in it heats {one hundred and fifty|150.0} grams of water, from {eighteen|18.0} to {forty-two|42.0} degrees. The burner loses {nought point nine five|0.950} grams. Part {A|(a)}. Find the heat of combustion of methanol, in {kilojoules per mole|kJ per mole}. Part {B|(b)}. The Data Book value is {seven hundred and twenty-six|726}. Give one reason why the result is lower, and one improvement.
@@ -93,7 +152,7 @@ Divide the {kilojoules|kJ} by the moles, and it's {five hundred and seven|507} {
 Part {B|(b)}. Heat was lost to the surrounding air, so less of it reached the water. Put a shield around the flame, so less heat escapes.
 See how those two match up? A problem, and then a fix for that exact problem. (0.8)
 
-# 13. Three quick questions
+# 19. Three quick questions
 ## recap
 Three quick questions.
 One. In {q equals m c delta T|q = mcΔT}, what is m the mass of? (3)

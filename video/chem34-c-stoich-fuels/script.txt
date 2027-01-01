@@ -23,14 +23,32 @@ The size of bag that chemists use is called a mole. And the mass of one mole is 
 Methane is one carbon, which is twelve, and four hydrogens, which is four. So one mole of methane weighs sixteen grams.
 Then the rule is easy. Number of moles is the mass you've got, divided by the mass of one mole. {n equals m over M|n = m/M}. So {eighty|80} grams of methane, divided by sixteen, is five moles. (0.8)
 
-# 4. Counting a gas
+# 4. Both directions
+## both
+Let's practise that, because you'll do it in nearly every question this year. And you need to be able to go both ways.
+First, grams to moles. What's the molar mass of carbon dioxide? One carbon is twelve. And two oxygens, at sixteen each, is {thirty-two|32}. So it's {forty-four|44}. Now if I've got {eighty-eight|88} grams of it, how many moles is that? (3)
+Two. {Eighty-eight|88}, divided by {forty-four|44}. (0.4)
+Now backwards. I've got three moles of oxygen gas. What does it weigh? Be careful here. Oxygen gas goes around in pairs. So it isn't sixteen. It's {thirty-two|32}. Three times {thirty-two|32} is {ninety-six|96} grams.
+So here's how to remember which way to go. Grams are big numbers, and moles are usually small numbers. Going to moles, divide. Coming back to grams, multiply. (0.4)
+And always work out the molar mass from the formula only. People see two {C O two|CO₂} in the equation, and they write {eighty-eight|88}. But the two in front isn't part of the molecule. It just says how many.
+
+# 5. Counting a gas
 ## gases
 Gases are even nicer. Weighing a gas is a pain, but measuring how much space it takes up is easy.
 And here's a lovely fact. At the same temperature and pressure, one mole of any gas takes up the same amount of space. It doesn't matter if the molecules are big or small, because a gas is nearly all empty space anyway. (0.4)
 At {twenty-five|25} degrees and {one hundred|100} kilopascals, which we call {S L C|SLC}, one mole takes up {twenty-four point eight|24.8} litres. That's about the size of a big esky.
 So for a gas, number of moles is the volume, divided by {twenty-four point eight|24.8}. (0.8)
 
-# 5. The map
+# 6. Litres, and boxes
+## litres
+Why would every gas take up the same space? It feels wrong. Surely big molecules need more room?
+Think of ten people, spread out across a football field. Now swap them for ten children. Does the field get any smaller? No. The people are tiny, next to the gaps between them. Gases are like that. It's the gaps that fill the space, not the molecules. (0.5)
+Now, watch the units. {Twenty-four point eight|24.8} is in litres. But sometimes they'll give you millilitres, or cubic metres.
+There are a thousand millilitres in a litre. So {two hundred and forty-eight|248} millilitres is {nought point two four eight|0.248} litres. And that's a hundredth of a mole.
+And a cubic metre's a box that's a metre on every side. You could sit inside it. That's a thousand litres. (0.4)
+So before you divide by {twenty-four point eight|24.8}, stop, and ask yourself one thing. Is this in litres? In a recent exam, that's exactly where a lot of marks went missing.
+
+# 7. The map
 ## map
 Now you've got everything you need, and every question in this topic follows the same three steps.
 Step one. Turn what you've been given into moles.
@@ -38,7 +56,17 @@ Step two. Use the ratio from the equation, to hop across to the thing you want.
 Step three. Turn those moles into whatever the question asked for. Grams, or litres, or {kilojoules|kJ}. (0.4)
 Think of moles as the bridge. You can't walk straight from grams of petrol to litres of oxygen. You have to go up onto the bridge, across, and back down the other side. (0.8)
 
-# 6. A glass of petrol
+# 8. A gentle one first
+## gentle
+Let's walk across that bridge with an easy one. We burn {thirty-two|32} grams of methane. What mass of carbon dioxide do we get?
+Here's the equation. One methane, plus two oxygen, makes one carbon dioxide, plus two water.
+Step one. Up onto the bridge. {Thirty-two|32} grams, divided by sixteen, is two moles of methane. (0.3)
+Step two. Walk across. Look at the numbers in front. One methane makes one carbon dioxide. So two moles makes two moles.
+Step three. Back down the other side. Two moles, times {forty-four|44}, is {eighty-eight|88} grams. (0.4)
+Now, what if they'd asked about the water instead? Steps one and three are the same. It's only the middle that changes. One methane makes two waters. So two moles of methane makes four moles of water. Times eighteen is {seventy-two|72} grams.
+And let's check that it all adds up. {Eighty-eight|88}, plus {seventy-two|72}, is {one hundred and sixty|160}. We burned {thirty-two|32} grams of methane, and the four moles of oxygen weigh {one hundred and twenty-eight|128}. That's {one hundred and sixty|160} too. Nothing's gone missing.
+
+# 9. A glass of petrol
 ## octane
 Let's try it. We'll burn {one hundred|100} grams of octane, which would fit in a small glass.
 Here's the recipe. Two octanes, plus {twenty-five|25} oxygen, makes sixteen carbon dioxide, plus eighteen water.
@@ -52,14 +80,14 @@ Third question. How much carbon dioxide comes out? Divide by two, and multiply b
 {One hundred|100} grams in. {Three hundred and nine|309} grams out. So there's your answer, from the start.
 Nothing was made from nothing. The extra mass is oxygen. It came out of the air, and it left in the carbon dioxide. (0.8)
 
-# 7. The gas shortcut
+# 10. The gas shortcut
 ## shortcut
 If everything in the question is a gas, there's a shortcut.
 A mole of any gas takes up the same space. So the ratio of moles is the same as the ratio of volumes. You can skip the moles completely.
 Propane burns with five oxygens, and makes three carbon dioxides. So five litres of propane needs {twenty-five|25} litres of oxygen, and makes fifteen litres of carbon dioxide. Done.
 But only if they're all at the same temperature and pressure. And water doesn't count, because at {S L C|SLC} it's a liquid. (0.8)
 
-# 8. Running out first
+# 11. Running out first
 ## limiting
 Back to the kitchen. I've got ten slices of bread, and three slices of cheese. How many toasties?
 Three. I've still got bread left, but I've run out of cheese. The cheese decided it. (0.3)
@@ -71,7 +99,7 @@ Ten divided by sixteen is {nought point six two five|0.625} moles of methane. {T
 Now, each methane needs two oxygens. So to burn all of it, we'd need {one point two five|1.25} moles of oxygen. And we've only got {nought point nine three eight|0.938}.
 So the oxygen runs out first. Oxygen is the limiting reactant, even though there were more grams of it. (0.8)
 
-# 9. What you get, and what's left
+# 12. What you get, and what's left
 ## left
 So from here on, use the oxygen for all of your working, and forget about the other number.
 {Nought point nine three eight|0.938} moles of oxygen can only burn half that much methane. So {nought point four six nine|0.469} moles of methane react.
@@ -79,14 +107,33 @@ The energy is {nought point four six nine|0.469}, times {eight hundred and ninet
 And what's left over? We started with {nought point six two five|0.625} moles of methane, and used {nought point four six nine|0.469}. So {nought point one five six|0.156} is left. Times sixteen, and that's two and a half grams of methane that never burnt.
 This is why real burners are given extra air. If oxygen is the one that runs out, you waste fuel, and you start making carbon monoxide. (0.8)
 
-# 10. Which fuel is cleaner?
+# 13. Now you find it
+## hunt
+Here's another way to find the limiting one, and it's the one I'd use in an exam. Turn both of them into moles. Then divide each one by its number in the equation. The smallest answer runs out first.
+Try it on this. We've got eleven grams of propane, and {thirty-two|32} grams of oxygen. Propane takes five oxygens. And one mole of propane weighs {forty-four|44} grams. Which one's limiting? (7)
+Propane. Eleven over {forty-four|44} is {nought point two five|0.25} moles. Divide by one. {Nought point two five|0.25}.
+Oxygen. {Thirty-two|32} over {thirty-two|32} is one mole. Divide by five. {Nought point two|0.20}. (0.3)
+{Nought point two|0.20} is smaller. So the oxygen runs out first. There was four times as much of it, if you count the moles. But it gets used up five times as fast.
+And that little number's useful. {Nought point two|0.20} is how many times the whole recipe can run. So {nought point two|0.20} moles of propane get burnt. And three times that, which is {nought point six|0.60} moles of carbon dioxide, comes out. That's {twenty-six point four|26.4} grams.
+And {nought point nought five|0.05} moles of propane is left over. It's just sitting there.
+
+# 14. Which fuel is cleaner?
 ## green
 You can use this same recipe to compare fuels fairly.
 Burn a mole of methane, and you get {forty-four|44} grams of carbon dioxide, and {eight hundred and ninety|890} {kilojoules|kJ}. Divide one by the other, and that's about {nought point nought four nine|0.049} grams for every {kilojoule|kJ}.
 Do the same for octane, and it's about {nought point nought six four|0.064}. (0.3)
 So for the same amount of energy, natural gas makes about a quarter less carbon dioxide than petrol. It isn't clean. But it's less dirty. And now you can prove it with numbers. (0.8)
 
-# 11. Your turn
+# 15. What about ethanol?
+## bio
+So what about ethanol? Lots of petrol stations mix it in. Is it any cleaner?
+Let's do the same sum. One mole of ethanol makes two moles of carbon dioxide. That's {eighty-eight|88} grams. And it gives {thirteen hundred and sixty-seven|1367} {kilojoules|kJ}. So {eighty-eight|88}, over {thirteen hundred and sixty-seven|1367}, is {nought point nought six four|0.064}. (0.4)
+That's exactly the same as petrol. So out of the exhaust pipe, there's no difference at all.
+But that isn't the whole story. If the ethanol was made from sugar cane, then the plant took that carbon dioxide out of the air, a few months ago, while it was growing. So it's going around in a circle. Petrol's carbon has been underground for millions of years. So that's all extra. (0.5)
+And hydrogen makes none. It only makes water. But then you have to ask how they made the hydrogen.
+So numbers like this are really useful. But they only answer the question that you asked. So always think about where the fuel came from.
+
+# 16. Your turn
 ## exam
 Your turn now. Here's one in the style of an exam.
 A heater burns two cubic metres of methane, measured at {S L C|SLC}. Part {A|(a)}. How much energy does it release? Part {B|(b)}. What mass of carbon dioxide does it make? Part {C|(c)}. If it's only given three and a half cubic metres of oxygen, which reactant is limiting?
@@ -99,7 +146,16 @@ Part {B|(b)}. One methane makes one carbon dioxide, so there are {eighty point s
 Part {C|(c)}. They're both gases, so use the shortcut. Two cubic metres of methane needs four of oxygen. We've only got three and a half. So oxygen is limiting. (0.5)
 You can use moles for that, and you'll get the same answer. But the shortcut takes ten seconds. (0.8)
 
-# 12. Three quick questions
+# 17. Keep going
+## more
+And here's a part that catches people, because they stop too early. Part {D|(d)}. How much of the other reactant is left over? (5)
+We said the oxygen runs out. So the methane's the one that's left. How much of it got used?
+Two oxygens for every methane. And we had three and a half cubic metres of oxygen. So it can burn half of that. One point seven five.
+We started with two. So two, take away one point seven five, leaves {nought point two five|0.25} of a cubic metre. That's {two hundred and fifty|250} litres of gas, that never got burnt. (0.5)
+And now look back at part {A|(a)}. If the oxygen really did run out, was that much energy released? No. Only one point seven five cubic metres burned. So it'd be less. About {sixty-two thousand, eight hundred|62 800} {kilojoules|kJ}.
+So once you know what's limiting, everything else has to be worked out from that one. Everything.
+
+# 18. Three quick questions
 ## recap
 Three quick questions, then you're done.
 One. How many moles are in {forty-nine point six|49.6} litres of gas at {S L C|SLC}? (4)

@@ -19,7 +19,16 @@ Think of a bond like two magnets stuck together. You have to pull to get them ap
 But let them go near each other, and they snap back together by themselves, with a click. That click is energy coming out. (0.4)
 I'm saying this slowly, because there's a really common mistake here. People write that energy is stored in the bonds, and breaking them lets it out. It's the other way around. Breaking always costs. Making always pays. (0.8)
 
-# 3. When you come out ahead
+# 3. Real numbers
+## real
+Let's try that with some real numbers, so you can see there's no trick. We'll take hydrogen gas, and chlorine gas, and make hydrogen chloride.
+First, what do we have to break? One bond between two hydrogens. That costs {four hundred and thirty-six|436} {kilojoules|kJ}. And one bond between two chlorines. That's {two hundred and forty-two|242}.
+So before anything good can happen, we've spent {six hundred and seventy-eight|678}. (0.4)
+Now, what do we get to make? Two new bonds, each one between a hydrogen and a chlorine. And each of those pays out {four hundred and thirty-one|431}. So that's {eight hundred and sixty-two|862} coming back.
+Spent {six hundred and seventy-eight|678}. Earned {eight hundred and sixty-two|862}. So we're {one hundred and eighty-four|184} {kilojoules|kJ} ahead. (0.5)
+You won't have to do that sum in your exam. But now when somebody says, more energy is released than absorbed, you'll know exactly what's being added up.
+
+# 4. When you come out ahead
 ## exo
 So every reaction is a bit like running a market stall. You spend some money to set up, and then you earn some money back. What matters is the difference.
 Let's use some easy numbers. Say it costs {five hundred|500} {kilojoules|kJ} to break the old bonds. And when the new bonds form, you get {eight hundred|800} back.
@@ -28,14 +37,22 @@ You spent {five hundred|500}, and you earned {eight hundred|800}. So there's {th
 That's an exothermic reaction. Exo, like exit. More energy is released making the new bonds, than was absorbed breaking the old ones.
 Burning petrol does this. So does respiration, in your cells. And so does the hand warmer. It's full of iron powder, and when you open the packet, the iron starts reacting with oxygen from the air. (0.8)
 
-# 4. When you come out behind
+# 5. When you come out behind
 ## endo
 Now flip it around. This time it costs {eight hundred|800} to break the old bonds, and you only get {five hundred|500} back.
 You're {three hundred|300} short. And a reaction can't go into debt. That energy has to come from somewhere, so it gets taken in from whatever's nearby. (0.4)
 That's an endothermic reaction. Endo means inside. More energy is absorbed breaking the old bonds, than is released making the new ones.
 Photosynthesis is the famous one. Another is heating limestone until it breaks down, which is how cement gets made. You have to keep the heat on the whole time, because the reaction never pays its own way. (0.8)
 
-# 5. Why it feels cold
+# 6. What about melting?
+## melt
+Here's one that surprises people. Melting ice is endothermic too. And nothing's even reacted. It was water before, and it's still water afterwards.
+So where's the energy going? In ice, every water molecule is holding on to its neighbours. To melt it, you have to loosen those grips. And pulling things apart always costs. (0.4)
+That's why a few ice cubes cool your drink so well. They're taking energy out of the drink, to pay for their own melting.
+And it works the other way too. When steam touches your skin, it turns back into water. All those grips form again, so a lot of energy comes out, straight into your hand. That's why a steam burn is so much worse than a hot water burn. (0.5)
+So it's the same rule as before. Pulling apart costs. Coming together pays. It doesn't matter if it's atoms inside a molecule, or whole molecules next to each other.
+
+# 7. Why it feels cold
 ## surround
 Here's the part that confuses people. If an endothermic reaction takes energy in, why does it feel cold? Shouldn't it get hotter?
 To sort that out, chemists split the world in two. There's the system, which is the chemicals that are reacting. And there's the surroundings, which is everything else. The water, the beaker, the air, and your hand. (0.4)
@@ -45,7 +62,7 @@ So when an exothermic reaction pushes energy out of the system, it lands in the 
 When an endothermic reaction pulls energy in, it pulls it out of the surroundings. Out of the water, and out of your hand. The thermometer goes down, and it feels cold. (0.5)
 So whenever you see a temperature in a question, remember who's holding the thermometer. It's always measuring the surroundings. (0.8)
 
-# 6. Meet delta H
+# 8. Meet delta H
 ## delta
 Right, let's give this a number. Chemists call the energy stored in a substance its enthalpy, and the letter for it is H.
 And delta, the little triangle, always means change in. So {delta H|ΔH} is just the change in enthalpy. Where you finished, minus where you started. Products, minus reactants. (0.5)
@@ -54,14 +71,22 @@ Try it on the exothermic one. The products finish lower than the reactants, beca
 And the endothermic one finishes higher, because energy came in. So {delta H|ΔH} is positive {three hundred|300}. (0.5)
 Here's how I'd remember the sign. {Delta H|ΔH} is the reaction's own bank balance. If the reaction gives energy away, its balance goes down, so it's negative. Even though, to you, it feels like you've gained some heat. (0.8)
 
-# 7. The spark
+# 9. The spark
 ## spark
 There's one more piece. Petrol and oxygen are downhill all the way to carbon dioxide and water. So why doesn't a petrol tank just go off by itself?
 Because the old bonds have to start breaking before any new ones can form. You have to spend, before you can earn. So there's a bump at the start of the hill, and something has to get you over it. (0.4)
 The height of that bump is called the activation energy. It's the minimum energy the particles need, when they collide, for the reaction to happen.
 That's the job of the spark. It gets the first few particles over the bump. They roll down the other side, and the energy they let out pushes the next ones over. And then it keeps itself going. (0.8)
 
-# 8. Drawing the picture
+# 10. Downhill doesn't mean fast
+## slow
+Now, be careful with one thing. It's easy to think that if a reaction gives out a lot of energy, it must be quick. It isn't true.
+How far down the hill goes, tells you how much energy comes out. That's {delta H|ΔH}. How high the bump is, tells you how hard it is to get going. That's the activation energy. And those are two separate things. (0.4)
+Think about the page of a book. Paper reacts with oxygen, and it's a big drop downhill. But a book can sit on a shelf for two hundred years. The bump's too high, and at room temperature, hardly any particles can get over it.
+And then somebody lights one match. (0.5)
+So a big negative {delta H|ΔH} says, a lot of energy will come out, if it goes. It doesn't say when. We'll come back to the when part later in the course.
+
+# 11. Drawing the picture
 ## draw
 Put the bump and the hill together, and you've got a picture called an energy profile. Exams love these, so let's draw one properly, for burning methane.
 Start with two axes. Up the side is energy. Along the bottom is the progress of the reaction.
@@ -75,7 +100,16 @@ And {delta H|ΔH} goes from the reactants, to the products. So here it points do
 For an endothermic reaction, it's the same drawing, but the products finish up high. And {delta H|ΔH} points up.
 Look at the hump on that one. It has to be taller than the products, or there wouldn't be a hump. So in an endothermic reaction, the activation energy is always bigger than {delta H|ΔH}. (0.8)
 
-# 9. Reading the picture
+# 12. Where the marks go
+## marks
+Let's look at what goes wrong in this question, because nearly all of it is careless, not hard. Here are four drawings. In each one, something's missing. See if you can spot it before I say it.
+Number one. The activation energy arrow starts from the bottom of the graph. It should start from the reactants. (0.4)
+Number two. It says reactants, and products. But it doesn't say what they are. If the question gives you an equation, write the formulas, and the states.
+Number three. The {delta H|ΔH} arrow has a point on both ends. It's a change, so it has a direction. From the reactants, to the products. One point. (0.4)
+And number four. There's nothing on the axis up the side. It needs to say energy, or enthalpy.
+So before you move on, check four things. Axis, formulas, and two arrows, each starting in the right place. It takes ten seconds.
+
+# 13. Reading the picture
 ## read
 Sometimes they'll give you the picture, and ask for the numbers. So let's do one.
 The reactants are at {two hundred|200}. The peak is at {three hundred and fifty|350}. And the products are at {one hundred and twenty|120}.
@@ -86,7 +120,16 @@ Now the sneaky one. What if the reaction ran backwards?
 Just walk the same hill from the other side. You start down at {one hundred and twenty|120}, and you still have to get over the same peak. So the climb is {three hundred and fifty|350} minus {one hundred and twenty|120}, and that's {two hundred and thirty|230}.
 And {delta H|ΔH} is the same size, but the sign flips. Plus {eighty|80}. Downhill one way is uphill the other way. (0.8)
 
-# 10. Three units
+# 14. One more, for you
+## second
+Let's do another one, and this time, you go first.
+The reactants are at {fifty|50}. The peak's at {two hundred and sixty|260}. And the products are at {one hundred and forty|140}. I want the activation energy, and {delta H|ΔH}, and the activation energy going backwards. (6)
+Okay. Activation energy, forwards. From the reactants, up to the peak. {Two hundred and sixty|260}, take away {fifty|50}, is {two hundred and ten|210}.
+{Delta H|ΔH}. Products, take away reactants. {One hundred and forty|140}, take away {fifty|50}. That's plus {ninety|90}. The products finish higher up, so it's endothermic. (0.4)
+And backwards. You're starting from the products now. {Two hundred and sixty|260}, take away {one hundred and forty|140}, is {one hundred and twenty|120}.
+And here's a nice way to check yourself. Forwards, take away backwards, should give you {delta H|ΔH}. {Two hundred and ten|210}, take away {one hundred and twenty|120}, is {ninety|90}. It works every single time.
+
+# 15. Three units
 ## units
 Let's talk about units, because {delta H|ΔH} turns up with three of them, and each one means something different.
 First, just {kilojoules|kJ}. That goes with a whole equation, exactly as it's written. Burn one methane, and {delta H|ΔH} is minus {eight hundred and ninety|890} {kilojoules|kJ}.
@@ -95,7 +138,15 @@ So what if you double the equation? You're burning twice as much methane, so you
 Second, {kilojoules per mole|kJ per mole}. That's for one mole of one particular substance. One mole of methane, minus {eight hundred and ninety|890}.
 And third, {kilojoules per gram|kJ per gram}. You need that one for mixtures. Petrol is hundreds of different molecules, so you can't have a mole of petrol. But you can have a gram of it. And a gram of petrol gives about {forty-five|45} {kilojoules|kJ}. (0.8)
 
-# 11. Your turn
+# 16. From one unit to another
+## swap
+And you can move between those last two, as long as you've got a molar mass. Let's do it with methane.
+One mole of methane gives out {eight hundred and ninety|890} {kilojoules|kJ}. And one mole of methane weighs sixteen grams.
+So if sixteen grams gives you {eight hundred and ninety|890}, then how much does one gram give you? Just share it out. {Eight hundred and ninety|890}, divided by sixteen, is about {fifty-six|55.6}. So that's {fifty-six|55.6} {kilojoules per gram|kJ per gram}. (0.5)
+Does that sound right? One gram is a lot less than a mole, so it should be a lot smaller. And it is.
+Now look at petrol again. That was about {forty-five|45}. So gram for gram, methane gives you more. That's the sort of comparison they love to ask for, and you can only do it if both of them are in the same unit.
+
+# 17. Your turn
 ## exam
 Okay, your turn. This one's in the style of an exam.
 Nitrogen gas, plus three hydrogen gas, makes two ammonia gas, and {delta H|ΔH} is minus {ninety-two|92} {kilojoules|kJ}. Part {A|(a)}. In terms of bonds, explain why this reaction is exothermic. Part {B|(b)}. Find {delta H|ΔH} for four ammonia breaking down into two nitrogen and six hydrogen.
@@ -108,7 +159,7 @@ So say both halves, and compare them. Energy is absorbed to break the bonds in n
 Now part {B|(b)}. Two things have changed. It's running backwards, so the sign flips, and minus {ninety-two|92} becomes plus {ninety-two|92}.
 And there's twice as much of everything, so double it. Plus {one hundred and eighty-four|184} {kilojoules|kJ}. Always write the plus sign. It shows that you meant it. (0.8)
 
-# 12. Three quick questions
+# 18. Three quick questions
 ## recap
 Three quick questions before you go. Say the answer before I do.
 One. A beaker feels cold during a reaction. Is {delta H|ΔH} positive, or negative? (3)
