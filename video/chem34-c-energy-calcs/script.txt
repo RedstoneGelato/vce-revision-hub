@@ -58,7 +58,7 @@ In an exam, be specific about it. Don't write, energy is lost. Write, energy is 
 # 8. The camp stove
 ## stove
 Let's put both halves together. A camp stove burns {twelve|12.0} grams of butane, and the pot of water on top gains {three hundred and twenty|320} {kilojoules|kJ}. How efficient is it?
-First, what did the fuel release? Butane is pure, so take the moles road. {Twelve|12.0}, divided by {fifty-eight|58.0}, is {nought point two nought seven|0.207} moles. Times {two thousand, eight hundred and seventy-seven|2877}, and that's {five hundred and ninety-five|595} {kilojoules|kJ}.
+First, what did the fuel release? The fuel is pure butane, so we take the moles road. {Twelve|12.0}, divided by {fifty-eight|58.0}, is {nought point two nought seven|0.207} moles. Times {two thousand, eight hundred and seventy-seven|2877}, and that's {five hundred and ninety-five|595} {kilojoules|kJ}.
 Now what was useful? The {three hundred and twenty|320} that got into the water.
 {Three hundred and twenty|320}, divided by {five hundred and ninety-five|595}, times a hundred. That's {fifty-four|54} percent.
 So nearly half of that gas just heated up the campsite. (0.8)
