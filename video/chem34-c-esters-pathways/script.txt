@@ -1,0 +1,82 @@
+# Oxidation, esters and reaction pathways
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Making a smell
+## hook
+Leave a bottle of wine open for a few weeks, and it turns to vinegar. It tastes sour, and it smells terrible.
+But take some of that vinegar, and mix it with a bit of the alcohol it came from, and warm it up. And now it smells like pear drops, or nail polish. (0.4)
+Three completely different smells. Wine, and vinegar, and sweets. And it's the same little carbon chain the whole way through.
+Today we'll see how you get from one to the next. And then we'll do what real chemists do, and plan a whole journey, from one molecule to another. (0.6)
+
+# 2. From alcohol to acid
+## primary
+Start with a primary alcohol, like ethanol. The {O H|OH} is on the end.
+If you heat it with something that's good at taking electrons, it gets oxidised. And here, that just means it gains oxygen, and loses some hydrogen. (0.3)
+It happens in two steps. First, it loses two hydrogens, and turns into an aldehyde. That's {eth an al|ethanal}. And then it picks up an oxygen, and it's a carboxylic acid. Ethanoic acid. That's vinegar.
+And if you keep on heating it, it goes all the way. So for a primary alcohol, think acid. (0.8)
+
+# 3. What you'd see
+## colour
+So what do you use to do that? There are two favourites, and they both change colour.
+One is acidified dichromate. It starts off orange. And as it takes the electrons, it turns green.
+The other one's acidified permanganate. It starts off a deep purple, and it goes clear. (0.3)
+And you need the acid in there, and you need to heat it. So in an exam, don't just write, oxidise it. Write, acidified potassium dichromate, and heat. (0.8)
+
+# 4. Secondary and tertiary
+## others
+So what about the other two kinds of alcohol?
+A secondary alcohol has its {O H|OH} in the middle. It can lose two hydrogens as well. But then it's a ketone, and it stops there. To go any further, you'd have to break the carbon chain.
+And a tertiary alcohol doesn't do anything. The colour doesn't change at all. (0.3)
+Why not? Because the carbon that's holding the {O H|OH} has to have a hydrogen on it, so that it can lose it. And a tertiary one doesn't. It's holding three other carbons. (0.4)
+So one, two, three. Acid, ketone, nothing. (0.8)
+
+# 5. Making an ester
+## ester
+Now for the sweet smell. Take a carboxylic acid, and an alcohol, and put them together.
+The acid gives up its {O H|OH}. The alcohol gives up an H. And those two make water. And what's left joins together, through an oxygen. That's an ester. (0.4)
+We call it a condensation reaction, because a little molecule of water drops out.
+You need a few drops of concentrated sulfuric acid as a catalyst. And you need to heat it. (0.8)
+
+# 6. Why the funny glassware?
+## reflux
+But there's a problem. Alcohols boil at quite a low temperature. So if you heat it in an open flask, half of it just floats off into the room.
+So you put a cold tube on top, standing straight up. When the vapour goes up, it hits the cold glass, and turns back into a liquid, and it drips back in. That's called heating under reflux. So you can cook it for an hour, and nothing gets lost. (0.3)
+And it's a reversible reaction. So you'll never get a hundred percent. (0.8)
+
+# 7. Going backwards
+## hydrolysis
+And since it's reversible, you can take an ester apart again. You just add the water back in. That's called hydrolysis. Hydro means water, and lysis means splitting.
+Heat it with dilute acid, and you get back the acid, and the alcohol.
+Or heat it with sodium hydroxide. You still get the alcohol. But now the acid's in an alkaline solution, so it loses its hydrogen, and you get its salt instead. (0.4)
+So condensation takes water out. And hydrolysis puts it back in. You'll see those two words a lot. (0.8)
+
+# 8. Planning a journey
+## pathway
+Now let's put everything together. Here's a map of all the reactions so far.
+An alkane can turn into a {halo alkane|haloalkane}. A {halo alkane|haloalkane} can turn into an alcohol, or an amine. An {al keen|alkene} can turn into an alcohol. An alcohol can turn into an acid. And an acid and an alcohol make an ester. (0.4)
+So if somebody asks you to make ethyl ethanoate, starting from {eth een|ethene}, use the map. And start from the end.
+To make the ester, I need ethanol, and ethanoic acid. To make ethanoic acid, I need ethanol. To make ethanol, I need {eth een|ethene}, and steam. And that's where we started. (0.3)
+So work backwards to find the way. And then write it out forwards, with the reagent on every arrow. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Propene is turned into propanoic acid, in two steps. Part {A|(a)}. Give the name of the compound in the middle. Part {B|(b)}. Give the reagents and conditions for both steps. Part {C|(c)}. What else could form in the first step, and what would happen to it in the second step?
+Pause it, and draw the map. (5)
+
+Part {A|(a)}. Work backwards. Propanoic acid comes from a primary alcohol with three carbons. So it's {propane one ol|propan-1-ol}.
+Part {B|(b)}. Step one is steam, with a phosphoric acid catalyst, and heat. Step two is acidified potassium dichromate, and heat. (0.3)
+Part {C|(c)}. Propene isn't the same on both sides. So you'd also get {propane two ol|propan-2-ol}. That's a secondary alcohol. So it would be oxidised to {propane own|propanone}, and not to an acid. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. What does a secondary alcohol turn into, when it's oxidised? (3)
+A ketone. (0.5)
+Two. What's the small molecule that drops out, when you make an ester? (3)
+Water. (0.5)
+And three. {Two methyl propane two ol|2-methylpropan-2-ol} is heated with acidified dichromate. What do you see? (5)
+It stays orange. It's tertiary, so it doesn't react. (0.7)
+
+So an alcohol's a bit like a big train station. You can get to nearly anywhere from there.
+And those same two reactions, condensation and hydrolysis, are happening inside you right now. They're how you build your muscles, and how you digest your lunch. That's next. (1.6)

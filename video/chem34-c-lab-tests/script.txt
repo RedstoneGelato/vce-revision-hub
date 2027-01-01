@@ -1,0 +1,81 @@
+# Qualitative tests, melting points and distillation
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Three bottles
+## hook
+Somebody's cleaned out the chemistry storeroom, and the labels have fallen off. There are three bottles of clear liquid. They all look the same.
+One of them's an {al keen|alkene}. One's an alcohol. And one's an acid. And you definitely can't taste them. (0.4)
+So how do you find out which is which?
+You ask each one a question. Something that only one of them will say yes to. Chemists have been doing that for two hundred years. And all you need is a few test tubes. (0.6)
+
+# 2. Is there a double bond?
+## bromine
+Question one. Have you got a double bond?
+Use bromine water. It's orange. Add a few drops, and shake it.
+If there's a carbon carbon double bond, the bromine adds on to it. And the colour disappears straight away. If there isn't, it just stays orange. (0.3)
+Be careful with the word, clear. A liquid can be orange, and still be clear. You can see right through it. What you mean is colourless. So write, it goes from orange to colourless. (0.8)
+
+# 3. Is it an alcohol?
+## alcohol
+Question two. Are you an alcohol?
+Warm it up with acidified dichromate. If it's a primary alcohol, or a secondary one, it gets oxidised. And the orange turns green.
+Or use acidified permanganate. That goes from purple to colourless. (0.3)
+But don't forget. A tertiary alcohol won't do anything. So if it stays orange, that doesn't prove that it's not an alcohol. (0.8)
+
+# 4. Is it an acid?
+## acid
+Question three. Are you a carboxylic acid?
+Add some sodium carbonate, or sodium hydrogencarbonate. If it's an acid, it fizzes. That's carbon dioxide coming off.
+And if you want to be sure it's carbon dioxide, bubble it through limewater. The limewater goes milky. (0.4)
+But be careful here, because lots of people lost a mark on this one. Limewater doesn't test for the acid. It tests for the gas. So you need the carbonate first. (0.8)
+
+# 5. Solving the mystery
+## solve
+So let's go back to our three bottles. What's the quickest way?
+Take a little bit from each one, and add bromine water. One of them goes colourless. That's the {al keen|alkene}.
+Take the other two, and add sodium carbonate. One fizzes. That's the acid. (0.3)
+And the one that's left must be the alcohol. Two tests, for three bottles. And you could do the dichromate test, just to make sure. (0.8)
+
+# 6. Is it pure?
+## melting
+So now you know what it is. But is it pure?
+If it's a solid, you melt it. Put a tiny bit in a thin glass tube, and heat it up very slowly, and watch. A pure solid melts sharply. It might all go within one degree. And it's exactly at the temperature in the book.
+If there's something else mixed in, two things happen. It melts at a lower temperature. And it melts over a wide range. It goes soft, and slushy, and it takes ten degrees to finish. (0.4)
+Why? Because the particles don't fit together neatly any more. The impurity gets in the way. So it's easier to pull them apart.
+And here's a trap. What if it melts sharply, but at the wrong temperature? Then it's pure. It's just not what you thought it was. (0.8)
+
+# 7. Distillation
+## distil
+And if it's a liquid, you can clean it up by boiling it.
+Heat the mixture. The one with the lower boiling point turns into a gas first. It goes over the top, and down through a cold tube. And it turns back into a liquid, and drips into a clean flask. And everything else stays behind.
+That's simple distillation. It works really well if the two boiling points are far apart. (0.8)
+
+# 8. When they're close together
+## fraction
+But what about ethanol and water? That's seventy-eight degrees, and a hundred. When you boil that, some of the water comes over too.
+So you put a tall column in between, and it's full of glass beads. It's hot at the bottom, and it's cooler at the top.
+The vapour goes up, and it turns into a liquid on a bead. And then it boils again. And each time that happens, there's a bit more ethanol in it, and a bit less water. So it's like distilling it over and over again, all in one go. (0.4)
+By the time it gets to the top, it's nearly all ethanol. And that's fractional distillation. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+A student oxidises {propane one ol|propan-1-ol} to propanoic acid. Part {A|(a)}. Describe a test that shows that an acid has formed. Part {B|(b)}. The mixture still has some {propane one ol|propan-1-ol} in it. It boils at {ninety-seven|97} degrees, and the acid boils at {a hundred and forty-one|141}. Name a way to separate them, and say which one you'd collect first. Part {C|(c)}. A different student makes a solid. It should melt at {a hundred and thirty-five|135}. It melts sharply, at a hundred and ten. What does that tell you?
+Pause it, and have a go. (4)
+
+Part {A|(a)}. Add sodium carbonate. If there's an acid, you'll see bubbles of carbon dioxide. Say what you add, and say what you see.
+Part {B|(b)}. Distillation. The {propane one ol|propan-1-ol} boils at the lower temperature, so it comes over first. (0.3)
+Part {C|(c)}. It melted sharply, so it's pure. But it's the wrong temperature. So it's a different compound. Maybe it's the starting material, and it never reacted. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. Bromine water stays orange. What does that tell you? (4)
+There's no carbon carbon double bond. (0.5)
+Two. A solid melts between a hundred and ten, and a hundred and twenty. Is it pure? (4)
+No. That's much too wide. (0.5)
+And three. Which one comes over first, when you distil a mixture? (3)
+The one with the lowest boiling point. (0.7)
+
+So every test is a question, and the answer's a colour, or a bubble, or a temperature.
+But they only tell you what's in there. They don't tell you how much. For that, you need something with a tap on the bottom, and a very steady hand. That's next. (1.6)

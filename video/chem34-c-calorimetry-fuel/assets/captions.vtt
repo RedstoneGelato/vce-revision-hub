@@ -1,0 +1,415 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:05.620
+The Data Book says that burning one gram of ethanol gives out 29.7 kJ.
+
+00:00:06.290 --> 00:00:08.130
+But how would you ever find that out?
+
+00:00:08.160 --> 00:00:09.949
+You can't put heat on a set of scales.
+
+00:00:10.249 --> 00:00:11.719
+Here's the trick.
+
+00:00:11.779 --> 00:00:14.027
+You let the heat warm up something you understand
+
+00:00:14.027 --> 00:00:15.999
+really well, and you watch the temperature.
+
+00:00:16.039 --> 00:00:17.918
+And the thing we understand best is water.
+
+00:00:18.718 --> 00:00:21.521
+So today we'll burn a fuel under a can of water,
+
+00:00:21.521 --> 00:00:23.798
+and turn a thermometer reading into kJ.
+
+00:00:24.298 --> 00:00:26.845
+Then we'll ask why our answer comes out so badly wrong.
+
+00:00:28.195 --> 00:00:30.535
+Put a metal spoon and a cup of water in the sun.
+
+00:00:31.195 --> 00:00:34.412
+The spoon gets hot in no time. The water takes ages.
+
+00:00:34.712 --> 00:00:38.812
+Water is stubborn. You have to put a lot of energy in before it warms up.
+
+00:00:39.132 --> 00:00:40.767
+And we know exactly how much.
+
+00:00:41.367 --> 00:00:45.327
+To warm one gram of water by one degree, it takes 4.18 joules.
+
+00:00:45.727 --> 00:00:49.260
+That's called the specific heat capacity of water, and it gets the letter c.
+
+00:00:49.560 --> 00:00:53.594
+And notice, that's joules, not kJ. That'll matter in a minute.
+
+00:00:55.044 --> 00:00:57.772
+So let's build the formula, and you'll never have to memorise it.
+
+00:00:58.072 --> 00:01:02.308
+One gram, by one degree, takes 4.18 joules.
+
+00:01:02.608 --> 00:01:05.798
+What about two hundred grams? Two hundred times as much.
+
+00:01:06.218 --> 00:01:09.298
+And what if it goes up by 25 degrees, instead of one?
+
+00:01:09.708 --> 00:01:11.480
+Another 25 times as much.
+
+00:01:11.780 --> 00:01:13.120
+So you multiply all three.
+
+00:01:13.660 --> 00:01:20.407
+The mass, times 4.18, times the change in temperature. q = mcΔT.
+
+00:01:21.107 --> 00:01:26.687
+For two hundred grams, and 25 degrees, that's 20 900 joules.
+
+00:01:27.257 --> 00:01:30.567
+Divide by a thousand, and it's 20.9 kJ.
+
+00:01:32.117 --> 00:01:34.104
+There are three things to watch in that formula.
+
+00:01:34.404 --> 00:01:37.724
+First, m is the mass of the water. It's not the mass of the fuel.
+
+00:01:37.754 --> 00:01:40.314
+The water is what's getting warmer.
+
+00:01:40.954 --> 00:01:45.486
+And one millilitre of water is one gram, so 200 mils is 200 grams.
+
+00:01:45.786 --> 00:01:49.786
+Second, ΔT is the change. Finish, minus start.
+
+00:01:50.146 --> 00:01:53.047
+If it went from 20 up to 45, you use 25.
+
+00:01:53.347 --> 00:01:56.037
+Third, you might see degrees Celsius, or you might see kelvin.
+
+00:01:56.687 --> 00:01:58.097
+For a change, it doesn't matter.
+
+00:01:58.707 --> 00:02:01.967
+Going up by one degree and going up by one kelvin are the same size step.
+
+00:02:02.477 --> 00:02:04.068
+So don't add 273.
+
+00:02:05.618 --> 00:02:06.458
+Now let's set it up.
+
+00:02:06.798 --> 00:02:10.288
+Here's a metal can, held in a clamp, with 200 mils of water in it.
+
+00:02:10.758 --> 00:02:12.130
+There's a thermometer in the water.
+
+00:02:12.430 --> 00:02:13.850
+Underneath is a spirit burner.
+
+00:02:14.570 --> 00:02:16.987
+It's a little lamp, with ethanol in it, and a wick.
+
+00:02:17.287 --> 00:02:19.297
+You weigh the burner.
+
+00:02:19.447 --> 00:02:22.187
+You light it, and let it warm the water, and keep stirring gently.
+
+00:02:22.927 --> 00:02:25.592
+Then you put the cap on, and you weigh it again straight away.
+
+00:02:26.292 --> 00:02:30.642
+Why straight away, and why the cap? Because ethanol evaporates.
+
+00:02:31.072 --> 00:02:33.769
+If some of it drifts off while you're writing down your results,
+
+00:02:33.769 --> 00:02:36.128
+it'll look like you burnt more fuel than you really did.
+
+00:02:37.678 --> 00:02:42.048
+Here are the results. The water went from 20.0 degrees to 45.0.
+
+00:02:42.128 --> 00:02:43.925
+And the burner lost 1.20 grams.
+
+00:02:44.225 --> 00:02:47.988
+The water gained 20.9 kJ. We've just worked that out.
+
+00:02:48.288 --> 00:02:50.788
+That came from 1.20 grams of ethanol.
+
+00:02:50.998 --> 00:02:57.056
+So each gram gave 20.9, divided by 1.20. That's 17.4 kJ per gram.
+
+00:02:57.756 --> 00:03:02.456
+And per mole? 1.20, divided by 46.0, is 0.0261 moles.
+
+00:03:02.866 --> 00:03:06.776
+So 20.9, divided by that, is about 800.
+
+00:03:07.556 --> 00:03:11.284
+It's exothermic, so ΔH is minus 800 kJ per mole.
+
+00:03:12.834 --> 00:03:18.144
+Now look it up. The Data Book says 1367. We got 800.
+
+00:03:18.374 --> 00:03:20.239
+We only caught about 59 percent of it.
+
+00:03:20.539 --> 00:03:22.649
+So where's the other 41 percent?
+
+00:03:23.349 --> 00:03:25.609
+Look at the picture.
+
+00:03:25.629 --> 00:03:28.859
+The flame is heating the air, all the way around the can.
+
+00:03:29.129 --> 00:03:30.869
+It's heating the can, and the clamp.
+
+00:03:31.409 --> 00:03:34.423
+And the warm water is losing heat off the top, the whole time.
+
+00:03:34.723 --> 00:03:38.213
+And look underneath. There's black on the bottom of the can.
+
+00:03:38.243 --> 00:03:40.527
+That's carbon, so some of the ethanol didn't burn completely.
+
+00:03:42.077 --> 00:03:45.552
+Every one of those has a fix, and exams love asking for them.
+
+00:03:45.852 --> 00:03:46.902
+Heat going into the air?
+
+00:03:47.702 --> 00:03:50.738
+Put a shield around the flame, and bring the can closer to it.
+
+00:03:51.038 --> 00:03:52.917
+Heat going off the top? Put a lid on.
+
+00:03:53.217 --> 00:03:55.997
+Heat going out through the sides? Insulate them.
+
+00:03:56.507 --> 00:03:58.855
+And keep stirring, so that the thermometer reads the
+
+00:03:58.855 --> 00:04:01.473
+temperature of all the water, and not just one warm patch.
+
+00:04:02.173 --> 00:04:06.093
+When you suggest one, always say what it does. Not just, use a lid.
+
+00:04:06.473 --> 00:04:10.885
+Say, use a lid, so that less heat is lost from the surface of the water.
+
+00:04:12.435 --> 00:04:14.435
+Here's a question that catches a lot of people.
+
+00:04:14.965 --> 00:04:18.472
+Could you fix it by doing the experiment five times, and taking an average?
+
+00:04:18.772 --> 00:04:23.102
+No. Think about a set of bathroom scales that always reads two kilos light.
+
+00:04:23.452 --> 00:04:25.052
+You can step on it a hundred times.
+
+00:04:25.282 --> 00:04:27.758
+You'll get the same wrong answer, a hundred times.
+
+00:04:28.458 --> 00:04:31.948
+Losing heat is like that. It always makes the result too low.
+
+00:04:32.298 --> 00:04:35.232
+We call that a systematic error, and it affects accuracy,
+
+00:04:35.232 --> 00:04:37.548
+which is how close you are to the true value.
+
+00:04:37.848 --> 00:04:40.938
+Repeating helps with random errors, the ones that go up and down.
+
+00:04:41.598 --> 00:04:44.891
+That improves precision, which is how close your results are to each other.
+
+00:04:45.191 --> 00:04:48.191
+So to fix a systematic error, you have to change the equipment.
+
+00:04:48.881 --> 00:04:50.321
+Repeating it won't help.
+
+00:04:51.871 --> 00:04:53.971
+You can do exactly the same thing with food.
+
+00:04:54.551 --> 00:04:57.214
+Stick a corn chip on a pin, set fire to it, and
+
+00:04:57.214 --> 00:04:59.707
+hold it under a can with 100 grams of water.
+
+00:05:00.007 --> 00:05:02.327
+The water went up by 17.5 degrees.
+
+00:05:02.657 --> 00:05:08.868
+So that's 100, times 4.18, times 17.5. About 7.3 kJ.
+
+00:05:09.168 --> 00:05:11.748
+Now, the chip started at 1.20 grams.
+
+00:05:12.208 --> 00:05:15.528
+But there's a black lump left over, and it weighs 0.35.
+
+00:05:15.838 --> 00:05:19.012
+So how much actually burnt? Only 0.85. Use that.
+
+00:05:19.312 --> 00:05:23.933
+And that gives 8.6 kJ per gram. The packet says 21.
+
+00:05:24.633 --> 00:05:28.173
+That's a long way off. But it isn't because the packet is lying.
+
+00:05:28.243 --> 00:05:31.408
+A corn chip burning in the open air is a terrible way of heating a can.
+
+00:05:32.958 --> 00:05:34.988
+So how do the professionals do it?
+
+00:05:35.638 --> 00:05:37.818
+They use something called a bomb calorimeter.
+
+00:05:38.438 --> 00:05:41.875
+It sounds dramatic, but it's really just a very well sealed box.
+
+00:05:42.175 --> 00:05:46.825
+The food goes inside a strong steel container, and it's filled with pure oxygen.
+
+00:05:47.905 --> 00:05:51.414
+Then the whole thing is sunk in water, inside an insulated tank.
+
+00:05:51.714 --> 00:05:53.004
+Light it with an electric spark.
+
+00:05:53.764 --> 00:05:55.954
+There's plenty of oxygen, so it burns completely.
+
+00:05:56.394 --> 00:05:59.371
+And there's water all around it, so there's nowhere else for the heat to go.
+
+00:05:59.671 --> 00:06:02.900
+Both problems are solved. That's how the good numbers are made.
+
+00:06:04.450 --> 00:06:06.556
+Your turn. In the style of an exam.
+
+00:06:06.856 --> 00:06:09.834
+A spirit burner with methanol in it heats 150.0
+
+00:06:09.834 --> 00:06:12.496
+grams of water, from 18.0 to 42.0 degrees.
+
+00:06:12.906 --> 00:06:16.666
+The burner loses 0.950 grams. Part (a).
+
+00:06:17.166 --> 00:06:21.036
+Find the heat of combustion of methanol, in kJ per mole. Part (b).
+
+00:06:21.296 --> 00:06:23.646
+The Data Book value is 726.
+
+00:06:23.896 --> 00:06:26.702
+Give one reason why the result is lower, and one improvement.
+
+00:06:27.002 --> 00:06:28.608
+Pause the video, and have a go.
+
+00:06:32.908 --> 00:06:36.238
+Part (a). The change is 24.0 degrees.
+
+00:06:36.588 --> 00:06:43.927
+So 150.0, times 4.18, times 24.0, is 15 050 joules, or 15.05 kJ.
+
+00:06:44.227 --> 00:06:46.527
+One mole of methanol is 32.0 grams.
+
+00:06:47.267 --> 00:06:53.127
+So 0.950, divided by 32.0, is 0.0297 moles.
+
+00:06:53.427 --> 00:06:58.872
+Divide the kJ by the moles, and it's 507 kJ per mole.
+
+00:06:59.672 --> 00:07:00.142
+Part (b).
+
+00:07:00.852 --> 00:07:03.902
+Heat was lost to the surrounding air, so less of it reached the water.
+
+00:07:04.182 --> 00:07:06.889
+Put a shield around the flame, so less heat escapes.
+
+00:07:07.189 --> 00:07:08.339
+See how those two match up?
+
+00:07:09.009 --> 00:07:11.320
+A problem, and then a fix for that exact problem.
+
+00:07:12.870 --> 00:07:14.420
+Three quick questions.
+
+00:07:14.720 --> 00:07:18.720
+One. In q = mcΔT, what is m the mass of?
+
+00:07:22.020 --> 00:07:24.883
+The water. It's whatever is being heated up.
+
+00:07:25.683 --> 00:07:25.953
+Two.
+
+00:07:26.633 --> 00:07:30.126
+How much energy does it take to warm one kilogram of water by five degrees?
+
+00:07:34.426 --> 00:07:37.646
+A thousand grams, times 4.18, times five.
+
+00:07:38.146 --> 00:07:42.071
+That's 20 900 joules, or 20.9 kJ.
+
+00:07:42.871 --> 00:07:46.995
+And three. Would repeating the experiment fix the heat loss?
+
+00:07:50.295 --> 00:07:54.289
+No. It's a systematic error. You'd need better equipment.
+
+00:07:55.289 --> 00:07:57.139
+So that's how you weigh heat.
+
+00:07:57.169 --> 00:07:59.173
+You let water soak it up, and you read the thermometer.
+
+00:07:59.473 --> 00:08:02.633
+But what about a reaction with no flame, that happens in a beaker?
+
+00:08:03.303 --> 00:08:05.658
+Then you need a different sort of calorimeter,
+
+00:08:05.658 --> 00:08:07.603
+and a clever trick called calibration.
+
+00:08:08.243 --> 00:08:09.004
+That's next.

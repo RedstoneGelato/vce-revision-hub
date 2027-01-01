@@ -1,0 +1,81 @@
+# Condensation and hydrolysis of biomolecules; biodiesel
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Lunch, taken apart
+## hook
+You had a sandwich for lunch. And by dinner time, bits of that sandwich are part of your arm.
+But you can't just stick a piece of bread onto your arm. First, you have to take it apart, into really small pieces. And then you build something new. (0.4)
+It's like a big box of plastic bricks. You pull apart the castle, and you use the same bricks to make a spaceship.
+And your body only needs two tricks to do it. And you already know both of them. (0.6)
+
+# 2. Two tricks
+## tricks
+The first trick is condensation. Two small molecules join up, and a molecule of water drops out.
+The second trick is hydrolysis. You put a molecule of water back in, and the link breaks.
+So building takes water out. And breaking puts water in. (0.3)
+And that's the whole lesson, really. The only thing that changes is which bricks you're using. There are three kinds. Proteins, carbohydrates, and fats. (0.8)
+
+# 3. Proteins
+## protein
+Let's start with proteins. The bricks are called amino acids. And each one has two different ends. One end's an amine, with a nitrogen. The other end's a carboxylic acid.
+So the acid end of one can join up with the amine end of the next. Out comes water. And the link between them is called an amide link. In proteins, we often call it a peptide link. (0.4)
+And look. The new molecule still has an amine on one end, and an acid on the other. So you can add another one. And another one. Hundreds of them.
+And there are twenty different amino acids. So it's like an alphabet. Change the order, and you've got a completely different protein. (0.8)
+
+# 4. Carbohydrates
+## carbs
+Next, carbohydrates. The brick is glucose. It's a ring, and it's got lots of {O H|OH} groups hanging off it.
+Two {O H|OH} groups meet. Water drops out. And the two rings are joined through one oxygen. That's called a glycosidic link.
+Plants join up thousands of them, and make starch. That's how a potato stores its energy. And you do the same thing in your liver, and your muscles. But yours is called glycogen. (0.8)
+
+# 5. Fats
+## fats
+And the third one is fats and oils. This one's built a bit differently. It isn't a long chain. It's more like a fork.
+The handle's called glycerol. It's got three carbons, and three {O H|OH} groups. And each of those can join on to a fatty acid. So you get three long tails.
+It's an acid and an alcohol joining up. So the links are esters. There are three of them. And three waters come out. We call it a triglyceride. (0.4)
+If the tails are straight, they pack together nicely, and it's solid. Like butter. If they've got double bonds, they're bent, and they can't pack together. So it's a liquid. Like olive oil. (0.8)
+
+# 6. Counting the water
+## count
+Exams love asking how many waters. So let's be careful.
+If you join two bricks, you make one link. So that's one water. If you join three bricks, that's two links, and two waters.
+So for a chain, it's always one less than the number of bricks. A hundred amino acids, and it's ninety-nine waters. (0.3)
+But a triglyceride isn't a chain. It's one glycerol, and three fatty acids. So there are three links, and three waters. Don't use the rule. Count the links. (0.8)
+
+# 7. Taking it apart
+## digest
+So now let's digest that sandwich.
+Water goes in, at every link, and it all falls apart. The protein turns back into amino acids. The starch turns back into glucose. And the fat turns back into glycerol, and fatty acids.
+On its own, that would take years. So you have enzymes to speed it up. There's a different one for each kind of link. (0.3)
+And now the pieces are small enough to get through the wall of your gut, and into your blood. And then your cells can start building. (0.8)
+
+# 8. Turning chips into fuel
+## biodiesel
+And here's something fun. Take the old oil from a fish and chip shop. It's a triglyceride. Could you run a car on it?
+It's too thick. It'd block the engine. But you can swap the handle.
+Mix it with methanol, and a bit of potassium hydroxide as a catalyst. And the three fatty acids let go of the glycerol, and each one grabs a methanol instead. So now you've got three smaller esters. And that's biodiesel. (0.4)
+So we call that {trans esterification|transesterification}. It's an ester, swapping its alcohol.
+It runs much more easily than oil does. It comes from plants, so it's renewable. But it's still thicker than normal diesel, and on a cold morning, it can turn to jelly. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Part {A|(a)}. Glycine and alanine are two amino acids. How many different dipeptides can you make, using one of each? Part {B|(b)}. What type of link joins them, and what else is made? Part {C|(c)}. One mole of a triglyceride reacts completely with methanol. How many moles of methanol does it need, and how many moles of biodiesel form?
+Pause it, and have a go. (4)
+
+Part {A|(a)}. Two. You could have glycine first, and then alanine. Or alanine first, and then glycine. They're not the same, because the two ends are different.
+Part {B|(b)}. It's an amide link. And one molecule of water is made. (0.3)
+Part {C|(c)}. It's got three ester links. So it needs three moles of methanol, and it makes three moles of biodiesel. And one mole of glycerol. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. Which one uses up water? Condensation, or hydrolysis? (3)
+Hydrolysis. You're splitting something, with water. (0.5)
+Two. What kind of link holds a fat together? (3)
+Ester links. Three of them. (0.5)
+And three. Ten glucose molecules join in a chain. How many waters come out? (4)
+Nine. (0.7)
+
+So your body is a builder. It takes things apart with water, and it puts them back together by taking the water out.
+But nobody's body is perfect, and no factory is either. Whenever you make something, some of it gets lost. So how do you measure how well you did? That's next. (1.6)

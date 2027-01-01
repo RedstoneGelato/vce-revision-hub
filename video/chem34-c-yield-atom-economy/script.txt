@@ -1,0 +1,86 @@
+# Percentage yield, atom economy and green chemistry
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. How good are you, really?
+## hook
+Let's say you're making biscuits. The recipe says it makes twenty. But you burnt a few, and you ate some of the mixture, and you ended up with fifteen.
+That's one way to measure how you did. Fifteen, out of twenty. (0.3)
+But here's another question. To make those biscuits, you peeled six oranges, just to get the zest. And all the rest of the orange went in the bin.
+Even if you hadn't burnt any of them, you'd still have wasted most of the oranges. That's built into the recipe. (0.4)
+Chemists measure both of those. And they're not the same thing. So let's sort them out. (0.6)
+
+# 2. Percentage yield
+## yield
+The first one's called percentage yield. It's about what happened in the lab.
+You work out the most you could possibly make. That's the theoretical yield. And then you weigh what you actually got. That's the actual yield.
+And you divide. Actual, over theoretical, times a hundred. (0.3)
+So for the biscuits, it's fifteen, over twenty. {Seventy-five|75} percent. (0.8)
+
+# 3. A real one
+## example
+Let's do a real one. We react six grams of ethanoic acid with plenty of ethanol. And we end up with {five point seven two|5.72} grams of ester.
+First, what's the most we could have made? Six, divided by sixty, is {nought point one|0.100} moles of acid. It's one to one. So that's {nought point one|0.100} moles of ester.
+One mole of it weighs {eighty-eight|88.0} grams. So the most we could get is {eight point eight|8.80} grams. (0.3)
+And we got {five point seven two|5.72}. So divide. That's {sixty-five|65.0} percent. (0.4)
+Where did the rest go? It's a reversible reaction, so some of it never turned into product. And some of it got stuck in the glassware, or lost when we were cleaning it up. (0.8)
+
+# 4. Lots of steps
+## steps
+Now, what if you need more than one step?
+Say the first step gives you eighty percent. And the second step gives you seventy percent of that. You don't add them, and you don't take an average. You multiply. {Nought point eight|0.80}, times {nought point seven|0.70}, is {fifty-six|56} percent. (0.3)
+And it gets worse. Ten steps, at ninety percent each. That sounds great. But by the end, you've only got about a third of it left.
+It's like carrying water in your hands. Every time you pass it to somebody else, you spill a bit more. So short pathways are better. (0.8)
+
+# 5. Atom economy
+## atom
+Now for the orange problem. This one's called atom economy. And it's about the recipe, not about you.
+It asks, out of all the atoms you started with, how many end up in the thing you wanted?
+So you take the molar mass of the product that you want. You divide it by the total molar mass of all the reactants. And times a hundred. (0.3)
+And you don't need to do an experiment. You only need the balanced equation. (0.8)
+
+# 6. Three roads to ethanol
+## roads
+Let's compare three ways to make ethanol.
+First, {eth een|ethene} and water. There's only one product. So every atom gets used. That's a hundred percent.
+Second, fermentation. Glucose turns into two ethanol, and two carbon dioxide. Ninety-two grams of ethanol, out of a hundred and eighty of glucose. {Fifty-one|51.1} percent. (0.3)
+And third, {chloro ethane|chloroethane} and sodium hydroxide. You get ethanol, but you get salt as well. {Forty-four|44.0} percent. (0.4)
+So adding wins, and swapping loses. We said that two lessons ago. And now you can prove it. (0.8)
+
+# 7. It's not the only thing
+## balance
+So does that mean fermentation's bad? Not so fast.
+The {eth een|ethene} comes from crude oil. But the glucose comes from plants. So fermentation has a worse atom economy, but it uses a renewable feedstock.
+And it runs at about thirty-five degrees. The other one needs three hundred degrees, and high pressure. (0.3)
+So a good answer always looks at more than one thing. Atom economy, and the feedstock, and the energy, and how dangerous it all is. (0.8)
+
+# 8. Green chemistry
+## green
+And that's really what green chemistry is. It's a list of questions to ask yourself, before you make anything.
+Could it come from something that grows back? That's renewable feedstocks.
+Could a catalyst help, so you need less energy? That's catalysis.
+And is the thing you're making safe? If it ends up in a river, will it hurt anyone? That's designing safer chemicals. (0.4)
+They're all listed in your data book. So you don't have to remember them. You just have to use them. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Ethanoic acid reacts with ethanol, to make ethyl ethanoate and water. The molar masses are sixty, {forty-six|46.0}, and {eighty-eight|88.0}, for the ester. Part {A|(a)}. Calculate the atom economy. Part {B|(b)}. A student starts with {three|3.00} grams of ethanoic acid, and gets {three point three|3.30} grams of ester. Calculate the percentage yield. Part {C|(c)}. Would a better catalyst change the atom economy?
+Pause it, and try them. (5)
+
+Part {A|(a)}. {Eighty-eight|88.0}, over sixty plus {forty-six|46.0}. That's over a hundred and six. So it's {eighty-three|83.0} percent.
+Part {B|(b)}. Three grams, over sixty, is {nought point nought five|0.0500} moles. Times {eighty-eight|88.0} is {four point four|4.40} grams. That's the most you could make. {Three point three|3.30}, over {four point four|4.40}, is {seventy-five|75.0} percent. (0.3)
+Part {C|(c)}. No. Atom economy only depends on the equation. It doesn't matter how well the experiment goes. (0.3)
+And if they ask for both, give both. Lots of people only do one. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. You spill some of your product on the bench. Which one goes down? Yield, or atom economy? (4)
+The yield. Spilling it doesn't change the equation. (0.5)
+Two. Three steps, and each one's fifty percent. What's the overall yield? (4)
+{Twelve point five|12.5} percent. Keep halving it. (0.5)
+And three. What's the atom economy of any addition reaction? (3)
+A hundred percent. (0.7)
+
+So yield is how well you did it. And atom economy is how good the recipe was.
+But hang on. You've got a flask with some liquid in it. How do you know that it's really what you wanted? And how do you know it's pure? Now we turn into detectives. That's next. (1.6)
