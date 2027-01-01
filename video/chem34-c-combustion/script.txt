@@ -1,0 +1,120 @@
+# Combustion and thermochemical equations
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Blue flame, yellow flame
+## flames
+Turn on a gas stove, and the flame is blue. Light a candle, and the flame is yellow. They're both just a fuel burning in air. So why don't they look the same?
+Hold a spoon over the blue flame, and it stays clean. Hold it over the candle, and it comes away with a black smudge on it.
+That smudge is a clue. The candle isn't finishing the job. It's leaving some of its fuel behind. (0.5)
+
+In this lesson, we'll work out what a fuel turns into when it burns properly, and what it turns into when it doesn't.
+Then we'll write it all down as one tidy line of chemistry, with the energy included. It's a skill you'll use in nearly every topic in Unit Three. (0.6)
+
+# 2. Doing it properly
+## complete
+Nearly every fuel you'll meet this year is made of carbon and hydrogen, and sometimes a bit of oxygen.
+When it burns, every carbon wants to end up with two oxygens, as carbon dioxide. And the hydrogens pair up around an oxygen, as water.
+So if there's plenty of oxygen around, that's exactly what you get. Carbon dioxide, and water, and nothing else. We call that complete combustion. (0.5)
+
+Notice how little you have to remember. It doesn't matter if it's methane, or petrol, or alcohol. Fuel, plus oxygen, makes carbon dioxide, plus water.
+The only thing that changes is how many of each. (0.7)
+
+# 3. When the oxygen runs short
+## incomplete
+Now close the window. Say there isn't enough oxygen to go around.
+The hydrogens still get theirs, and they still make water. It's the carbon that misses out.
+Some carbons only get one oxygen each. That makes carbon monoxide. And some carbons get none at all. They're just left as carbon, as tiny black specks. We call that soot. (0.4)
+This is incomplete combustion. And it explains the candle. Those specks of soot get so hot that they glow, and that's the yellow you can see. (0.6)
+
+So why should you care? There are two reasons.
+The first one is energy. Carbon monoxide and soot could still burn. They haven't finished reacting, so they're carrying energy away with them, and you get less heat out of your fuel.
+The second one is much more serious. Carbon monoxide is poisonous. It has no colour, and no smell. It grabs onto the part of your blood that's meant to be carrying oxygen, and it doesn't let go.
+That's why you never run a gas heater in a closed up room, and it's why old heaters get checked. And soot isn't harmless either. Those tiny specks get deep into your lungs. (0.8)
+
+# 4. Counting atoms
+## balance
+Okay, let's write one of these as an equation. We'll use propane, which is the gas in a barbecue bottle.
+Propane is {C three H eight|C₃H₈}. We add oxygen, and we get carbon dioxide and water. But at the moment, the numbers don't match. And atoms can't appear out of nowhere. So let's balance it. (0.3)
+There's an order that makes this easy. Carbon first, then hydrogen, and leave the oxygen until last.
+Carbon. There are three on the left, so we need three carbon dioxides.
+Hydrogen. There are eight on the left, and each water takes two. So that's four waters.
+Now the oxygen. Three carbon dioxides have six, and four waters have four. That's ten altogether. And oxygen comes in pairs, so we need five {O two|O₂}.
+And it's balanced. (0.5)
+
+Why leave the oxygen until last? Because it's the only one that's on its own. You can change the number in front of {O two|O₂}, and nothing else moves.
+If you did it first, you'd fix the carbons, and mess up the oxygen, and have to start again. (0.8)
+
+# 5. When you get a half
+## half
+Let's do a harder one. Octane, which is one of the main things in petrol. {C eight H eighteen|C₈H₁₈}.
+Eight carbons, so eight carbon dioxides. Eighteen hydrogens, so nine waters.
+Now count the oxygen. Eight times two is sixteen, and another nine makes {twenty-five|25}. But they come in pairs. So we need twelve and a half. (0.4)
+You can't have half a molecule. So what do you do? Just double everything.
+Two octanes, plus {twenty-five|25} oxygen, makes sixteen carbon dioxide, plus eighteen water.
+It looks scary, but it isn't. It's the same recipe, for two batches. (0.8)
+
+# 6. The sneaky oxygen
+## ethanol
+There's one trap in all this, and it gets people every year. Some fuels already have oxygen in them.
+Here's ethanol. {C two H five O H|C₂H₅OH}. Two carbons, so two carbon dioxides. And for hydrogen, count carefully. Five, and one more on the end, so that's six. Three waters.
+Oxygens on the right. Four, plus three, is seven. Now here's the trap. The ethanol already brought one. So we only need six more from the air. That's three {O two|O₂}.
+If you forget that one, you'll write three and a half, and lose the mark. So before you do the oxygens, always look back at the fuel. (0.8)
+
+# 7. Adding the energy
+## thermo
+So far, we've got a balanced equation. To turn it into a thermochemical equation, you need two more things. The states, and the energy.
+The states first. We work at standard laboratory conditions. That's {twenty-five|25} degrees, and {one hundred|100} kilopascals. People call it {S L C|SLC}.
+At {twenty-five|25} degrees, water is a liquid. So even though the water coming off a flame is steam, in the equation you write liquid. That's what the Data Book values are based on. (0.4)
+Now the energy. Look up ethanol in the Data Book, and the heat of combustion is {thirteen hundred and sixty-seven|1367} {kilojoules per mole|kJ per mole}. Burning is exothermic, so {delta H|ΔH} is minus {thirteen hundred and sixty-seven|1367}.
+And there it is. Balanced, with states, and with {delta H|ΔH} on the end. That's a full thermochemical equation. (0.8)
+
+# 8. Scaling it up
+## scale
+Now be careful, because this next bit is where a lot of marks go missing.
+The Data Book number is for one mole of fuel. But our octane equation has two moles of it.
+Each mole of octane gives out {five thousand, four hundred and seventy|5470} {kilojoules|kJ}. We're burning two of them. So {delta H|ΔH} has to be double. Minus {ten thousand, nine hundred and forty|10 940}. (0.4)
+So here's the habit to get into. Before you write {delta H|ΔH}, look at the number in front of the fuel. If it's a one, just copy the value across. If it's a two, double it. (0.8)
+
+# 9. Writing the incomplete ones
+## short
+You can be asked for an incomplete equation too. They'll tell you what it makes, and you balance it in just the same way.
+Here's methane, making carbon monoxide. One carbon, so one carbon monoxide. Four hydrogens, so two waters. And that's three oxygens, so one and a half {O two|O₂}. Double it. Two methane, plus three oxygen, makes two carbon monoxide, plus four water.
+And here's methane, making soot. Carbon, as a solid, plus two waters. That only needs one oxygen. (0.4)
+Now line up all three, for one methane. It takes two oxygens to burn it properly. One and a half, if you make carbon monoxide. And just one, if you make soot. The less oxygen there is, the less finished the carbon is. (0.8)
+
+# 10. Getting the number yourself
+## lab
+What if it isn't in the Data Book? Then you can work it out from an experiment.
+Say we burn {nought point five eight|0.580} grams of butane, and it gives out {twenty-eight|28.0} {kilojoules|kJ}.
+How many moles is that? One mole of butane is {fifty-eight|58.0} grams. So {nought point five eight|0.580}, divided by {fifty-eight|58.0}, is {nought point nought one|0.0100} of a mole.
+So a hundredth of a mole gives {twenty-eight|28.0} {kilojoules|kJ}. A whole mole would give a hundred times more. {Twenty-eight hundred|2800}. And it gave heat out, so {delta H|ΔH} is minus {twenty-eight hundred|2800} {kilojoules per mole|kJ per mole}. (0.4)
+
+The Data Book says minus {two thousand, eight hundred and seventy-seven|2877}. So we're a little bit low. Why?
+Some of the heat warmed up the room instead. And some of the butane might not have burnt completely. You'll see a lot more of that when we get to calorimetry. (0.8)
+
+# 11. Your turn
+## exam
+Right, your turn. This is in the style of an exam question.
+Methanol, {C H three O H|CH₃OH}, is used in some racing cars. Its heat of combustion is {seven hundred and twenty-six|726} {kilojoules per mole|kJ per mole}. Part {A|(a)}. Write a thermochemical equation for its complete combustion. Part {B|(b)}. Give two reasons why incomplete combustion is a problem.
+Pause the video, and write it out properly. States, and all. (4)
+
+Okay, part {A|(a)}. One carbon, one carbon dioxide. Four hydrogens, so two waters.
+Oxygens on the right. Two, plus two, is four. The methanol brings one, so we need three more. That's one and a half {O two|O₂}. So double everything.
+Two methanol, as a liquid. Three oxygen, gas. Two carbon dioxide, gas. And four water, liquid.
+And there are two methanols now, so {delta H|ΔH} is double. Minus {fourteen hundred and fifty-two|1452} {kilojoules|kJ}. (0.5)
+
+Part {B|(b)}. One, it releases less energy, because the carbon isn't fully oxidised. And two, it makes carbon monoxide, which is toxic.
+Don't just write, it's bad for the environment. Say what gets made, and what it does. That's what gets the mark. (0.8)
+
+# 12. Three quick questions
+## recap
+Three quick ones, before you go.
+One. What order do you balance a combustion equation in? (3)
+Carbon, then hydrogen, then oxygen. And check if the fuel has oxygen of its own. (0.5)
+Two. Burning ethane gives out {fifteen hundred and sixty|1560} {kilojoules per mole|kJ per mole}. Your equation has two ethanes in it. What's {delta H|ΔH}? (4)
+Minus {three thousand, one hundred and twenty|3120} {kilojoules|kJ}. Two moles of fuel, so twice the energy. (0.5)
+And three. Why is a candle flame yellow? (3)
+Because the combustion is incomplete. It makes tiny specks of carbon, and they glow because they're so hot. (0.7)
+
+So next time you see a blue flame on the stove, you'll know what it's telling you. Every carbon is getting both of its oxygens.
+And now that you can write the equation, you can use it like a recipe. Next time, we'll work out exactly how much fuel, how much air, and how much carbon dioxide. (1.6)

@@ -16,3 +16,5 @@ voice-cache
 # renderer working folders
 .*.hf-*/
 work-*/
+/*/sheets/
+.seg*
