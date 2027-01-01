@@ -1,0 +1,742 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:02.526
+Fill a balloon with hydrogen and hold a
+
+00:00:02.526 --> 00:00:04.600
+flame to it, and you get a very loud bang.
+
+00:00:05.010 --> 00:00:09.459
+Hydrogen meets oxygen, they make water, and all the energy comes out at once.
+
+00:00:09.759 --> 00:00:12.969
+Now look at this bus. It runs on exactly the same reaction.
+
+00:00:13.269 --> 00:00:16.489
+Hydrogen, and oxygen, making water. But there's no bang.
+
+00:00:16.529 --> 00:00:18.479
+There's no flame at all.
+
+00:00:18.889 --> 00:00:21.866
+It just hums along, and drips a little bit of water on the road.
+
+00:00:22.666 --> 00:00:25.986
+So how do you take an explosion, and turn it into a quiet bus ride?
+
+00:00:26.286 --> 00:00:28.226
+You do what we did with the battery.
+
+00:00:28.246 --> 00:00:31.556
+You keep the two halves apart, and you make the electrons go the long way round.
+
+00:00:32.136 --> 00:00:33.134
+That's a fuel cell.
+
+00:00:34.484 --> 00:00:37.549
+So what's the difference between a fuel cell, and a normal battery?
+
+00:00:37.849 --> 00:00:39.748
+A battery is like a packed lunch.
+
+00:00:40.428 --> 00:00:42.508
+Everything it's going to use is already inside.
+
+00:00:43.209 --> 00:00:44.617
+And when it's gone, it's gone.
+
+00:00:44.917 --> 00:00:47.307
+A fuel cell is more like a kitchen with the door open.
+
+00:00:47.857 --> 00:00:51.617
+Somebody keeps bringing in more food, and somebody keeps taking the rubbish out.
+
+00:00:51.657 --> 00:00:53.413
+So it can go for as long as you keep feeding it.
+
+00:00:54.113 --> 00:00:55.623
+So here's how to say it in an exam.
+
+00:00:55.993 --> 00:00:59.933
+In a fuel cell, the reactants are supplied continuously, from outside.
+
+00:01:00.453 --> 00:01:01.683
+And the products are removed.
+
+00:01:02.103 --> 00:01:04.803
+In a primary cell, the reactants are stored inside.
+
+00:01:06.353 --> 00:01:09.403
+Let's look inside one. Hydrogen gas comes in on this side.
+
+00:01:09.803 --> 00:01:11.853
+Oxygen, from the air, comes in on that side.
+
+00:01:12.093 --> 00:01:14.949
+And in the middle there's an electrolyte, which only lets ions through.
+
+00:01:15.249 --> 00:01:18.049
+Hydrogen arrives at the first electrode, and it splits.
+
+00:01:18.699 --> 00:01:23.136
+Each hydrogen molecule gives up two electrons, and turns into two H⁺ ions.
+
+00:01:23.436 --> 00:01:25.676
+The electrons can't get through the middle.
+
+00:01:25.706 --> 00:01:28.056
+So they have to go around the outside, through the wire.
+
+00:01:28.096 --> 00:01:29.691
+And on the way, they run the motor.
+
+00:01:29.991 --> 00:01:33.644
+The H⁺ ions can get through the middle. So they go straight across.
+
+00:01:34.344 --> 00:01:36.614
+And on the other side, everybody meets up again.
+
+00:01:37.024 --> 00:01:40.974
+The oxygen takes the electrons, and the H⁺ ions, and they make water.
+
+00:01:41.584 --> 00:01:42.773
+And that's the drip on the road.
+
+00:01:44.323 --> 00:01:47.307
+Let's write that down. First, the hydrogen side.
+
+00:01:47.607 --> 00:01:50.887
+Hydrogen, makes two H⁺, plus two electrons.
+
+00:01:51.257 --> 00:01:53.757
+It's losing electrons, so that's oxidation.
+
+00:01:54.187 --> 00:01:56.423
+So this is the anode, and it's negative.
+
+00:01:56.723 --> 00:01:57.863
+Now the oxygen side.
+
+00:01:58.673 --> 00:02:02.743
+Oxygen, plus four H⁺, plus four electrons, makes two water.
+
+00:02:03.213 --> 00:02:04.953
+It's gaining, so that's reduction.
+
+00:02:05.523 --> 00:02:07.319
+This is the cathode, and it's positive.
+
+00:02:07.919 --> 00:02:12.069
+To add them up, double the hydrogen line, so there are four electrons in each.
+
+00:02:12.439 --> 00:02:15.554
+The electrons cancel. And the four H⁺ cancel too.
+
+00:02:15.854 --> 00:02:18.524
+And what's left is two hydrogen, plus oxygen, makes two water.
+
+00:02:18.834 --> 00:02:22.766
+It's the same as the balloon. Just without the bang.
+
+00:02:24.316 --> 00:02:27.696
+So how many volts do you get? You already know how to work that out.
+
+00:02:28.296 --> 00:02:33.826
+Find the two lines in the table. Oxygen's at 1.23. Hydrogen's at zero.
+
+00:02:34.526 --> 00:02:36.636
+So the gap is 1.23 volts.
+
+00:02:37.336 --> 00:02:40.296
+And that's not very much. It's less than a torch battery.
+
+00:02:40.866 --> 00:02:43.388
+And a bus needs hundreds of volts. So what do they do?
+
+00:02:43.688 --> 00:02:44.408
+They stack them.
+
+00:02:45.088 --> 00:02:47.276
+You put one cell on top of another, like
+
+00:02:47.276 --> 00:02:49.518
+slices of bread, and the voltages add up.
+
+00:02:49.848 --> 00:02:54.771
+So if each one gives 1.23, then a hundred of them would give 123.
+
+00:02:55.571 --> 00:02:57.961
+In real life, each cell gives a bit less.
+
+00:02:58.251 --> 00:03:01.191
+It's more like 0.7 of a volt, when it's working hard.
+
+00:03:01.651 --> 00:03:03.231
+Some of it gets used up inside.
+
+00:03:03.831 --> 00:03:07.837
+So a real bus might have several hundred of them, stacked together in one box.
+
+00:03:08.137 --> 00:03:13.357
+And remember that 1.23 is the most you could get. At standard conditions.
+
+00:03:13.857 --> 00:03:17.318
+If a question asks you for the maximum voltage, that's the one they want.
+
+00:03:18.068 --> 00:03:19.438
+That one had an acid in the middle.
+
+00:03:19.888 --> 00:03:22.308
+But some fuel cells use an alkaline electrolyte instead.
+
+00:03:22.718 --> 00:03:25.426
+And then, there's no H⁺ around. There's hydroxide.
+
+00:03:25.726 --> 00:03:28.286
+So the half equations have to change.
+
+00:03:28.566 --> 00:03:32.164
+Hydrogen, plus two hydroxide, makes two water, plus two electrons.
+
+00:03:32.464 --> 00:03:35.403
+And on the other side, oxygen, plus two water,
+
+00:03:35.403 --> 00:03:38.087
+plus four electrons, makes four hydroxide.
+
+00:03:38.387 --> 00:03:40.687
+This time it's the hydroxide ions that cross the middle.
+
+00:03:41.417 --> 00:03:44.317
+They're made on the oxygen side, and they're used on the hydrogen side.
+
+00:03:44.597 --> 00:03:47.475
+So they go from the cathode, to the anode. The other way.
+
+00:03:48.175 --> 00:03:50.525
+But add them up, and you get the same thing again.
+
+00:03:51.445 --> 00:03:54.608
+Two hydrogen, plus oxygen, makes two water.
+
+00:03:54.908 --> 00:03:59.218
+So always look for that one word in the question. Acidic, or alkaline.
+
+00:03:59.478 --> 00:04:01.836
+It decides which ion you're allowed to use.
+
+00:04:03.386 --> 00:04:05.853
+Let's put the two of them next to each other, and I'll test you.
+
+00:04:06.153 --> 00:04:09.743
+Here's the first one. In the acidic cell, which side makes the water?
+
+00:04:14.043 --> 00:04:18.573
+The oxygen side. The H⁺ goes across, and meets the oxygen there.
+
+00:04:19.173 --> 00:04:21.127
+So the water comes out at the cathode.
+
+00:04:21.427 --> 00:04:22.479
+And in the alkaline one?
+
+00:04:26.779 --> 00:04:31.189
+It's the hydrogen side. The hydroxide goes across, and meets the hydrogen.
+
+00:04:31.709 --> 00:04:33.524
+So the water comes out at the anode.
+
+00:04:34.324 --> 00:04:38.194
+Here's another one. In the acidic one, which way does the ion go?
+
+00:04:38.524 --> 00:04:40.533
+With the electrons, or against them?
+
+00:04:44.833 --> 00:04:47.723
+H⁺ goes from the anode to the cathode.
+
+00:04:48.183 --> 00:04:50.303
+And so do the electrons, around the outside.
+
+00:04:50.933 --> 00:04:53.660
+So they're going the same way, just by different roads.
+
+00:04:53.960 --> 00:04:57.930
+And in the alkaline one, the hydroxide goes from the cathode back to the anode.
+
+00:04:58.320 --> 00:04:59.280
+So it's like a loop.
+
+00:05:00.050 --> 00:05:03.676
+Electrons go across the top, and hydroxide comes back underneath.
+
+00:05:04.476 --> 00:05:08.216
+But here's what never changes. Hydrogen always goes to the anode.
+
+00:05:09.096 --> 00:05:12.996
+Oxygen always goes to the cathode. The anode's always negative.
+
+00:05:13.686 --> 00:05:15.456
+And the overall equation's always the same.
+
+00:05:15.486 --> 00:05:19.223
+So only the ion in the middle changes, and where the water comes out.
+
+00:05:19.973 --> 00:05:23.043
+Now, the electrodes in a fuel cell are a bit special.
+
+00:05:23.683 --> 00:05:27.351
+They're full of tiny holes, like a sponge. The word is porous.
+
+00:05:27.651 --> 00:05:28.041
+Why?
+
+00:05:28.381 --> 00:05:32.071
+Well, for hydrogen to react, three things have to be in the same place.
+
+00:05:32.381 --> 00:05:34.971
+The gas, the electrolyte, and the solid electrode.
+
+00:05:35.011 --> 00:05:37.631
+On a flat sheet, there isn't much room for that.
+
+00:05:38.191 --> 00:05:40.494
+But a sponge has a huge amount of surface,
+
+00:05:40.494 --> 00:05:42.797
+tucked away inside all those little holes.
+
+00:05:43.097 --> 00:05:44.887
+So more gas can react every second.
+
+00:05:45.287 --> 00:05:47.544
+You get a faster reaction, and a bigger current.
+
+00:05:48.244 --> 00:05:50.994
+And they're coated with a catalyst, which is often platinum.
+
+00:05:51.634 --> 00:05:53.874
+It helps the hydrogen molecules to come apart.
+
+00:05:54.304 --> 00:05:57.362
+Without it, the cell would be much too slow to move a bus.
+
+00:05:58.912 --> 00:06:00.772
+And it doesn't have to be hydrogen.
+
+00:06:00.802 --> 00:06:03.892
+You can run a fuel cell on methane, or methanol, or ethanol.
+
+00:06:04.292 --> 00:06:06.922
+The fuel always goes to the anode, and gets oxidised.
+
+00:06:07.502 --> 00:06:09.435
+And oxygen always goes to the cathode.
+
+00:06:09.735 --> 00:06:12.795
+Let's do methane, in acid. We need the half equation.
+
+00:06:13.135 --> 00:06:14.506
+So we use the five steps.
+
+00:06:14.806 --> 00:06:19.186
+Methane, makes carbon dioxide. One carbon on each side, so that's fine.
+
+00:06:19.826 --> 00:06:22.705
+Two oxygens on the right, so add two waters on the left.
+
+00:06:23.005 --> 00:06:26.795
+Now the hydrogens. Four in the methane, and four in the water.
+
+00:06:26.945 --> 00:06:29.383
+That's eight. So eight H⁺, on the right.
+
+00:06:29.683 --> 00:06:33.173
+And the right side is plus eight. So add eight electrons.
+
+00:06:33.643 --> 00:06:34.858
+And you're finished.
+
+00:06:35.558 --> 00:06:39.278
+Eight electrons, from one little molecule. But look what else came out.
+
+00:06:39.568 --> 00:06:43.836
+Carbon dioxide. So a methane fuel cell still adds to the greenhouse effect.
+
+00:06:45.386 --> 00:06:46.876
+We only did half of that one.
+
+00:06:47.226 --> 00:06:49.954
+Let's finish it, because the whole equation has a surprise in it.
+
+00:06:50.254 --> 00:06:52.244
+The methane side gives eight electrons.
+
+00:06:52.544 --> 00:06:54.444
+And the oxygen side is the same as always.
+
+00:06:54.664 --> 00:06:58.367
+Oxygen, plus four H⁺, plus four electrons, makes two water.
+
+00:06:58.667 --> 00:07:01.577
+Eight and four. So double the oxygen line.
+
+00:07:01.767 --> 00:07:06.368
+Two oxygens, plus eight H⁺, plus eight electrons, makes four water.
+
+00:07:07.068 --> 00:07:09.458
+Now add them together. The electrons cancel.
+
+00:07:09.868 --> 00:07:11.508
+The H⁺ cancels, eight and eight.
+
+00:07:11.918 --> 00:07:14.908
+And there are two waters on the left, and four on the right.
+
+00:07:14.998 --> 00:07:15.974
+So take two from each side.
+
+00:07:16.274 --> 00:07:16.984
+And what's left?
+
+00:07:17.654 --> 00:07:22.219
+Methane, plus two oxygen, makes carbon dioxide, plus two water.
+
+00:07:23.019 --> 00:07:27.249
+Do you recognise it? It's exactly the same as burning methane. Every time.
+
+00:07:27.689 --> 00:07:29.776
+The overall equation for a fuel cell is always
+
+00:07:29.776 --> 00:07:31.909
+the same as the equation for burning that fuel.
+
+00:07:32.149 --> 00:07:33.913
+So that's a great way to check yourself.
+
+00:07:34.213 --> 00:07:36.143
+And it tells you something else.
+
+00:07:36.163 --> 00:07:39.203
+It makes just as much carbon dioxide for every mole as a fire does.
+
+00:07:39.753 --> 00:07:41.763
+But you get more electricity out of it.
+
+00:07:41.843 --> 00:07:44.543
+So for every unit of energy you use, you're making less.
+
+00:07:45.293 --> 00:07:47.928
+Let me clear up three things that come up every year.
+
+00:07:48.228 --> 00:07:52.678
+First. People write that a fuel cell burns hydrogen. It doesn't.
+
+00:07:52.968 --> 00:07:53.878
+Nothing's on fire.
+
+00:07:54.368 --> 00:07:56.544
+If it was burning, the electrons would jump
+
+00:07:56.544 --> 00:07:58.618
+straight across, and you'd only get heat.
+
+00:07:58.868 --> 00:08:00.652
+Say that the hydrogen is oxidised.
+
+00:08:01.452 --> 00:08:04.582
+Second. People say that a fuel cell stores energy.
+
+00:08:04.592 --> 00:08:07.812
+It doesn't do that either. The tank stores the hydrogen.
+
+00:08:08.232 --> 00:08:11.002
+The fuel cell's just the thing that turns it into electricity.
+
+00:08:11.482 --> 00:08:14.358
+It's like the difference between a petrol tank, and an engine.
+
+00:08:14.658 --> 00:08:17.398
+And third. People think that you need to recharge it. You don't.
+
+00:08:17.728 --> 00:08:21.438
+You just fill it up again. It takes a few minutes, like filling up a car.
+
+00:08:21.868 --> 00:08:23.710
+That's a real advantage over a battery, for
+
+00:08:23.710 --> 00:08:25.680
+something like a bus that has to work all day.
+
+00:08:26.480 --> 00:08:28.789
+So if you see the words, recharge a fuel cell,
+
+00:08:28.789 --> 00:08:30.746
+in a list of answers, that one's wrong.
+
+00:08:31.496 --> 00:08:35.601
+So why go to all this trouble? Why not just burn the hydrogen?
+
+00:08:35.901 --> 00:08:37.501
+Because burning is a long way round.
+
+00:08:37.831 --> 00:08:41.541
+Chemical energy turns into heat. Then the heat pushes a piston.
+
+00:08:41.891 --> 00:08:43.341
+Then the piston turns the wheels.
+
+00:08:43.621 --> 00:08:45.181
+And you lose energy at every step.
+
+00:08:45.701 --> 00:08:48.556
+A petrol engine turns about a quarter of its fuel into movement.
+
+00:08:48.856 --> 00:08:52.366
+A fuel cell goes straight from chemical energy, to electrical energy.
+
+00:08:52.786 --> 00:08:55.406
+There's no heat step in the middle.
+
+00:08:55.626 --> 00:08:56.373
+So it's about half, or even better.
+
+00:08:57.073 --> 00:09:01.101
+It's quiet. And if you use hydrogen, all that comes out is water.
+
+00:09:01.401 --> 00:09:05.111
+So what's the catch? Platinum is rare, and it costs a lot.
+
+00:09:05.611 --> 00:09:08.967
+Hydrogen is a gas, so it's hard to store, and to move around.
+
+00:09:09.267 --> 00:09:13.577
+And most hydrogen is made from natural gas, and that gives off carbon dioxide.
+
+00:09:14.377 --> 00:09:16.913
+So the bus might be clean, but the factory wasn't.
+
+00:09:17.713 --> 00:09:20.344
+To fix that, you can make the hydrogen by splitting
+
+00:09:20.344 --> 00:09:22.923
+water, with electricity from the sun, or the wind.
+
+00:09:23.493 --> 00:09:24.788
+We call that green hydrogen.
+
+00:09:26.338 --> 00:09:29.298
+And there's one more kind of question that you should be ready for.
+
+00:09:29.318 --> 00:09:31.581
+They'll tell you about some new invention, and ask
+
+00:09:31.581 --> 00:09:33.708
+you which green chemistry principle it matches.
+
+00:09:33.758 --> 00:09:34.351
+Let's practise.
+
+00:09:34.651 --> 00:09:36.944
+A company makes a better membrane, so that less
+
+00:09:36.944 --> 00:09:39.041
+energy gets wasted as heat inside the cell.
+
+00:09:39.751 --> 00:09:40.560
+Which principle?
+
+00:09:44.860 --> 00:09:46.430
+Design for energy efficiency.
+
+00:09:46.840 --> 00:09:49.489
+You're getting more useful energy from the same amount of fuel.
+
+00:09:50.089 --> 00:09:53.536
+Another company makes hydrogen by splitting water, using wind power.
+
+00:09:57.836 --> 00:09:59.706
+That's about renewable feedstocks.
+
+00:10:00.176 --> 00:10:03.103
+The thing you start with is water, and it isn't going to run out.
+
+00:10:03.403 --> 00:10:07.014
+And a farm runs a fuel cell on biogas, made from cow manure.
+
+00:10:11.314 --> 00:10:12.948
+Renewable feedstocks again.
+
+00:10:13.648 --> 00:10:17.168
+And when you write your answer, don't just name the principle.
+
+00:10:17.198 --> 00:10:20.468
+Join it to the thing they told you about. Like this.
+
+00:10:20.488 --> 00:10:23.067
+It uses wind power to split water, so the hydrogen comes
+
+00:10:23.067 --> 00:10:25.508
+from a renewable feedstock, and not from natural gas.
+
+00:10:25.528 --> 00:10:28.475
+That's the word, so. It does a lot of work.
+
+00:10:29.225 --> 00:10:32.835
+And here's the big one. Compare a hydrogen fuel cell with a primary cell.
+
+00:10:32.965 --> 00:10:35.514
+It might be worth four marks. So how do you plan it?
+
+00:10:35.814 --> 00:10:37.234
+Start with what's the same.
+
+00:10:37.994 --> 00:10:40.744
+They both turn chemical energy into electrical energy.
+
+00:10:41.394 --> 00:10:43.984
+They both use a redox reaction that happens by itself.
+
+00:10:44.354 --> 00:10:48.183
+And in both of them, the anode is negative, and the cathode is positive.
+
+00:10:48.983 --> 00:10:51.193
+Then what's different.
+
+00:10:51.453 --> 00:10:53.452
+And do it in pairs, so that each sentence has both of them in it.
+
+00:10:53.752 --> 00:10:56.512
+The primary cell has all of its reactants sealed inside.
+
+00:10:57.022 --> 00:10:59.718
+But the fuel cell gets them from outside, all the time.
+
+00:11:00.018 --> 00:11:02.078
+So the primary cell stops when they run out.
+
+00:11:02.528 --> 00:11:04.945
+But the fuel cell keeps going for as long as you feed it.
+
+00:11:05.645 --> 00:11:08.100
+And in a primary cell, the electrode is often one of
+
+00:11:08.100 --> 00:11:10.555
+the reactants, like the zinc, so it gets eaten away.
+
+00:11:11.285 --> 00:11:13.805
+But in a fuel cell, the electrodes don't get used up.
+
+00:11:14.225 --> 00:11:16.380
+They're porous, and they've got a catalyst on them.
+
+00:11:16.680 --> 00:11:19.380
+So did you hear the word, but, in the middle of each one?
+
+00:11:19.430 --> 00:11:21.410
+That's what makes it a comparison.
+
+00:11:21.680 --> 00:11:24.437
+If you write one paragraph about fuel cells, and then another one
+
+00:11:24.437 --> 00:11:27.278
+about batteries, you've made the examiner do the comparing for you.
+
+00:11:28.028 --> 00:11:30.134
+Your turn. In the style of an exam.
+
+00:11:30.434 --> 00:11:32.832
+A small fuel cell for laptops runs on
+
+00:11:32.832 --> 00:11:35.684
+methanol, CH₃OH, with an acidic electrolyte.
+
+00:11:36.274 --> 00:11:39.354
+The methanol turns into carbon dioxide. Part (a).
+
+00:11:39.914 --> 00:11:43.024
+Write the half equation at the anode. Part (b).
+
+00:11:43.034 --> 00:11:45.814
+Which way do the H⁺ ions move? Part (c).
+
+00:11:46.334 --> 00:11:50.259
+Give one advantage, and one disadvantage, of using methanol instead of hydrogen.
+
+00:11:50.559 --> 00:11:52.403
+Pause it, and use the five steps.
+
+00:11:56.703 --> 00:11:59.603
+Part (a). Methanol, makes carbon dioxide.
+
+00:12:00.193 --> 00:12:03.896
+There's one oxygen on the left, and two on the right. So add one water.
+
+00:12:04.196 --> 00:12:09.176
+Hydrogens. Four, plus two, is six. So six H⁺, on the right.
+
+00:12:09.536 --> 00:12:12.042
+And then six electrons, to balance the charge.
+
+00:12:12.742 --> 00:12:16.272
+Part (b). They're made at the anode, and they're used at the cathode.
+
+00:12:16.592 --> 00:12:18.820
+So they go from the anode, to the cathode.
+
+00:12:19.120 --> 00:12:23.690
+Part (c). Methanol is a liquid, so it's much easier to store and to carry.
+
+00:12:24.200 --> 00:12:26.985
+But it makes carbon dioxide, and hydrogen doesn't.
+
+00:12:27.785 --> 00:12:29.635
+See how each of those compares the two?
+
+00:12:30.145 --> 00:12:31.895
+Don't just say, it's easy to store.
+
+00:12:32.255 --> 00:12:34.650
+Say, it's easier than hydrogen, because.
+
+00:12:36.200 --> 00:12:37.750
+Three quick questions.
+
+00:12:38.050 --> 00:12:42.276
+One. What's the main difference between a fuel cell, and a primary cell?
+
+00:12:46.576 --> 00:12:49.706
+In a fuel cell, the reactants are supplied continuously.
+
+00:12:50.246 --> 00:12:52.460
+In a primary cell, they're stored inside.
+
+00:12:53.260 --> 00:12:55.813
+Two. Why are the electrodes porous?
+
+00:13:00.113 --> 00:13:03.602
+To give a bigger surface area, so the gas reacts faster.
+
+00:13:04.402 --> 00:13:08.515
+And three. In an alkaline fuel cell, which ion crosses the middle?
+
+00:13:12.815 --> 00:13:15.494
+Hydroxide. From the cathode, to the anode.
+
+00:13:16.494 --> 00:13:19.284
+So a fuel cell is an explosion, taken apart.
+
+00:13:19.704 --> 00:13:22.684
+You let the electrons go one way, and the ions go another
+
+00:13:22.684 --> 00:13:25.455
+way, and they meet up again at the end to make water.
+
+00:13:25.755 --> 00:13:28.835
+But how much hydrogen do you need, to drive that bus across town?
+
+00:13:29.465 --> 00:13:31.415
+To work that out, you have to count electrons.
+
+00:13:31.935 --> 00:13:34.086
+And there's a clever way to do it. That's next.
