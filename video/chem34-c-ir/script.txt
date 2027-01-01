@@ -1,0 +1,81 @@
+# Infrared spectroscopy
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Bonds that wobble
+## hook
+Pluck a guitar string. A thick one makes a low note. A thin one makes a high note. If you heard it with your eyes closed, you'd still know which string it was.
+And a chemical bond's a bit like that. It isn't a stick. It's more like a spring, with an atom on each end. And it's always wobbling. (0.4)
+And every kind of bond has its own note.
+So if we could hear which notes are in there, we'd know which bonds are in there too. And we can. We just use infrared light. (0.6)
+
+# 2. Shining a light
+## how
+Infrared is the light that you feel as heat. It's what comes off a toaster.
+So we shine lots of different kinds of infrared at the sample. Most of it goes straight through. But if one of them matches the note of a bond, the bond soaks it up, and it wobbles harder. And so that bit of light doesn't come out the other side. (0.3)
+So we measure what comes out. And there's a dip, wherever something got absorbed. (0.8)
+
+# 3. Reading the picture
+## reading
+Here's what it looks like. And it's a bit strange at first, because it's upside down.
+Most of the time, the line's along the top. That means the light got through. And when it dips down, something's absorbed it. So we're looking for the dips.
+Along the bottom is the wavenumber. It's like the note. The unit's per centimetre. And the numbers go backwards. The big ones are on the left. (0.4)
+And you don't have to remember the numbers. There's a table in your data book. (0.8)
+
+# 4. The two big ones
+## big
+But there are two dips that you should look for first, every time.
+The first is the {C double bond O|C=O}. It's near seventeen hundred. And it looks like a long, sharp tooth. You can't miss it.
+The second is the {O H|OH}. It's over on the left, and it's wide, and round. It looks like somebody's tongue. (0.3)
+So a tooth, and a tongue. Check those two, and you already know a lot. (0.8)
+
+# 5. Two kinds of tongue
+## hydroxyl
+But there are two kinds of {O H|OH}. And they look different.
+In an alcohol, it's a smooth, wide dip, from about three thousand two hundred, to three thousand six hundred.
+In an acid, it's enormous. It goes from two thousand five hundred, all the way to three thousand five hundred. It's so wide that it covers up the {C H|CH} dips as well. And it looks really messy. (0.3)
+And there's a third thing that could be there. An {N H|NH}. That's in the same kind of place as the alcohol, but it's usually smaller and sharper. (0.3)
+And everything has {C H|CH} bonds. So you'll nearly always see those, just under three thousand. They don't really help you. (0.8)
+
+# 6. What's the group?
+## groups
+So now let's do some detective work. You only need to ask two questions. Is there a tooth? And is there a tongue?
+No tooth, but there's a tongue. That's an alcohol.
+A tooth, and a huge, messy tongue. That's a carboxylic acid.
+A tooth, but no tongue. That could be an aldehyde, or a ketone, or an ester. (0.3)
+And if there's no tooth, and no tongue? Then maybe it's just an alkane. And what isn't there is just as useful as what is. (0.8)
+
+# 7. The fingerprint
+## finger
+Now, look at the right-hand side. Everything below about fifteen hundred. It's a mess. There are little dips everywhere.
+Don't try and read it. Nobody does. That's called the fingerprint region.
+But it's got a really good use. It's different for every single molecule. So you can't work it out, but you can match it. If yours looks exactly the same as the one in the library, then it's the same stuff. Just like the police do. (0.8)
+
+# 8. Writing it down
+## writing
+And this is how you get the marks. You have to say three things. Where it is, and what bond it is, and what that tells you.
+So don't just write, it's an alcohol. Write, there's a broad absorption at three thousand three hundred, from an {O H|OH} bond in an alcohol. (0.3)
+And then say what's missing. There's no strong absorption near seventeen hundred. So there's no {C double bond O|C=O}. (0.3)
+And remember, it tells you which bonds are in there. But it can't tell you how long the chain is, or where things are. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+Here's the spectrum of an unknown compound. It's either {propane one ol|propan-1-ol}, or {prop an al|propanal}, or propanoic acid. There's a strong dip at seventeen thirty. And there's nothing wide above three thousand. Part {A|(a)}. Which one is it? Give two pieces of evidence. Part {B|(b)}. How could you make completely sure?
+Pause it, and have a go. (5)
+
+Part {A|(a)}. There's a strong absorption at seventeen thirty. So there's a {C double bond O|C=O}. That means it can't be {propane one ol|propan-1-ol}.
+And there's no broad {O H|OH} absorption, between two thousand five hundred and three thousand five hundred. So it isn't the acid. And that leaves {prop an al|propanal}. (0.3)
+Part {B|(b)}. Compare the fingerprint region with a known sample of {prop an al|propanal}. If it matches, you've got it. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. Which bond makes the big, sharp dip near seventeen hundred? (3)
+{C double bond O|C=O}. (0.5)
+Two. How do you tell an acid from an alcohol? (4)
+The acid's {O H|OH} is much wider, and it's got a {C double bond O|C=O} too. (0.5)
+And three. Which part of the spectrum is different for every molecule? (3)
+The fingerprint region. (0.7)
+
+So infrared tells you which bonds you've got.
+But it can't tell you how they're arranged. Is the {O H|OH} on the end, or in the middle? For that, you need to go and talk to the carbons. One at a time. With a very big magnet. That's next. (1.6)

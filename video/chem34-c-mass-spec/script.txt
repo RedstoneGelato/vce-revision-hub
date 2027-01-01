@@ -1,0 +1,86 @@
+# Mass spectrometry
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The broken vase
+## hook
+You hear a crash in the next room. There's something smashed all over the floor. You don't know what it was.
+But you could pick up the pieces. That one's a handle. And that one's a bit of the rim. And you could weigh them all, and work out how heavy the whole thing was. And from that, you could probably guess. It was a mug. (0.5)
+And that's exactly what chemists do. They take a molecule that they can't see, and they smash it. And they weigh the bits.
+It's called mass spectrometry. And you only have to learn to read the picture that comes out of it. (0.6)
+
+# 2. What does it do?
+## machine
+So here's what happens. You put in a tiny bit of your sample. The machine knocks an electron off each molecule. So now it's got a positive charge.
+Some of them stay in one piece. But a lot of them fall apart.
+And then it sorts out all the charged bits, by how heavy they are, and it counts them. (0.3)
+You don't need to know how it works inside. Just the picture at the end. (0.8)
+
+# 3. Reading the picture
+## reading
+So let's look at one. This is ethanol.
+Along the bottom, it says {m over zed|m/z}. That's the mass, divided by the charge. But the charge is nearly always one. So you can just read it as the mass.
+And how tall it is, tells you how many of that piece there were. (0.3)
+Now, there are two lines to look for. First, go to the right-hand end. That's the whole molecule. It didn't break. We call it the molecular ion. For ethanol, it's at {forty-six|46}. And that's its molar mass.
+And then, find the tallest one. That's called the base peak. It's the piece that there's the most of, and it's always set to a hundred percent. Here, it's at {thirty-one|31}. (0.8)
+
+# 4. What are the pieces?
+## pieces
+So what's the piece at {thirty-one|31}? Look at ethanol, and snap it between the two carbons.
+On one side, there's {C H three|CH₃}. That's fifteen. And on the other side, there's {C H two O H|CH₂OH}. Twelve, and two, and sixteen, and one. That's {thirty-one|31}. Got it. (0.3)
+And there's one at {twenty-nine|29}. That's two carbons, and five hydrogens. So that one's lost its {O H|OH}.
+And there's a little one at fifteen. That's the {C H three|CH₃}. (0.4)
+But when you write them down, you have to put a plus on it. Because the machine can only see things that have got a charge. If you leave off the plus, you lose the mark. (0.8)
+
+# 5. What went missing?
+## missing
+And here's another way to do it. You can look at the gap.
+If the whole molecule's at {seventy-four|74}, and there's a line at {fifty-nine|59}, then it's lost fifteen. What weighs fifteen? {C H three|CH₃}.
+Here are the ones that you'll see all the time. Losing fifteen is a {C H three|CH₃}. Losing seventeen is an {O H|OH}. Losing twenty-nine is a {C two H five|C₂H₅}, or a {C H O|CHO}. And losing forty-five is a {C O O H|COOH}. (0.3)
+So it's like a puzzle. What's left, and what's gone. They always add up to the whole thing. (0.8)
+
+# 6. Two at the top
+## isotopes
+Sometimes, you'll see two lines at the top end, and they're two apart.
+That means there's a chlorine, or a bromine. And that's because of isotopes.
+Chlorine comes in two sizes. {Thirty-five|35}, and {thirty-seven|37}. And there are three times as many of the light ones. So you get two lines, and one's three times taller. (0.3)
+Bromine has two sizes too. But there's about the same of each. So you get two lines that are the same height.
+Three to one, it's chlorine. One to one, it's bromine. (0.4)
+And if there's a really tiny line, just one to the right of the last one, don't panic. That's just a bit of carbon thirteen. (0.8)
+
+# 7. Be a detective
+## solve
+So let's put it together. Here's a mystery molecule. What is it?
+The last line's at {fifty-eight|58}. So that's how heavy it is.
+The tallest is at {forty-three|43}. It lost fifteen. So there's a {C H three|CH₃} on the end.
+And {forty-three|43} is {C H three C O|CH₃CO}. Fifteen, and twelve, and sixteen. (0.3)
+So we've got a {C H three|CH₃}, and a {C H three C O|CH₃CO}. Put them back together. It's {propane own|propanone}. (0.4)
+And you didn't even need to see it. (0.8)
+
+# 8. What it can't do
+## limits
+But be careful. {Forty-three|43} could also be three carbons, and seven hydrogens. That weighs exactly the same.
+So one spectrum on its own isn't always enough. You need some more clues. That's what the next few lessons are for. (0.3)
+And it's also got no unit. So don't write, fifty-eight {m over zed|m/z}. Write, a peak at {m over zed|m/z}, equals fifty-eight. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+A carboxylic acid gives peaks at {seventy-four|74}, {fifty-seven|57}, {forty-five|45}, and {twenty-nine|29}. {Seventy-four|74} is the molecular ion. Part {A|(a)}. What was lost, to give the peak at {fifty-seven|57}? Part {B|(b)}. What's the formula of the ion at {forty-five|45}? Part {C|(c)}. Name the compound.
+Pause it, and have a go. (5)
+
+Part {A|(a)}. {Seventy-four|74}, take away {fifty-seven|57}, is seventeen. So it's lost an {O H|OH}.
+Part {B|(b)}. {C O O H|COOH}. Twelve, and two sixteens, and one. And don't forget the plus. (0.3)
+Part {C|(c)}. {Twenty-nine|29} is {C two H five|C₂H₅}. And {forty-five|45} is {C O O H|COOH}. Put them together, and you get {seventy-four|74}. So it's propanoic acid. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. Which peak tells you how heavy the whole molecule is? (3)
+The molecular ion. It's the one at the right-hand end. (0.5)
+Two. What's the tallest peak called? (3)
+The base peak. (0.5)
+And three. There are two peaks at the end. They're two apart, and they're the same height. What's in it? (4)
+Bromine. (0.7)
+
+So now you know what it weighs, and a few of the pieces.
+But there's a much gentler way to find out what's inside. You don't have to smash it. You just warm it up, and watch it wobble. That's next. (1.6)
