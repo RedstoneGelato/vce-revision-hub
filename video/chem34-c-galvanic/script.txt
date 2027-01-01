@@ -1,0 +1,92 @@
+# Primary galvanic cells
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Make them take the long way
+## hook
+Last time we put zinc into copper sulfate, the electrons jumped straight across. They went from one metal to the other, and all you got out of it was a slightly warm beaker.
+What a waste. Every one of those electrons could have been doing a job. (0.4)
+So here's the big idea. What if the zinc and the copper ions weren't allowed to touch? What if the only way across was through a wire?
+Then the electrons would have to go the long way round. And anything we put in their path, like a light, or a phone, they'd have to push through it. That's all a battery is. (0.6)
+
+# 2. Two beakers
+## build
+So let's build one. We take two beakers.
+In the first one, a strip of zinc, sitting in a solution of zinc ions. In the second one, a strip of copper, sitting in copper ions. Each of those is called a half cell.
+Now join the two metals with a wire, and put a light in the middle.
+And nothing happens. (0.5)
+There's something missing. We'll put it in soon. But first, let's see why it's stuck. (0.7)
+
+# 3. The traffic jam
+## jam
+Zinc wants to give its electrons away. So it does. They run along the wire, towards the copper.
+But each time a zinc atom loses two electrons, it turns into an ion, and drops into the water. So the first beaker is filling up with positive charge.
+And over in the second beaker, copper ions are grabbing electrons, and turning into metal. So it's losing positive charge. It's turning negative. (0.4)
+Very quickly, the first beaker is so positive that it won't let any more electrons leave. And the second one is so negative that it won't let them in. And it all stops. (0.8)
+
+# 4. The salt bridge
+## bridge
+So we need something to even out the charge. And that's the salt bridge.
+It can be as simple as a strip of filter paper, soaked in potassium nitrate. It's full of ions that are free to move. Potassium ions, which are positive, and nitrate ions, which are negative.
+The first beaker is too positive, so the negative nitrate ions go there. And the second beaker is too negative, so the positive potassium ions go there. (0.4)
+Both sides stay balanced, and the electrons can keep on flowing. And the light comes on. (0.5)
+So be careful with this. Electrons go through the wire. Ions go through the salt bridge. Electrons never swim through the water. (0.8)
+
+# 5. Naming the two ends
+## names
+Now let's name the two electrodes. And these names are always about what's happening there.
+The place where oxidation happens is called the anode. And the place where reduction happens is called the cathode.
+Here's how to remember it. Anode and oxidation both start with a vowel. Reduction and cathode both start with a consonant. (0.4)
+In our cell, zinc is being oxidised. So the zinc is the anode. And copper ions are being reduced, so the copper is the cathode.
+And the signs? The zinc is pushing electrons out, so it's the negative end. The copper is pulling them in, so it's the positive end.
+So in a galvanic cell, the anode is negative, and the cathode is positive. And the electrons go from the anode, to the cathode. (0.8)
+
+# 6. Leave it running
+## running
+What would you see, if you left it running for a day?
+The zinc strip gets thinner. It's being used up, one atom at a time.
+The copper strip gets fatter, because copper is building up on it.
+And the blue colour gets paler. The blue was the copper ions, and they're turning into metal. (0.4)
+If an exam asks what you'd observe, that's what they want. Something you could see, or weigh. Don't write, zinc is oxidised. Write, the zinc electrode loses mass. (0.8)
+
+# 7. Choosing the salt
+## salt
+Why potassium nitrate? Could you use any salt?
+Not quite. It mustn't react with anything in the beakers. And it mustn't make a solid.
+Say one of your half cells had silver ions in it. If you used potassium chloride, the chloride ions would meet the silver, and make silver chloride. That's a solid. It would drop out, and take your silver ions with it.
+Nitrates always dissolve, and so do potassium salts. So potassium nitrate is nearly always a safe choice. (0.8)
+
+# 8. When there's no metal
+## inert
+Sometimes a half cell doesn't have any metal in it. Say it's iron three plus, turning into iron two plus. They're both dissolved. So what do you connect the wire to?
+You put in something that conducts, but won't join in. Usually that's platinum, or graphite. We call it an inert electrode.
+It's like a table at a swap meet. It doesn't buy anything, and it doesn't sell anything. It just gives the electrons somewhere to change hands. (0.8)
+
+# 9. Flat is flat
+## primary
+So why does a battery go flat? Because one of its chemicals runs out. When the zinc's gone, or the copper ions are gone, there's nobody left to pass electrons.
+Batteries like the ones in a torch are called primary cells. Everything they'll ever have is sealed inside on the day they're made. They use a paste, instead of beakers of liquid, so you can carry them about.
+And you can't recharge them. By the time they're flat, the products have drifted away, or changed form, so you can't push the reaction back again. (0.8)
+
+# 10. Your turn
+## exam
+Your turn. In the style of an exam.
+A cell has a nickel electrode in nickel two plus, and a silver electrode in silver plus, with a potassium nitrate salt bridge. Nickel is oxidised. Part {A|(a)}. Write the half equation at the anode, and give its sign. Part {B|(b)}. Which way do the nitrate ions move? Part {C|(c)}. What would you observe at the silver electrode?
+Pause it, and draw the cell first. A quick sketch makes it easy. (4)
+
+Part {A|(a)}. Oxidation is at the anode, so that's the nickel. Nickel, makes nickel two plus, plus two electrons. And in a galvanic cell, the anode is negative.
+Part {B|(b)}. The nickel side is making positive ions. So the negative nitrate ions move towards it. Into the nickel half cell. (0.3)
+Part {C|(c)}. Silver ions are turning into silver metal. So the silver electrode gains mass, and you'd see shiny crystals growing on it. (0.5)
+One more thing. Don't just write, the ions move to balance the charge. Say which ions, and say where they go. (0.8)
+
+# 11. Three quick questions
+## recap
+Three quick questions.
+One. Which way do electrons flow in the wire? (3)
+From the anode, to the cathode. In our cell, that's from the zinc, to the copper. (0.5)
+Two. What happens if you take the salt bridge out? (4)
+The charge builds up in both beakers, and the current stops. (0.5)
+And three. When would you use a platinum electrode? (4)
+When there's no solid metal in the half cell to carry the electrons. (0.7)
+
+So a battery is just a redox reaction that isn't allowed to take the short cut. Keep the two halves apart, and give the electrons a wire, and give the ions a bridge.
+But how did I know that zinc would be the one to give its electrons away, and not copper? There's a table that tells you. And once you can read it, you can predict any battery. That's next. (1.6)

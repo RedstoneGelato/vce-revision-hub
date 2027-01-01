@@ -1,0 +1,105 @@
+# Redox reactions and oxidation numbers
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. The disappearing blue
+## hook
+Here's a beaker of blue liquid. It's copper sulfate, dissolved in water. And here's a strip of plain grey zinc.
+Drop the zinc in, and wait. The blue starts to fade. The zinc gets thinner. And a fuzzy brown coat grows all over it. (0.4)
+That brown stuff is copper. It used to be dissolved in the water, and now it's a solid metal. And some of the zinc has gone the other way. It was a solid, and now it's dissolved.
+It looks like they've swapped places. But what they really swapped was electrons. (0.6)
+Batteries, rust, burning petrol, and your own breathing all run on that one little swap. So it's worth getting to know it properly. (0.6)
+
+# 2. Giving and taking
+## swap
+Let's zoom in. A zinc atom has two electrons that it doesn't hold very tightly.
+A copper ion is floating past. It's a copper atom that's missing two electrons, so it has a charge of two plus.
+They touch, and the zinc hands its two electrons over. Now the copper has everything it needs, so it turns into a copper atom, and sticks to the metal. And the zinc is two electrons short, so it's an ion now. It floats off into the water. (0.5)
+One of them lost electrons, and the other one gained them. And that's the whole idea of this topic. (0.7)
+
+# 3. Two words
+## words
+Losing electrons is called oxidation. Gaining electrons is called reduction.
+The usual way of remembering it is oil rig. Oxidation is loss. Reduction is gain. (0.4)
+Now, reduction sounds like something's getting smaller. So how can it mean gaining? Because electrons are negative. If you gain something negative, your charge goes down. The copper went from two plus, down to zero. That's what got reduced. (0.5)
+And you never get one without the other. If something loses an electron, something else has to be there to catch it. So we join the words up, and call it a redox reaction. (0.8)
+
+# 4. Who did it to whom
+## agents
+Now here's the part that loses marks every year. There are two more words, and they feel backwards.
+The oxidising agent is the one that causes oxidation. It makes somebody else lose electrons. And how does it do that? By taking them. So the oxidising agent is the one that gets reduced.
+And the reducing agent is the one that gives electrons away. So the reducing agent gets oxidised. (0.5)
+Think of a travel agent. A travel agent doesn't go on the holiday. They make it happen for somebody else.
+It's the same here. The oxidising agent isn't the one being oxidised. It makes it happen to the other one. (0.4)
+In our beaker, the copper ions took the electrons. So the copper ions are the oxidising agent. And the zinc metal is the reducing agent. You might also see those shortened, to oxidant, and reductant. (0.8)
+
+# 5. Writing one half at a time
+## halves
+We can write each half of the swap on its own. They're called half equations.
+Zinc loses two electrons. So we write zinc, makes zinc two plus, plus two electrons. The electrons are on the right, because they've been let go.
+Copper two plus gains two. So it's copper two plus, plus two electrons, makes copper. The electrons are on the left, because they're going in. (0.4)
+Here's a quick check. Electrons on the right, oxidation. Electrons on the left, reduction.
+Put the halves together, and the electrons cancel. Zinc, plus copper two plus, makes zinc two plus, plus copper. (0.8)
+
+# 6. Pairs
+## pairs
+Look at the copper in that equation. It shows up twice. Once as copper two plus, and once as copper metal.
+It's the same element, before it got its electrons, and after. We call those two a conjugate redox pair. And we write it with a slash. Copper two plus, slash, copper.
+Zinc has its own pair. Zinc two plus, slash, zinc. The one that's missing electrons always goes first. (0.8)
+
+# 7. When you can't see the electrons
+## numbers
+That was easy, because the charges told us who had lost what. But what about burning methane? There aren't any ions in it. So who's losing electrons there?
+For that, we need a way to keep score. It's called an oxidation number.
+Here's the idea. Pretend that in every bond, the greedier atom takes all of the shared electrons. Then ask what charge each atom would have. It's only pretend, but it lets us track where the electrons are heading. (0.8)
+
+# 8. The rules
+## rules
+You don't have to work that out from the bonds. There are just a few rules, and they cover nearly everything.
+An element on its own is zero. Oxygen gas, zinc metal, they're all zero.
+A simple ion is just its charge. Copper two plus is plus two.
+Oxygen, in a compound, is nearly always minus two. And hydrogen is nearly always plus one.
+And then the big one. Add up every atom, and the total has to equal the charge on the whole thing. For a molecule, that's zero. (0.5)
+There are a couple of exceptions. In peroxides, like hydrogen peroxide, oxygen is minus one. And when hydrogen is joined to a metal, it's minus one. They'll usually give you a hint. (0.8)
+
+# 9. Let's do some
+## practice
+Let's try one. What's the oxidation number of manganese, in permanganate? That's {M N O four, minus|MnO₄⁻}.
+Oxygen is minus two, and there are four of them. That's minus eight. And the total has to be minus one, because that's the charge.
+So what do you add to minus eight, to get to minus one? Plus seven. So the manganese is plus seven. (0.5)
+Here's another. Chromium, in dichromate. {C R two, O seven, two minus|Cr₂O₇²⁻}.
+Seven oxygens is minus fourteen. The total is minus two. So the chromiums have to make plus twelve between them. But there are two of them. So each one is plus six. (0.4)
+That last step is the one that people forget. Always share it out. (0.8)
+
+# 10. Burning is redox
+## burning
+Now we can go back to methane, and see who's losing electrons.
+Carbon, in methane. There are four hydrogens, and that's plus four. The total is zero. So the carbon is minus four.
+Carbon, in carbon dioxide. Two oxygens is minus four. So the carbon is plus four.
+It went from minus four, all the way up to plus four. Its number went up, so it's been oxidised. (0.4)
+And the oxygen? It started as an element, so that's zero. It finished at minus two. Its number went down, so it was reduced.
+So burning is a redox reaction. The fuel is the reducing agent, and oxygen is the oxidising agent. That's where the word oxidation came from in the first place. (0.5)
+And notice how that works. If the number goes up, it's oxidation. If it goes down, it's reduction. You don't even have to see an electron. (0.8)
+
+# 11. Your turn
+## exam
+Your turn. Here's one in the style of an exam.
+A police breath test used to work like this. Ethanol reacts with orange dichromate ions, and turns them into green chromium three plus ions. Part {A|(a)}. Use oxidation numbers to show that the dichromate is reduced. Part {B|(b)}. Name the reducing agent. Part {C|(c)}. Write the conjugate redox pair for chromium.
+Pause the video, and have a go. (4)
+
+Part {A|(a)}. In dichromate, each chromium is plus six. We just did that one. In chromium three plus, it's plus three. So it went from plus six, down to plus three. The number went down, so it's been reduced.
+Make sure you give both numbers. Just saying, it gained electrons, doesn't show that you've used oxidation numbers. (0.4)
+Part {B|(b)}. The dichromate was reduced, so something must have given it electrons. That's the ethanol. Ethanol is the reducing agent.
+Part {C|(c)}. Electrons missing goes first. Dichromate, slash, chromium three plus. (0.8)
+
+# 12. Three quick questions
+## recap
+Three quick questions.
+One. Magnesium turns into magnesium two plus. Is that oxidation, or reduction? (3)
+It lost two electrons, so it's oxidation. (0.5)
+Two. What's the oxidation number of sulfur, in sulfate? That's {S O four, two minus|SO₄²⁻}. (5)
+Plus six. Four oxygens is minus eight, and you need to end up at minus two. (0.5)
+And three. Chlorine gas takes electrons from iodide ions. Is the chlorine the oxidising agent, or the reducing agent? (4)
+The oxidising agent. It took the electrons, so it made the iodide lose them. (0.7)
+
+So that blue beaker wasn't swapping places at all. It was passing electrons, two at a time, from one metal to another.
+Some of these get a lot messier than zinc and copper. Next time, you'll learn a five step method that balances any half equation they can throw at you. (1.6)
