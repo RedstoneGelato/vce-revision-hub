@@ -1,6 +1,6 @@
 """The voice: Chatterbox with the accent of voice-ref.wav. Each spoken line is cached in <lesson>/voice-cache/, so only edited lines are spoken again.
 Run as a program to record every line still missing from the lesson folders given: python common/speaker.py video/chem34-*/ ; WORKERS (4) of them run at once."""
-import ctypes, fcntl, gc, hashlib, json, os, re, sys, time
+import ctypes, gc, hashlib, json, os, re, sys, time
 SEED, EXPRESS = 7, 0.5  # EXPRESS: 0.25 is flat; above about 0.6, or with exclamation marks in the script, it over-acts
 REF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice-ref.wav"); model, THREADS = None, 4
 def load():
@@ -8,16 +8,14 @@ def load():
     global model, torch
     import torch
     torch.set_num_threads(THREADS)
-    with open("/tmp/chatterbox-load.lock", "w") as lock:  # one at a time: loading needs 4 GB
-        fcntl.flock(lock, fcntl.LOCK_EX)
-        from chatterbox.tts import ChatterboxTTS
-        model = ChatterboxTTS.from_pretrained(device="cpu"); model.prepare_conditionals(REF, exaggeration=EXPRESS)
-        model.t3.tfmr = torch.ao.quantization.quantize_dynamic(model.t3.tfmr, {torch.nn.Linear}, dtype=torch.qint8)
-        est = model.s3gen.flow.decoder.estimator; full = est.forward
-        def half(*a, **k):
-            with torch.autocast("cpu", dtype=torch.bfloat16): return full(*a, **k).float()
-        est.forward = half
-        gc.collect(); ctypes.CDLL("libc.so.6").malloc_trim(0)  # hand back the full-size weights, or four recorders do not fit in 16 GB
+    from chatterbox.tts import ChatterboxTTS
+    model = ChatterboxTTS.from_pretrained(device="cpu"); model.prepare_conditionals(REF, exaggeration=EXPRESS)
+    model.t3.tfmr = torch.ao.quantization.quantize_dynamic(model.t3.tfmr, {torch.nn.Linear}, dtype=torch.qint8)
+    est = model.s3gen.flow.decoder.estimator; full = est.forward
+    def half(*a, **k):
+        with torch.autocast("cpu", dtype=torch.bfloat16): return full(*a, **k).float()
+    est.forward = half
+    gc.collect(); ctypes.CDLL("libc.so.6").malloc_trim(0)  # hand back the full-size weights, or four recorders do not fit in 16 GB
 def cached(text, seed, folder="."): return f"{folder}/voice-cache/" + hashlib.sha1(f"{text}|{seed}|{EXPRESS}".encode()).hexdigest()[:16] + ".wav"
 def speak(text, seed=SEED, folder="."):
     import soundfile as sf

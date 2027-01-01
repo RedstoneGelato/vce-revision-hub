@@ -1,0 +1,96 @@
+# Faraday's laws for galvanic and fuel cells
+# One spoken line per row; "## id" starts a scene; blank lines are paragraph breaks; {spoken|caption} gives captions their own spelling; "(n)" at the end adds n seconds of pause.
+
+# 1. Counting the uncountable
+## hook
+Look at the back of a phone battery, and you'll find a number. Something like four thousand {milliamp hours|mAh}.
+What is that number, really? It's a count of electrons. It's telling you how many electrons the battery can push out before it goes flat. (0.4)
+And it's a lot. It's about ninety thousand, billion, billion.
+So nobody is going to count them one by one. But you can work it out, with a clock, and one little meter. And once you know how many electrons went past, you know exactly how much of the chemicals got used up. (0.6)
+
+# 2. What current means
+## current
+Let's start with the current. Imagine you're standing next to a road, counting cars. If ten cars go past every second, that's the flow. That's what current is. It's how much charge goes past, every second.
+We measure charge in {coulombs|coulombs}. And one amp means one {coulomb|coulomb}, every second. (0.4)
+So if you know the flow, and you know how long you stood there, you can find out how many went past. You just multiply.
+Charge, equals current, times time. {Q equals I T|Q = It}. (0.4)
+But the time has to be in seconds. Not minutes, and not hours. That's the mistake nearly everyone makes at least once. (0.8)
+
+# 3. From coulombs to moles
+## faraday
+So now we've got a charge. But chemistry runs on moles. So how many {coulombs|coulombs} are there, in one mole of electrons?
+It's like counting coins at a bank. They don't count them. They weigh the bag. If you know what one coin weighs, you divide, and that's how many coins you've got.
+So we need to know the charge on one mole of electrons. And it's {ninety-six thousand, five hundred|96 500} {coulombs|coulombs}. It's called Faraday's constant, and it's in your data book. (0.4)
+So take the total charge, and divide it by {ninety-six thousand, five hundred|96 500}. And you've got moles of electrons. {Q over F|Q/F}. (0.8)
+
+# 4. From electrons to chemicals
+## ratio
+Now we need one more link. How do you get from electrons, to the actual chemical?
+That's what the half equation is for. Look at zinc. Zinc, makes zinc two plus, plus two electrons. So each zinc atom gives two electrons.
+So if you counted ten electrons, how many zinc atoms is that? Five. You divide by two. (0.4)
+For silver, it's one electron each. So ten electrons means ten silver atoms.
+And for oxygen in a fuel cell, it takes four electrons. So you'd divide by four. The half equation always tells you. (0.8)
+
+# 5. The whole chain
+## chain
+So let's put the whole chain together.
+Start with the current, and the time. Multiply them, and that's the charge.
+Divide by {ninety-six thousand, five hundred|96 500}, and that's the moles of electrons.
+Use the half equation, and that's the moles of your chemical.
+And then it's the same as always. Times the molar mass, if they want grams. Or times {twenty-four point eight|24.8}, if they want litres of gas. (0.4)
+Four small steps. And in an exam, each one can be worth a mark. So write down every step, even the easy ones. (0.8)
+
+# 6. A zinc battery
+## zinc
+Let's try it. A battery with a zinc electrode runs a little light. The current is {nought point one five|0.150} amps, and it's left on for five hours. How much zinc gets used up?
+Step one. Five hours, in seconds. Times {sixty|60}, times {sixty|60}. That's {eighteen thousand|18 000} seconds.
+So the charge is {nought point one five|0.150}, times {eighteen thousand|18 000}. That's {twenty-seven hundred|2700} {coulombs|coulombs}.
+Step two. Divide by {ninety-six thousand, five hundred|96 500}. That's {nought point nought two eight|0.0280} moles of electrons. (0.3)
+Step three. Zinc gives two electrons. So halve it. {Nought point nought one four|0.0140} moles of zinc.
+Step four. Times {sixty-five point four|65.4}. That's {nought point nine one five|0.915} grams. (0.4)
+So five hours of light, for less than one gram of zinc. (0.8)
+
+# 7. A fuel cell
+## fuelcell
+Now a hydrogen fuel cell. It gives two amps, for one hour. What volume of hydrogen does it use?
+One hour is {thirty-six hundred|3600} seconds. Times two amps, and that's {seventy-two hundred|7200} {coulombs|coulombs}.
+Divide by {ninety-six thousand, five hundred|96 500}. {Nought point nought seven four six|0.0746} moles of electrons.
+Each hydrogen molecule gives two electrons. So halve it, and it's {nought point nought three seven three|0.0373} moles of hydrogen.
+And it's a gas, so times {twenty-four point eight|24.8}. That's {nought point nine two five|0.925} litres. That's nearly a one litre bottle full. (0.4)
+And what about the oxygen? Oxygen takes four electrons, not two. So for the same electrons, you only need half as much oxygen. (0.8)
+
+# 8. Going backwards
+## back
+Sometimes the question runs the other way. You know how much chemical you've got, and they ask how long it'll last.
+Then you just walk back along the chain, and turn each step around. Where you divided, now you multiply.
+Say you've got {one point three|1.30} grams of zinc, and it's running at half an amp.
+Divide by the molar mass. {Nought point nought one nine nine|0.0199} moles of zinc.
+Now times two, because each zinc gives two electrons. {Nought point nought three nine eight|0.0398} moles of electrons.
+Times {ninety-six thousand, five hundred|96 500}. And that's about {thirty-eight hundred|3800} {coulombs|coulombs}. (0.3)
+And then divide by the current. That gives you about {seventy-seven hundred|7700} seconds. Divide by {thirty-six hundred|3600}, and it's just over two hours. (0.8)
+
+# 9. An exam question
+## exam
+Your turn. In the style of an exam.
+A delivery robot runs on a hydrogen fuel cell. It draws eight amps, for {forty-five|45.0} minutes. Part {A|(a)}. Calculate the charge. Part {B|(b)}. What mass of hydrogen does it use? Part {C|(c)}. The tank holds five grams of hydrogen. How many hours could the robot run for?
+Pause it, and write down the chain first. (4)
+
+Part {A|(a)}. {Forty-five|45} minutes is {twenty-seven hundred|2700} seconds. Times eight, and it's {twenty-one thousand, six hundred|21 600} {coulombs|coulombs}.
+Part {B|(b)}. Over {ninety-six thousand, five hundred|96 500}, and that's {nought point two two four|0.224} moles of electrons. Halve it, for the hydrogen. {Nought point one one two|0.112} moles.
+And the molar mass of {H two|H₂} is two. So it's {nought point two two four|0.224} grams. (0.3)
+Part {C|(c)}. Now go backwards. Five grams is {two point five|2.50} moles of hydrogen. That's five moles of electrons.
+Times {ninety-six thousand, five hundred|96 500}, and it's {four hundred and eighty-two thousand, five hundred|482 500} {coulombs|coulombs}. Divide by eight amps, and then by {thirty-six hundred|3600}. That's {sixteen point eight|16.8} hours. (0.5)
+And does that make sense? In under an hour, it used about {nought point two|0.2} of a gram. So five grams should last a lot longer. And it does. (0.8)
+
+# 10. Three quick questions
+## recap
+Three quick questions.
+One. What's the charge, if three amps flows for ten minutes? (4)
+{Eighteen hundred|1800} {coulombs|coulombs}. Did you turn the minutes into seconds? (0.5)
+Two. You've got {nought point two|0.20} moles of electrons. How many moles of copper two plus can they turn into copper? (4)
+{Nought point one|0.10}. Each copper ion needs two. (0.5)
+And three. The same electrons go to oxygen, in a fuel cell. How many moles of oxygen is that? (4)
+{Nought point nought five|0.050}. Each oxygen molecule takes four. (0.7)
+
+So that's how you count something you can't see. A current, and a clock, and a half equation.
+And so far, we've only asked how much. In the next part of the course, we ask how fast. Why does some food go off in a day, and some lasts for a year? That's rates of reaction, and it's next. (1.6)

@@ -23,13 +23,13 @@ The only thing that changes is how many of each. (0.7)
 ## incomplete
 Now close the window. Say there isn't enough oxygen to go around.
 The hydrogens still get theirs, and they still make water. It's the carbon that misses out.
-Some carbons only get one oxygen each. That makes carbon monoxide. And some carbons get none at all. They're just left as carbon, as tiny black specks. We call that soot. (0.4)
-This is incomplete combustion. And it explains the candle. Those specks of soot get so hot that they glow, and that's the yellow you can see. (0.6)
+Some carbons only get one oxygen each. That makes carbon monoxide. And some carbons get none at all. They're just left as carbon, as tiny black specks. It's the black stuff you see on the bottom of an old saucepan. (0.4)
+This is incomplete combustion. And it explains the candle. Those specks of carbon get so hot that they glow, and that's the yellow you can see. (0.6)
 
 So why should you care? There are two reasons.
-The first one is energy. Carbon monoxide and soot could still burn. They haven't finished reacting, so they're carrying energy away with them, and you get less heat out of your fuel.
+The first one is energy. Carbon monoxide and carbon can both still burn. They haven't finished reacting, so they're carrying energy away with them, and you get less heat out of your fuel.
 The second one is much more serious. Carbon monoxide is poisonous. It has no colour, and no smell. It grabs onto the part of your blood that's meant to be carrying oxygen, and it doesn't let go.
-That's why you never run a gas heater in a closed up room, and it's why old heaters get checked. And soot isn't harmless either. Those tiny specks get deep into your lungs. (0.8)
+That's why you never run a gas heater in a closed up room, and it's why old heaters get checked. And those black specks aren't harmless either. They get deep into your lungs. (0.8)
 
 # 4. Counting atoms
 ## balance
@@ -79,8 +79,8 @@ So here's the habit to get into. Before you write {delta H|ΔH}, look at the num
 ## short
 You can be asked for an incomplete equation too. They'll tell you what it makes, and you balance it in just the same way.
 Here's methane, making carbon monoxide. One carbon, so one carbon monoxide. Four hydrogens, so two waters. And that's three oxygens, so one and a half {O two|O₂}. Double it. Two methane, plus three oxygen, makes two carbon monoxide, plus four water.
-And here's methane, making soot. Carbon, as a solid, plus two waters. That only needs one oxygen. (0.4)
-Now line up all three, for one methane. It takes two oxygens to burn it properly. One and a half, if you make carbon monoxide. And just one, if you make soot. The less oxygen there is, the less finished the carbon is. (0.8)
+And here's methane, making carbon. Solid carbon, plus two waters. That only needs one oxygen. (0.4)
+Now line up all three, for one methane. It takes two oxygens to burn it properly. One and a half, if you make carbon monoxide. And just one, if you make solid carbon. The less oxygen there is, the less finished the carbon is. (0.8)
 
 # 10. Getting the number yourself
 ## lab

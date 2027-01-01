@@ -48,7 +48,7 @@ And per mole? {One point two|1.20}, divided by {forty-six|46.0}, is {nought poin
 Now look it up. The Data Book says {thirteen hundred and sixty-seven|1367}. We got {eight hundred|800}. We only caught about {fifty-nine|59} percent of it.
 So where's the other {forty-one|41} percent? (0.4)
 Look at the picture. The flame is heating the air, all the way around the can. It's heating the can, and the clamp. And the warm water is losing heat off the top, the whole time.
-And look underneath. There's black on the bottom of the can. That's soot, so some of the ethanol didn't burn completely. (0.8)
+And look underneath. There's black on the bottom of the can. That's carbon, so some of the ethanol didn't burn completely. (0.8)
 
 # 8. Doing it better
 ## better

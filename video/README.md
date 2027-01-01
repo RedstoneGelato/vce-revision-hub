@@ -12,6 +12,12 @@ Animated, narrated videos, made with [HyperFrames](https://github.com/heygen-com
 | `chem34-c-energy-calcs` | Chemistry 3/4: Energy calculations and efficiency |
 | `chem34-c-calorimetry-fuel` | Chemistry 3/4: Measuring energy with water |
 | `chem34-c-solution-calorimetry` | Chemistry 3/4: Solution calorimetry and calibration |
+| `chem34-c-redox` | Chemistry 3/4: Redox reactions and oxidation numbers |
+| `chem34-c-half-equations` | Chemistry 3/4: Writing half-equations |
+| `chem34-c-galvanic` | Chemistry 3/4: Primary galvanic cells |
+| `chem34-c-echem-series` | Chemistry 3/4: Using the electrochemical series |
+| `chem34-c-fuel-cells` | Chemistry 3/4: Fuel cells |
+| `chem34-c-faraday-cells` | Chemistry 3/4: Faraday's laws for galvanic and fuel cells |
 | `eng34-units12` | English Language: Units 1 and 2 for Units 3 and 4 |
 
 Run these inside a lesson folder:
