@@ -1,0 +1,634 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:04.060
+Look at the back of a phone battery, and you'll find a number.
+
+00:00:04.120 --> 00:00:05.727
+Something like four thousand mAh.
+
+00:00:06.027 --> 00:00:09.187
+What is that number, really? It's a count of electrons.
+
+00:00:09.517 --> 00:00:11.274
+It's telling you how many electrons the
+
+00:00:11.274 --> 00:00:13.121
+battery can push out before it goes flat.
+
+00:00:13.821 --> 00:00:16.838
+And it's a lot. It's about ninety thousand, billion, billion.
+
+00:00:17.138 --> 00:00:19.248
+So nobody is going to count them one by one.
+
+00:00:19.848 --> 00:00:22.528
+But you can work it out, with a clock, and one little meter.
+
+00:00:23.088 --> 00:00:25.681
+And once you know how many electrons went past, you
+
+00:00:25.681 --> 00:00:28.273
+know exactly how much of the chemicals got used up.
+
+00:00:29.623 --> 00:00:30.603
+Let's start with the current.
+
+00:00:31.243 --> 00:00:33.883
+Imagine you're standing next to a road, counting cars.
+
+00:00:33.923 --> 00:00:38.143
+If ten cars go past every second, that's the flow. That's what current is.
+
+00:00:38.203 --> 00:00:39.906
+It's how much charge goes past, every second.
+
+00:00:40.206 --> 00:00:44.699
+We measure charge in coulombs. And one amp means one coulomb, every second.
+
+00:00:45.399 --> 00:00:48.086
+So if you know the flow, and you know how long you
+
+00:00:48.086 --> 00:00:50.719
+stood there, you can find out how many went past.
+
+00:00:51.379 --> 00:00:52.372
+You just multiply.
+
+00:00:52.672 --> 00:00:56.914
+Charge, equals current, times time. Q = It.
+
+00:00:57.614 --> 00:01:00.904
+But the time has to be in seconds. Not minutes, and not hours.
+
+00:01:01.194 --> 00:01:03.495
+That's the mistake nearly everyone makes at least once.
+
+00:01:05.045 --> 00:01:06.835
+Let's make sure that never happens to you.
+
+00:01:07.245 --> 00:01:09.928
+I'll give you a time, and you turn it into seconds.
+
+00:01:10.228 --> 00:01:11.136
+Twenty minutes.
+
+00:01:15.436 --> 00:01:18.095
+Twenty times sixty. 1200 seconds.
+
+00:01:18.395 --> 00:01:19.236
+Three hours.
+
+00:01:23.536 --> 00:01:27.816
+Three times sixty is a hundred and eighty minutes. Times sixty again.
+
+00:01:28.546 --> 00:01:33.531
+10 800 seconds. Or you can just remember that one hour is 3600.
+
+00:01:34.231 --> 00:01:35.683
+One hour and a quarter.
+
+00:01:40.983 --> 00:01:44.394
+That's 75 minutes. Times sixty. 4500.
+
+00:01:44.694 --> 00:01:47.204
+And it's worth knowing roughly what a coulomb looks like.
+
+00:01:47.494 --> 00:01:49.614
+A phone that's charging takes about two amps.
+
+00:01:49.914 --> 00:01:52.154
+So two coulombs go past every second.
+
+00:01:52.164 --> 00:01:56.244
+In a minute, that's a hundred and twenty. In an hour, it's 7200.
+
+00:01:56.694 --> 00:01:59.056
+So real answers are usually in the thousands.
+
+00:01:59.856 --> 00:02:02.441
+If you get a charge of two coulombs, for something that
+
+00:02:02.441 --> 00:02:04.744
+ran all afternoon, you forgot to change the time.
+
+00:02:05.494 --> 00:02:08.664
+So now we've got a charge. But chemistry runs on moles.
+
+00:02:08.934 --> 00:02:11.798
+So how many coulombs are there, in one mole of electrons?
+
+00:02:12.098 --> 00:02:15.828
+It's like counting coins at a bank. They don't count them.
+
+00:02:16.298 --> 00:02:17.618
+They weigh the bag.
+
+00:02:17.898 --> 00:02:19.056
+If you know what one coin weighs, you divide,
+
+00:02:19.056 --> 00:02:20.009
+and that's how many coins you've got.
+
+00:02:20.309 --> 00:02:23.479
+So we need to know the charge on one mole of electrons.
+
+00:02:23.509 --> 00:02:25.909
+And it's 96 500 coulombs.
+
+00:02:25.949 --> 00:02:28.551
+It's called Faraday's constant, and it's in your data book.
+
+00:02:29.251 --> 00:02:33.401
+So take the total charge, and divide it by 96 500.
+
+00:02:33.701 --> 00:02:36.219
+And you've got moles of electrons. Q/F.
+
+00:02:37.769 --> 00:02:39.029
+Now we need one more link.
+
+00:02:39.299 --> 00:02:41.914
+How do you get from electrons, to the actual chemical?
+
+00:02:42.214 --> 00:02:45.034
+That's what the half equation is for. Look at zinc.
+
+00:02:45.144 --> 00:02:47.104
+Zinc, makes zinc two plus, plus two electrons.
+
+00:02:47.554 --> 00:02:49.736
+So each zinc atom gives two electrons.
+
+00:02:50.036 --> 00:02:53.886
+So if you counted ten electrons, how many zinc atoms is that? Five.
+
+00:02:53.986 --> 00:02:54.898
+You divide by two.
+
+00:02:55.598 --> 00:02:58.168
+For silver, it's one electron each.
+
+00:02:58.658 --> 00:03:01.393
+So ten electrons means ten silver atoms.
+
+00:03:01.693 --> 00:03:04.783
+And for oxygen in a fuel cell, it takes four electrons.
+
+00:03:05.113 --> 00:03:08.734
+So you'd divide by four. The half equation always tells you.
+
+00:03:10.284 --> 00:03:12.294
+This is the step where most marks get lost.
+
+00:03:12.594 --> 00:03:14.444
+So let's practise just this one.
+
+00:03:14.904 --> 00:03:17.669
+I'll give you a half equation, and you tell me what to divide by.
+
+00:03:17.969 --> 00:03:20.939
+Aluminium, makes aluminium three plus, plus three electrons.
+
+00:03:21.339 --> 00:03:25.934
+You've got six moles of electrons. How much aluminium?
+
+00:03:30.234 --> 00:03:32.461
+Divide by three. Two moles.
+
+00:03:33.061 --> 00:03:36.451
+Methanol, in a fuel cell. It gives six electrons.
+
+00:03:36.761 --> 00:03:39.824
+You've got three moles of electrons. How much methanol?
+
+00:03:44.124 --> 00:03:47.090
+Divide by six. 0.50 of a mole.
+
+00:03:47.390 --> 00:03:48.150
+And a sneaky one.
+
+00:03:48.990 --> 00:03:51.494
+How many moles of electrons does it take, to make
+
+00:03:51.494 --> 00:03:53.691
+one mole of water, in a hydrogen fuel cell?
+
+00:03:59.991 --> 00:04:02.951
+The oxygen line says that four electrons make two waters.
+
+00:04:03.201 --> 00:04:06.063
+So for one water, it's half of that. Two.
+
+00:04:06.863 --> 00:04:08.343
+So look at both numbers.
+
+00:04:08.893 --> 00:04:12.693
+The one in front of the electrons, and the one in front of your chemical.
+
+00:04:12.773 --> 00:04:14.203
+Four electrons, to two waters.
+
+00:04:14.593 --> 00:04:16.670
+Don't just grab the biggest number that you can see.
+
+00:04:17.420 --> 00:04:18.872
+So let's put the whole chain together.
+
+00:04:19.172 --> 00:04:20.962
+Start with the current, and the time.
+
+00:04:21.302 --> 00:04:23.225
+Multiply them, and that's the charge.
+
+00:04:23.525 --> 00:04:27.342
+Divide by 96 500, and that's the moles of electrons.
+
+00:04:27.642 --> 00:04:30.420
+Use the half equation, and that's the moles of your chemical.
+
+00:04:30.720 --> 00:04:32.490
+And then it's the same as always.
+
+00:04:32.510 --> 00:04:34.300
+Times the molar mass, if they want grams.
+
+00:04:34.560 --> 00:04:37.282
+Or times 24.8, if they want litres of gas.
+
+00:04:37.982 --> 00:04:41.852
+Four small steps. And in an exam, each one can be worth a mark.
+
+00:04:42.132 --> 00:04:44.759
+So write down every step, even the easy ones.
+
+00:04:46.309 --> 00:04:49.859
+Let's try it. A battery with a zinc electrode runs a little light.
+
+00:04:50.079 --> 00:04:53.159
+The current is 0.150 amps, and it's left on for five hours.
+
+00:04:53.479 --> 00:04:54.773
+How much zinc gets used up?
+
+00:04:55.073 --> 00:04:59.023
+Step one. Five hours, in seconds. Times 60, times 60.
+
+00:04:59.223 --> 00:05:00.676
+That's 18 000 seconds.
+
+00:05:00.976 --> 00:05:07.108
+So the charge is 0.150, times 18 000. That's 2700 coulombs.
+
+00:05:07.408 --> 00:05:14.432
+Step two. Divide by 96 500. That's 0.0280 moles of electrons.
+
+00:05:15.032 --> 00:05:21.471
+Step three. Zinc gives two electrons. So halve it. 0.0140 moles of zinc.
+
+00:05:21.771 --> 00:05:26.764
+Step four. Times 65.4. That's 0.915 grams.
+
+00:05:27.464 --> 00:05:30.339
+So five hours of light, for less than one gram of zinc.
+
+00:05:31.889 --> 00:05:34.519
+And what if they ask about the other electrode?
+
+00:05:34.549 --> 00:05:37.969
+Say that battery had copper ions on the other side, and copper was building up.
+
+00:05:38.419 --> 00:05:39.604
+How much copper would there be?
+
+00:05:44.904 --> 00:05:47.134
+Here's the nice thing. It's one circuit.
+
+00:05:47.484 --> 00:05:50.314
+Every electron that leaves the zinc has to arrive at the copper.
+
+00:05:50.674 --> 00:05:53.568
+It's the same electrons. So you don't have to start again.
+
+00:05:54.268 --> 00:05:58.578
+We've already got 0.0280 moles of electrons. Copper two plus takes two.
+
+00:05:58.898 --> 00:06:01.398
+So that's 0.0140 moles of copper.
+
+00:06:02.008 --> 00:06:05.904
+Times 63.5, and it's 0.888 grams.
+
+00:06:06.504 --> 00:06:10.614
+And if it was silver on the other side? Silver only takes one electron.
+
+00:06:10.724 --> 00:06:15.034
+So it'd be 0.0280 moles of silver. Times 107.9.
+
+00:06:15.054 --> 00:06:15.714
+That's just over three grams.
+
+00:06:16.014 --> 00:06:19.824
+The same electrons. But more than three times as many grams.
+
+00:06:20.294 --> 00:06:22.799
+Because silver's heavier, and it only needs one.
+
+00:06:23.599 --> 00:06:26.549
+So moles of electrons is like the middle of a bridge.
+
+00:06:27.169 --> 00:06:30.899
+Whichever side they ask about, you go to the middle first, and then across.
+
+00:06:31.649 --> 00:06:34.849
+Now a hydrogen fuel cell. It gives two amps, for one hour.
+
+00:06:34.999 --> 00:06:36.929
+What volume of hydrogen does it use?
+
+00:06:37.229 --> 00:06:42.781
+One hour is 3600 seconds. Times two amps, and that's 7200 coulombs.
+
+00:06:43.081 --> 00:06:48.950
+Divide by 96 500. 0.0746 moles of electrons.
+
+00:06:49.250 --> 00:06:51.560
+Each hydrogen molecule gives two electrons.
+
+00:06:52.070 --> 00:06:56.070
+So halve it, and it's 0.0373 moles of hydrogen.
+
+00:06:56.370 --> 00:07:01.770
+And it's a gas, so times 24.8. That's 0.925 litres.
+
+00:07:02.160 --> 00:07:03.823
+That's nearly a one litre bottle full.
+
+00:07:04.523 --> 00:07:08.493
+And what about the oxygen? Oxygen takes four electrons, not two.
+
+00:07:08.973 --> 00:07:12.462
+So for the same electrons, you only need half as much oxygen.
+
+00:07:14.012 --> 00:07:15.792
+Let's do a bigger one, with the oxygen in it.
+
+00:07:16.392 --> 00:07:18.252
+A drone runs on a hydrogen fuel cell.
+
+00:07:18.612 --> 00:07:20.862
+It takes twelve amps, for 25.0 minutes.
+
+00:07:21.142 --> 00:07:23.812
+What volume of oxygen does it use? Pause it, and have a go.
+
+00:07:30.112 --> 00:07:35.892
+Time first. 25.0 times sixty is 1500 seconds. Times twelve amps.
+
+00:07:36.112 --> 00:07:37.612
+18 000 coulombs.
+
+00:07:37.912 --> 00:07:42.902
+Divide by 96 500. That's 0.187 moles of electrons.
+
+00:07:43.502 --> 00:07:50.783
+Now, it's the oxygen. Four electrons each. So divide by four. 0.0466 moles.
+
+00:07:51.083 --> 00:07:54.927
+And times 24.8. That's 1.16 litres.
+
+00:07:55.727 --> 00:07:59.427
+And how much hydrogen did it use? Divide by two instead of four.
+
+00:08:00.027 --> 00:08:05.748
+0.0933 moles. That's less than a fifth of a gram. For 25 minutes of flying.
+
+00:08:06.048 --> 00:08:08.248
+In real life, it'd use more than that.
+
+00:08:08.708 --> 00:08:12.428
+Some of the energy turns into heat, and a bit of gas always leaks away.
+
+00:08:12.988 --> 00:08:15.545
+So if they ask why the real number is bigger, that's why.
+
+00:08:16.295 --> 00:08:18.145
+Sometimes the question runs the other way.
+
+00:08:18.325 --> 00:08:21.772
+You know how much chemical you've got, and they ask how long it'll last.
+
+00:08:22.072 --> 00:08:24.992
+Then you just walk back along the chain, and turn each step around.
+
+00:08:25.442 --> 00:08:27.103
+Where you divided, now you multiply.
+
+00:08:27.403 --> 00:08:31.393
+Say you've got 1.30 grams of zinc, and it's running at half an amp.
+
+00:08:31.693 --> 00:08:36.730
+Divide by the molar mass. 0.0199 moles of zinc.
+
+00:08:37.030 --> 00:08:40.110
+Now times two, because each zinc gives two electrons.
+
+00:08:40.430 --> 00:08:42.810
+0.0398 moles of electrons.
+
+00:08:43.110 --> 00:08:47.525
+Times 96 500. And that's about 3800 coulombs.
+
+00:08:48.125 --> 00:08:52.755
+And then divide by the current. That gives you about 7700 seconds.
+
+00:08:53.255 --> 00:08:56.372
+Divide by 3600, and it's just over two hours.
+
+00:08:57.922 --> 00:09:02.631
+Now let's go back to that phone. 4000 mAh. What does it mean?
+
+00:09:02.931 --> 00:09:05.851
+It means it could give 4000 milliamps, for one hour.
+
+00:09:06.341 --> 00:09:09.334
+Milli means a thousandth. So that's four amps, for an hour.
+
+00:09:10.034 --> 00:09:16.488
+So now you know what to do. Four, times 3600 seconds. 14 400 coulombs.
+
+00:09:16.788 --> 00:09:22.181
+Divide by 96 500. That's 0.149 moles of electrons.
+
+00:09:22.481 --> 00:09:26.561
+And in a phone, it's lithium that gives the electrons. One each.
+
+00:09:26.761 --> 00:09:31.671
+So that's 0.149 moles of lithium. And lithium's very light. Times 6.9.
+
+00:09:32.121 --> 00:09:33.026
+About one gram.
+
+00:09:33.826 --> 00:09:36.696
+One gram of lithium, for a whole day on your phone.
+
+00:09:37.366 --> 00:09:39.521
+That's why it's in every phone in the world.
+
+00:09:39.821 --> 00:09:41.601
+Zinc would give two electrons each.
+
+00:09:42.181 --> 00:09:44.771
+But each zinc atom is more than nine times as heavy.
+
+00:09:45.371 --> 00:09:47.241
+So you'd need nearly five grams of it.
+
+00:09:47.631 --> 00:09:49.169
+And the voltage would be lower too.
+
+00:09:49.919 --> 00:09:52.384
+Here's one more kind, and it's my favourite,
+
+00:09:52.384 --> 00:09:54.457
+because it feels like detective work.
+
+00:09:54.757 --> 00:09:56.937
+A chromium solution has electrons going into it.
+
+00:09:57.487 --> 00:10:03.487
+Two amps, for 1930 seconds. And 0.693 grams of chromium builds up.
+
+00:10:03.527 --> 00:10:05.047
+What's the charge on the chromium ion?
+
+00:10:11.347 --> 00:10:14.977
+We don't know the half equation. So we can't use it.
+
+00:10:14.987 --> 00:10:15.476
+But we can find both ends.
+
+00:10:15.776 --> 00:10:24.076
+The electrons first. Two, times 1930, is 3860 coulombs. Divide by 96 500.
+
+00:10:24.506 --> 00:10:26.802
+Exactly 0.0400 moles.
+
+00:10:27.502 --> 00:10:35.042
+Now the chromium. 0.693, divided by 52.0. That's 0.0133 moles.
+
+00:10:35.342 --> 00:10:39.632
+So how many electrons did each chromium get? Divide one by the other.
+
+00:10:40.282 --> 00:10:40.713
+Three.
+
+00:10:41.013 --> 00:10:44.503
+So it needed three electrons, to turn into a plain atom.
+
+00:10:45.053 --> 00:10:47.037
+So it must have been chromium three plus.
+
+00:10:47.837 --> 00:10:50.937
+So it's the same chain, but the piece that's missing is in the middle.
+
+00:10:51.437 --> 00:10:53.512
+And you find it by coming in from both ends.
+
+00:10:54.262 --> 00:10:56.367
+Your turn. In the style of an exam.
+
+00:10:56.667 --> 00:10:59.457
+A delivery robot runs on a hydrogen fuel cell.
+
+00:10:59.817 --> 00:11:03.757
+It draws eight amps, for 45.0 minutes. Part (a). Calculate the charge.
+
+00:11:03.987 --> 00:11:07.347
+Part (b). What mass of hydrogen does it use? Part (c).
+
+00:11:07.717 --> 00:11:09.637
+The tank holds five grams of hydrogen.
+
+00:11:10.007 --> 00:11:11.726
+How many hours could the robot run for?
+
+00:11:12.026 --> 00:11:14.037
+Pause it, and write down the chain first.
+
+00:11:18.337 --> 00:11:21.367
+Part (a). 45 minutes is 2700 seconds.
+
+00:11:21.807 --> 00:11:25.308
+Times eight, and it's 21 600 coulombs.
+
+00:11:25.608 --> 00:11:31.248
+Part (b). Over 96 500, and that's 0.224 moles of electrons.
+
+00:11:31.578 --> 00:11:34.557
+Halve it, for the hydrogen. 0.112 moles.
+
+00:11:34.857 --> 00:11:39.484
+And the molar mass of H₂ is two. So it's 0.224 grams.
+
+00:11:40.084 --> 00:11:45.304
+Part (c). Now go backwards. Five grams is 2.50 moles of hydrogen.
+
+00:11:45.764 --> 00:11:47.301
+That's five moles of electrons.
+
+00:11:47.601 --> 00:11:53.261
+Times 96 500, and it's 482 500 coulombs.
+
+00:11:53.781 --> 00:11:58.953
+Divide by eight amps, and then by 3600. That's 16.8 hours.
+
+00:11:59.753 --> 00:12:04.293
+And does that make sense? In under an hour, it used about 0.2 of a gram.
+
+00:12:04.443 --> 00:12:07.581
+So five grams should last a lot longer. And it does.
+
+00:12:09.131 --> 00:12:10.680
+Three quick questions.
+
+00:12:10.980 --> 00:12:14.556
+One. What's the charge, if three amps flows for ten minutes?
+
+00:12:18.856 --> 00:12:22.474
+1800 coulombs. Did you turn the minutes into seconds?
+
+00:12:23.274 --> 00:12:26.114
+Two. You've got 0.20 moles of electrons.
+
+00:12:26.414 --> 00:12:29.775
+How many moles of copper two plus can they turn into copper?
+
+00:12:34.075 --> 00:12:36.946
+0.10. Each copper ion needs two.
+
+00:12:37.746 --> 00:12:41.546
+And three. The same electrons go to oxygen, in a fuel cell.
+
+00:12:42.206 --> 00:12:43.883
+How many moles of oxygen is that?
+
+00:12:48.183 --> 00:12:51.758
+0.050. Each oxygen molecule takes four.
+
+00:12:52.758 --> 00:12:54.808
+So that's how you count something you can't see.
+
+00:12:55.218 --> 00:12:57.845
+A current, and a clock, and a half equation.
+
+00:12:58.145 --> 00:13:00.175
+And so far, we've only asked how much.
+
+00:13:00.465 --> 00:13:02.685
+In the next part of the course, we ask how fast.
+
+00:13:02.965 --> 00:13:06.095
+Why does some food go off in a day, and some lasts for a year?
+
+00:13:06.335 --> 00:13:08.258
+That's rates of reaction, and it's next.
