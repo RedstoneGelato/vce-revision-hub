@@ -25,7 +25,7 @@ So from then on, the colour stops changing. That's equilibrium. (0.8)
 
 # 4. Watch the two speeds
 ## speeds
-Let's draw those two speeds on a graph. Be careful here. This isn't a graph of how much there is. It's a graph of how fast.
+Let's draw those two speeds on a graph. Be careful here. This graph doesn't show amounts. It shows speeds.
 The forward rate starts up high. All that clear gas is there, and it's all splitting. Then it comes down, as the clear gas gets used up. (0.3)
 The reverse rate starts at zero. There's nothing to join up yet. Then it climbs, as the brown gas builds up.
 And they meet. And from there, they run along together, as one flat line. That meeting point is equilibrium. (0.5)
@@ -52,7 +52,7 @@ So that's the proof. And it's a nice way to picture it, if you ever need to expl
 # 7. It has to be closed
 ## closed
 There's one rule. It only works if nothing can get in, or get out. A closed system.
-Open the bottle, and the gas escapes. Now there's nothing left to dive back in. So the carbon dioxide keeps leaving, and leaving, until your drink is flat.
+Open the bottle, and the gas escapes. Now there's nothing left to dive back in. So the gas just keeps escaping, until your drink is flat.
 It was trying to get to equilibrium the whole time. It just never got the chance. (0.8)
 
 # 8. Reading the graph
@@ -77,7 +77,7 @@ And did you notice that we didn't get two moles? We had enough to make two, and 
 ## poke
 Now what if the lines are flat, and then something suddenly happens?
 If one line jumps straight up, then somebody's added more of that one. You can't make a chemical that quickly with a reaction. Somebody must have tipped it in.
-Then all the lines start to curve. The system's been knocked off balance, and it's finding a new one. And then they go flat again. (0.3)
+Then all the lines start to curve. The system isn't balanced any more, and it's finding a new balance. And then they go flat again. (0.3)
 So a straight jump means, someone did something. A curve means, the reaction's catching up. And flat means equilibrium. You can read the whole story from that. (0.8)
 
 # 11. Four different pokes
@@ -87,15 +87,15 @@ Number one. Add some of one chemical. That line jumps up, by itself. And then ev
 Number two. Take some of one away. That line drops straight down, by itself. And then everything curves. (0.4)
 Number three. Squash it into a smaller box. Now everything gets more concentrated, at the same moment. So every line jumps up, all together. That's how you can tell. If all of them jump, somebody changed the volume.
 Number four. Change the temperature. Does anything jump? (4)
-No. You didn't add anything, and you didn't squash anything. So there's no jump at all. The lines just start to curve, out of nowhere. (0.5)
-So it's like being a detective. One line jumps. Somebody added it, or took it away. All of them jump. It was the volume. None of them jump. It was the temperature.
+No. You didn't add anything, and you didn't squash anything. So there's no jump at all. The lines just start to curve, all on their own. (0.5)
+So it's like being a detective. If one line jumps, somebody changed the amount of that chemical. If they all jump, it was the volume. And if there's no jump, it was the temperature.
 And what about a catalyst? If it's already at equilibrium, and you add a catalyst, you'd see nothing at all. The lines just stay flat.
 
 # 12. Fast isn't far
 ## extent
 There are two words here that sound alike, and they're not. Rate, and extent.
 Rate is how fast you get there. Extent is how far you go. (0.3)
-Think of two people walking to the shops. One runs, and the other one strolls. They go at different rates. But they both end up at the same shop.
+Two people set off for the same shop. One runs, and the other one strolls. They go at different rates. But they both end up in the same place.
 A catalyst is like running. It speeds up the forward reaction and the reverse reaction, by the same amount. So you get to equilibrium sooner. But it's the same equilibrium. You don't get any more product. (0.4)
 If you want to change where you end up, you need to do something else. And that's coming soon. (0.8)
 
@@ -115,13 +115,13 @@ At equilibrium, the reaction has stopped. No. Say, the forward and reverse react
 At equilibrium, the amounts are equal. No. Say, the concentrations are constant.
 The concentrations of the reactants and the products are constant, so the rates are constant. Well, that's true. But it isn't enough. You've got to say that the two rates are equal to each other. (0.4)
 And, it was an open system, but it reached equilibrium. No. If something's getting out, it can't.
-So here's a whole answer, and you can use it every time. In a closed system, the forward and reverse reactions continue at equal rates. So the concentrations of all the species stay constant.
+So here's a whole answer, and you can use it every time. In a closed system, the forward reaction and the reverse reaction continue, at equal rates. So the concentrations of all the species stay constant.
 Closed. Equal rates. Constant concentrations. Three ideas, in two sentences.
 
 # 15. An exam question
 ## exam
 Your turn. In the style of an exam.
-Carbon monoxide and hydrogen react to make methanol, and it's reversible. One carbon monoxide, plus two hydrogen, makes one methanol. In a one litre vessel, there's one mole of carbon monoxide, and two moles of hydrogen. At equilibrium, there's {nought point four|0.40} moles of methanol. Part {A|(a)}. How much carbon monoxide, and how much hydrogen, is left? Part {B|(b)}. Describe what happens to the forward and reverse rates, from the start, until equilibrium. Part {C|(c)}. A student says, the reaction has stopped. Is that right?
+Carbon monoxide and hydrogen react to make methanol, and it's reversible. One carbon monoxide, plus two hydrogen, makes one methanol. In a one litre vessel, there's one mole of carbon monoxide, and two moles of hydrogen. At equilibrium, there's {nought point four|0.40} moles of methanol. Part {A|(a)}. How much carbon monoxide, and how much hydrogen, is left? Part {B|(b)}. Before equilibrium, what happens to the forward rate, and what happens to the reverse rate? Part {C|(c)}. At equilibrium, has the reaction stopped?
 Pause it, and have a go. (4)
 
 Part {A|(a)}. To make {nought point four|0.40} of methanol, you use {nought point four|0.40} of carbon monoxide. So {nought point six|0.60} is left. And you use twice as much hydrogen. That's {nought point eight|0.80}. So {one point two|1.20} is left.
