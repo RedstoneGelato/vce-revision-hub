@@ -45,7 +45,7 @@ The quick way is to add up the numbers on the product side, and take away the nu
 ## unitquiz
 Let's make that automatic. I'll show you an equation, and you tell me the units.
 Two {S O two|SO₂}, plus {O two|O₂}, makes two {S O three|SO₃}. (4)
-Two on the product side. Three on the reactant side. Two take away three is minus one. So it's {M to the minus one|M⁻¹}. (0.3)
+The products have a power of two. The reactants add up to three. Two take away three is minus one. So it's {M to the minus one|M⁻¹}. (0.3)
 One {N two O four|N₂O₄}, makes two {N O two|NO₂}. (4)
 Two, take away one, is one. So it's just {M|M}.
 And iron three plus, plus thiocyanate, makes one red ion. (4)
@@ -100,7 +100,7 @@ When you do change the temperature, which way does it go? That depends on {delta
 ## holds
 I want to prove that to you, because it sounds a bit like magic.
 Here's the simplest reaction there is. A turns into B, and it's reversible. The {K C|Kc} is four. So at equilibrium, there's always four times as much B as A.
-Say there's one of A, and four of B. Four over one is four. It's happy. (0.4)
+Say there's one of A, and four of B. Divide them, and you get four. It's happy. (0.4)
 Now I come along, and I tip in five more of B. So now there's nine of B, and one of A. Nine over one is nine. That's too much B. So it goes backwards. Some of the B turns into A.
 How much? Well, there are ten altogether. It needs four times as much B as A. So it ends up with two of A, and eight of B. (0.5)
 Eight over two. It's four again.
@@ -129,7 +129,7 @@ And if you get mixed up, just ask yourself one thing. Have I got too much on the
 # 15. An exam question
 ## exam
 Your turn. In the style of an exam.
-Two {S O two|SO₂}, plus oxygen, makes two {S O three|SO₃}. At a certain temperature, {K C|Kc} is {twenty-five|25}. Part {A|(a)}. Write the expression for {K C|Kc}, and work out its units. Part {B|(b)}. At one moment, the concentrations are these. Sulfur dioxide is {nought point two|0.20}. Oxygen is {nought point one|0.10}. And sulfur trioxide is {nought point four|0.40}. Which way will the reaction go? Part {C|(c)}. Turn the equation around. What's its {K C|Kc} now?
+Two {S O two|SO₂}, plus oxygen, makes two {S O three|SO₃}. At a certain temperature, {K C|Kc} is {twenty-five|25}. Part {A|(a)}. Write the expression for {K C|Kc}, and work out its units. Part {B|(b)}. At one moment, there's {nought point one|0.10} molar oxygen. There's twice as much sulfur dioxide, so {nought point two|0.20}. And the sulfur trioxide is at {nought point four|0.40}. Which way will the reaction go? Part {C|(c)}. Turn the equation around. What's its {K C|Kc} now?
 Pause it, and try all three. (5)
 
 Part {A|(a)}. {S O three|SO₃} squared, on the top. {S O two|SO₂} squared, times oxygen, on the bottom. The top is M squared, and the bottom is M cubed. So the units are M to the minus one.

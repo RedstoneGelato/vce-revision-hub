@@ -2,6 +2,7 @@
 Needs whisper.cpp: WHISPER=/path/to/whisper-cli, MODEL=/path/to/ggml-small.en.bin. Spelling differences are normal; look for wrong words."""
 import json, os, re, subprocess, sys, tempfile, difflib, soundfile as sf, numpy as np
 from pick import listen
+from digits import digits
 T = json.load(open("timings.json"))["lines"]; w, sr = sf.read("assets/voice.wav", dtype="float32"); only = sys.argv[1:]
 NUM = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), range(13)))
 n = lambda s: [str(NUM.get(x, x)) for x in re.sub(r"[^a-z0-9 ]", "", re.sub(r"[-–—]", " ", s.lower())).split()]
@@ -22,9 +23,9 @@ def hear(L, groups):
 SAME = [("k c", "kc"), ("p h", "ph"), ("any more", "anymore"), ("sulfur", "sulphur"), ("litres", "liters"), ("litre", "liter"), ("s l c", "slc"), ("i p a", "ipa"), ("metres", "meters")]  # spellings, not mistakes
 def diff(l, h):
     A, B = n(l["text"]), n(h); d = [(" ".join(A[i:j]), " ".join(B[k:m])) for op, i, j, k, m in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes() if op != "equal"]
-    return [x for x in d if not re.search(r"\d", x[1]) and x not in SAME]
+    return [(f"digits {digits(l['text'])}", digits(h))] * (digits(l["text"]) != digits(h)) + [x for x in d if not re.search(r"\d", x[1]) and x not in SAME]
 L = [l for l in T if not only or any(l["text"].startswith(o) for o in only)]
-C, R = "voice-cache/heard.json", json.load(open("retakes.json")) if os.path.exists("retakes.json") else {}  # verdicts on takes already heard, so a retake only costs its own line
+C, R = "voice-cache/heard2.json", json.load(open("retakes.json")) if os.path.exists("retakes.json") else {}  # verdicts on takes already heard, so a retake only costs its own line
 seen = json.load(open(C)) if os.path.exists(C) and not only else {}; key = lambda l: f'{next((v for k, v in R.items() if l["text"].startswith(k)), "")}|{l["text"]}'
 for l in L:
     if seen.get(key(l)): print(seen[key(l)])

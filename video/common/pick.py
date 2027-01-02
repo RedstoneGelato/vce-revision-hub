@@ -2,6 +2,7 @@
 Same WHISPER and MODEL settings as hear.py. Run voice.py and hear.py again afterwards."""
 import difflib, json, os, re, subprocess, sys, tempfile
 import speaker
+from digits import digits
 SAY = {"+": " plus ", "%": " percent ", "=": " equals ", "×": " times ", "÷": " over ", "°": " degrees ", "→": " ", "&": " and "}
 SAME = [("isation", "ization"), ("ise", "ize"), ("ising", "izing"), ("our", "or"), ("practise", "practice"), ("litre", "liter"), ("metre", "meter"), ("grey", "gray"), ("millilitres", "ml"), ("mils", "ml"), ("anymore", "any more"), ("setup", "set up")]
 DIGIT = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), range(13)))
@@ -16,8 +17,8 @@ def flat(s):
     for a, b in SAME: s = s.replace(a.replace(" ", ""), b.replace(" ", ""))
     return s
 def score(text, heard):
-    """0 when the words match; roughly the number of wrong letters otherwise. Numbers are skipped: they are written in too many ways."""
-    A, B, v = norm(text), norm(heard), 0
+    """0 when the words match; roughly the number of wrong letters otherwise. Numbers are compared digit by digit."""
+    A, B, v = norm(text), norm(heard), 9 * (digits(text) != digits(heard))  # a wrong or repeated number
     for op, i, j, k, m in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
         a, b = " ".join(A[i:j]), " ".join(B[k:m])
         if op != "equal" and len(NEG & set(A[i:j])) != len(NEG & set(B[k:m])): v += 9  # a lost or added "not" turns the sentence round
@@ -50,7 +51,7 @@ def record(jobs):
         try: os.wait()
         except ChildProcessError: break
 if __name__ == "__main__":
-    R = speaker.retakes(); seen = json.load(open("voice-cache/heard.json")); now = [speaker.spoken(r) for r in open("script.txt", encoding="utf8") if r.strip() and r[0] != "#"]
+    R = speaker.retakes(); seen = json.load(open("voice-cache/heard2.json")); now = [speaker.spoken(r) for r in open("script.txt", encoding="utf8") if r.strip() and r[0] != "#"]
     doubt = [t for t in now if seen.get(f"{next((v for k, v in R.items() if t.startswith(k)), '')}|{t}")]
     with tempfile.TemporaryDirectory() as tmp:
         best = {t: (s, speaker.seed_for(t, R)) for t in doubt for s in rate([t], speaker.seed_for(t, R), tmp)}
