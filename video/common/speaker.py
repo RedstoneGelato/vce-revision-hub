@@ -17,7 +17,7 @@ def load():
     est.forward = half
     gc.collect(); ctypes.CDLL("libc.so.6").malloc_trim(0)  # hand back the full-size weights, or four recorders do not fit in 16 GB
 def pieces(text, most=170):
-    """A long line is spoken a few sentences at a time: past about 15 seconds the voice starts to repeat and drop phrases."""
+    """A long line is spoken a few sentences at a time: past about 15 seconds the voice starts to repeat and drop phrases. The last three retakes (seeds over 40) go one sentence at a time: a sentence that fails in its paragraph often works alone."""
     if len(text) < 1.4 * most: return [text]
     out = [""]
     for q in re.split(r"(?<=[.?]) +", text):
@@ -32,7 +32,7 @@ def speak(text, seed=SEED, folder="."):
     if not os.path.exists(f):
         if model is None: load()
         torch.manual_seed(seed); os.makedirs(os.path.dirname(f), exist_ok=True); a = time.time()
-        w = torch.cat([x for p in pieces(text) for x in (model.generate(p, exaggeration=EXPRESS, cfg_weight=0.45), torch.zeros(1, int(.35 * model.sr)))][:-1], 1)
+        w = torch.cat([x for p in pieces(text, 170 if seed < 40 else 0) for x in (model.generate(p, exaggeration=EXPRESS, cfg_weight=0.45), torch.zeros(1, int(.35 * model.sr)))][:-1], 1)
         sf.write(f + ".part", w[0].numpy(), model.sr, format="WAV"); os.replace(f + ".part", f); print(round(w.shape[1]/model.sr, 1), "s in", round(time.time()-a), text[:60], flush=True)
     return sf.read(f, dtype="float32")
 def retakes(folder="."):  # retakes.json: {"start of a line": another seed}
