@@ -125,7 +125,7 @@ Let's try a harder one, the kind you'd see in an exam. A bottle of sports drink 
 Start with the energy. Glucose is a carbohydrate, so {thirty|30} times {sixteen|16} is {four hundred and eighty|480} {kilojoules|kJ}.
 Now the time. {Four hundred and eighty|480} divided by {fifteen hundred|1500} is {nought point three two|0.32}.
 Careful, though. That isn't {thirty-two|32} minutes. It's {nought point three two|0.32} of an hour. So multiply by {sixty|60}, and you get about {nineteen|19} minutes.
-A whole bottle, for nineteen minutes of running. (0.7)
+So a whole bottle is gone in less than twenty minutes of running. (0.7)
 
 Now, some of you are thinking, hang on. Glucose is just a chemical. Couldn't I do this with moles? And yes, you could.
 {Thirty|30} grams, divided by {one hundred and eighty|180} grams per mole, is one sixth of a mole. Times {two thousand, eight hundred and three|2803}, and you get {four hundred and sixty-seven|467} {kilojoules|kJ}.

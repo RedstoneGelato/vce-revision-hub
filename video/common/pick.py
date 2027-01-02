@@ -2,7 +2,7 @@
 Same WHISPER and MODEL settings as hear.py. Run voice.py and hear.py again afterwards."""
 import difflib, json, os, re, subprocess, sys, tempfile
 import speaker
-from digits import digits
+from digits import differ
 SAY = {"+": " plus ", "%": " percent ", "=": " equals ", "×": " times ", "÷": " over ", "°": " degrees ", "→": " ", "&": " and "}
 SAME = [("isation", "ization"), ("ise", "ize"), ("ising", "izing"), ("our", "or"), ("practise", "practice"), ("litre", "liter"), ("metre", "meter"), ("grey", "gray"), ("millilitres", "ml"), ("mils", "ml"), ("anymore", "any more"), ("setup", "set up")]
 DIGIT = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), range(13)))
@@ -18,7 +18,7 @@ def flat(s):
     return s
 def score(text, heard):
     """0 when the words match; roughly the number of wrong letters otherwise. Numbers are compared digit by digit."""
-    A, B, v = norm(text), norm(heard), 9 * (digits(text) != digits(heard))  # a wrong or repeated number
+    A, B, v = norm(text), norm(heard), 9 * bool(differ(text, heard))  # a wrong or repeated number
     for op, i, j, k, m in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
         a, b = " ".join(A[i:j]), " ".join(B[k:m])
         if op != "equal" and len(NEG & set(A[i:j])) != len(NEG & set(B[k:m])): v += 9  # a lost or added "not" turns the sentence round

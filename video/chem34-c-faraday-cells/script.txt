@@ -85,7 +85,7 @@ So moles of electrons is like the middle of a bridge. Whichever side they ask ab
 # 10. A fuel cell
 ## fuelcell
 Now a hydrogen fuel cell. It gives two amps, for one hour. What volume of hydrogen does it use?
-One hour is {thirty-six hundred|3600} seconds. Times two amps, and that's {seventy-two hundred|7200} {coulombs|coulombs}.
+One hour is {thirty-six hundred|3600} seconds. Times two amps, and that's {seven thousand, two hundred|7200} {coulombs|coulombs}.
 Divide by {ninety-six thousand, five hundred|96 500}. {Nought point nought seven four six|0.0746} moles of electrons.
 Each hydrogen molecule gives two electrons. So halve it, and it's {nought point nought three seven three|0.0373} moles of hydrogen.
 And it's a gas, so times {twenty-four point eight|24.8}. That's {nought point nine two five|0.925} litres. That's nearly a one litre bottle full. (0.4)
