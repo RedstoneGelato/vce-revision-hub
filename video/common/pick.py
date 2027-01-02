@@ -7,6 +7,7 @@ SAY = {"+": " plus ", "%": " percent ", "=": " equals ", "×": " times ", "÷": 
 SAME = [("isation", "ization"), ("ise", "ize"), ("ising", "izing"), ("our", "or"), ("practise", "practice"), ("litre", "liter"), ("metre", "meter"), ("grey", "gray"), ("millilitres", "ml"), ("mils", "ml"), ("anymore", "any more"), ("setup", "set up")]
 DIGIT = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), range(13)))
 NEG = set("not never no cant dont wont isnt doesnt didnt arent wasnt couldnt wouldnt havent hasnt without".split())
+TWINS = [set(x.split()) for x in ("chlorine chloride", "bromine bromide", "iodine iodide", "fluorine fluoride", "sulfate sulfite sulfide", "nitrate nitrite nitride", "ammonia ammonium", "anode cathode", "oxidation reduction", "oxidised reduced", "oxidising reducing", "endothermic exothermic", "ester ether")]  # one letter away from a different chemical or the opposite idea
 def norm(s):
     s = re.sub(r"[-−](?=\d)", " minus ", s.lower())
     for a, b in SAY.items(): s = s.replace(a, b)
@@ -24,6 +25,7 @@ def score(text, heard):
         a, b = " ".join(A[i:j]), " ".join(B[k:m])
         if op != "equal" and len(NEG & set(A[i:j])) != len(NEG & set(B[k:m])): v += 9  # a lost or added "not" turns the sentence round
         if op == "equal" or re.search(r"\d", b) or flat(a) == flat(b) or (not b and not set(A[i:j]) - {"plus", "minus", "equals", "over", "times", "percent"}): continue
+        if any(t & set(a.split()) and (t - set(a.split())) & set(b.replace("sulph", "sulf").split()) for t in TWINS): v += 9
         r = difflib.SequenceMatcher(None, flat(a), flat(b)).ratio(); v += 0 if r > .84 else max(len(flat(a)), len(flat(b))) * (1 - r)
         if r < .7 and len(flat(b)) > 3 and set(B[k:m]) <= set(A): v += 8  # it said other words of the same line: "reduction is loss" for "reduction is gain", or a phrase twice
     return v

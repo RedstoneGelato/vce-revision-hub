@@ -91,7 +91,7 @@ So they put a membrane down the middle. It lets the sodium ions through. But it 
 # 12. Following the salt water
 ## brine
 Let's go through that salt water one properly, because it's got everything in it.
-Strong salt water goes in on the left. At the anode, chloride gives up its electrons. Two chloride, makes chlorine, plus two electrons. And it has to be strong, or you'd get oxygen instead. (0.4)
+Strong salt water goes in on the left. At the anode, chloride gives up its electrons. That leaves you with chlorine gas. And it has to be strong, or you'd get oxygen instead. (0.4)
 On the right, at the cathode, it's sodium ions, or water. And water wins. Two water, plus two electrons, makes hydrogen, plus two hydroxide.
 So now there's a problem. On the left, you've used up negative ions, so there are sodium ions left over. And on the right, you've made hydroxide, so that side's too negative. (0.5)
 So the sodium ions go through the membrane. They're positive, and it only lets positive ones through. They meet the hydroxide on the other side. And that's sodium hydroxide, ready to sell.
