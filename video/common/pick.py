@@ -11,7 +11,8 @@ def norm(s):
     s = re.sub(r"[-−](?=\d)", " minus ", s.lower())
     for a, b in SAY.items(): s = s.replace(a, b)
     s = re.sub(r"\bnumber (?=(one|two|three|four|five|six|seven|eight|nine|ten)\b)", "", s)  # heard as "1."
-    return [str(DIGIT.get(x, x)) for x in re.sub(r"[^a-z0-9 ]", "", re.sub(r"[-–—/]", " ", s)).split()]
+    s = re.sub(r"(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])", " ", re.sub(r"[^a-z0-9 ]", "", re.sub(r"[-–—/]", " ", s)))
+    return [str(DIGIT.get(x, x)) for x in re.sub(r"\b([b-hj-z]) (?=[b-z]\b)", r"\1", s).split()]  # N O is heard as NO, C R two as Cr2
 def flat(s):
     s = s.replace(" ", "")
     for a, b in SAME: s = s.replace(a.replace(" ", ""), b.replace(" ", ""))

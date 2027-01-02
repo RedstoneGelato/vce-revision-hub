@@ -70,7 +70,7 @@ Zinc's below it. So it's downhill. Zinc gives away its electrons, and the {H plu
 But copper's above zero. So it's uphill, and the acid can't touch it.
 So that zero line's really handy. Any metal below it will fizz in acid. And any metal above it won't. That's iron, nickel, zinc, and aluminium on one side. And copper, silver, and gold on the other. (0.5)
 Let's write the equation for iron. The taker's line goes forwards. Two {H plus|H⁺}, plus two electrons, makes hydrogen. The iron line gets flipped. Iron, makes iron two plus, plus two electrons.
-Two, and two. They already match. So it's iron, plus two {H plus|H⁺}, makes iron two plus, plus hydrogen. Three steps, and you've explained why a steel bridge hates acid rain.
+Both of them are two. They already match. So it's iron, plus two {H plus|H⁺}, makes iron two plus, plus hydrogen. Three steps, and you've explained why a steel bridge hates acid rain.
 
 # 9. Finding the voltage
 ## volts

@@ -19,7 +19,7 @@ And if you keep on heating it, it goes all the way. So for a primary alcohol, th
 ## halfeq
 And if they ask, you can write that as a half equation. It's the same five steps as before.
 Ethanol, turning into ethanoic acid. {C H three C H two O H|CH₃CH₂OH}, makes {C H three C O O H|CH₃COOH}.
-The carbons match. Two, and two. Now the oxygens. One on the left, and two on the right. So add one water, on the left. (0.4)
+The carbons match, with two on each side. Now the oxygens. One on the left, and two on the right. So add one water, on the left. (0.4)
 Hydrogens. Six in the ethanol, and two in the water. Eight. And there are four in the acid. So add four {H plus|H⁺}, on the right.
 And now the charge. The left's zero. The right's plus four. So add four electrons, on the right. (0.5)
 And electrons on the right means it's an oxidation. So it really is losing electrons. It isn't just a word.

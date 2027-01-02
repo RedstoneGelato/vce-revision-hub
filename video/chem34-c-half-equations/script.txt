@@ -20,7 +20,7 @@ Why are you only allowed those three things? Because of where the reaction's hap
 You can't just throw in an oxygen gas, because you feel like you need some oxygen. There isn't any in there. (0.5)
 And the order matters too. When you add water, to fix the oxygen, you've brought in some hydrogens. So you have to do hydrogen after that. And when you add {H plus|H⁺}, you've changed the charge. So the electrons have to come last. Each step cleans up after the one before. (0.4)
 Let's warm up with an easy one. Iron three plus turns into iron two plus.
-Key atoms. One iron, and one iron. Done. Oxygen? There isn't any. Hydrogen? There isn't any. So skip straight to the charge. Three plus on the left. Two plus on the right. So one electron, on the left.
+Key atoms. There's an iron on each side. Done. Oxygen? There isn't any. Hydrogen? There isn't any. So skip straight to the charge. Three plus on the left. Two plus on the right. So one electron, on the left.
 That's it. You don't need to use every step. If there's nothing to fix, just move on.
 
 # 4. The big one, step by step
@@ -65,7 +65,7 @@ Twelve electrons, out of one little molecule. And they're on the right, so it's 
 ## sulfur
 Here's another oxidation. Sulfur dioxide, turning into sulfate. It happens when you put sulfur dioxide into wine, to keep it fresh.
 {S O two|SO₂}, turns into {S O four, two minus|SO₄²⁻}. Have a go at this one as well. (7)
-Sulfur's fine. One, and one. Oxygen. Two on the left, and four on the right. So this time, the water goes on the left. Two of them. (0.3)
+Sulfur's fine, with one on each side. Oxygen. Two on the left, and four on the right. So this time, the water goes on the left. Two of them. (0.3)
 Hydrogen. There are four on the left now. So four {H plus|H⁺}, on the right.
 Charge. The left's zero. And the right is minus two, plus four. So that's plus two. Two electrons, on the right, brings it down to zero.
 And the electrons are on the right, so it's an oxidation. (0.5)
@@ -153,8 +153,8 @@ One. What do you use to balance oxygen? (3)
 Water. And then {H plus|H⁺}, to fix the hydrogens that it brought in. (0.5)
 Two. It's alkaline, and you've got four {H plus|H⁺} on the left. What do you do? (4)
 Add four hydroxides to both sides, turn them into water, and cancel. (0.5)
-And three. One half gives two electrons, and the other one takes three. What do you multiply by? (5)
-Multiply the first by three, and the second by two. Then it's six, and six. (0.7)
+And three. One half gives away two electrons. Its partner takes in three. What do you multiply by? (5)
+Multiply the first by three, and the second by two. Then they're both six. (0.7)
 
 So nothing in that first equation was magic. Key atoms, oxygen, hydrogen, electrons, states. It's five little jobs, in the same order, every time.
 And now for the fun part. Next time, we'll pull those two halves apart, put them in separate beakers, and make the electrons go the long way around. Through a wire. That's a battery. (1.6)
