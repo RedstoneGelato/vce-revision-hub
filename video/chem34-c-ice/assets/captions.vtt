@@ -105,434 +105,440 @@ Let's do one. We put 0.40 moles of N₂O₄ into a two litre flask.
 00:02:09.431 --> 00:02:12.415
 At equilibrium, 0.10 moles of it has split up.
 
-00:02:12.715 --> 00:02:18.635
-First row. 0.40 of N₂O₄. And no NO₂ at all, so that's zero.
+00:02:12.715 --> 00:02:17.773
+First row. There's 0.40 of N₂O₄. And NO₂ starts at zero.
 
-00:02:18.935 --> 00:02:24.305
+00:02:18.073 --> 00:02:23.443
 Second row. N₂O₄ went down by 0.10. And NO₂ went up. But by how much?
 
-00:02:24.375 --> 00:02:27.538
+00:02:23.513 --> 00:02:26.677
 Each one that splits makes two. So it went up by 0.20.
 
-00:02:28.238 --> 00:02:36.902
-Last row. 0.40, take away 0.10, is 0.30. And zero, plus 0.20, is 0.20.
+00:02:27.377 --> 00:02:32.077
+Last row. Take 0.10 from 0.40, and you're left with 0.30.
 
-00:02:37.502 --> 00:02:38.866
+00:02:32.417 --> 00:02:35.295
+And NO₂ goes from zero, up to 0.20.
+
+00:02:35.895 --> 00:02:37.259
 And that's the table finished.
 
-00:02:40.416 --> 00:02:44.166
+00:02:38.809 --> 00:02:42.559
 Now, here's the step that catches nearly everybody. Those are moles.
 
-00:02:44.246 --> 00:02:46.004
+00:02:42.639 --> 00:02:44.396
 But Kc needs concentrations.
 
-00:02:46.304 --> 00:02:49.944
+00:02:44.696 --> 00:02:48.336
 So divide each one by the volume of the flask. It's two litres.
 
-00:02:50.504 --> 00:02:55.984
+00:02:48.896 --> 00:02:54.377
 So 0.30 becomes 0.15. And 0.20 becomes 0.10.
 
-00:02:56.584 --> 00:02:59.964
+00:02:54.977 --> 00:02:58.357
 Now put them into the fraction. NO₂ squared, over N₂O₄.
 
-00:03:00.314 --> 00:03:06.847
+00:02:58.707 --> 00:03:05.239
 0.10 squared is 0.010. Divide by 0.15, and Kc is 0.067.
 
-00:03:07.147 --> 00:03:11.159
+00:03:05.539 --> 00:03:09.552
 And the units are just M. Two on the top, and one on the bottom.
 
-00:03:12.709 --> 00:03:17.008
+00:03:11.102 --> 00:03:15.401
 Let's do a whole one together, and this time, try to stay a step ahead of me.
 
-00:03:17.308 --> 00:03:21.758
+00:03:15.701 --> 00:03:20.151
 One mole of hydrogen, and one mole of iodine, go into a two litre flask.
 
-00:03:22.378 --> 00:03:27.333
+00:03:20.771 --> 00:03:25.726
 At equilibrium, there's 1.56 moles of hydrogen iodide. Find Kc.
 
-00:03:32.633 --> 00:03:35.133
+00:03:31.026 --> 00:03:33.526
 The first row is one, one, and zero.
 
-00:03:35.333 --> 00:03:39.230
+00:03:33.726 --> 00:03:37.622
 And we know the last number in the last row. 1.56.
 
-00:03:39.830 --> 00:03:43.670
+00:03:38.222 --> 00:03:42.062
 So hydrogen iodide changed by plus 1.56. That's two lots.
 
-00:03:43.980 --> 00:03:49.375
+00:03:42.372 --> 00:03:47.768
 So one lot is 0.78. And hydrogen and iodine each went down by 0.78.
 
-00:03:49.675 --> 00:03:54.548
+00:03:48.068 --> 00:03:52.941
 One, take away 0.78, leaves 0.22 of each.
 
-00:03:55.248 --> 00:04:00.666
+00:03:53.641 --> 00:03:59.058
 Now divide everything by two litres. 0.11, 0.11, and 0.78.
 
-00:04:00.966 --> 00:04:06.876
+00:03:59.358 --> 00:04:05.268
 And into the fraction. 0.78 squared, over 0.11 squared. That's about fifty.
 
-00:04:06.936 --> 00:04:08.796
+00:04:05.328 --> 00:04:07.189
 And there aren't any units, because it's two on the top, and two on the bottom.
 
-00:04:09.596 --> 00:04:11.606
+00:04:07.989 --> 00:04:09.999
 And here's something nice.
 
-00:04:11.776 --> 00:04:14.826
+00:04:10.169 --> 00:04:13.219
 In this one, if you forgot to divide by the volume, you'd still get fifty.
 
-00:04:14.856 --> 00:04:17.566
+00:04:13.249 --> 00:04:15.959
 The twos all cancel, because there's the same number on each side.
 
-00:04:17.586 --> 00:04:19.816
+00:04:15.979 --> 00:04:18.209
 So it's the only kind where you'd get away with it.
 
-00:04:20.326 --> 00:04:22.762
+00:04:18.719 --> 00:04:21.155
 But divide anyway, because there are marks for showing it.
 
-00:04:23.512 --> 00:04:25.402
+00:04:21.905 --> 00:04:23.795
 Sometimes they don't tell you the change.
 
-00:04:25.412 --> 00:04:28.969
+00:04:23.805 --> 00:04:27.362
 They tell you what's there at the end. So you have to work back to it.
 
-00:04:29.269 --> 00:04:32.919
+00:04:27.662 --> 00:04:31.312
 This time it's sulfur dioxide and oxygen, making sulfur trioxide.
 
-00:04:33.319 --> 00:04:34.339
+00:04:31.712 --> 00:04:32.732
 In a five litre vessel.
 
-00:04:34.919 --> 00:04:38.099
+00:04:33.312 --> 00:04:36.492
 We start with two moles of SO₂, and one and a half of oxygen.
 
-00:04:38.399 --> 00:04:41.393
+00:04:36.792 --> 00:04:39.786
 At equilibrium, there's 1.60 moles of SO₃.
 
-00:04:41.693 --> 00:04:48.102
+00:04:40.086 --> 00:04:46.495
 Put in what you know. Two, 1.50, and zero. And at the end, 1.60.
 
-00:04:48.702 --> 00:04:53.062
+00:04:47.095 --> 00:04:51.455
 SO₃ went from zero to 1.60. So its change is plus 1.60.
 
-00:04:53.312 --> 00:04:54.717
+00:04:51.705 --> 00:04:53.109
 That's the one that unlocks everything.
 
-00:04:55.017 --> 00:04:59.147
+00:04:53.409 --> 00:04:57.539
 It's two to one to two. So SO₂ went down by 1.60 as well.
 
-00:04:59.497 --> 00:05:02.601
+00:04:57.889 --> 00:05:00.994
 And oxygen went down by half of that. 0.80.
 
-00:05:03.301 --> 00:05:07.919
+00:05:01.694 --> 00:05:06.311
 So there's 0.40 of SO₂ left, and 0.70 of oxygen.
 
-00:05:08.519 --> 00:05:11.539
+00:05:06.911 --> 00:05:09.931
 Divide them all by five. And then into the fraction.
 
-00:05:11.569 --> 00:05:13.899
+00:05:09.961 --> 00:05:12.291
 And Kc comes out at about 114.
 
-00:05:15.449 --> 00:05:20.269
+00:05:13.841 --> 00:05:18.661
 So far, the product has always started at zero. But it doesn't have to.
 
-00:05:20.319 --> 00:05:22.318
+00:05:18.711 --> 00:05:20.711
 What if there's some of everything in there at the start?
 
-00:05:22.618 --> 00:05:24.168
+00:05:21.011 --> 00:05:22.561
 Here's a three litre flask.
 
-00:05:24.208 --> 00:05:28.108
+00:05:22.601 --> 00:05:26.501
 We put in 0.30 moles of N₂O₄, and 0.60 moles of NO₂.
 
-00:05:28.658 --> 00:05:32.275
+00:05:27.051 --> 00:05:30.667
 And when it settles, the NO₂ has dropped to 0.36.
 
-00:05:33.075 --> 00:05:36.915
+00:05:31.467 --> 00:05:35.307
 So fill in what you know. It starts at 0.30, and 0.60.
 
-00:05:37.265 --> 00:05:38.948
+00:05:35.657 --> 00:05:37.341
 And it ends with 0.36.
 
-00:05:39.248 --> 00:05:45.638
+00:05:37.641 --> 00:05:44.031
 What's the change? 0.36, take away 0.60. Minus 0.24. It went down.
 
-00:05:46.188 --> 00:05:48.375
+00:05:44.581 --> 00:05:46.768
 So this time, the reaction's going backwards.
 
-00:05:49.075 --> 00:05:55.645
+00:05:47.468 --> 00:05:54.038
 And the N₂O₄ went up. By how much? Two NO₂ is one lot. So half of 0.24.
 
-00:05:55.935 --> 00:05:57.148
+00:05:54.328 --> 00:05:55.540
 Plus 0.12.
 
-00:05:57.448 --> 00:06:00.162
+00:05:55.840 --> 00:05:58.555
 So at the end, there's 0.42 of it.
 
-00:06:00.762 --> 00:06:03.112
+00:05:59.155 --> 00:06:01.505
 So don't always put a minus under the reactants.
 
-00:06:03.172 --> 00:06:05.042
+00:06:01.565 --> 00:06:03.435
 Look at which way it's really going.
 
-00:06:05.442 --> 00:06:07.822
+00:06:03.835 --> 00:06:06.215
 And if you're not sure, work out Q first.
 
-00:06:08.392 --> 00:06:11.099
+00:06:06.785 --> 00:06:09.492
 That tells you the direction before you even draw the table.
 
-00:06:11.849 --> 00:06:13.009
+00:06:10.242 --> 00:06:11.402
 Now let's turn it around.
 
-00:06:13.399 --> 00:06:16.402
+00:06:11.792 --> 00:06:14.794
 You know Kc, and you want to know how much you'll get.
 
-00:06:16.702 --> 00:06:20.682
+00:06:15.094 --> 00:06:19.074
 Hydrogen and iodine, half a mole of each, in a one litre flask.
 
-00:06:20.962 --> 00:06:22.337
+00:06:19.354 --> 00:06:20.730
 And Kc is 64.
 
-00:06:22.637 --> 00:06:26.837
+00:06:21.030 --> 00:06:25.230
 We don't know the change. So let's call it x. Hydrogen goes down by x.
 
-00:06:27.107 --> 00:06:30.746
+00:06:25.500 --> 00:06:29.138
 Iodine goes down by x. And hydrogen iodide goes up by two x.
 
-00:06:31.446 --> 00:06:34.196
+00:06:29.838 --> 00:06:32.588
 Now put those into the fraction. Two x, all squared.
 
-00:06:34.596 --> 00:06:38.096
+00:06:32.988 --> 00:06:36.489
 Over 0.50 minus x, all squared. And that equals 64.
 
-00:06:38.396 --> 00:06:40.356
+00:06:36.789 --> 00:06:38.749
 That looks nasty. But look.
 
-00:06:40.706 --> 00:06:42.986
+00:06:39.099 --> 00:06:41.379
 The top is a square, and the bottom is a square.
 
-00:06:43.016 --> 00:06:44.686
+00:06:41.409 --> 00:06:43.079
 So take the square root of both sides.
 
-00:06:45.116 --> 00:06:48.503
+00:06:43.509 --> 00:06:46.896
 And now it's just two x, over 0.50 minus x, equals eight.
 
-00:06:49.203 --> 00:06:54.163
+00:06:47.596 --> 00:06:52.556
 Multiply it out, and x is 0.40. So hydrogen iodide is two x.
 
-00:06:54.523 --> 00:06:55.977
+00:06:52.916 --> 00:06:54.370
 That's 0.80 moles.
 
-00:06:56.277 --> 00:07:00.600
+00:06:54.670 --> 00:06:58.993
 And check it. 0.80 squared, over 0.10 squared. 64.
 
-00:07:02.150 --> 00:07:04.870
+00:07:00.543 --> 00:07:03.263
 Here's another kind, and it's a bit easier than it looks.
 
-00:07:05.420 --> 00:07:08.782
+00:07:03.813 --> 00:07:07.175
 They give you Kc, and all the concentrations except one.
 
-00:07:09.082 --> 00:07:14.482
+00:07:07.475 --> 00:07:12.875
 Nitrogen, plus three hydrogen, makes two ammonia. Kc is nine.
 
-00:07:14.982 --> 00:07:21.032
+00:07:13.375 --> 00:07:19.425
 At equilibrium, nitrogen's at 0.50, and hydrogen's at 0.20, in moles per litre.
 
-00:07:21.642 --> 00:07:23.874
+00:07:20.035 --> 00:07:22.267
 How much ammonia's in a two litre tank?
 
-00:07:29.174 --> 00:07:33.144
+00:07:27.567 --> 00:07:31.537
 There's no start here. They've already told you that it's at equilibrium.
 
-00:07:33.154 --> 00:07:34.624
+00:07:31.547 --> 00:07:33.017
 So you don't need a table at all.
 
-00:07:34.684 --> 00:07:36.145
+00:07:33.077 --> 00:07:34.537
 Just put the numbers into the fraction.
 
-00:07:36.845 --> 00:07:41.651
+00:07:35.237 --> 00:07:40.043
 Ammonia squared, over 0.50, times 0.20 cubed, equals nine.
 
-00:07:41.951 --> 00:07:47.451
+00:07:40.343 --> 00:07:45.843
 0.20 cubed is 0.0080. Times 0.50 is 0.0040.
 
-00:07:47.461 --> 00:07:49.528
+00:07:45.853 --> 00:07:47.921
 So ammonia squared is nine times that. 0.036.
 
-00:07:49.828 --> 00:07:53.178
+00:07:48.221 --> 00:07:51.571
 And then take the square root. Lots of people forget this bit.
 
-00:07:53.238 --> 00:07:54.826
+00:07:51.631 --> 00:07:53.219
 0.19 moles per litre.
 
-00:07:55.526 --> 00:07:57.506
+00:07:53.919 --> 00:07:55.899
 And now read the question again.
 
-00:07:57.546 --> 00:08:01.548
+00:07:55.939 --> 00:07:59.941
 How much is in a two litre tank? So times two. 0.38 moles.
 
-00:08:01.848 --> 00:08:03.948
+00:08:00.241 --> 00:08:02.341
 So before you start, ask one question.
 
-00:08:03.978 --> 00:08:07.908
+00:08:02.371 --> 00:08:06.301
 Did they give me the starting amounts? Then you need the table.
 
-00:08:08.248 --> 00:08:10.238
+00:08:06.641 --> 00:08:08.631
 Or did they give me everything at equilibrium?
 
-00:08:10.718 --> 00:08:12.213
+00:08:09.111 --> 00:08:10.605
 Then you go straight to the fraction.
 
-00:08:12.963 --> 00:08:16.092
+00:08:11.355 --> 00:08:14.485
 Before you finish, go back and read the last line of the question.
 
-00:08:16.392 --> 00:08:19.862
+00:08:14.785 --> 00:08:18.255
 Did it ask for a concentration? Then you need to divide by the volume.
 
-00:08:19.932 --> 00:08:22.076
+00:08:18.325 --> 00:08:20.469
 Did it only ask for moles? Then you don't.
 
-00:08:22.376 --> 00:08:25.066
+00:08:20.769 --> 00:08:23.459
 Examiners say that this is one of the most common mistakes.
 
-00:08:25.456 --> 00:08:28.868
+00:08:23.849 --> 00:08:27.261
 People do all of the hard work, and then they answer a different question.
 
-00:08:29.568 --> 00:08:31.881
+00:08:27.961 --> 00:08:30.273
 So underline what it's asking for, before you even start.
 
-00:08:33.431 --> 00:08:35.951
+00:08:31.823 --> 00:08:34.343
 Now you be the teacher. A student did this table.
 
-00:08:36.141 --> 00:08:38.671
+00:08:34.533 --> 00:08:37.063
 Two SO₂, plus O₂, makes two SO₃.
 
-00:08:38.711 --> 00:08:41.827
+00:08:37.103 --> 00:08:40.220
 And there are three mistakes in it. Can you find them?
 
-00:08:49.127 --> 00:08:51.057
+00:08:47.520 --> 00:08:49.450
 The first one's in the middle row.
 
-00:08:51.087 --> 00:08:55.577
+00:08:49.480 --> 00:08:53.970
 They've got SO₂ going down by 0.40, and oxygen going down by 0.40.
 
-00:08:55.967 --> 00:08:59.718
+00:08:54.360 --> 00:08:58.110
 But it's two to one. So oxygen should only go down by 0.20.
 
-00:09:00.418 --> 00:09:04.178
+00:08:58.810 --> 00:09:02.570
 The second one. They made the last row follow the two, one, two.
 
-00:09:04.638 --> 00:09:07.428
+00:09:03.030 --> 00:09:05.820
 They looked at the equation, and they forced it to match.
 
-00:09:07.448 --> 00:09:09.118
+00:09:05.840 --> 00:09:07.510
 But only the change row does that.
 
-00:09:09.138 --> 00:09:11.541
+00:09:07.530 --> 00:09:09.934
 The last row's just what you started with, plus the change.
 
-00:09:11.841 --> 00:09:14.561
+00:09:10.234 --> 00:09:12.954
 And the third one. They put the moles straight into Kc.
 
-00:09:14.981 --> 00:09:16.972
+00:09:13.374 --> 00:09:15.365
 And it says, in a four litre flask.
 
-00:09:17.772 --> 00:09:21.002
+00:09:16.165 --> 00:09:19.395
 So here's your checklist. Do the changes match the equation?
 
-00:09:21.402 --> 00:09:24.692
+00:09:19.795 --> 00:09:23.085
 Are the signs opposite on each side? Did I add down the columns?
 
-00:09:24.902 --> 00:09:26.513
+00:09:23.295 --> 00:09:24.906
 And did I divide by the volume?
 
-00:09:26.813 --> 00:09:30.435
+00:09:25.206 --> 00:09:28.828
 It takes about fifteen seconds. And it catches nearly everything.
 
-00:09:31.185 --> 00:09:33.291
+00:09:29.578 --> 00:09:31.683
 Your turn. In the style of an exam.
 
-00:09:33.591 --> 00:09:36.461
+00:09:31.983 --> 00:09:34.853
 One mole of PCl₅ is put into a five litre vessel.
 
-00:09:37.001 --> 00:09:39.281
+00:09:35.393 --> 00:09:37.673
 It breaks down into PCl₃, and chlorine.
 
-00:09:39.851 --> 00:09:44.501
+00:09:38.243 --> 00:09:42.893
 At equilibrium, there's 0.40 moles of chlorine. Part (a). Find Kc.
 
-00:09:44.841 --> 00:09:48.461
+00:09:43.233 --> 00:09:46.853
 Part (b). What amount of PCl₅ is left, in moles? Part (c).
 
-00:09:48.741 --> 00:09:50.210
+00:09:47.133 --> 00:09:48.603
 What percentage of it broke down?
 
-00:09:50.510 --> 00:09:51.923
+00:09:48.903 --> 00:09:50.315
 Pause it, and draw your table.
 
-00:09:57.223 --> 00:10:02.603
-Part (a). Chlorine went up by 0.40. It's one to one to one.
+00:09:55.615 --> 00:09:58.355
+Part (a). Chlorine went up by 0.40.
 
-00:10:02.843 --> 00:10:08.404
-So PCl₃ went up by 0.40 as well, and PCl₅ went down by 0.40.
+00:09:58.625 --> 00:10:00.455
+Everything here changes by equal amounts.
 
-00:10:08.704 --> 00:10:14.314
+00:10:00.725 --> 00:10:04.444
+So PCl₃ goes up by the same amount, and PCl₅ goes down by it.
+
+00:10:04.744 --> 00:10:10.354
 So at equilibrium, it's 0.60, 0.40, and 0.40. Divide by five.
 
-00:10:14.614 --> 00:10:18.012
+00:10:10.654 --> 00:10:14.051
 0.12, 0.080, and 0.080.
 
-00:10:18.612 --> 00:10:23.882
+00:10:14.651 --> 00:10:19.921
 Then the fraction. 0.080 times 0.080, over 0.12.
 
-00:10:24.562 --> 00:10:28.482
+00:10:20.601 --> 00:10:24.521
 Kc is 0.053, and its units are M, moles per litre.
 
-00:10:29.182 --> 00:10:34.488
+00:10:25.221 --> 00:10:30.528
 Part (b). It asked for moles. So it's 0.60. Not 0.12.
 
-00:10:34.788 --> 00:10:40.097
+00:10:30.828 --> 00:10:36.136
 Part (c). 0.40 broke down, out of one. That's forty percent.
 
-00:10:41.647 --> 00:10:43.196
+00:10:37.686 --> 00:10:39.236
 Three quick questions.
 
-00:10:43.496 --> 00:10:46.363
+00:10:39.536 --> 00:10:42.403
 One. Which row follows the numbers in the equation?
 
-00:10:49.663 --> 00:10:51.509
+00:10:45.703 --> 00:10:47.549
 The change row. Only that one.
 
-00:10:52.309 --> 00:10:54.589
+00:10:48.349 --> 00:10:50.629
 Two. You've finished your table in moles.
 
-00:10:54.689 --> 00:10:56.404
+00:10:50.729 --> 00:10:52.444
 What do you do before you find Kc?
 
-00:11:00.704 --> 00:11:01.902
+00:10:56.744 --> 00:10:57.942
 Divide by the volume.
 
-00:11:02.702 --> 00:11:03.152
+00:10:58.742 --> 00:10:59.192
 And three.
 
-00:11:03.922 --> 00:11:09.052
+00:10:59.962 --> 00:11:05.092
 In nitrogen plus three hydrogen, makes two ammonia, ammonia goes up by 0.60.
 
-00:11:09.482 --> 00:11:11.264
+00:11:05.522 --> 00:11:07.304
 How much does hydrogen go down by?
 
-00:11:16.564 --> 00:11:18.871
+00:11:12.604 --> 00:11:14.910
 0.90. It's three for every two.
 
-00:11:19.871 --> 00:11:23.699
+00:11:15.910 --> 00:11:19.739
 So write down what you know, find one change, and the table does the rest.
 
-00:11:23.999 --> 00:11:25.599
+00:11:20.039 --> 00:11:21.639
 But so far, we've left the flask alone.
 
-00:11:25.629 --> 00:11:27.979
+00:11:21.669 --> 00:11:24.019
 What if you reach in, and mess with it?
 
-00:11:28.399 --> 00:11:32.529
+00:11:24.439 --> 00:11:28.569
 Add more, or squash it, or heat it up. The reaction fights back.
 
-00:11:32.609 --> 00:11:32.868
+00:11:28.649 --> 00:11:28.908
 That's next.
