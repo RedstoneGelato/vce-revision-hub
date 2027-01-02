@@ -19,7 +19,7 @@ def hear(L, groups):
             if files: subprocess.run([os.environ["WHISPER"], "-m", os.environ["MODEL"], "-t", "4", "-ac", str(ctx), "-nt", "-np", "-otxt", *files], capture_output=True)
             for i, f in zip(I, files): H[i] = open(f + ".txt").read().strip().replace("\n", " ")
     return H
-SAME = [("litres", "liters"), ("litre", "liter"), ("s l c", "slc"), ("i p a", "ipa"), ("metres", "meters")]  # spellings, not mistakes
+SAME = [("k c", "kc"), ("p h", "ph"), ("any more", "anymore"), ("sulfur", "sulphur"), ("litres", "liters"), ("litre", "liter"), ("s l c", "slc"), ("i p a", "ipa"), ("metres", "meters")]  # spellings, not mistakes
 def diff(l, h):
     A, B = n(l["text"]), n(h); d = [(" ".join(A[i:j]), " ".join(B[k:m])) for op, i, j, k, m in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes() if op != "equal"]
     return [x for x in d if not re.search(r"\d", x[1]) and x not in SAME]

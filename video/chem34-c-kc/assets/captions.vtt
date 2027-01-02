@@ -1,0 +1,628 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:02.950
+Let's run an experiment three times.
+
+00:00:03.110 --> 00:00:04.750
+Same reaction, same temperature.
+
+00:00:05.310 --> 00:00:08.248
+But each time, we'll start with completely different amounts.
+
+00:00:08.548 --> 00:00:11.838
+And each time, we wait for equilibrium, and we measure what's in there.
+
+00:00:12.208 --> 00:00:14.630
+And the answers are all different. It looks like a mess.
+
+00:00:15.330 --> 00:00:17.095
+But then somebody tried multiplying them,
+
+00:00:17.095 --> 00:00:18.860
+and dividing them, in just the right way.
+
+00:00:18.890 --> 00:00:22.298
+And out came the same number. Every single time.
+
+00:00:22.598 --> 00:00:24.928
+It's as if the reaction knows where it wants to end up.
+
+00:00:25.828 --> 00:00:29.119
+That number is called the equilibrium constant. Kc.
+
+00:00:30.469 --> 00:00:33.029
+So how do you work it out? It's a fraction.
+
+00:00:33.539 --> 00:00:36.200
+Products on the top, and reactants on the bottom.
+
+00:00:36.500 --> 00:00:41.274
+Let's do this one. Hydrogen, plus iodine, makes two hydrogen iodide.
+
+00:00:41.574 --> 00:00:44.774
+Hydrogen iodide is the product, so it goes on the top.
+
+00:00:45.314 --> 00:00:48.804
+Hydrogen and iodine go on the bottom, multiplied together.
+
+00:00:49.104 --> 00:00:51.524
+And the big number in front of each one becomes a power.
+
+00:00:52.174 --> 00:00:54.034
+There's a two in front of hydrogen iodide.
+
+00:00:54.294 --> 00:00:56.349
+So it's hydrogen iodide, squared.
+
+00:00:57.049 --> 00:01:00.259
+And the square brackets mean concentration, in moles per litre.
+
+00:01:00.619 --> 00:01:02.429
+So it's never moles, and it's never grams.
+
+00:01:02.799 --> 00:01:05.285
+And they have to be the concentrations at equilibrium.
+
+00:01:06.835 --> 00:01:10.995
+Let's try the famous one. Nitrogen, plus three hydrogen, makes two ammonia.
+
+00:01:11.295 --> 00:01:14.705
+Ammonia on the top, and it's squared. Nitrogen on the bottom.
+
+00:01:15.075 --> 00:01:17.588
+And hydrogen on the bottom too, to the power of three.
+
+00:01:17.888 --> 00:01:20.578
+Notice that they're multiplied. Never add them.
+
+00:01:20.978 --> 00:01:24.550
+If you see a plus sign in a Kc expression, something's gone wrong.
+
+00:01:26.100 --> 00:01:29.250
+Let's do one with real numbers, and I want you to spot the trap.
+
+00:01:29.550 --> 00:01:31.190
+A five litre tank is at equilibrium.
+
+00:01:31.600 --> 00:01:33.914
+It's got one mole of nitrogen, two moles of
+
+00:01:33.914 --> 00:01:36.120
+hydrogen, and 0.500 of a mole of ammonia.
+
+00:01:36.620 --> 00:01:37.479
+What's Kc?
+
+00:01:42.779 --> 00:01:46.639
+Did you put one, and two, and 0.500 straight into the fraction?
+
+00:01:46.689 --> 00:01:49.499
+That's the trap. Those are moles.
+
+00:01:49.829 --> 00:01:51.489
+And the brackets want moles per litre.
+
+00:01:51.999 --> 00:01:54.431
+So we've got to divide every one of them by five first.
+
+00:01:55.131 --> 00:02:01.461
+Nitrogen. One over five is 0.200. Hydrogen. Two over five is 0.400.
+
+00:02:01.991 --> 00:02:03.742
+And ammonia is 0.100.
+
+00:02:04.042 --> 00:02:08.309
+Now the top. 0.100 squared is 0.0100.
+
+00:02:08.609 --> 00:02:16.779
+The bottom. 0.400 cubed is 0.0640. Times 0.200 is 0.0128.
+
+00:02:17.479 --> 00:02:20.106
+Divide them. 0.781.
+
+00:02:20.406 --> 00:02:23.396
+If you'd used the moles, you'd have got 0.0313.
+
+00:02:24.026 --> 00:02:25.766
+That's about twenty-five times too small.
+
+00:02:26.396 --> 00:02:29.913
+So as soon as you see a volume in the question, stop, and divide.
+
+00:02:30.663 --> 00:02:34.263
+Kc can have units, and they change from one reaction to the next.
+
+00:02:34.743 --> 00:02:35.922
+So here's how to find them.
+
+00:02:36.222 --> 00:02:40.099
+Just replace every bracket with an M, for moles per litre, and cancel.
+
+00:02:40.399 --> 00:02:44.879
+For ammonia, the top is M squared. The bottom is M, times M cubed.
+
+00:02:45.209 --> 00:02:46.169
+That's M to the four.
+
+00:02:46.399 --> 00:02:49.732
+Two on the top, and four on the bottom, leaves M to the minus two.
+
+00:02:50.332 --> 00:02:53.742
+For hydrogen iodide, it's two on the top, and two on the bottom.
+
+00:02:54.202 --> 00:02:56.197
+They cancel, so there aren't any units at all.
+
+00:02:56.497 --> 00:02:58.996
+The quick way is to add up the numbers on the product
+
+00:02:58.996 --> 00:03:01.495
+side, and take away the numbers on the reactant side.
+
+00:03:03.045 --> 00:03:04.175
+Let's make that automatic.
+
+00:03:04.595 --> 00:03:07.131
+I'll show you an equation, and you tell me the units.
+
+00:03:07.431 --> 00:03:11.493
+Two SO₂, plus O₂, makes two SO₃.
+
+00:03:15.793 --> 00:03:20.623
+Two on the product side. Three on the reactant side.
+
+00:03:21.353 --> 00:03:25.447
+Two take away three is minus one. So it's M⁻¹.
+
+00:03:26.047 --> 00:03:28.778
+One N₂O₄, makes two NO₂.
+
+00:03:33.078 --> 00:03:36.908
+Two, take away one, is one. So it's just M.
+
+00:03:37.208 --> 00:03:41.518
+And iron three plus, plus thiocyanate, makes one red ion.
+
+00:03:45.818 --> 00:03:50.046
+One, take away two, is minus one. M⁻¹ again.
+
+00:03:50.846 --> 00:03:54.856
+And if the answer's zero, then there are no units. Write, no units.
+
+00:03:55.116 --> 00:03:58.391
+Don't just leave it blank, or they might think that you forgot.
+
+00:03:59.141 --> 00:04:02.405
+So what does the number mean? It tells you how far the reaction goes.
+
+00:04:02.705 --> 00:04:06.365
+If Kc is huge, the top of the fraction is much bigger than the bottom.
+
+00:04:06.945 --> 00:04:09.586
+So at equilibrium, it's nearly all products.
+
+00:04:09.886 --> 00:04:14.709
+If Kc is tiny, it's nearly all reactants. The reaction has hardly moved.
+
+00:04:15.009 --> 00:04:18.048
+And if it's somewhere around one, you've got a good mix of both.
+
+00:04:18.748 --> 00:04:20.258
+Here's one that should make you glad.
+
+00:04:20.868 --> 00:04:23.148
+You're surrounded by nitrogen and oxygen right now.
+
+00:04:23.748 --> 00:04:25.778
+They could react, and make a poisonous gas.
+
+00:04:26.178 --> 00:04:30.760
+But Kc for that is about 4 × 10⁻³¹. So it basically doesn't happen.
+
+00:04:31.360 --> 00:04:35.809
+But be careful. Kc tells you how far. It doesn't tell you how fast.
+
+00:04:37.359 --> 00:04:40.683
+So let me show you how a tiny number can turn into a real problem.
+
+00:04:40.983 --> 00:04:44.923
+At room temperature, Kc for nitrogen and oxygen is almost nothing.
+
+00:04:45.413 --> 00:04:47.107
+So the air around you is safe.
+
+00:04:47.707 --> 00:04:50.497
+But inside a car engine, it's about 2000 degrees.
+
+00:04:51.207 --> 00:04:52.567
+That reaction takes in heat.
+
+00:04:53.277 --> 00:04:56.237
+So when it gets hot, Kc goes up by a huge amount.
+
+00:04:56.657 --> 00:04:59.797
+And now a little bit of nitrogen really does react with the oxygen.
+
+00:05:00.337 --> 00:05:02.263
+It makes nitrogen monoxide.
+
+00:05:02.563 --> 00:05:05.343
+And then it shoots out of the exhaust, into the cold air.
+
+00:05:05.603 --> 00:05:07.217
+So why doesn't it just turn back?
+
+00:05:11.517 --> 00:05:12.787
+Kc says that it should.
+
+00:05:13.547 --> 00:05:16.367
+But it's cold now, so the reverse reaction is incredibly slow.
+
+00:05:16.737 --> 00:05:17.637
+So it gets stuck.
+
+00:05:18.127 --> 00:05:21.146
+And it floats around over the city, and it helps to make smog.
+
+00:05:21.946 --> 00:05:23.696
+So that's both ideas in one story.
+
+00:05:24.166 --> 00:05:25.666
+Kc told us how far it wants to go.
+
+00:05:25.696 --> 00:05:28.306
+And the rate told us if it would ever get there.
+
+00:05:28.676 --> 00:05:31.385
+And that's the reason that cars need a catalytic converter.
+
+00:05:32.135 --> 00:05:35.715
+Now, Kc belongs to one equation, at one temperature.
+
+00:05:36.015 --> 00:05:38.412
+Change the equation, and the number changes too.
+
+00:05:38.712 --> 00:05:42.022
+If you write the reaction backwards, then the top and the bottom swap over.
+
+00:05:42.422 --> 00:05:46.497
+So it's one, over Kc. If it was four, now it's a quarter.
+
+00:05:46.797 --> 00:05:49.697
+And if you double all the numbers in front, then every power doubles.
+
+00:05:49.707 --> 00:05:52.218
+So you square it. Four becomes sixteen.
+
+00:05:52.918 --> 00:05:55.148
+It's the same gases, in the same tube.
+
+00:05:55.588 --> 00:05:57.228
+You just described them differently.
+
+00:05:57.718 --> 00:06:00.173
+So always write the equation next to the number.
+
+00:06:01.723 --> 00:06:06.183
+Let's practise that. N₂, plus three H₂, makes two NH₃.
+
+00:06:06.443 --> 00:06:08.775
+At some temperature, Kc is 16.
+
+00:06:09.075 --> 00:06:10.590
+What's Kc for the reverse?
+
+00:06:14.890 --> 00:06:18.404
+One over 16. That's 0.0625.
+
+00:06:19.004 --> 00:06:24.144
+What if you double everything? Two N₂, plus six H₂, makes four NH₃.
+
+00:06:28.444 --> 00:06:31.168
+16 squared. 256.
+
+00:06:31.468 --> 00:06:35.222
+And what if you halve everything, so that it only makes one ammonia?
+
+00:06:40.522 --> 00:06:42.212
+Halving is the opposite of doubling.
+
+00:06:42.582 --> 00:06:46.000
+So instead of squaring, you take the square root. Four.
+
+00:06:46.800 --> 00:06:49.390
+And here's a harder one. Halve it, and turn it backwards.
+
+00:06:49.970 --> 00:06:53.866
+Do it one step at a time. Halve it. That's four. Flip it. That's a quarter.
+
+00:06:54.166 --> 00:06:57.886
+It looks scary in an exam. But it's only ever those three moves.
+
+00:06:57.926 --> 00:07:01.596
+Flip it, and it's one over. Double it, and it's squared.
+
+00:07:01.936 --> 00:07:02.725
+Halve it, and it's the square root.
+
+00:07:03.475 --> 00:07:07.808
+So what can really change Kc? Only one thing. Temperature.
+
+00:07:08.108 --> 00:07:12.158
+Add more of something? It doesn't change. Squash it into a smaller space?
+
+00:07:13.038 --> 00:07:16.686
+It doesn't change. Add a catalyst? It doesn't change.
+
+00:07:16.986 --> 00:07:19.676
+All of those might push the reaction around for a while.
+
+00:07:19.746 --> 00:07:21.719
+But it always settles back to the same Kc.
+
+00:07:22.419 --> 00:07:24.829
+When you do change the temperature, which way does it go?
+
+00:07:25.509 --> 00:07:26.779
+That depends on ΔH.
+
+00:07:27.519 --> 00:07:29.770
+If the forward reaction takes in heat, then
+
+00:07:29.770 --> 00:07:31.969
+heating it helps it along, and Kc goes up.
+
+00:07:32.389 --> 00:07:34.540
+If the forward reaction gives out heat, then
+
+00:07:34.540 --> 00:07:36.643
+heating it holds it back, and Kc goes down.
+
+00:07:38.193 --> 00:07:41.536
+I want to prove that to you, because it sounds a bit like magic.
+
+00:07:41.836 --> 00:07:45.836
+Here's the simplest reaction there is. A turns into B, and back again.
+
+00:07:46.086 --> 00:07:46.946
+And Kc is four.
+
+00:07:47.066 --> 00:07:50.096
+So at equilibrium, there's always four times as much B as A.
+
+00:07:50.396 --> 00:07:55.394
+Say there's one of A, and four of B. Four over one is four. It's happy.
+
+00:07:56.094 --> 00:07:58.644
+Now I come along, and I tip in five more of B.
+
+00:07:58.914 --> 00:08:02.394
+So now there's nine of B, and one of A. Nine over one is nine.
+
+00:08:02.604 --> 00:08:07.005
+That's too much B. So it goes backwards. Some of the B turns into A.
+
+00:08:07.305 --> 00:08:09.895
+How much? Well, there are ten altogether.
+
+00:08:10.345 --> 00:08:12.005
+It needs four times as much B as A.
+
+00:08:12.135 --> 00:08:14.536
+So it ends up with two of A, and eight of B.
+
+00:08:15.336 --> 00:08:17.369
+Eight over two. It's four again.
+
+00:08:17.669 --> 00:08:20.169
+So the amounts are all different from what we started with.
+
+00:08:20.649 --> 00:08:22.799
+There's more A, and there's more B.
+
+00:08:23.129 --> 00:08:25.746
+But the number came back to exactly where it was.
+
+00:08:26.046 --> 00:08:28.356
+That's why I like to call it the destination.
+
+00:08:28.386 --> 00:08:30.286
+You can push the car off the road.
+
+00:08:30.316 --> 00:08:32.170
+But it's still going to drive to the same place.
+
+00:08:32.920 --> 00:08:35.100
+But what if you haven't got to equilibrium yet?
+
+00:08:35.120 --> 00:08:37.360
+You can still put your numbers into the fraction.
+
+00:08:37.400 --> 00:08:39.010
+We just give it a different name.
+
+00:08:39.090 --> 00:08:40.843
+We call it Q, the reaction quotient.
+
+00:08:41.143 --> 00:08:43.743
+It's like checking a map while you're driving.
+
+00:08:43.773 --> 00:08:46.011
+Kc is the place you're going. Q is where you are now.
+
+00:08:46.611 --> 00:08:47.991
+Say Kc is fifty.
+
+00:08:48.341 --> 00:08:50.801
+You measure what's in there, and Q comes out as twenty-five.
+
+00:08:50.861 --> 00:08:53.481
+It's too small. That means there isn't enough product yet.
+
+00:08:53.831 --> 00:08:55.777
+So the reaction goes forward, and makes more.
+
+00:08:56.077 --> 00:08:58.987
+If Q comes out bigger than Kc, there's too much product.
+
+00:08:59.427 --> 00:09:00.912
+So it goes backwards.
+
+00:09:01.212 --> 00:09:04.935
+And if Q equals Kc, you've arrived. That's equilibrium.
+
+00:09:06.485 --> 00:09:09.045
+Let's practise a few, because this is worth easy marks.
+
+00:09:09.365 --> 00:09:12.510
+Hydrogen and iodine again, with Kc equal to fifty.
+
+00:09:12.810 --> 00:09:16.010
+First one. You've just put the hydrogen and the iodine in.
+
+00:09:16.290 --> 00:09:18.887
+There isn't any hydrogen iodide yet. What's Q?
+
+00:09:23.187 --> 00:09:25.747
+Zero. The top of the fraction is zero.
+
+00:09:26.177 --> 00:09:29.237
+And zero's always smaller than Kc. So it has to go forward.
+
+00:09:29.627 --> 00:09:32.081
+That makes sense. There's nothing there to go backwards with.
+
+00:09:32.781 --> 00:09:33.301
+Second one.
+
+00:09:33.951 --> 00:09:38.841
+There's 0.10 of hydrogen, 0.10 of iodine, and one of hydrogen iodide.
+
+00:09:39.271 --> 00:09:40.611
+All in moles per litre.
+
+00:09:46.911 --> 00:09:52.021
+One squared is one. On the bottom, 0.10 times 0.10 is 0.010.
+
+00:09:52.241 --> 00:09:56.090
+So Q is a hundred. That's bigger than fifty. It goes backwards.
+
+00:09:56.790 --> 00:10:01.600
+And when you write it down, there are three things to say. The value of Q.
+
+00:10:01.660 --> 00:10:04.318
+How it compares with Kc. And which way it goes, until they're equal.
+
+00:10:04.618 --> 00:10:07.298
+Don't just write, it goes to the left.
+
+00:10:07.698 --> 00:10:11.198
+Say, Q is a hundred, which is greater than Kc, so
+
+00:10:11.198 --> 00:10:14.769
+there's a net reverse reaction, until Q equals Kc.
+
+00:10:15.069 --> 00:10:17.529
+And if you get mixed up, just ask yourself one thing.
+
+00:10:17.569 --> 00:10:19.599
+Have I got too much on the top?
+
+00:10:19.989 --> 00:10:23.079
+If I have, then the top needs to shrink, so it goes backwards.
+
+00:10:23.359 --> 00:10:26.955
+And if I haven't got enough, it needs to grow. So it goes forwards.
+
+00:10:27.705 --> 00:10:29.811
+Your turn. In the style of an exam.
+
+00:10:30.111 --> 00:10:33.491
+Two SO₂, plus oxygen, makes two SO₃.
+
+00:10:34.141 --> 00:10:36.741
+At a certain temperature, Kc is 25. Part (a).
+
+00:10:37.391 --> 00:10:42.051
+Write the expression for Kc, and work out its units. Part (b).
+
+00:10:42.791 --> 00:10:46.259
+At one moment, the concentrations are 0.20
+
+00:10:46.259 --> 00:10:49.561
+of SO₂, 0.10 of oxygen, and 0.40 of SO₃.
+
+00:10:49.981 --> 00:10:52.591
+Which way will the reaction go? Part (c).
+
+00:10:53.031 --> 00:10:54.868
+What's Kc for the reverse reaction?
+
+00:10:55.168 --> 00:10:56.649
+Pause it, and try all three.
+
+00:11:01.949 --> 00:11:04.289
+Part (a). SO₃ squared, on the top.
+
+00:11:04.869 --> 00:11:07.759
+SO₂ squared, times oxygen, on the bottom.
+
+00:11:08.179 --> 00:11:10.679
+The top is M squared, and the bottom is M cubed.
+
+00:11:10.949 --> 00:11:12.688
+So the units are M to the minus one.
+
+00:11:12.988 --> 00:11:17.398
+Part (b). Work out Q. 0.40 squared is 0.16.
+
+00:11:17.758 --> 00:11:23.264
+0.20 squared, times 0.10, is 0.0040. Divide, and you get 40.
+
+00:11:23.864 --> 00:11:25.214
+That's bigger than 25.
+
+00:11:25.734 --> 00:11:29.830
+So there's too much product, and it goes backwards, until Q comes down to 25.
+
+00:11:30.130 --> 00:11:34.200
+Part (c). Flip it. One, over 25, is 0.040.
+
+00:11:34.640 --> 00:11:36.614
+And the units flip too, so it's just M.
+
+00:11:38.164 --> 00:11:39.714
+Three quick questions.
+
+00:11:40.014 --> 00:11:44.418
+One. Kc is ten to the minus eight. Is there much product?
+
+00:11:48.718 --> 00:11:51.703
+Hardly any. It's nearly all reactants.
+
+00:11:52.503 --> 00:11:56.339
+Two. Q is smaller than Kc. Which way does it go?
+
+00:12:00.639 --> 00:12:02.836
+Forward. It needs to make more product.
+
+00:12:03.636 --> 00:12:08.198
+And three. Name the only thing that can change Kc, for a given equation.
+
+00:12:12.498 --> 00:12:13.471
+Temperature.
+
+00:12:14.471 --> 00:12:18.115
+So Kc is the destination, and Q is where you are right now.
+
+00:12:18.415 --> 00:12:21.515
+But to use it, you need to know the concentrations at equilibrium.
+
+00:12:22.025 --> 00:12:24.175
+And usually, you only know what you started with.
+
+00:12:24.715 --> 00:12:27.505
+So how do you get from one to the other?
+
+00:12:27.745 --> 00:12:29.543
+With a little table, called an ice table. That's next.
