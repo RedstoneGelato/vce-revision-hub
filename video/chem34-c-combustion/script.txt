@@ -154,7 +154,7 @@ Right, your turn. This is in the style of an exam question.
 Methanol, {C H three O H|CH₃OH}, is used in some racing cars. Its heat of combustion is {seven hundred and twenty-six|726} {kilojoules per mole|kJ per mole}. Part {A|(a)}. Write a thermochemical equation for its complete combustion. Part {B|(b)}. Give two reasons why incomplete combustion is a problem.
 Pause the video, and write it out properly. States, and all. (4)
 
-Okay, part {A|(a)}. One carbon, one carbon dioxide. Four hydrogens, so two waters.
+Okay, part {A|(a)}. There's only one carbon, so that makes one {C O two|CO₂}. And the four hydrogens make two waters.
 Oxygens on the right. Two, plus two, is four. The methanol brings one, so we need three more. That's one and a half {O two|O₂}. So double everything.
 Two methanol, as a liquid. Three oxygen, gas. Two carbon dioxide, gas. And four water, liquid.
 And there are two methanols now, so {delta H|ΔH} is double. Minus {fourteen hundred and fifty-two|1452} {kilojoules|kJ}. (0.5)
