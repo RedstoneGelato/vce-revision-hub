@@ -13,8 +13,8 @@ It sounds like there should be one perfect answer. But there isn't. Whatever you
 There are two things that you want from a reaction.
 You want it to be fast. Nobody wants to wait a month for a truck full of fertiliser. That's the rate.
 And you want as much product as you can get. That's the yield. (0.3)
-Those are two different things. And you've got four things that you can change. The temperature, the pressure, a catalyst, and what you take out, or put back in.
-So let's go through them, one at a time, and see what each one does to the rate, and what it does to the yield. (0.8)
+Those are two different things. And there are four things you can change. Temperature is one, and pressure's another. Then there's the catalyst. And last, what you take out, or put back in.
+So let's take them one at a time. For each one, we'll look at the rate first, and then the yield. (0.8)
 
 # 3. Why is it so hard?
 ## triple
@@ -120,7 +120,7 @@ Part {C|(c)}. Nothing. It speeds up both directions equally. But it lets them us
 # 15. Three quick questions
 ## recap
 Three quick questions.
-One. A reaction takes in heat. Is there still a conflict with temperature? (5)
+One. A reaction takes in heat. Do you still have to compromise on temperature? (5)
 No. Hot is good for the rate, and it's good for the yield too. (0.5)
 Two. Why don't they use the highest pressure they can? (4)
 It costs too much, and it's dangerous. (0.5)
