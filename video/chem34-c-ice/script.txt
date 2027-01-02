@@ -31,9 +31,9 @@ So that's the trick. Find out what one lot is. And then count how many lots each
 # 4. A first example
 ## first
 Let's do one. We put {nought point four|0.40} moles of {N two O four|N₂O₄} into a two litre flask. At equilibrium, {nought point one|0.10} moles of it has split up.
-First row. {Nought point four|0.40} of {N two O four|N₂O₄}. And no {N O two|NO₂} at all, so that's zero.
+First row. There's {nought point four|0.40} of {N two O four|N₂O₄}. And {N O two|NO₂} starts at zero.
 Second row. {N two O four|N₂O₄} went down by {nought point one|0.10}. And {N O two|NO₂} went up. But by how much? Each one that splits makes two. So it went up by {nought point two|0.20}. (0.4)
-Last row. {Nought point four|0.40}, take away {nought point one|0.10}, is {nought point three|0.30}. And zero, plus {nought point two|0.20}, is {nought point two|0.20}. (0.3)
+Last row. Take {nought point one|0.10} from {nought point four|0.40}, and you're left with {nought point three|0.30}. And {N O two|NO₂} goes from zero, up to {nought point two|0.20}. (0.3)
 And that's the table finished. (0.8)
 
 # 5. Don't forget the flask
@@ -117,7 +117,7 @@ Your turn. In the style of an exam.
 One mole of {P C L five|PCl₅} is put into a five litre vessel. It breaks down into {P C L three|PCl₃}, and chlorine. At equilibrium, there's {nought point four|0.40} moles of chlorine. Part {A|(a)}. Find {K C|Kc}. Part {B|(b)}. What amount of {P C L five|PCl₅} is left, in moles? Part {C|(c)}. What percentage of it broke down?
 Pause it, and draw your table. (5)
 
-Part {A|(a)}. Chlorine went up by {nought point four|0.40}. It's one to one to one. So {P C L three|PCl₃} went up by {nought point four|0.40} as well, and {P C L five|PCl₅} went down by {nought point four|0.40}.
+Part {A|(a)}. Chlorine went up by {nought point four|0.40}. Everything here changes by equal amounts. So {P C L three|PCl₃} goes up by the same amount, and {P C L five|PCl₅} goes down by it.
 So at equilibrium, it's {nought point six|0.60}, {nought point four|0.40}, and {nought point four|0.40}. Divide by five. {Nought point one two|0.12}, {nought point nought eight|0.080}, and {nought point nought eight|0.080}. (0.3)
 Then the fraction. {Nought point nought eight|0.080} times {nought point nought eight|0.080}, over {nought point one two|0.12}. {K C|Kc} is {nought point nought five three|0.053}, and its units are M, moles per litre. (0.4)
 Part {B|(b)}. It asked for moles. So it's {nought point six|0.60}. Not {nought point one two|0.12}.
