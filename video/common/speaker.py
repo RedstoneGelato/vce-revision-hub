@@ -26,13 +26,13 @@ def pieces(text, most=170):
     if len(out) > 1 and len(out[-1]) < 25: last = out.pop(); out[-1] += " " + last
     return out
 def cached(text, seed, folder="."): return f"{folder}/voice-cache/" + hashlib.sha1(f"{text}|{seed}|{EXPRESS}".encode()).hexdigest()[:16] + ".wav"
-def speak(text, seed=SEED, folder="."):
+def speak(text, seed=SEED, folder="."):  # the voice says "leeter" well, and "litre" sometimes as "lighter"
     import soundfile as sf
     f = cached(text, seed, folder)
     if not os.path.exists(f):
         if model is None: load()
         torch.manual_seed(seed); os.makedirs(os.path.dirname(f), exist_ok=True); a = time.time()
-        w = torch.cat([x for p in pieces(text, 170 if seed < 40 else 0) for x in (model.generate(p, exaggeration=EXPRESS, cfg_weight=0.45), torch.zeros(1, int(.35 * model.sr)))][:-1], 1)
+        w = torch.cat([x for p in pieces(text, 170 if seed < 40 else 0) for x in (model.generate(re.sub(r"\blitre(s?)\b", r"leeter\1", p), exaggeration=EXPRESS, cfg_weight=0.45), torch.zeros(1, int(.35 * model.sr)))][:-1], 1)
         sf.write(f + ".part", w[0].numpy(), model.sr, format="WAV"); os.replace(f + ".part", f); print(round(w.shape[1]/model.sr, 1), "s in", round(time.time()-a), text[:60], flush=True)
     return sf.read(f, dtype="float32")
 def retakes(folder="."):  # retakes.json: {"start of a line": another seed}
