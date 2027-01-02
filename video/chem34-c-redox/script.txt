@@ -95,7 +95,7 @@ There are a couple of exceptions. In peroxides, like hydrogen peroxide, oxygen i
 ## practice
 Let's try one. What's the oxidation number of manganese, in permanganate? That's {M N O four, minus|MnO₄⁻}.
 Oxygen is minus two, and there are four of them. That's minus eight. And the total has to be minus one, because that's the charge.
-So what do you add to minus eight, to get to minus one? Plus seven. So the manganese is plus seven. (0.5)
+So the oxygens bring eight minuses, but only one is left over. Something cancelled the other seven. The manganese must be plus seven. (0.5)
 Here's another. Chromium, in dichromate. {C R two, O seven, two minus|Cr₂O₇²⁻}.
 Seven oxygens is minus fourteen. The total is minus two. So the chromiums have to make plus twelve between them. But there are two of them. So each one is plus six. (0.4)
 That last step is the one that people forget. Always share it out. (0.8)
@@ -134,7 +134,7 @@ Look at burning. There's oxygen on its own, on the left. And by the end, it's st
 And here's a strange one to finish. Can something oxidise itself?
 Leave a bottle of hydrogen peroxide in the sun, and it slowly turns into water and oxygen. Let's follow the oxygen atoms. In the peroxide, they're minus one. We just worked that out. (0.4)
 In water, oxygen's minus two. So some of them went down. They were reduced. And in oxygen gas, it's zero. So some of them went up. They were oxidised.
-So it's the same molecule, doing both jobs. One of them gives an electron, and the other one takes it. It's like two people who start with five dollars each, and one of them hands a dollar to the other. (0.5)
+So the same molecule is doing both jobs. One gives an electron, and its neighbour takes it. It's like two people who start with five dollars each, and one of them hands a dollar to the other. (0.5)
 There's a long word for that. It's called disproportionation. You don't see it very often. But now, if you do, you won't panic. You'll just check the numbers.
 And that's the real point of this whole lesson. It doesn't matter how strange the reaction looks. Put a number on every atom, before and after. And see who moved.
 
@@ -144,7 +144,7 @@ Your turn. Here's one in the style of an exam.
 A police breath test used to work like this. Ethanol reacts with orange dichromate ions, and turns them into green chromium three plus ions. Part {A|(a)}. Use oxidation numbers to show that the dichromate is reduced. Part {B|(b)}. Name the reducing agent. Part {C|(c)}. Write the conjugate redox pair for chromium.
 Pause the video, and have a go. (4)
 
-Part {A|(a)}. In dichromate, each chromium is plus six. We just did that one. In chromium three plus, it's plus three. So it went from plus six, down to plus three. The number went down, so it's been reduced.
+Part {A|(a)}. We just worked out the chromium in dichromate. It's plus six. In chromium three plus, it's plus three. So it went from plus six, down to plus three. The number went down, so it's been reduced.
 Make sure you give both numbers. Just saying, it gained electrons, doesn't show that you've used oxidation numbers. (0.4)
 Part {B|(b)}. The dichromate was reduced, so something must have given it electrons. That's the ethanol. Ethanol is the reducing agent.
 Part {C|(c)}. Electrons missing goes first. Dichromate, slash, chromium three plus. (0.8)
