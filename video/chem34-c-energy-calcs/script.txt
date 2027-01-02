@@ -114,7 +114,7 @@ I gave you that {six thousand, two hundred and seventy|6270} for free. But in an
 We had {fifty|50.0} kilograms of water, and we wanted to warm it up by {thirty|30.0} degrees.
 It takes {four point one eight|4.18} joules to warm up one gram of water, by one degree. It's in the Data Book. So we need three things multiplied together. The mass, and the {four point one eight|4.18}, and the change in temperature. (0.4)
 {Fifty|50.0} kilograms is fifty thousand grams. Times {four point one eight|4.18}, times {thirty|30.0}. That's about six million. And that's in joules, so divide by a thousand. {Six thousand, two hundred and seventy|6270} {kilojoules|kJ}.
-So now look at the whole question, from one end to the other. What does the water need? Then, what does the fuel have to give, if some of it's wasted? Then, how many moles is that? And then, how many grams? (0.5)
+Let's look at the whole question now, from start to finish. What does the water need? Then, what does the fuel have to give, if some of it's wasted? Then, how many moles is that? And then, how many grams? (0.5)
 Four small steps. And each one's something that you can already do. We'll spend the whole next lesson on that first one.
 
 # 15. Which fuel would you pick?
