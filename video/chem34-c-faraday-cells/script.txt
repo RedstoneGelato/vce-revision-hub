@@ -77,7 +77,7 @@ So five hours of light, for less than one gram of zinc. (0.8)
 ## other
 And what if they ask about the other electrode? Say that battery had copper ions on the other side, and copper was building up. How much copper would there be? (5)
 Here's the nice thing. It's one circuit. Every electron that leaves the zinc has to arrive at the copper. It's the same electrons. So you don't have to start again. (0.4)
-We've already got {nought point nought two eight|0.0280} moles of electrons. Copper two plus takes two. So that's {nought point nought one four|0.0140} moles of copper. Times {sixty-three point five|63.5}, and it's {nought point eight eight eight|0.888} grams. (0.3)
+We've already got {nought point nought two eight|0.0280} moles of electrons. Copper two plus takes two. So halve it. {Nought point nought one four|0.0140} moles of copper. Times {sixty-three point five|63.5}, and it's {nought point eight eight eight|0.888} grams. (0.3)
 And if it was silver on the other side? Silver only takes one electron. So it'd be {nought point nought two eight|0.0280} moles of silver. Times {a hundred and seven point nine|107.9}. That's just over three grams.
 The same electrons. But more than three times as many grams. Because silver's heavier, and it only needs one. (0.5)
 So moles of electrons is like the middle of a bridge. Whichever side they ask about, you go to the middle first, and then across.

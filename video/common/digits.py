@@ -8,7 +8,7 @@ def digits(s):
     s = re.sub(r"(?<=\d),(?=\d{3})", "", s.lower()); s = re.sub(r"(?<![\d])\.(?=\d)", "0.", s); s = re.sub(r"[₀-₉]", lambda m: str(ord(m[0]) - 0x2080), s)
     s = re.sub(r"\band a half\b", "point five", re.sub(r"(\d+) and a half\b", r"\1.5", s))
     s = re.sub(r"\b(\d+)000,? +(\d{3})\b", r"\1\2", s)  # 2000, 220 is 2220
-    W = re.findall(r"\d+(?:\.\d+)?|[a-z]+", s); out, i = "", 0
+    W = re.findall(r"\d+(?:\.\d+)?|[a-z]+|[.?!](?=\s)", s); out, i = "", 0  # a full stop ends a number
     big = lambda n: str(round(float(n) * BIG[W[i]]))
     while i < len(W):
         w = W[i]
@@ -42,7 +42,7 @@ def differ(text, heard):
     if a == b or re.search(r"\bO (?:two|three|four|H)\b", text) and a.replace("0", "") == b.replace("0", ""): return None
     return a, b
 if __name__ == "__main__":
-    for a, b in [("nought point nought eight times two", "0.08 x 2"), ("ninety-six thousand, five hundred", "96,500"), ("fifteen hundred and sixty", "1560"), ("two thousand, eight hundred and seventy-seven", "2877"), ("C O two at seventeen fifteen", "CO2 at 1715"), ("a hundred and fourteen", "114"), ("one point three six", "1.36"), ("twenty-five, and ten", "25 and 10"), ("two, and three", "2 and 3"), ("one N two O four", "1N204"), ("zero's less than two", "0 is less than 2"), ("one point seven million", "1.7 million"), ("five million", "5 million"), ("twenty-two and a half", "22.5"), ("two thousand, two hundred and twenty", "2000, 220"), ("ninety thousand, billion", "90,000 billion")]: assert not differ(a, b), (a, differ(a, b))
+    for a, b in [("nought point nought eight times two", "0.08 x 2"), ("ninety-six thousand, five hundred", "96,500"), ("fifteen hundred and sixty", "1560"), ("two thousand, eight hundred and seventy-seven", "2877"), ("C O two at seventeen fifteen", "CO2 at 1715"), ("a hundred and fourteen", "114"), ("one point three six", "1.36"), ("twenty-five, and ten", "25 and 10"), ("two, and three", "2 and 3"), ("one N two O four", "1N204"), ("zero's less than two", "0 is less than 2"), ("one point seven million", "1.7 million"), ("five million", "5 million"), ("twenty-two and a half", "22.5"), ("five hundred. Nought point nought seven", "500, 0.07"), ("two thousand, two hundred and twenty", "2000, 220"), ("ninety thousand, billion", "90,000 billion")]: assert not differ(a, b), (a, differ(a, b))
     assert differ("six H plus", "six 8+") is None and differ("three O two", "302") is None and differ("nought point two", "0.1")
     import json, os, subprocess, sys, tempfile
     from pick import listen
