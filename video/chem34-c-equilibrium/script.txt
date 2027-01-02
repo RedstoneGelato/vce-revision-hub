@@ -70,7 +70,7 @@ In a one litre box, we put two moles of sulfur dioxide, and one mole of oxygen. 
 Start with the one you know. Sulfur trioxide went from zero, up to {one point two|1.2}. So it changed by {one point two|1.2}. (0.3)
 Sulfur dioxide has the same number in front of it. So it changed by {one point two|1.2} as well. But it went down. Two, take away {one point two|1.2}, is {nought point eight|0.8}.
 And oxygen has half the number. So it changed by half as much. {Nought point six|0.6}. One, take away {nought point six|0.6}, is {nought point four|0.4}. (0.5)
-So at the end, it's {nought point eight|0.8}, and {nought point four|0.4}, and {one point two|1.2}. Are they equal? No. Are they staying the same? Yes.
+So at the end, sulfur dioxide is {nought point eight|0.8}. Oxygen is {nought point four|0.4}. Sulfur trioxide is {one point two|1.2}. Are they equal? No. Are they staying the same? Yes.
 And did you notice that we didn't get two moles? We had enough to make two, and we only got {one point two|1.2}. That's what it means to be reversible. It never goes all the way.
 
 # 10. The graph gets poked
@@ -121,7 +121,7 @@ Closed. Equal rates. Constant concentrations. Three ideas, in two sentences.
 # 15. An exam question
 ## exam
 Your turn. In the style of an exam.
-Carbon monoxide and hydrogen react to make methanol, and it's reversible. One carbon monoxide, plus two hydrogen, makes one methanol. In a one litre vessel, there's one mole of carbon monoxide, and two moles of hydrogen. At equilibrium, there's {nought point four|0.40} moles of methanol. Part {A|(a)}. How much carbon monoxide, and how much hydrogen, is left? Part {B|(b)}. Before equilibrium, what happens to the forward rate, and what happens to the reverse rate? Part {C|(c)}. At equilibrium, has the reaction stopped?
+Carbon monoxide and hydrogen react to make methanol, and it's reversible. One carbon monoxide, plus two hydrogen, makes one methanol. The vessel holds one litre, and there's one mole of carbon monoxide, and two moles of hydrogen. At equilibrium, there's {nought point four|0.40} moles of methanol. Part {A|(a)}. How much carbon monoxide, and how much hydrogen, is left? Part {B|(b)}. Before equilibrium, what happens to the forward rate, and what happens to the reverse rate? Part {C|(c)}. At equilibrium, has the reaction stopped?
 Pause it, and have a go. (4)
 
 Part {A|(a)}. To make {nought point four|0.40} of methanol, you use {nought point four|0.40} of carbon monoxide. So {nought point six|0.60} is left. And you use twice as much hydrogen. That's {nought point eight|0.80}. So {one point two|1.20} is left.
