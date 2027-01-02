@@ -564,104 +564,104 @@ You don't have to use electricity.
 00:10:28.737 --> 00:10:32.481
 You can calibrate with a reaction, as long as you already know its ΔH.
 
-00:10:32.781 --> 00:10:36.153
+00:10:32.781 --> 00:10:35.812
 Say you run a reaction that you know gives out exactly
 
-00:10:36.153 --> 00:10:39.401
+00:10:35.812 --> 00:10:38.731
 two kJ, and the temperature goes up by 1.60 degrees.
 
-00:10:40.341 --> 00:10:45.514
+00:10:39.641 --> 00:10:45.097
 Two thousand, divided by 1.60, is 1250 joules for each degree.
 
-00:10:45.814 --> 00:10:49.984
+00:10:45.397 --> 00:10:49.567
 It's the same idea. Known energy, over the change in temperature.
 
-00:10:50.794 --> 00:10:52.580
+00:10:50.377 --> 00:10:52.164
 It doesn't matter where the energy came from.
 
-00:10:54.130 --> 00:10:56.972
+00:10:53.714 --> 00:10:56.556
 Your turn, and this one's a full exam-style question.
 
-00:10:57.272 --> 00:11:03.022
+00:10:56.856 --> 00:11:02.606
 A calorimeter is calibrated with 5.50 volts, and 3.20 amps, for 150 seconds.
 
-00:11:03.432 --> 00:11:06.282
+00:11:03.016 --> 00:11:05.866
 The temperature rises by 1.85 degrees.
 
-00:11:06.972 --> 00:11:09.879
+00:11:06.556 --> 00:11:09.463
 Then 2.00 grams of calcium chloride is dissolved
 
-00:11:09.879 --> 00:11:12.362
+00:11:09.463 --> 00:11:11.946
 in it, and the temperature rises by 1.52.
 
-00:11:13.182 --> 00:11:19.023
+00:11:12.766 --> 00:11:18.607
 The molar mass is 111.1. Find ΔH, in kJ per mole.
 
-00:11:19.323 --> 00:11:21.254
+00:11:18.907 --> 00:11:20.838
 Take your time. Pause it here.
 
-00:11:25.554 --> 00:11:27.334
+00:11:25.138 --> 00:11:26.918
 Step one is the calibration factor.
 
-00:11:27.944 --> 00:11:33.914
+00:11:27.528 --> 00:11:33.498
 5.50, times 3.20, times 150, is 2640 joules.
 
-00:11:34.494 --> 00:11:38.852
+00:11:34.078 --> 00:11:38.435
 Divide by 1.85, and it's 1427 joules per degree.
 
-00:11:39.152 --> 00:11:49.875
+00:11:38.735 --> 00:11:49.458
 Step two is the energy. 1427, times 1.52, is about 2170 joules. 2.17 kJ.
 
-00:11:50.175 --> 00:11:56.177
+00:11:49.758 --> 00:11:55.761
 Step three is the moles. 2.00, divided by 111.1, is 0.0180.
 
-00:11:56.477 --> 00:12:01.257
+00:11:56.061 --> 00:12:00.841
 Step four. Divide, and it's 120 kJ per mole.
 
-00:12:01.587 --> 00:12:04.264
+00:12:01.171 --> 00:12:03.847
 And the temperature went up, so it's minus 120.
 
-00:12:05.064 --> 00:12:11.585
+00:12:04.647 --> 00:12:11.168
 Four steps, in that order, every single time. Factor, energy, moles, ΔH.
 
-00:12:13.135 --> 00:12:14.685
+00:12:12.719 --> 00:12:14.268
 Three quick questions.
 
-00:12:14.985 --> 00:12:17.907
+00:12:14.568 --> 00:12:17.490
 One. What does a calibration factor tell you?
 
-00:12:21.207 --> 00:12:23.434
+00:12:20.790 --> 00:12:23.017
 How much energy it takes to warm the whole
 
-00:12:23.434 --> 00:12:26.032
+00:12:23.017 --> 00:12:25.616
 calorimeter, and everything in it, by one degree.
 
-00:12:26.832 --> 00:12:32.146
+00:12:26.416 --> 00:12:30.832
 Two. 5.00 volts, 2.00 amps, for three minutes. How much energy is that?
 
-00:12:36.446 --> 00:12:40.575
+00:12:35.132 --> 00:12:39.261
 Three minutes is 180 seconds. So it's 1800 joules.
 
-00:12:41.375 --> 00:12:45.603
+00:12:40.061 --> 00:12:44.289
 And three. Why do you draw the cooling line back to the time of mixing?
 
-00:12:49.903 --> 00:12:51.372
+00:12:48.589 --> 00:12:50.058
 To correct for the heat that leaked out
 
-00:12:51.372 --> 00:12:52.916
+00:12:50.058 --> 00:12:51.602
 while the temperature was still going up.
 
-00:12:53.916 --> 00:12:55.566
+00:12:52.602 --> 00:12:54.252
 So the cup still steals some heat.
 
-00:12:56.166 --> 00:12:59.403
+00:12:54.852 --> 00:12:58.089
 But now you know exactly how much, and that's as good as not stealing at all.
 
-00:12:59.703 --> 00:13:01.413
+00:12:58.389 --> 00:13:00.099
 And that's the end of measuring heat.
 
-00:13:01.613 --> 00:13:05.413
+00:13:00.299 --> 00:13:04.099
 Next, we'll look at a way to get energy out of chemicals with no flame at all.
 
-00:13:05.703 --> 00:13:07.072
+00:13:04.389 --> 00:13:05.758
 We're going to steal their electrons.
