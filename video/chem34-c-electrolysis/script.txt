@@ -51,7 +51,7 @@ Why do you have to melt it? Salt's full of ions already. Why can't you just clip
 Because in a solid, the ions are locked in place. They can wobble, but they can't go anywhere. And if they can't get to the electrodes, nothing can happen. Melt it, and they're free to move. (0.4)
 So now you try one. Melted lead bromide. That's {P B two plus|Pb²⁺}, and {B R minus|Br⁻}. What do you get at each electrode? (6)
 Lead two plus is positive. So it goes to the negative one, the cathode, and it picks up two electrons. You get lead. It's a liquid at that temperature, so it sinks to the bottom, as a shiny puddle.
-And bromide goes to the anode. Two bromide, makes bromine, plus two electrons. And you'd see an orange brown gas. (0.5)
+And bromide goes to the anode. It gives up its electrons there, and turns into bromine. And you'd see an orange brown gas. (0.5)
 And the electrons match. It's two each way. So overall, one lead ion and two bromide ions turn into lead metal and bromine.
 With a melted salt, it's always that simple. The metal at the cathode. The non-metal at the anode. There's nobody else in the room.
 
@@ -96,7 +96,7 @@ But what happens when the copper runs out? (4)
 You go to the next one on the list. Zinc's at minus {nought point seven six|0.76}, and water's at minus {nought point eight three|0.83}. So zinc's just a little bit higher. So zinc comes next.
 But those two are really close together. So in real life, you'd probably get some hydrogen bubbles at the same time. (0.5)
 And what's happening at the other end, all this time? It's water, being oxidised. Oxygen comes off, and {H plus|H⁺} gets left behind. So the solution slowly turns acidic.
-So that's a good thing to check in any question. Look at the whole half equation, not just the product. If there's an {H plus|H⁺}, or a hydroxide in there, then the p H is changing.
+So that's a good thing to check in any question. Look at the whole half equation, not just the product. If you can see an {H plus|H⁺}, or a hydroxide, then the p H is changing.
 
 # 12. When the electrode joins in
 ## electrode
