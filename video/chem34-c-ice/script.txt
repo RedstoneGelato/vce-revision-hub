@@ -5,7 +5,7 @@
 ## hook
 Here's a sealed flask. You know exactly what you put in it this morning. And you come back in the afternoon, when it's reached equilibrium.
 So what's in there now? You can't just look. Some of it's reacted, and some of it's gone back again. (0.4)
-But if you can measure just one thing, only one, then you can work out everything else. And you can find {K C|Kc} as well.
+But if you can measure just one thing, only one, then you can work out everything else. And that gives you {K C|Kc} as well.
 All you need is a little table with three rows. I, C, and E. It spells ice. (0.6)
 
 # 2. The three rows
@@ -93,12 +93,12 @@ Ammonia squared, over {nought point five|0.50}, times {nought point two|0.20} cu
 {Nought point two|0.20} cubed is {nought point nought nought eight|0.0080}. Times {nought point five|0.50} is {nought point nought nought four|0.0040}. So ammonia squared is nine times that. {Nought point nought three six|0.036}.
 And then take the square root. Lots of people forget this bit. {Nought point one nine|0.19} moles per litre. (0.4)
 And now read the question again. How much is in a two litre tank? So times two. {Nought point three eight|0.38} moles.
-So before you start, ask one question. Did they give me the start, or the end? If it's the start, you need the table. If it's the end, you go straight to the fraction.
+So before you start, ask one question. Did they give me the starting amounts? Then you need the table. Or did they give me everything at equilibrium? Then you go straight to the fraction.
 
 # 11. Read the last line twice
 ## ask
 Before you finish, go back and read the last line of the question.
-Did it ask for a concentration? Then you need to divide by the volume. Did it ask for an amount, in moles? Then you don't.
+Did it ask for a concentration? Then you need to divide by the volume. Did it only ask for moles? Then you don't.
 Examiners say that this is one of the most common mistakes. People do all of the hard work, and then they answer a different question. (0.4)
 So underline what it's asking for, before you even start. (0.8)
 
@@ -119,7 +119,7 @@ Pause it, and draw your table. (5)
 
 Part {A|(a)}. Chlorine went up by {nought point four|0.40}. It's one to one to one. So {P C L three|PCl₃} went up by {nought point four|0.40} too, and {P C L five|PCl₅} went down by {nought point four|0.40}.
 So at equilibrium, it's {nought point six|0.60}, {nought point four|0.40}, and {nought point four|0.40}. Divide by five. {Nought point one two|0.12}, {nought point nought eight|0.080}, and {nought point nought eight|0.080}. (0.3)
-Then the fraction. {Nought point nought eight|0.080} times {nought point nought eight|0.080}, over {nought point one two|0.12}. {K C|Kc} is {nought point nought five three|0.053}, and the units are M. (0.4)
+Then the fraction. {Nought point nought eight|0.080} times {nought point nought eight|0.080}, over {nought point one two|0.12}. {K C|Kc} is {nought point nought five three|0.053}, and its units are M, moles per litre. (0.4)
 Part {B|(b)}. It asked for moles. So it's {nought point six|0.60}. Not {nought point one two|0.12}.
 Part {C|(c)}. {Nought point four|0.40} broke down, out of one. That's forty percent. (0.8)
 
@@ -133,5 +133,5 @@ Divide by the volume. (0.5)
 And three. In nitrogen plus three hydrogen, makes two ammonia, ammonia goes up by {nought point six|0.60}. How much does hydrogen go down by? (5)
 {Nought point nine|0.90}. It's three for every two. (0.7)
 
-So write down what you know, find one change, and the rest of the table fills itself in.
+So write down what you know, find one change, and the table does the rest.
 But so far, we've left the flask alone. What if you reach in, and mess with it? Add more, or squash it, or heat it up. The reaction fights back. That's next. (1.6)
