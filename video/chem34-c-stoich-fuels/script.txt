@@ -64,7 +64,7 @@ Step one. Up onto the bridge. {Thirty-two|32} grams, divided by sixteen, is two 
 Step two. Walk across. Look at the numbers in front. One methane makes one carbon dioxide. So two moles makes two moles.
 Step three. Back down the other side. Two moles, times {forty-four|44}, is {eighty-eight|88} grams. (0.4)
 Now, what if they'd asked about the water instead? Steps one and three are the same. It's only the middle that changes. One methane makes two waters. So two moles of methane makes four moles of water. Times eighteen is {seventy-two|72} grams.
-And let's check that it all adds up. {Eighty-eight|88}, plus {seventy-two|72}, is {one hundred and sixty|160}. We burned {thirty-two|32} grams of methane, and the four moles of oxygen weigh {one hundred and twenty-eight|128}. That's {one hundred and sixty|160} too. Nothing's gone missing.
+And let's check that it all adds up. {Eighty-eight|88}, plus {seventy-two|72}, is {one hundred and sixty|160}. We burned {thirty-two|32} grams of methane, and the four moles of oxygen weigh {one hundred and twenty-eight|128}. That's {one hundred and sixty|160} as well. Nothing's gone missing.
 
 # 9. A glass of petrol
 ## octane

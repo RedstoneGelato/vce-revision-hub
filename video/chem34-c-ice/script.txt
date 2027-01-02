@@ -117,7 +117,7 @@ Your turn. In the style of an exam.
 One mole of {P C L five|PCl₅} is put into a five litre vessel. It breaks down into {P C L three|PCl₃}, and chlorine. At equilibrium, there's {nought point four|0.40} moles of chlorine. Part {A|(a)}. Find {K C|Kc}. Part {B|(b)}. What amount of {P C L five|PCl₅} is left, in moles? Part {C|(c)}. What percentage of it broke down?
 Pause it, and draw your table. (5)
 
-Part {A|(a)}. Chlorine went up by {nought point four|0.40}. It's one to one to one. So {P C L three|PCl₃} went up by {nought point four|0.40} too, and {P C L five|PCl₅} went down by {nought point four|0.40}.
+Part {A|(a)}. Chlorine went up by {nought point four|0.40}. It's one to one to one. So {P C L three|PCl₃} went up by {nought point four|0.40} as well, and {P C L five|PCl₅} went down by {nought point four|0.40}.
 So at equilibrium, it's {nought point six|0.60}, {nought point four|0.40}, and {nought point four|0.40}. Divide by five. {Nought point one two|0.12}, {nought point nought eight|0.080}, and {nought point nought eight|0.080}. (0.3)
 Then the fraction. {Nought point nought eight|0.080} times {nought point nought eight|0.080}, over {nought point one two|0.12}. {K C|Kc} is {nought point nought five three|0.053}, and its units are M, moles per litre. (0.4)
 Part {B|(b)}. It asked for moles. So it's {nought point six|0.60}. Not {nought point one two|0.12}.

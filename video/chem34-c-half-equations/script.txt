@@ -64,7 +64,7 @@ Twelve electrons, out of one little molecule. And they're on the right, so it's 
 # 8. When it starts with no charge
 ## sulfur
 Here's another oxidation. Sulfur dioxide, turning into sulfate. It happens when you put sulfur dioxide into wine, to keep it fresh.
-{S O two|SO₂}, turns into {S O four, two minus|SO₄²⁻}. Have a go at this one too. (7)
+{S O two|SO₂}, turns into {S O four, two minus|SO₄²⁻}. Have a go at this one as well. (7)
 Sulfur's fine. One, and one. Oxygen. Two on the left, and four on the right. So this time, the water goes on the left. Two of them. (0.3)
 Hydrogen. There are four on the left now. So four {H plus|H⁺}, on the right.
 Charge. The left's zero. And the right is minus two, plus four. So that's plus two. Two electrons, on the right, brings it down to zero.

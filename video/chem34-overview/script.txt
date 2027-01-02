@@ -1050,7 +1050,7 @@ Acid, two take away x. Ethanol, two take away x. Ester, x. Water, x. So {x squar
 Part L. How could they get more, without changing the temperature? (5)
 Use extra ethanol. Or take the ester out as it forms. Or take the water away. (0.3)
 Part M. How would infrared tell them that all of the acid had gone? (6)
-That huge, wide {O H|O–H}, from {twenty-five hundred to thirty-five hundred|2500 to 3500}, would disappear. There'd still be a {C double bond O|C=O}, because the ester has one too. (0.4)
+That huge, wide {O H|O–H}, from {twenty-five hundred to thirty-five hundred|2500 to 3500}, would disappear. There'd still be a {C double bond O|C=O}, because the ester has one as well. (0.4)
 Part N. And how many signals would the ester have, in proton NMR? (6)
 Three. A singlet, a quartet, and a triplet. Three, to two, to three. (0.3)
 And part O. Is this whole idea sustainable? Evaluate it. (9)

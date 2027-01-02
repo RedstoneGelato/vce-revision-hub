@@ -37,7 +37,7 @@ Let's look at that snap a bit more closely, because they can ask you to write it
 The whole molecule's got a positive charge. Then it breaks in two. But there's only one charge to share. So one piece gets it, and the other one doesn't. (0.4)
 The piece with the charge shows up. The piece without it just floats away, and the machine never sees it.
 So for ethanol, you could write this. {C H three C H two O H, plus|CH₃CH₂OH⁺}, makes {C H two O H, plus|CH₂OH⁺}, plus {C H three|CH₃}. Only one of them gets the plus. (0.5)
-But hang on. We saw a line at fifteen too. So how come the {C H three|CH₃} showed up? (5)
+But hang on. We saw a line at fifteen as well. So how come the {C H three|CH₃} showed up? (5)
 Because it doesn't always break the same way. In some molecules, the {C H three|CH₃} keeps the charge. In most of them, it's the other half. That's why one line's tall, and the other one's small.
 So a tall line means, that piece likes having the charge. It's happy like that. So it happens a lot.
 
