@@ -4,7 +4,7 @@
 # 1. It fights back
 ## hook
 You're on a crowded train, standing in the doorway. Somebody squeezes in behind you. So what do you do? You shuffle down the carriage, where there's a bit more room.
-You didn't make the crowd go away. But you made it a little bit less bad. (0.4)
+You didn't make the crowd go away. But it's a bit better than before. (0.4)
 A reaction at equilibrium does exactly the same thing. If you disturb it, it shuffles, to make up for what you did.
 And if you can work out which way it's going to shuffle, you can control it. You can push it into making more of whatever you want. (0.6)
 
@@ -25,7 +25,7 @@ And that's a trick that factories use all the time. If you keep taking the produ
 # 4. Yellow to orange
 ## chromate
 Let's watch that happen with your own eyes. Here's a beaker of yellow chromate ions. If they meet {H plus|H⁺}, they turn into dichromate, and that's orange. And it can go back again.
-Two chromate, plus two {H plus|H⁺}, makes one dichromate, plus water. (0.3)
+Two chromate ions join up with two {H plus|H⁺}, and that makes a dichromate ion, and water. (0.3)
 Now, add a few drops of acid. What did I do? I added {H plus|H⁺}. So what would use some of it up? Going right. So there's more orange, and less yellow. And the beaker turns orange. (0.4)
 Now add some sodium hydroxide. There's no hydroxide in that equation. So does anything happen? (4)
 It does. Hydroxide grabs the {H plus|H⁺}, and turns it into water. So it's like you've taken {H plus|H⁺} away. And now it shifts left, to make some more. And it goes back to yellow. (0.5)
@@ -43,7 +43,7 @@ But watch out for this one. Hydrogen and iodine, making two hydrogen iodide. Tha
 ## count
 So it's all about counting. Let's do four quick ones. I'll squash it, and you tell me which way it goes.
 Two {S O two|SO₂}, plus {O two|O₂}, makes two {S O three|SO₃}. (4)
-Three on the left. Two on the right. It goes right. (0.3)
+There are three gases on the left, and only two on the right. So it shifts right. (0.3)
 {N two O four|N₂O₄}, makes two {N O two|NO₂}. (4)
 One, and two. It goes left.
 Carbon monoxide, plus water vapour, makes carbon dioxide, plus hydrogen. (4)
